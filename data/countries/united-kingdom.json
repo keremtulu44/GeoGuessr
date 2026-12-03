@@ -1,0 +1,770 @@
+{
+  "country": {
+    "code": "GB",
+    "name_tr": "Birleşik Krallık",
+    "slug": "united-kingdom",
+    "region_group": "Avrupa",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "gb-001",
+      "gb-002",
+      "gb-003",
+      "gb-004",
+      "gb-005",
+      "gb-006",
+      "gb-007",
+      "gb-008",
+      "gb-009",
+      "gb-010",
+      "gb-011",
+      "gb-012",
+      "gb-013",
+      "gb-014",
+      "gb-015",
+      "gb-016",
+      "gb-017",
+      "gb-018",
+      "gb-019",
+      "gb-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "direk",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "sokak",
+      "trafik_yonu",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "dil",
+      "kamera",
+      "telefon"
+    ]
+  },
+  "observations": [
+    {
+      "id": "gb-001",
+      "country_code": "GB",
+      "category": "trafik_yonu",
+      "observation_tr": "Trafik soldan akar.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "İrlanda da soldan akar.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gb"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/gb-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "trafik_yonu",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-gb-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gb-002",
+      "country_code": "GB",
+      "category": "plaka",
+      "observation_tr": "Ön plakalar beyaz, arka plakalar sarıdır.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Beyaz ön plaka tek başına ayırmaz; yabancı araçları hesaba kat.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gb"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/gb-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-gb-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gb-003",
+      "country_code": "GB",
+      "category": "levha",
+      "observation_tr": "Siyah zemin üzerinde beyaz viraj okları bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "İrlanda’da yaygın oklar sarıdır; başka ülkelerde beyaz oklar da vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gb"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/gb-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-gb-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gb-004",
+      "country_code": "GB",
+      "category": "levha",
+      "observation_tr": "Uyarı levhaları çoğunlukla kırmızı kenarlı beyaz üçgendir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "İrlanda’nın sarı eşkenar dörtgen levhalarıyla karşılaştır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gb"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/gb-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-gb-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gb-005",
+      "country_code": "GB",
+      "category": "levha",
+      "observation_tr": "Yol ver levhasında GIVE WAY ifadesi görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Avustralya gibi ülkeler de kullanır; Avrupa bağlamında değerlidir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gb"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/gb-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-gb-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gb-006",
+      "country_code": "GB",
+      "category": "levha",
+      "observation_tr": "Ana yol numaralarında A ve M, daha küçük yollarda B önekleri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Yol harfi tek başına dünya genelinde benzersiz değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gb"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/gb-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-gb-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gb-007",
+      "country_code": "GB",
+      "category": "yol_cizgisi",
+      "observation_tr": "Kent içi yol kenarındaki çift sarı çizgi park kısıtlamasını gösterir; İrlanda'da da bulunur.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gb"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "0Ton",
+      "source_url": "https://www.plonkit.net/united-kingdom",
+      "source_item_sha256": "1b9c5c347c369a13f2e6ad82cf4324c52bf715683c6fb7d1184193767763a9de",
+      "image": "assets/diagrams/gb-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "road_double_edge",
+        "labels": [
+          "kenarda çift sarı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gb-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gb-008",
+      "country_code": "GB",
+      "category": "yol_cizgisi",
+      "observation_tr": "Uzun beyaz kesiklerin aralarında yol reflektörleri bulunması Birleşik Krallık lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gb"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "REyn",
+      "source_url": "https://www.plonkit.net/united-kingdom",
+      "source_item_sha256": "146f0b6d6b2a1077ff9366030d64443fbda289ccbe17875e45e6674eee2a23b7",
+      "image": "assets/diagrams/gb-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "road_reflectors",
+        "labels": [
+          "uzun kesik",
+          "arada reflektör"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gb-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gb-009",
+      "country_code": "GB",
+      "category": "altyapi",
+      "observation_tr": "Altı ve üstü siyah, ortası beyaz yuvarlak yol dikmesinde önde kırmızı, arkada beyaz reflektör görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gb"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ecrT",
+      "source_url": "https://www.plonkit.net/united-kingdom",
+      "source_item_sha256": "dc732513dc97c95deec1e60dadb12bf604e8918465ff9939a99a96dac87c2e6d",
+      "image": "assets/diagrams/gb-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "bollard",
+        "labels": [
+          "siyah-beyaz-siyah",
+          "kırmızı ön"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gb-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gb-010",
+      "country_code": "GB",
+      "category": "direk",
+      "observation_tr": "Ahşap direğe takılı ince yatay tırmanma çubukları görülebilir; İrlanda'da da yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gb"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "WwjT",
+      "source_url": "https://www.plonkit.net/united-kingdom",
+      "source_item_sha256": "0116d05c24d1c7d6b223247b4b4c31ec03bdef089220b2c5a88285b0ea441a6e",
+      "image": "assets/diagrams/gb-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_steps",
+        "labels": [
+          "ahşap",
+          "tırmanma çubukları"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gb-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gb-011",
+      "country_code": "GB",
+      "category": "sokak",
+      "observation_tr": "Alçakta duran, iki küçük ayakla taşınan beyaz zeminli siyah yazılı sokak levhaları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gb"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "WwWL",
+      "source_url": "https://www.plonkit.net/united-kingdom",
+      "source_item_sha256": "52a5f1c7b7210f057a95d73b920f9c7a8fb292fb083b1da2bd4669e81c5a8e5c",
+      "image": "assets/diagrams/gb-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "street_low",
+        "labels": [
+          "beyaz levha",
+          "iki kısa ayak"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gb-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gb-012",
+      "country_code": "GB",
+      "category": "direk",
+      "observation_tr": "Sarı elektrik uyarı etiketinde yıldırımın çarptığı insan figürü, İrlanda'nın yalnız yıldırımlı etiketinden ayrılabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gb"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "UeRJ",
+      "source_url": "https://www.plonkit.net/united-kingdom",
+      "source_item_sha256": "2b38664339be2ebdc4f33b34451470deff6602d73ad78a8c3cd754d9299975c0",
+      "image": "assets/diagrams/gb-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "warning_person",
+        "labels": [
+          "yıldırım",
+          "insan figürü"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gb-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gb-013",
+      "country_code": "GB",
+      "category": "altyapi",
+      "observation_tr": "Yaya geçidindeki siyah-beyaz direğin tepesinde sarı küre lamba görülebilir; İrlanda'da da kullanılır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gb"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "IJy2",
+      "source_url": "https://www.plonkit.net/united-kingdom",
+      "source_item_sha256": "ec06ad97f850b9ab0a4d9b5b4fb8b95a354b66ca76f68173acf5303393abe798",
+      "image": "assets/diagrams/gb-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "globe_light",
+        "labels": [
+          "siyah-beyaz direk",
+          "sarı küre"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gb-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gb-014",
+      "country_code": "GB",
+      "category": "sokak",
+      "observation_tr": "Sokak adının siyah, posta kodu ve borough adının kırmızı yazılması Londra levhalarını destekler.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Londra",
+      "source_ids": [
+        "src-gb"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "iLwq",
+      "source_url": "https://www.plonkit.net/united-kingdom",
+      "source_item_sha256": "28c64f7d84906a991f507bd5006f30c77735cc57462c61970993aa6dee2ff846",
+      "image": "assets/diagrams/gb-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "street_arrow",
+        "labels": [
+          "siyah sokak adı",
+          "kırmızı posta kodu"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gb-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gb-015",
+      "country_code": "GB",
+      "category": "mimari",
+      "observation_tr": "Ortak yan duvarlı bitişik sıra evler yerleşim dokusunda sık görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gb"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "aUlL",
+      "source_url": "https://www.plonkit.net/united-kingdom",
+      "source_item_sha256": "4d18163a00cf12a72b82a0171ece887e05271953a56e2e3be0833d502c85eb84",
+      "image": "assets/diagrams/gb-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "house_row",
+        "labels": [
+          "ortak yan duvarlar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gb-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gb-016",
+      "country_code": "GB",
+      "category": "mimari",
+      "observation_tr": "Bir bacanın üstünde birden çok yuvarlak tuğla renkli baca başlığı görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gb"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "UmZq",
+      "source_url": "https://www.plonkit.net/united-kingdom",
+      "source_item_sha256": "68b3e30e622d05d4ab463c97d45b5eac203e599987a00bb7ab3ed65ec5b4f806",
+      "image": "assets/diagrams/gb-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "chimney",
+        "labels": [
+          "çoklu baca başlığı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gb-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gb-017",
+      "country_code": "GB",
+      "category": "mimari",
+      "observation_tr": "Siyah ahşap çerçeveli beyaz duvarlar bazı geleneksel veya taklit yapılarda görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gb"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "wdhk",
+      "source_url": "https://www.plonkit.net/united-kingdom",
+      "source_item_sha256": "e00d020f1128dcec7136b7e346e940ad94900c22644fbd3dfd8466d99d65302d",
+      "image": "assets/diagrams/gb-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "house_frame",
+        "labels": [
+          "siyah iskelet",
+          "beyaz dolgu"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gb-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gb-018",
+      "country_code": "GB",
+      "category": "peyzaj",
+      "observation_tr": "Yarı çıplak iri dağlar ve açık fundalık Scottish Highlands lehinedir; kahverengi ton çekim mevsimine bağlı olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Scottish Highlands",
+      "source_ids": [
+        "src-gb"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "rm9B",
+      "source_url": "https://www.plonkit.net/united-kingdom",
+      "source_item_sha256": "e540d65466f29c5a8176abd4e2ba9a417ba344badc16e87ee2d4f1050bd023b8",
+      "image": "assets/diagrams/gb-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "açık fundalık",
+          "iri dağ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gb-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gb-019",
+      "country_code": "GB",
+      "category": "levha",
+      "observation_tr": "Baklava biçimli Passing Place levhası özellikle İskoçya'daki dar yol geçiş ceplerini destekler.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "İskoçya",
+      "source_ids": [
+        "src-gb"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Jiou",
+      "source_url": "https://www.plonkit.net/united-kingdom",
+      "source_item_sha256": "648b6167316591d900e18347f095f8c822ca56d46005c869071103dfe21acab6",
+      "image": "assets/diagrams/gb-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "sign",
+        "labels": [
+          "Passing Place",
+          "baklava biçimi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gb-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gb-020",
+      "country_code": "GB",
+      "category": "yol_numarasi",
+      "observation_tr": "A ve B yol numaralarının ilk hanesi bölgesel ağla ilişkilidir; Kuzey İrlanda numaraları aynı ada şemasına zorlanmaz.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gb"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "QHOv",
+      "source_url": "https://www.plonkit.net/united-kingdom",
+      "source_item_sha256": "5ed96ffb4995dbb1bf9b6bf7f79ad007ef631d4293b3f981bcca6ed53a33f98c",
+      "image": "assets/diagrams/gb-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "code",
+        "labels": [
+          "A380",
+          "B3217",
+          "bölgesel ağ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gb-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

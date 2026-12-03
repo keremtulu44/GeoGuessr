@@ -1,0 +1,11 @@
+{
+  "structural_tests": "passed",
+  "browser_tests": "passed",
+  "countries_opened": 50,
+  "observation_cards_checked": 1000,
+  "all_rendered_images_decoded": true,
+  "solar_boundary_tests": "passed",
+  "mobile_overflow_test": "passed",
+  "javascript_errors": [],
+  "note_tr": "Teknik testler olgusal bağımsız doğrulama anlamına gelmez."
+}

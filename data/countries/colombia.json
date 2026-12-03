@@ -1,0 +1,732 @@
+{
+  "country": {
+    "code": "CO",
+    "name_tr": "Kolombiya",
+    "slug": "colombia",
+    "region_group": "Amerika",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "co-001",
+      "co-002",
+      "co-003",
+      "co-004",
+      "co-005",
+      "co-006",
+      "co-007",
+      "co-008",
+      "co-009",
+      "co-010",
+      "co-011",
+      "co-012",
+      "co-013",
+      "co-014",
+      "co-015",
+      "co-016",
+      "co-017",
+      "co-018",
+      "co-019",
+      "co-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "partial_address_evidence",
+    "available_categories": [
+      "adres",
+      "altyapi",
+      "arac",
+      "direk",
+      "levha",
+      "peyzaj",
+      "plaka"
+    ],
+    "missing_categories": [
+      "dil",
+      "kamera",
+      "mimari",
+      "sokak",
+      "telefon",
+      "trafik_yonu",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ]
+  },
+  "observations": [
+    {
+      "id": "co-001",
+      "country_code": "CO",
+      "category": "plaka",
+      "observation_tr": "Özel araçlarda sarı plakalar yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Taksi gibi araçlar beyaz plaka taşıyabilir; Peru’da da sarı plakalar vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-co"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/co-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-co-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "co-002",
+      "country_code": "CO",
+      "category": "levha",
+      "observation_tr": "Levhaların arkasındaki beyaz metal destekler haç biçimi oluşturabilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Yalnız destek rengine değil, birleşim biçimine de bak.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-co"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/co-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-co-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "co-003",
+      "country_code": "CO",
+      "category": "altyapi",
+      "observation_tr": "Uzun yeşil kilometre işaretlerinin üstünde Pr yazısı bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Taş kilometre işaretleri de kullanılır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-co"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/co-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-co-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "co-004",
+      "country_code": "CO",
+      "category": "direk",
+      "observation_tr": "Direklerde siyah-sarı veya siyah-turuncu boyalı bantlar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Tek başına ülkeye özgü değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-co"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/co-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-co-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "co-005",
+      "country_code": "CO",
+      "category": "arac",
+      "observation_tr": "Pastel sarı taksilerde beyaz plakalar ve yanlarda plaka numaraları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Ekvador taksileri de sarıdır; plaka rengini karşılaştır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-co"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/co-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "arac",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-co-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "co-006",
+      "country_code": "CO",
+      "category": "altyapi",
+      "observation_tr": "Kaldırımlarda kırmızımsı fayans kaplama yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Bölgesel mimari çeşitlilik vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-co"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/co-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-co-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "co-007",
+      "country_code": "CO",
+      "category": "adres",
+      "observation_tr": "Carrera yolu adreslerde Cra., Cr veya Kr gibi kısaltmalarla gösterilebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Kısaltmalar kuruma göre değişir; Cra. tek başına yalnız Kolombiya’da kullanılır iddiası değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-co-address",
+        "src-co-nomenclature",
+        "src-co-bogota",
+        "src-co-medellin"
+      ],
+      "review_status": "multi_source_partial",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/co-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "adres",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-co-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "co-008",
+      "country_code": "CO",
+      "category": "adres",
+      "observation_tr": "Calle ile Carrera numaralarının birlikte kullanıldığı ızgara adres düzeni görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Adres düzeni aday güçlendirir; tek başına coğrafi yön veya şehir çıkarmaya yetmez.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-co-address",
+        "src-co-nomenclature"
+      ],
+      "review_status": "multi_source_partial",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/co-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "adres",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-co-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "co-009",
+      "country_code": "CO",
+      "category": "adres",
+      "observation_tr": "Diagonal ve Transversal yol türleri numaralı adres sistemine eşlik edebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Bu İspanyolca sözcükler tek başına ülkeye özgü değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-co-address",
+        "src-co-nomenclature"
+      ],
+      "review_status": "multi_source_partial",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/co-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "adres",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-co-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "co-010",
+      "country_code": "CO",
+      "category": "adres",
+      "observation_tr": "Yol numarasından sonra A/B gibi harfler veya Bis eki görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Başka ülke adreslerinde de harfler ve Bis kullanılır; tam adres örüntüsünü kontrol et.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-co-address",
+        "src-co-nomenclature"
+      ],
+      "review_status": "multi_source_partial",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/co-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "adres",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-co-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "co-011",
+      "country_code": "CO",
+      "category": "adres",
+      "observation_tr": "Medellín yol sınıflandırmasında CL, CR, CQ, DG ve TV kısaltmaları bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Medellín örneğidir; bütün ülke için tek standart kısaltma listesi sayılmaz.",
+      "scope": "region",
+      "region_tr": "Medellín",
+      "source_ids": [
+        "src-co-medellin"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/co-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "adres",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-co-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "co-012",
+      "country_code": "CO",
+      "category": "peyzaj",
+      "observation_tr": "Beyaz kumlu zemin ve kurak görünüm ülkenin kuzey kıyı bölgelerini destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzey",
+      "source_ids": [
+        "src-co"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "A1PS",
+      "source_url": "https://www.plonkit.net/colombia",
+      "source_item_sha256": "c6915fe13cf1e8a72c30d7b5846dd9ec4a4f91a3c5a10867068844f1d282d930",
+      "image": "assets/diagrams/co-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "soil",
+        "labels": [
+          "beyaz kum",
+          "kurak arazi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-co-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "co-013",
+      "country_code": "CO",
+      "category": "peyzaj",
+      "observation_tr": "Andların doğusundaki açık tropikal otlak, seyrek ağaç ve mevsimsel su Llanos lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Llanos",
+      "source_ids": [
+        "src-co"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "mZY9",
+      "source_url": "https://www.plonkit.net/colombia",
+      "source_item_sha256": "35b69f425f34d8d9d2bb4806fc4da03c6ba2966de948bb4b48a3d35b52209769",
+      "image": "assets/diagrams/co-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "grass",
+        "labels": [
+          "tropikal açık otlak"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-co-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "co-014",
+      "country_code": "CO",
+      "category": "direk",
+      "observation_tr": "Uzun sarı bölümün üst-altındaki kısa siyah bantlar Antioquia lehinedir; Córdoba'da da bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Antioquia",
+      "source_ids": [
+        "src-co"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "fexW",
+      "source_url": "https://www.plonkit.net/colombia",
+      "source_item_sha256": "1cc9bba1ef23046187e663d6b08f346e8c008c763aabd4a1a984f1687da9e01a",
+      "image": "assets/diagrams/co-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_band",
+        "labels": [
+          "siyah",
+          "uzun sarı",
+          "siyah"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-co-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "co-015",
+      "country_code": "CO",
+      "category": "peyzaj",
+      "observation_tr": "Düz arazideki şeker kamışı tarlaları Cauca Irmağı vadisinde Valle del Cauca lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Valle del Cauca",
+      "source_ids": [
+        "src-co"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "AsK1",
+      "source_url": "https://www.plonkit.net/colombia",
+      "source_item_sha256": "009562e8fe287e8feda848397486870e84f0e1f87539894c0b45d5b65d3a720b",
+      "image": "assets/diagrams/co-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "field",
+        "labels": [
+          "şeker kamışı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-co-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "co-016",
+      "country_code": "CO",
+      "category": "altyapi",
+      "observation_tr": "Çok kuru dümdüz yolda doğudaki paralel demiryolu Uribia-Puerto Bolívar koridorunu destekler.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "La Guajira",
+      "source_ids": [
+        "src-co"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "44Li",
+      "source_url": "https://www.plonkit.net/colombia",
+      "source_item_sha256": "9d97ea643aaca8f66af01e1750f731fdf86124e1b5243a84c85f086bd2040c3f",
+      "image": "assets/diagrams/co-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "tracks",
+        "labels": [
+          "doğuda demiryolu",
+          "kuru düz yol"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-co-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "co-017",
+      "country_code": "CO",
+      "category": "altyapi",
+      "observation_tr": "Sığ sular arasındaki dar kara şeridi ve kuzeyde deniz Ruta 90'ın Barranquilla-Ciénaga kesimini destekler.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Ruta 90",
+      "source_ids": [
+        "src-co"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "4oTi",
+      "source_url": "https://www.plonkit.net/colombia",
+      "source_item_sha256": "5c3ccf867f279f35896b82464b055c6574b30443c113d4e0f4886278b4831003",
+      "image": "assets/diagrams/co-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "lake",
+        "labels": [
+          "iki yanda sığ su",
+          "kuzeyde deniz"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-co-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "co-018",
+      "country_code": "CO",
+      "category": "adres",
+      "observation_tr": "Sokak adlarının yazıldığı küçük beton kavşak babaları Barranquilla lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "region",
+      "region_tr": "Barranquilla",
+      "source_ids": [
+        "src-co"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "kWTr",
+      "source_url": "https://www.plonkit.net/colombia",
+      "source_item_sha256": "01bf14d56f379cfb79f896256a784185f911eda61db4b4e55051c6bba2aae007",
+      "image": "assets/diagrams/co-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "adres",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "waystone",
+        "labels": [
+          "Carrera 42",
+          "Calle 68"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-co-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "co-019",
+      "country_code": "CO",
+      "category": "altyapi",
+      "observation_tr": "Yol kenarındaki uzun beton bloklar Leticia'nın kuzey yolunu tanımaya yardımcı olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Leticia kuzeyi",
+      "source_ids": [
+        "src-co"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "5AfA",
+      "source_url": "https://www.plonkit.net/colombia",
+      "source_item_sha256": "0938b133b176b55f0bc11cb4e40df89366224f996bc3c58731abbf0dea8d4946",
+      "image": "assets/diagrams/co-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "barrier",
+        "labels": [
+          "uzun beton bloklar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-co-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "co-020",
+      "country_code": "CO",
+      "category": "direk",
+      "observation_tr": "Yeşil lambadaki trapez sac destek Providencia lehine olabilir; destek biçimi Barranquilla'da da görülür.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Providencia",
+      "source_ids": [
+        "src-co"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "PQZi",
+      "source_url": "https://www.plonkit.net/colombia",
+      "source_item_sha256": "1f4d0f151ebebaa11e20bb8a7d878da16e89dcde90a2a1894c0e9dd775d65963",
+      "image": "assets/diagrams/co-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "streetlight",
+        "labels": [
+          "yeşil",
+          "trapez sac destek"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "source_example_location": {
+        "lat": 10.9825784,
+        "lon": -74.7938269,
+        "meaning_tr": "Yalnız kaynaktaki tek örnek konumu; dağılım haritası veya münhasır bölge sınırı değildir."
+      },
+      "visual_ids": [
+        "diagram-co-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

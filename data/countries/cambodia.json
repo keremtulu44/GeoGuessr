@@ -1,0 +1,779 @@
+{
+  "country": {
+    "code": "KH",
+    "name_tr": "Kamboçya",
+    "slug": "cambodia",
+    "region_group": "Asya",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "kh-001",
+      "kh-002",
+      "kh-003",
+      "kh-004",
+      "kh-005",
+      "kh-006",
+      "kh-007",
+      "kh-008",
+      "kh-009",
+      "kh-010",
+      "kh-011",
+      "kh-012",
+      "kh-013",
+      "kh-014",
+      "kh-015",
+      "kh-016",
+      "kh-017",
+      "kh-018",
+      "kh-019",
+      "kh-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "dil",
+      "direk",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "trafik_yonu",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "kamera",
+      "plaka",
+      "sokak",
+      "telefon"
+    ]
+  },
+  "observations": [
+    {
+      "id": "kh-001",
+      "country_code": "KH",
+      "category": "trafik_yonu",
+      "observation_tr": "Trafik sağdan akar.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Tayland ile ayrımda yararlıdır; Vietnam da sağdan akar.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-kh"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/kh-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "trafik_yonu",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-kh-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "kh-002",
+      "country_code": "KH",
+      "category": "dil",
+      "observation_tr": "Kmerce yazıda karmaşık kıvrımlar ve harflerin altına uzanan işaretler görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Yazı tipine bağlı olarak Tay ve Lao yazılarına benzeyebilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-kh"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/kh-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-kh-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "kh-003",
+      "country_code": "KH",
+      "category": "direk",
+      "observation_tr": "Basamak oyuklu beton direkler veya küçük delikli yuvarlak direkler yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Yuvarlak küçük delikli direkler Vietnam’da da vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-kh"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/kh-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-kh-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "kh-004",
+      "country_code": "KH",
+      "category": "levha",
+      "observation_tr": "Siyah zemin üzerinde sarı viraj okları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Tayland’ın yaygın sarı zeminli siyah oklarıyla karıştırma.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-kh"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/kh-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-kh-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "kh-005",
+      "country_code": "KH",
+      "category": "yol_cizgisi",
+      "observation_tr": "Sarı orta çizgiler bulunabilir; beyaz kenar çizgileri her yolda yoktur.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Çizgilerin eksikliği ülkeyi tek başına göstermez.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-kh"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/kh-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-kh-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "kh-006",
+      "country_code": "KH",
+      "category": "mimari",
+      "observation_tr": "Ahşap, ayaklar üzerine yükseltilmiş evler yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Güneydoğu Asya’nın başka yerlerinde de benzer evler vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-kh"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/kh-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-kh-006",
+        "commons-24338593"
+      ],
+      "visual_status": "teaching_diagram_plus_licensed_photo",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "kh-007",
+      "country_code": "KH",
+      "category": "peyzaj",
+      "observation_tr": "Merkezdeki alçak ova; düz tarlalar, köyler ve yoğun tarımsal araziyle tanınabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Merkez",
+      "source_ids": [
+        "src-kh"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "mhzQ",
+      "source_url": "https://www.plonkit.net/cambodia",
+      "source_item_sha256": "f8f59dfb9f1d79158980a2abd5eb1167bd65c5036996c6e903a150201a1d60cc",
+      "image": "assets/diagrams/kh-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "flat",
+        "labels": [
+          "düz tarım ovası"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-kh-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "kh-008",
+      "country_code": "KH",
+      "category": "peyzaj",
+      "observation_tr": "Kuzeydoğuda ekili arazi azalırken doğal bitki örtüsü ve yer yer hafif tepeler artabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzeydoğu",
+      "source_ids": [
+        "src-kh"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "0dYP",
+      "source_url": "https://www.plonkit.net/cambodia",
+      "source_item_sha256": "902da2587c0921f4818b9983656e78abf17a0757c0ff018406016c3bf1465631",
+      "image": "assets/diagrams/kh-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "shrub",
+        "labels": [
+          "daha doğal bitki örtüsü"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-kh-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "kh-009",
+      "country_code": "KH",
+      "category": "peyzaj",
+      "observation_tr": "Güneybatıda alçak dağlar ve bazı iç yollarda sık orman görülür.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güneybatı",
+      "source_ids": [
+        "src-kh"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "NpbG",
+      "source_url": "https://www.plonkit.net/cambodia",
+      "source_item_sha256": "ec87f772fa8b6da9b9d670016ac45a3bb489ecc2006f0b3c06d496c8e8197098",
+      "image": "assets/diagrams/kh-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain_forest",
+        "labels": [
+          "alçak dağ",
+          "sık orman"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-kh-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "kh-010",
+      "country_code": "KH",
+      "category": "peyzaj",
+      "observation_tr": "Beyaz-bej kumlu toprak Phnom Penh çevresi ve güneydoğusu lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Phnom Penh / güneydoğu",
+      "source_ids": [
+        "src-kh"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Bp20",
+      "source_url": "https://www.plonkit.net/cambodia",
+      "source_item_sha256": "cbe6fcd5b6d38f8178aa3fe0c2e47aa4a142a695930027d4db6b29c4eb88e18e",
+      "image": "assets/diagrams/kh-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "soil",
+        "labels": [
+          "beyaz-bej kum"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-kh-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "kh-011",
+      "country_code": "KH",
+      "category": "peyzaj",
+      "observation_tr": "Düz kırmızı topraklı arazinin kuzeyinde keskin bir dağ sırtı Tayland sınırını destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzey sınırı",
+      "source_ids": [
+        "src-kh"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "cjig",
+      "source_url": "https://www.plonkit.net/cambodia",
+      "source_item_sha256": "3ae8b384d40fbb0d2c8abcfc165762184e7cbf0950fe66453b369cee56165fb9",
+      "image": "assets/diagrams/kh-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "kuzeyde sırt",
+          "düz ön plan"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-kh-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "kh-012",
+      "country_code": "KH",
+      "category": "peyzaj",
+      "observation_tr": "Gövdeye bağlı toplama kapları olan kauçuk ağaçları 7/71 yolları, Ban Lung veya Pech Sreada çevresinde aranabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Birden çok bölge",
+      "source_ids": [
+        "src-kh"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "TMCo",
+      "source_url": "https://www.plonkit.net/cambodia",
+      "source_item_sha256": "f8b152044728b273f1a52f4ea0088d644b73c40059c5e5b14f30d39902b543bf",
+      "image": "assets/diagrams/kh-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "rubber",
+        "labels": [
+          "kauçuk ağacı",
+          "toplama kabı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-kh-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "kh-013",
+      "country_code": "KH",
+      "category": "altyapi",
+      "observation_tr": "Siyah-beyaz yol dikmeleri Tatai ile Yol 4 bağlantısı arasındaki Yol 48 kesimini destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Yol 48",
+      "source_ids": [
+        "src-kh"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "j4t2",
+      "source_url": "https://www.plonkit.net/cambodia",
+      "source_item_sha256": "ea4c50bfc1fffe36b3c3b7aac32fa482d4f94d75d2de53445f908fbce394615f",
+      "image": "assets/diagrams/kh-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "bollard",
+        "labels": [
+          "siyah",
+          "beyaz"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-kh-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "kh-014",
+      "country_code": "KH",
+      "category": "altyapi",
+      "observation_tr": "Kırmızı çizgili üçgen kesitli yol dikmeleri güneybatıdaki Yol 4 ve bazı millî park yollarında görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güneybatı",
+      "source_ids": [
+        "src-kh"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "xNF2",
+      "source_url": "https://www.plonkit.net/cambodia",
+      "source_item_sha256": "1a3a0a4c72e0b0786b592526319158f56330e4c6e890557cf750d0eacda89278",
+      "image": "assets/diagrams/kh-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "bollard",
+        "labels": [
+          "üçgen kesit",
+          "kırmızı şerit"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-kh-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "kh-015",
+      "country_code": "KH",
+      "category": "altyapi",
+      "observation_tr": "Yolun iki yanında geniş kızıl-kahverengi banketler Yol 4 koridoru lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Yol 4",
+      "source_ids": [
+        "src-kh"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "mBby",
+      "source_url": "https://www.plonkit.net/cambodia",
+      "source_item_sha256": "22ba151fe8e0fd708a9e092feda76437ae36d7d0418b0eb44c02db3829333651",
+      "image": "assets/diagrams/kh-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "road_shoulder",
+        "labels": [
+          "geniş kızıl banket"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-kh-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "kh-016",
+      "country_code": "KH",
+      "category": "peyzaj",
+      "observation_tr": "Kamboçya kesinleştirildikten sonra yağ palmiyesi plantasyonu, Preah Nob'un kuzeyindeki Yol 4 çevresini destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Preah Nob kuzeyi",
+      "source_ids": [
+        "src-kh"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "iFSu",
+      "source_url": "https://www.plonkit.net/cambodia",
+      "source_item_sha256": "f0a1f07988e329b5cd31217b0b7b3dd261be910df4d3e862fd35bcb10527b3df",
+      "image": "assets/diagrams/kh-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "palm",
+        "labels": [
+          "yağ palmiyesi sıraları"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-kh-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "kh-017",
+      "country_code": "KH",
+      "category": "peyzaj",
+      "observation_tr": "Beyaz kayalı yüksek plato ile kısa koyu yeşil rüzgâr bodurları Preah Monivong Millî Parkı lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Preah Monivong",
+      "source_ids": [
+        "src-kh"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "mIwy",
+      "source_url": "https://www.plonkit.net/cambodia",
+      "source_item_sha256": "2656a91d39ff1f8f9c73a0cff988426d87f614478bd25296482a3b2568677776",
+      "image": "assets/diagrams/kh-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "shrub",
+        "labels": [
+          "beyaz kaya",
+          "bodur çalı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-kh-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "kh-018",
+      "country_code": "KH",
+      "category": "yol_numarasi",
+      "observation_tr": "Geniş gri çakıllı yüzeyli ve kuzey-kuzeydoğu doğrultulu Yol 41, düz tarım arazisinden geçer.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Yol 41",
+      "source_ids": [
+        "src-kh"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "xU6h",
+      "source_url": "https://www.plonkit.net/cambodia",
+      "source_item_sha256": "8f49cb20e19f3d5c94cdf5e66fb44deb4581fd1ffc81a158e9b3379847f5be49",
+      "image": "assets/diagrams/kh-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "axes",
+        "labels": [
+          "K-KD yol doğrultusu",
+          "41"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-kh-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "kh-019",
+      "country_code": "KH",
+      "category": "dil",
+      "observation_tr": "Khmerce yanında Çince yazı görülen kent levhaları Preah Sihanouk için destekleyici olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Preah Sihanouk",
+      "source_ids": [
+        "src-kh"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "2RXL",
+      "source_url": "https://www.plonkit.net/cambodia",
+      "source_item_sha256": "50c25af4ab0efcd558395c755f3ff543e9b407a52e86d7d07a051b06e2b22f54",
+      "image": "assets/diagrams/kh-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "ភាសាខ្មែរ",
+          "中文"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-kh-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "kh-020",
+      "country_code": "KH",
+      "category": "mimari",
+      "observation_tr": "Koyu ve aşınmış taş tapınak yapıları Angkor Wat trekker alanını destekleyebilir; bütün ülkeyi temsil etmez.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Angkor Wat",
+      "source_ids": [
+        "src-kh"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "zw5H",
+      "source_url": "https://www.plonkit.net/cambodia",
+      "source_item_sha256": "aa4dd0be2d29443229c2013fdd304a03463dbff8a012335b09f8428e636d8c70",
+      "image": "assets/diagrams/kh-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "temple",
+        "labels": [
+          "koyu taş",
+          "tapınak"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-kh-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

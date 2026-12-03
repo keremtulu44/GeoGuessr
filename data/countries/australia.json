@@ -1,0 +1,775 @@
+{
+  "country": {
+    "code": "AU",
+    "name_tr": "Avustralya",
+    "slug": "australia",
+    "region_group": "Okyanusya",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "au-001",
+      "au-002",
+      "au-003",
+      "au-004",
+      "au-005",
+      "au-006",
+      "au-007",
+      "au-008",
+      "au-009",
+      "au-010",
+      "au-011",
+      "au-012",
+      "au-013",
+      "au-014",
+      "au-015",
+      "au-016",
+      "au-017",
+      "au-018",
+      "au-019",
+      "au-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "direk",
+      "kamera",
+      "levha",
+      "peyzaj",
+      "sokak",
+      "telefon",
+      "trafik_yonu",
+      "yol_cizgisi"
+    ],
+    "missing_categories": [
+      "adres",
+      "altyapi",
+      "arac",
+      "dil",
+      "mimari",
+      "plaka",
+      "yol_numarasi"
+    ]
+  },
+  "observations": [
+    {
+      "id": "au-001",
+      "country_code": "AU",
+      "category": "trafik_yonu",
+      "observation_tr": "Trafik soldan akar.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Yeni Zelanda ve Güney Afrika da soldan akar.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-au"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/au-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "trafik_yonu",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-au-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "au-002",
+      "country_code": "AU",
+      "category": "yol_cizgisi",
+      "observation_tr": "Yol çizgileri büyük ölçüde beyazdır.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Karlı dağlık kesimlerde sarı çizgi istisnaları vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-au"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/au-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-au-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "au-003",
+      "country_code": "AU",
+      "category": "levha",
+      "observation_tr": "GIVE WAY levhalarında siyah yazı ve beyaz dış sınır bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Yeni Zelanda’daki kırmızı yazıyla karşılaştır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-au"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/au-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-au-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "au-004",
+      "country_code": "AU",
+      "category": "levha",
+      "observation_tr": "Hız sınırı kırmızı daire içinde, büyük beyaz dikdörtgen zemin üzerinde gösterilebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Yeni Zelanda’nın yaygın zeminsiz daire levhalarıyla karşılaştır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-au"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/au-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-au-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "au-005",
+      "country_code": "AU",
+      "category": "levha",
+      "observation_tr": "Yol numaraları A2 veya C222 gibi harf-rakam birleşimi taşıyabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Yeni Zelanda’daki kırmızı yol kalkanlarından ayır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-au"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/au-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-au-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "au-006",
+      "country_code": "AU",
+      "category": "kamera",
+      "observation_tr": "Üçüncü nesil görüntülerde uzun anten görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Uzun anten birçok başka ülkede vardır. Kamera metası görüntü nesline/tarihine bağlıdır; yeni kapsamada değişebilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-au"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/au-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "kamera",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-au-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "au-007",
+      "country_code": "AU",
+      "category": "telefon",
+      "observation_tr": "Sabit hat numarası önündeki iki haneli alan kodu bölgeseldir; her yerel numarada kod yazılı olmayabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-au"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "8smD",
+      "source_url": "https://www.plonkit.net/australia",
+      "source_item_sha256": "8b96e64c12cde80caa2734651a044456f0a803e17866317a84c3754732e6e67a",
+      "image": "assets/diagrams/au-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "telefon",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "iki haneli alan kodu",
+          "yerel numarada eksik olabilir"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-au-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "au-008",
+      "country_code": "AU",
+      "category": "sokak",
+      "observation_tr": "Beton otobüs durak sığınakları Darwin lehine olabilir; diğer eyaletlerin farklı durak tasarımları vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Darwin",
+      "source_ids": [
+        "src-au"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "6oil",
+      "source_url": "https://www.plonkit.net/australia",
+      "source_item_sha256": "da76dd805c58cc466ab4215d03f15016076456a7ba2798ee540ed2d8d8fc027a",
+      "image": "assets/diagrams/au-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "bus_stop",
+        "labels": [
+          "beton sığınak"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-au-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "au-009",
+      "country_code": "AU",
+      "category": "peyzaj",
+      "observation_tr": "Hafif turuncu kumlu toprak, kuru çalı ve geniş taçlı okaliptüsler Warramboo-Madura kuşağına uygundur.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "SA / WA güney kuşağı",
+      "source_ids": [
+        "src-au"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "SH9t",
+      "source_url": "https://www.plonkit.net/australia",
+      "source_item_sha256": "f1166275c72af4e7ed82f96fb6e80890ff0d285dee1a7f041ab4542a5262521d",
+      "image": "assets/diagrams/au-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "shrub",
+        "labels": [
+          "turuncu kum",
+          "geniş taçlı okaliptüs"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-au-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "au-010",
+      "country_code": "AU",
+      "category": "peyzaj",
+      "observation_tr": "Geniş yeşil veya altın tarlalar Yorke Yarımadası güneyinden Echuca'ya uzanan kuşağı destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "SA / Victoria tarım kuşağı",
+      "source_ids": [
+        "src-au"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "lxhc",
+      "source_url": "https://www.plonkit.net/australia",
+      "source_item_sha256": "bd211fb71cf83649f727a4453b63c1f28c02addbae401a61b1933669080a8f24",
+      "image": "assets/diagrams/au-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "field",
+        "labels": [
+          "yeşil-altın tarlalar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-au-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "au-011",
+      "country_code": "AU",
+      "category": "peyzaj",
+      "observation_tr": "Palmiyeli ve koyu yeşil tropikal bitki örtüsü kuzey Queensland kıyısını destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzey Queensland kıyısı",
+      "source_ids": [
+        "src-au"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "0lXU",
+      "source_url": "https://www.plonkit.net/australia",
+      "source_item_sha256": "dc41f7e9aea39cf51e6abc23d952b4a221926456e20376a72ef3afa0e3c11ec6",
+      "image": "assets/diagrams/au-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "palm",
+        "labels": [
+          "tropikal kıyı palmiyesi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-au-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "au-012",
+      "country_code": "AU",
+      "category": "peyzaj",
+      "observation_tr": "Düz-kuru arazide iç kesimlere doğru artan kırmızı toprak ve soluk çalılar iç New South Wales lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "İç NSW",
+      "source_ids": [
+        "src-au"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "5dWF",
+      "source_url": "https://www.plonkit.net/australia",
+      "source_item_sha256": "b033481028f09b80cafc3a81d8b5a366f350752dfa3d2af24c6a82fab0f03add",
+      "image": "assets/diagrams/au-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "soil",
+        "labels": [
+          "kırmızı zemin",
+          "soluk çalı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-au-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "au-013",
+      "country_code": "AU",
+      "category": "peyzaj",
+      "observation_tr": "Koyu kırmızı toprak üstündeki canlı yeşil otlar ve koyu ağaç gövdeleri Darwin çevresini destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Darwin",
+      "source_ids": [
+        "src-au"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "3wyr",
+      "source_url": "https://www.plonkit.net/australia",
+      "source_item_sha256": "00b81bb0e4683372ab2cb2f5fb02f61ef200f6253346916d5287b5c6309bfaf6",
+      "image": "assets/diagrams/au-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "soil",
+        "labels": [
+          "koyu kırmızı toprak",
+          "canlı yeşil ot"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-au-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "au-014",
+      "country_code": "AU",
+      "category": "peyzaj",
+      "observation_tr": "Yeşil dalgalı tepeler ve okaliptüslerle serin ılıman görünüm Tasmania lehine olabilir; Yeni Zelanda ile ek karşılaştırma gerekir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Tasmania",
+      "source_ids": [
+        "src-au"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Fm8m",
+      "source_url": "https://www.plonkit.net/australia",
+      "source_item_sha256": "16287d05f91ff9e5fe07c5f0a91f1b0ea1c7000ffb979bd1d66a43cf4e26649f",
+      "image": "assets/diagrams/au-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "grass",
+        "labels": [
+          "yeşil dalgalı tepe",
+          "okaliptüs"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-au-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "au-015",
+      "country_code": "AU",
+      "category": "peyzaj",
+      "observation_tr": "Yerden sivri kahverengi tümsekler şeklinde yükselen termit yuvaları Northern Territory veya kuzey WA/QLD lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Tropikal kuzey",
+      "source_ids": [
+        "src-au"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "S44S",
+      "source_url": "https://www.plonkit.net/australia",
+      "source_item_sha256": "85eb6cfa040a9a959665d23e8cbc0a7b122e63f473c5631a9c0ce92698b6fa01",
+      "image": "assets/diagrams/au-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "termite",
+        "labels": [
+          "sivri kahverengi termit yuvası"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-au-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "au-016",
+      "country_code": "AU",
+      "category": "peyzaj",
+      "observation_tr": "Geniş şeker kamışı tarlaları özellikle kuzey Queensland lehinedir; kuzey NSW'ye kadar da görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzey Queensland",
+      "source_ids": [
+        "src-au"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "LyHG",
+      "source_url": "https://www.plonkit.net/australia",
+      "source_item_sha256": "bd22b0d42c569624858332da39351d0e09722d9cd33467883e65e4a76919b62c",
+      "image": "assets/diagrams/au-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "field",
+        "labels": [
+          "şeker kamışı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-au-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "au-017",
+      "country_code": "AU",
+      "category": "direk",
+      "observation_tr": "Çelik yan parçalar ve beton dolgunun birleştiği Stobie direği South Australia lehinedir; başka eyaletlerde az sayıda örnek vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "South Australia",
+      "source_ids": [
+        "src-au"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "xuhU",
+      "source_url": "https://www.plonkit.net/australia",
+      "source_item_sha256": "156f41e0a4dbd5b65f803b3a33e91864cd53b0a12014075b047846a32c1a7591",
+      "image": "assets/diagrams/au-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_stobie",
+        "labels": [
+          "çelik yanlar",
+          "beton dolgu"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-au-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "au-018",
+      "country_code": "AU",
+      "category": "direk",
+      "observation_tr": "Paslı ve delikli metal direkler Northern Territory lehinedir; kuzey WA'da da görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Northern Territory",
+      "source_ids": [
+        "src-au"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Pbiz",
+      "source_url": "https://www.plonkit.net/australia",
+      "source_item_sha256": "95188af279f4b6ca6e3f2ba6797d5b159474877e7c5d6d6ba28f148ae7f5ee33",
+      "image": "assets/diagrams/au-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_holes",
+        "labels": [
+          "paslı metal",
+          "gövde delikleri"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-au-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "au-019",
+      "country_code": "AU",
+      "category": "direk",
+      "observation_tr": "Üst traversin yanlarındaki yukarı açılı bobin/izolatör kolları Queensland lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Queensland",
+      "source_ids": [
+        "src-au"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "dHGl",
+      "source_url": "https://www.plonkit.net/australia",
+      "source_item_sha256": "239a0d315d6c86505d37fb30ab30e3cbb96d15676b06e93766a4095f9842eac4",
+      "image": "assets/diagrams/au-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_insulator",
+        "labels": [
+          "yukarı açılı yan kollar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-au-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "au-020",
+      "country_code": "AU",
+      "category": "direk",
+      "observation_tr": "Yuvarlak mavi direk etiketi Queensland lehine olabilir; rengi solmuş örnekler ve başka ülkelerde benzerleri vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Queensland",
+      "source_ids": [
+        "src-au"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "tILb",
+      "source_url": "https://www.plonkit.net/australia",
+      "source_item_sha256": "6ca9414d42f8cdd497272a6aea1c1610d7cb31deed3d25674223ff84565530db",
+      "image": "assets/diagrams/au-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_label",
+        "labels": [
+          "yuvarlak mavi etiket"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-au-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

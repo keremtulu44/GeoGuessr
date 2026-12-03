@@ -1,0 +1,770 @@
+{
+  "country": {
+    "code": "UA",
+    "name_tr": "Ukrayna",
+    "slug": "ukraine",
+    "region_group": "Avrupa",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "ua-001",
+      "ua-002",
+      "ua-003",
+      "ua-004",
+      "ua-005",
+      "ua-006",
+      "ua-007",
+      "ua-008",
+      "ua-009",
+      "ua-010",
+      "ua-011",
+      "ua-012",
+      "ua-013",
+      "ua-014",
+      "ua-015",
+      "ua-016",
+      "ua-017",
+      "ua-018",
+      "ua-019",
+      "ua-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "adres",
+      "altyapi",
+      "dil",
+      "direk",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "telefon"
+    ],
+    "missing_categories": [
+      "arac",
+      "kamera",
+      "sokak",
+      "trafik_yonu",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ]
+  },
+  "observations": [
+    {
+      "id": "ua-001",
+      "country_code": "UA",
+      "category": "plaka",
+      "observation_tr": "Uzun beyaz plakalarda solda mavi-sarı bant görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Eski plakalarda renkler zor seçilebilir; yokluğu ülkeyi elemez.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ua"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ua-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ua-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ua-002",
+      "country_code": "UA",
+      "category": "direk",
+      "observation_tr": "Kare beton direklerde çapraz destek kolları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Rusya ve diğer eski Sovyet ülkelerinde de vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ua"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ua-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ua-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ua-003",
+      "country_code": "UA",
+      "category": "direk",
+      "observation_tr": "Ahşap direklerin tabanında beton destek blokları bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Rusya ile ortaktır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ua"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ua-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ua-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ua-004",
+      "country_code": "UA",
+      "category": "levha",
+      "observation_tr": "Kırmızı zemin üzerinde beyaz viraj okları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Rusya ve Estonya ile ortaktır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ua"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ua-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ua-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ua-005",
+      "country_code": "UA",
+      "category": "levha",
+      "observation_tr": "Yaya geçidi levhalarında üç şerit bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Rusya ve Litvanya gibi ülkelerde de vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ua"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ua-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ua-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ua-006",
+      "country_code": "UA",
+      "category": "altyapi",
+      "observation_tr": "Bariyerler ve köprü kenarları siyah-beyaz boyalı olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Rusya ile ortaktır; kesin ayırıcı değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ua"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ua-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ua-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ua-007",
+      "country_code": "UA",
+      "category": "altyapi",
+      "observation_tr": "Mavi-sarı boyalı çitler ve sokak nesneleri Ukrayna lehine olabilir; her örnek ülke kanıtı değildir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ua"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "CdRn",
+      "source_url": "https://www.plonkit.net/ukraine",
+      "source_item_sha256": "02be9c2f910253df1edb78fee66c6221a314370638e1fbb93b4798234fbecaa3",
+      "image": "assets/diagrams/ua-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "fence",
+        "labels": [
+          "mavi",
+          "sarı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ua-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ua-008",
+      "country_code": "UA",
+      "category": "dil",
+      "observation_tr": "Є, Ґ, І ve Ї harfleri Ukraynacayı Rusçadan ayırmaya yardımcı olur.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ua"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "sSrn",
+      "source_url": "https://www.plonkit.net/ukraine",
+      "source_item_sha256": "203d72380c6d707db76e293182dbffcacd72613e14f0f73aba9c1dd1d4a79d4e",
+      "image": "assets/diagrams/ua-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "Є  Ґ  І  Ї"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ua-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ua-009",
+      "country_code": "UA",
+      "category": "dil",
+      "observation_tr": "Sokak sözcüğü вулиця veya вул. biçimindedir; Rusçadaki улица sözcüğünden baştaki в ile ayrılır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ua"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "MArz",
+      "source_url": "https://www.plonkit.net/ukraine",
+      "source_item_sha256": "4f2c776754147b7b28fe4c5619a0f9aacd5cfff40cba1bb1c06d55b1263d53e1",
+      "image": "assets/diagrams/ua-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "вулиця",
+          "вул."
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ua-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ua-010",
+      "country_code": "UA",
+      "category": "dil",
+      "observation_tr": "Kent sözcüğü місто veya м. kısaltmasıyla adreslerde görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ua"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "c205",
+      "source_url": "https://www.plonkit.net/ukraine",
+      "source_item_sha256": "bd8306364fec66910288acfc73472d454772d88812b0491e432637a72f8aad4f",
+      "image": "assets/diagrams/ua-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "місто",
+          "м."
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ua-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ua-011",
+      "country_code": "UA",
+      "category": "mimari",
+      "observation_tr": "Açık gri tuğla veya prefabrik beton apartman blokları kentlerde görülebilir; Rusya ve diğer komşularda da vardır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ua"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "J6ak",
+      "source_url": "https://www.plonkit.net/ukraine",
+      "source_item_sha256": "38568233763efcd130a899f2f85ab599efd305db34797b1d09167be6f2b0b72e",
+      "image": "assets/diagrams/ua-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "house_tall",
+        "labels": [
+          "gri prefabrik apartman"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ua-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ua-012",
+      "country_code": "UA",
+      "category": "mimari",
+      "observation_tr": "Çitli, çoğunlukla tuğla ve oluklu çatılı tek aile evleri küçük kentlerde ve banliyölerde görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ua"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "YsNh",
+      "source_url": "https://www.plonkit.net/ukraine",
+      "source_item_sha256": "d8afe0044e566b1b0cb13d1f279dd19cd9e546cac0050586c5b9a418a0f43f4e",
+      "image": "assets/diagrams/ua-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "house_roof",
+        "labels": [
+          "tuğla ev",
+          "oluklu çatı",
+          "çit"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ua-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ua-013",
+      "country_code": "UA",
+      "category": "peyzaj",
+      "observation_tr": "Çok uzun dar kavaklar birçok bölgede görülebilir; bazı Rusya bölgelerinde de bulunduğundan tek başına ayırt etmez.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ua"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Hkd1",
+      "source_url": "https://www.plonkit.net/ukraine",
+      "source_item_sha256": "b9de4e39a211033db4f7e4973819d86bff84db69a81d32606fd5e50e6a4e1901",
+      "image": "assets/diagrams/ua-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "trees",
+        "labels": [
+          "uzun dar kavak"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ua-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ua-014",
+      "country_code": "UA",
+      "category": "telefon",
+      "observation_tr": "Coğrafi alan kodu oblastı daraltabilir; koddan sonraki üçüncü rakam 2 ise oblast merkezi için kontrol edilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ua"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "uPIf",
+      "source_url": "https://www.plonkit.net/ukraine",
+      "source_item_sha256": "950366fa30759b39884fa6c204b81d333e241fe2d3132b75a4200dc63c80cd7a",
+      "image": "assets/diagrams/ua-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "telefon",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "oblast alan kodu",
+          "sonraki 2 merkez için kontrol"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ua-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ua-015",
+      "country_code": "UA",
+      "category": "adres",
+      "observation_tr": "Yerel web alan adındaki .te.ua gibi alt alanlar oblastı daraltabilir; .te.ua Ternopil örneğidir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "region",
+      "region_tr": "Ternopil örneği",
+      "source_ids": [
+        "src-ua"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "nLtW",
+      "source_url": "https://www.plonkit.net/ukraine",
+      "source_item_sha256": "828899ac78782296684b40213801e8d5b2d7952e58730d986175f2e4f9d00a19",
+      "image": "assets/diagrams/ua-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "adres",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          ".te.ua",
+          "Ternopil"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ua-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ua-016",
+      "country_code": "UA",
+      "category": "peyzaj",
+      "observation_tr": "Sık ormanlı, tarımı az ve virajlı dağ yolları batıdaki Karpat kuşağını destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Karpatlar",
+      "source_ids": [
+        "src-ua"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "7Sho",
+      "source_url": "https://www.plonkit.net/ukraine",
+      "source_item_sha256": "ba93de8e62673d9b62a63038e2be27e74609dbf5d3a4983c362933ac95b6a2be",
+      "image": "assets/diagrams/ua-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain_forest",
+        "labels": [
+          "ormanlı dağ",
+          "virajlı yol"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ua-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ua-017",
+      "country_code": "UA",
+      "category": "peyzaj",
+      "observation_tr": "Turuncu-kırmızı gövdeli sarıçam ormanları özellikle Belarus sınırına yakın kuzeyi destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzey",
+      "source_ids": [
+        "src-ua"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "clFO",
+      "source_url": "https://www.plonkit.net/ukraine",
+      "source_item_sha256": "43c81d430e84247cf21740673a6f01aaf79517fb026a2c8be09efc01164d20d1",
+      "image": "assets/diagrams/ua-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "conifer",
+        "labels": [
+          "turuncu-kırmızı çam gövdesi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ua-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ua-018",
+      "country_code": "UA",
+      "category": "peyzaj",
+      "observation_tr": "Daha açık tarla ve çalılarla sıcak-kuru görünüm güneye doğru artabilir; mevsim farkı ayrıca kontrol edilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güney",
+      "source_ids": [
+        "src-ua"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "INTC",
+      "source_url": "https://www.plonkit.net/ukraine",
+      "source_item_sha256": "d6162658a6ddbf6f0397ae3123edfd29c0e80169ccd349960115b032992c480e",
+      "image": "assets/diagrams/ua-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "shrub",
+        "labels": [
+          "açık kuru tarla",
+          "çalı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ua-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ua-019",
+      "country_code": "UA",
+      "category": "direk",
+      "observation_tr": "Direkteki belirgin kırmızı bant Kryvyi Rih lehine yerel bir ayrıntı olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kryvyi Rih",
+      "source_ids": [
+        "src-ua"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "QxHe",
+      "source_url": "https://www.plonkit.net/ukraine",
+      "source_item_sha256": "f3d70ccedf9ec1a6b366f033a45d1b3bb34ddb8ef478a0db13f395c5a5e27c74",
+      "image": "assets/diagrams/ua-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_band",
+        "labels": [
+          "kırmızı bant"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ua-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ua-020",
+      "country_code": "UA",
+      "category": "altyapi",
+      "observation_tr": "Çevresini dolaşan kırmızı reflektörlü Polonya tipi yol dikmeleri Zakarpattia'da da bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Zakarpattia",
+      "source_ids": [
+        "src-ua"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Wve0",
+      "source_url": "https://www.plonkit.net/ukraine",
+      "source_item_sha256": "bdf9c16985d904469b5333354f09a0cafb3f5e3dd6d6e384731fab924a7cb380",
+      "image": "assets/diagrams/ua-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "bollard",
+        "labels": [
+          "çevreyi saran kırmızı bant"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ua-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

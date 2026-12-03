@@ -1,0 +1,773 @@
+{
+  "country": {
+    "code": "TH",
+    "name_tr": "Tayland",
+    "slug": "thailand",
+    "region_group": "Asya",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "th-001",
+      "th-002",
+      "th-003",
+      "th-004",
+      "th-005",
+      "th-006",
+      "th-007",
+      "th-008",
+      "th-009",
+      "th-010",
+      "th-011",
+      "th-012",
+      "th-013",
+      "th-014",
+      "th-015",
+      "th-016",
+      "th-017",
+      "th-018",
+      "th-019",
+      "th-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "dil",
+      "direk",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "telefon",
+      "trafik_yonu",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "kamera",
+      "plaka",
+      "sokak"
+    ]
+  },
+  "observations": [
+    {
+      "id": "th-001",
+      "country_code": "TH",
+      "category": "trafik_yonu",
+      "observation_tr": "Trafik soldan akar.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Kamboçya ile ayrımda yararlıdır; Malezya da soldan akar.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-th"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/th-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "trafik_yonu",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-th-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "th-002",
+      "country_code": "TH",
+      "category": "dil",
+      "observation_tr": "Tay yazısı sıkışık görünür ve birçok harfte küçük halka biçimleri vardır.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Lao yazısı benzeyebilir; Kmerce bazı yazı tiplerinde benzer görünür.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-th"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/th-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-th-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "th-003",
+      "country_code": "TH",
+      "category": "direk",
+      "observation_tr": "Kare beton direklerin yanlarında dikey sıralanmış küçük delikler görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Sri Lanka ve Laos’ta benzerleri vardır; deliklerin dağılımını da incele.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-th"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/th-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-th-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "th-004",
+      "country_code": "TH",
+      "category": "yol_cizgisi",
+      "observation_tr": "Sarı, kesik veya sürekli orta çizgiler yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Kamboçya’da da benzer çizgiler vardır; tek başına yeterli değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-th"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/th-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-th-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "th-005",
+      "country_code": "TH",
+      "category": "levha",
+      "observation_tr": "Kalın, kare kesitli beyaz levha ayaklarının altı siyaha boyalı olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Boyama ve kesit birlikte değerlendirilmelidir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-th"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/th-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-th-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "th-006",
+      "country_code": "TH",
+      "category": "altyapi",
+      "observation_tr": "Kare panelli beton yollar sık görülür.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Filipinler ve başka komşu ülkelerde de görülür.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-th"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/th-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-th-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "th-007",
+      "country_code": "TH",
+      "category": "telefon",
+      "observation_tr": "Bangkok alan kodu 02'dir; diğer sabit hat alan kodları üç hanelidir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "region",
+      "region_tr": "Bangkok",
+      "source_ids": [
+        "src-th"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "sHFO",
+      "source_url": "https://www.plonkit.net/thailand",
+      "source_item_sha256": "f15c7a323896bd6ebb584b0dd983f3307c9288aa4be0f697cc8ae524d43f100a",
+      "image": "assets/diagrams/th-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "telefon",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "Bangkok",
+          "02"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-th-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "th-008",
+      "country_code": "TH",
+      "category": "yol_numarasi",
+      "observation_tr": "Ulusal yol numarasının ilk hanesi bölgeseldir: 1 kuzey, 2 kuzeydoğu, 3 merkez, 4 güney; uzun ana yollar bölge aşabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-th"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "aVcK",
+      "source_url": "https://www.plonkit.net/thailand",
+      "source_item_sha256": "361692293d484dfa345f6298b7eb77e35d4d51d6b0d2ed918901da71295dcdd5",
+      "image": "assets/diagrams/th-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "quadrants",
+        "labels": [
+          "1 kuzey",
+          "2 kuzeydoğu",
+          "3 merkez",
+          "4 güney"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-th-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "th-009",
+      "country_code": "TH",
+      "category": "yol_numarasi",
+      "observation_tr": "İl yollarındaki işaretlerde Tay yazısıyla iki harfli il kısaltması bulunabilir; ulusal yol numarasıyla karıştırılmamalıdır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-th"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "03iF",
+      "source_url": "https://www.plonkit.net/thailand",
+      "source_item_sha256": "e3f67acadc3f753e673ef563d52fea9f9fc9bcac09294f29c17c3e0b0df321d4",
+      "image": "assets/diagrams/th-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "code",
+        "labels": [
+          "iki harf",
+          "yol numarası"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-th-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "th-010",
+      "country_code": "TH",
+      "category": "direk",
+      "observation_tr": "Direklerdeki siyah kutularda üç harfli il kısaltması ve rakamlar bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-th"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Lj1E",
+      "source_url": "https://www.plonkit.net/thailand",
+      "source_item_sha256": "d1f8412649e4ea709ed0680110415a4f2ed99551eeb29b18f3dc459a3e348df1",
+      "image": "assets/diagrams/th-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_label",
+        "labels": [
+          "ABC",
+          "1234"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-th-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "th-011",
+      "country_code": "TH",
+      "category": "mimari",
+      "observation_tr": "Cami, Arap kökenli Cavi yazısı ve yerel dinî mimari birlikte en güneyi destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "En güney",
+      "source_ids": [
+        "src-th"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "UnwR",
+      "source_url": "https://www.plonkit.net/thailand",
+      "source_item_sha256": "28d73d0458257eba24c1bf8fcd7cb8459bb192babc66e8279d4ec0f6dab6e831",
+      "image": "assets/diagrams/th-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mosque",
+        "labels": [
+          "cami",
+          "minare"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-th-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "th-012",
+      "country_code": "TH",
+      "category": "peyzaj",
+      "observation_tr": "Bangkok'un kuzeyindeki ve daha doğudaki geniş ovalar çevredeki dağlık bölgelere göre düz ve daha kuru görünebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Merkez / doğu",
+      "source_ids": [
+        "src-th"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "JvSJ",
+      "source_url": "https://www.plonkit.net/thailand",
+      "source_item_sha256": "556c97c6faa3628f2275462d22ec00476e43f588799ff2a03c4ebcb80118aa8a",
+      "image": "assets/diagrams/th-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "flat",
+        "labels": [
+          "geniş ova"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-th-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "th-013",
+      "country_code": "TH",
+      "category": "peyzaj",
+      "observation_tr": "Yüksek dağlar özellikle kuzeybatı lehinedir; yarımadanın bazı kesimleri de dağlıktır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzeybatı",
+      "source_ids": [
+        "src-th"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "OGfz",
+      "source_url": "https://www.plonkit.net/thailand",
+      "source_item_sha256": "1aa170c1c9dad19e6222da5cdfe9ead7c1b7935f49f3d84a05a275ac8e812eda",
+      "image": "assets/diagrams/th-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "yüksek dağ sırası"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-th-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "th-014",
+      "country_code": "TH",
+      "category": "peyzaj",
+      "observation_tr": "Alçak, yuvarlak ve ormanlı dağlar orta-kuzey bölgeleri destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Orta kuzey",
+      "source_ids": [
+        "src-th"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "g8on",
+      "source_url": "https://www.plonkit.net/thailand",
+      "source_item_sha256": "5c08e2d2a6531d18ee51d09438db3192b94c53891826f0d6d439136ce3ad3882",
+      "image": "assets/diagrams/th-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain_forest",
+        "labels": [
+          "yuvarlak ormanlı tepeler"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-th-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "th-015",
+      "country_code": "TH",
+      "category": "peyzaj",
+      "observation_tr": "Dik ve açık kayalı dağ yüzeyleri batıda veya güney yarımadasında görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Batı / yarımada",
+      "source_ids": [
+        "src-th"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "rOan",
+      "source_url": "https://www.plonkit.net/thailand",
+      "source_item_sha256": "b0cae380bfd60a38865eb90d41af2826186cb2eeecacd62936f01b2ae149334a",
+      "image": "assets/diagrams/th-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "çıplak dik kaya"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-th-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "th-016",
+      "country_code": "TH",
+      "category": "peyzaj",
+      "observation_tr": "Kırmızı toprak kuzeydoğuda daha sık görülebilir; ülke genelinde bulunduğu için tek başına bölge seçtirmez.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzeydoğu",
+      "source_ids": [
+        "src-th"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "tqgy",
+      "source_url": "https://www.plonkit.net/thailand",
+      "source_item_sha256": "5008bc087b93f96e9b86ce4caa190d48f32b748241dd117f7d814dd6a114b3d1",
+      "image": "assets/diagrams/th-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "soil",
+        "labels": [
+          "kırmızı toprak"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-th-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "th-017",
+      "country_code": "TH",
+      "category": "peyzaj",
+      "observation_tr": "Gövdeye takılı küçük toplama kapları olan kauçuk plantasyonları güney lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güney",
+      "source_ids": [
+        "src-th"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "0BPM",
+      "source_url": "https://www.plonkit.net/thailand",
+      "source_item_sha256": "023b2de66f5678212b589a104a03b8cc6fb3bc0c8a0312cef68e0094d840db7f",
+      "image": "assets/diagrams/th-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "rubber",
+        "labels": [
+          "gövdede toplama kabı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-th-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "th-018",
+      "country_code": "TH",
+      "category": "peyzaj",
+      "observation_tr": "Kurak mevsimde sulanan çeltik alanları merkez ovalarda daha olasıdır; dumanlı pus tek başına bölge kanıtı değildir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Merkez",
+      "source_ids": [
+        "src-th"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "r6yh",
+      "source_url": "https://www.plonkit.net/thailand",
+      "source_item_sha256": "9a935aab57c4556e62173ebfa1d808e3188b684699f3ca6b892baab85eb21a2b",
+      "image": "assets/diagrams/th-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "field",
+        "labels": [
+          "çeltik sıraları"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-th-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "th-019",
+      "country_code": "TH",
+      "category": "peyzaj",
+      "observation_tr": "Yağışlı mevsimdeki çeltik tarımı doğu ovalarında yoğundur; mevsim ve sulama birlikte değerlendirilmelidir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Doğu",
+      "source_ids": [
+        "src-th"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "5jsO",
+      "source_url": "https://www.plonkit.net/thailand",
+      "source_item_sha256": "99650c8e89b81c68ce6cdaac0f3f24b4d51410fff2b2161718d479505632d818",
+      "image": "assets/diagrams/th-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "field",
+        "labels": [
+          "mevsimsel çeltik"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-th-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "th-020",
+      "country_code": "TH",
+      "category": "peyzaj",
+      "observation_tr": "Yağ palmiyesi plantasyonları Tayland içinde özellikle güney lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güney",
+      "source_ids": [
+        "src-th"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "gQgT",
+      "source_url": "https://www.plonkit.net/thailand",
+      "source_item_sha256": "04c07eaf277d5d886867f3cddd5ace1cde80e8ff14777c60f6a1f587836d8595",
+      "image": "assets/diagrams/th-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "palm",
+        "labels": [
+          "plantasyon sıraları"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-th-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

@@ -1,0 +1,773 @@
+{
+  "country": {
+    "code": "AT",
+    "name_tr": "Avusturya",
+    "slug": "austria",
+    "region_group": "Avrupa",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "at-001",
+      "at-002",
+      "at-003",
+      "at-004",
+      "at-005",
+      "at-006",
+      "at-007",
+      "at-008",
+      "at-009",
+      "at-010",
+      "at-011",
+      "at-012",
+      "at-013",
+      "at-014",
+      "at-015",
+      "at-016",
+      "at-017",
+      "at-018",
+      "at-019",
+      "at-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "dil",
+      "direk",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "sokak",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "kamera",
+      "telefon",
+      "trafik_yonu"
+    ]
+  },
+  "observations": [
+    {
+      "id": "at-001",
+      "country_code": "AT",
+      "category": "plaka",
+      "observation_tr": "Uzun beyaz plakaların solunda mavi Avrupa şeridi bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Avrupa genelinde yaygındır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-at"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/at-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-at-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "at-002",
+      "country_code": "AT",
+      "category": "altyapi",
+      "observation_tr": "Üstü siyah beyaz yol dikmelerinde koyu kırmızı veya koyu gri reflektör bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Slovenya ve Karadağ’da benzer gövde tasarımları vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-at"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/at-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-at-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "at-003",
+      "country_code": "AT",
+      "category": "levha",
+      "observation_tr": "Tek yön levhasında EINBAHN yazısı görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Almanya’daki Einbahnstraße ifadesiyle karşılaştır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-at"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/at-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-at-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "at-004",
+      "country_code": "AT",
+      "category": "levha",
+      "observation_tr": "Viraj levhalarında kırmızı-beyaz veya kırmızı-sarı renk düzenleri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Diğer ülkelerde de benzer renkler bulunur.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-at"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/at-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-at-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "at-005",
+      "country_code": "AT",
+      "category": "levha",
+      "observation_tr": "Park/duraklama yasağı levhalarında Anfang veya Ende yazıları bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Almanca dil bağlamında ve levha üzerinde değerlendirilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-at"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/at-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-at-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "at-006",
+      "country_code": "AT",
+      "category": "altyapi",
+      "observation_tr": "Kar direğine benzeyen ince sarı doğalgaz işaretleyicileri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Boya rengini değil, boru hattı işaretleme işlevini de kontrol et.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-at"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/at-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-at-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "at-007",
+      "country_code": "AT",
+      "category": "direk",
+      "observation_tr": "Yuvarlak ahşap elektrik direkleri yaygındır; Alp komşularında da bulunduğundan tek başına ayırt etmez.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-at"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "XNJA",
+      "source_url": "https://www.plonkit.net/austria",
+      "source_item_sha256": "ed0473223864888284e48db75b543128abffc410125f1a230c669c96bdce1e0f",
+      "image": "assets/diagrams/at-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_wood",
+        "labels": [
+          "yuvarlak ahşap gövde"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-at-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "at-008",
+      "country_code": "AT",
+      "category": "peyzaj",
+      "observation_tr": "Merkez ve batı daha dağlık-ormanlı, doğu ve kuzeydoğu daha düz-tarımsal görünür.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Batı / doğu",
+      "source_ids": [
+        "src-at"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "3ouy",
+      "source_url": "https://www.plonkit.net/austria",
+      "source_item_sha256": "a6df9f68de67d15e1dc51540f286671fe58eff4361194b9a344047ca9452c41f",
+      "image": "assets/diagrams/at-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "batı dağlık",
+          "doğu daha düz"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-at-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "at-009",
+      "country_code": "AT",
+      "category": "mimari",
+      "observation_tr": "Açık duvar, ahşap balkon ve geniş saçaklı koyu çatı Alp mimarisinin tipik bileşimlerindendir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Alp kuşağı",
+      "source_ids": [
+        "src-at"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "zryZ",
+      "source_url": "https://www.plonkit.net/austria",
+      "source_item_sha256": "f05a04d694689c7c472f49332a3b93bec73b020ca4a457be2c960a131dfe7c01",
+      "image": "assets/diagrams/at-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "house_roof",
+        "labels": [
+          "ahşap balkon",
+          "geniş saçak"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-at-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "at-010",
+      "country_code": "AT",
+      "category": "dil",
+      "observation_tr": "Almancadaki ä, ö, ü ve ß harfleri okunabilir; Almanya ve İsviçre ile ek ipuçları gerekir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-at"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "PGTR",
+      "source_url": "https://www.plonkit.net/austria",
+      "source_item_sha256": "67a4e5787c619ea3f0e5b10f258a9c11c55c245295497a740a8dd664a634faf6",
+      "image": "assets/diagrams/at-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "ä  ö  ü  ß"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-at-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "at-011",
+      "country_code": "AT",
+      "category": "levha",
+      "observation_tr": "Mavi çıkmaz yol levhasında beyaz ters T biçimi görülebilir; eski İsviçre görüntülerinde de vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-at"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Lxtx",
+      "source_url": "https://www.plonkit.net/austria",
+      "source_item_sha256": "8fc9e739e95dac5c0273554be6cbdbd5e70b6e08c29681358b4ebd9bbaaa1a74",
+      "image": "assets/diagrams/at-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sign",
+        "labels": [
+          "beyaz ters T"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-at-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "at-012",
+      "country_code": "AT",
+      "category": "yol_numarasi",
+      "observation_tr": "A otoyol numaraları genel olarak doğudan batıya artar; tek başına numara bölgeyi kesinleştirmez.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-at"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "9j96",
+      "source_url": "https://www.plonkit.net/austria",
+      "source_item_sha256": "f72daffce4e9c6a049d159e9403f79a7279a3107eaa6d3483829ccee1cc7fffe",
+      "image": "assets/diagrams/at-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "doğu → batı",
+          "A yol numarası"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-at-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "at-013",
+      "country_code": "AT",
+      "category": "yol_numarasi",
+      "observation_tr": "B yol numarası mavi kutuda beyaz yazılabilir; 222–230 aralığının Viyana istisnası vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Viyana istisnası",
+      "source_ids": [
+        "src-at"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "pdDS",
+      "source_url": "https://www.plonkit.net/austria",
+      "source_item_sha256": "4472a95637414063bbf6a9c8a1946d5696edc054828b053e202fd5f0f42a36f8",
+      "image": "assets/diagrams/at-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "code",
+        "labels": [
+          "mavi kutuda B numarası",
+          "222–230"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-at-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "at-014",
+      "country_code": "AT",
+      "category": "sokak",
+      "observation_tr": "Neon sarı durak direkleri Vorarlberg lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Vorarlberg",
+      "source_ids": [
+        "src-at"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "mNtb",
+      "source_url": "https://www.plonkit.net/austria",
+      "source_item_sha256": "762dad34ed67390bd4570d771f0631e5fe8a424a11896a717bd107d4b908159b",
+      "image": "assets/diagrams/at-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "bus_stop",
+        "labels": [
+          "neon sarı direk"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-at-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "at-015",
+      "country_code": "AT",
+      "category": "direk",
+      "observation_tr": "Direk ve levha ayaklarındaki sarı-beyaz bantlar Vorarlberg lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Vorarlberg",
+      "source_ids": [
+        "src-at"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "6K4Z",
+      "source_url": "https://www.plonkit.net/austria",
+      "source_item_sha256": "9b38b353c78408e5d35734208d14bbc664e4ea7e839c6fceb3bdcbcc1aa5ccc5",
+      "image": "assets/diagrams/at-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_band",
+        "labels": [
+          "sarı",
+          "beyaz"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-at-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "at-016",
+      "country_code": "AT",
+      "category": "yol_cizgisi",
+      "observation_tr": "Kilometre işareti yanında yol ortasına çizilmiş büyük beyaz kare Salzburg lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Salzburg",
+      "source_ids": [
+        "src-at"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "UnOK",
+      "source_url": "https://www.plonkit.net/austria",
+      "source_item_sha256": "a7aefd2e3743c6de1af4c41c32d3b5f1c954269f9a686e0bf89f3d6dbdc5efe0",
+      "image": "assets/diagrams/at-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "road_red",
+        "labels": [
+          "büyük beyaz kare"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-at-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "at-017",
+      "country_code": "AT",
+      "category": "levha",
+      "observation_tr": "Yeşil Güterweg levhası Burgenland lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Burgenland",
+      "source_ids": [
+        "src-at"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "yHR2",
+      "source_url": "https://www.plonkit.net/austria",
+      "source_item_sha256": "d481f3844cfc8e1146e665cdbf2e5334e0cb1c1e886a784128e3666c9ce46596",
+      "image": "assets/diagrams/at-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "sign",
+        "labels": [
+          "Güterweg",
+          "yeşil"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-at-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "at-018",
+      "country_code": "AT",
+      "category": "levha",
+      "observation_tr": "Siyah çerçeveli beyaz Güterweg levhası Oberösterreich lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Oberösterreich",
+      "source_ids": [
+        "src-at"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "FhCj",
+      "source_url": "https://www.plonkit.net/austria",
+      "source_item_sha256": "f3059c4241d114d7a282a6d79234642d9cfaf796c5547df137d4c83529d5b273",
+      "image": "assets/diagrams/at-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "sign",
+        "labels": [
+          "Güterweg",
+          "beyaz-siyah"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-at-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "at-019",
+      "country_code": "AT",
+      "category": "peyzaj",
+      "observation_tr": "Bağlar uzak doğu, özellikle Viyana ve Neusiedl Gölü çevresini destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Uzak doğu",
+      "source_ids": [
+        "src-at"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "scuj",
+      "source_url": "https://www.plonkit.net/austria",
+      "source_item_sha256": "ccdfd463ef730f200d01f31a605bdb828e9394e6f8e146cc9af1977e09eb9bfa",
+      "image": "assets/diagrams/at-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "vineyard",
+        "labels": [
+          "üzüm bağı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-at-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "at-020",
+      "country_code": "AT",
+      "category": "sokak",
+      "observation_tr": "Koyu mavi sokak levhasının başındaki sayı Viyana'nın kent bölgesini gösterebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Viyana",
+      "source_ids": [
+        "src-at"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "auEK",
+      "source_url": "https://www.plonkit.net/austria",
+      "source_item_sha256": "7bc7a783d2288d4df9f089b6dae45c3c5a23679c8629e548469d593b3a049fd6",
+      "image": "assets/diagrams/at-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "street_arrow",
+        "labels": [
+          "bölge numarası",
+          "sokak adı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-at-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

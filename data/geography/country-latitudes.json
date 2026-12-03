@@ -1,0 +1,1200 @@
+[
+  {
+    "country_code": "JP",
+    "natural_earth_admin": "Japan",
+    "latitude_intervals": [
+      [
+        31.0296,
+        41.3786
+      ],
+      [
+        41.5696,
+        45.5515
+      ],
+      [
+        32.7046,
+        34.3649
+      ]
+    ],
+    "latitude_min": 31.0296,
+    "latitude_max": 45.5515,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "KR",
+    "natural_earth_admin": "South Korea",
+    "latitude_intervals": [
+      [
+        34.39,
+        38.6122
+      ]
+    ],
+    "latitude_min": 34.39,
+    "latitude_max": 38.6122,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "TW",
+    "natural_earth_admin": "Taiwan",
+    "latitude_intervals": [
+      [
+        21.9706,
+        25.2955
+      ]
+    ],
+    "latitude_min": 21.9706,
+    "latitude_max": 25.2955,
+    "equator_relation": "north",
+    "tropical_relation": "mixed",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "TR",
+    "natural_earth_admin": "Turkey",
+    "latitude_intervals": [
+      [
+        35.8215,
+        42.0402
+      ],
+      [
+        40.152,
+        42.1415
+      ]
+    ],
+    "latitude_min": 35.8215,
+    "latitude_max": 42.1415,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "TH",
+    "natural_earth_admin": "Thailand",
+    "latitude_intervals": [
+      [
+        5.6914,
+        20.4179
+      ]
+    ],
+    "latitude_min": 5.6914,
+    "latitude_max": 20.4179,
+    "equator_relation": "north",
+    "tropical_relation": "inside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "KH",
+    "natural_earth_admin": "Cambodia",
+    "latitude_intervals": [
+      [
+        10.4865,
+        14.5706
+      ]
+    ],
+    "latitude_min": 10.4865,
+    "latitude_max": 14.5706,
+    "equator_relation": "north",
+    "tropical_relation": "inside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "MY",
+    "natural_earth_admin": "Malaysia",
+    "latitude_intervals": [
+      [
+        1.2263,
+        6.6428
+      ],
+      [
+        0.7731,
+        6.9281
+      ]
+    ],
+    "latitude_min": 0.7731,
+    "latitude_max": 6.9281,
+    "equator_relation": "north",
+    "tropical_relation": "inside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "ID",
+    "natural_earth_admin": "Indonesia",
+    "latitude_intervals": [
+      [
+        -9.1179,
+        -0.3695
+      ],
+      [
+        -10.36,
+        -8.8928
+      ],
+      [
+        -6.8952,
+        -5.445
+      ],
+      [
+        -4.107,
+        4.3066
+      ],
+      [
+        -3.8585,
+        -2.8022
+      ],
+      [
+        -3.791,
+        -3.1293
+      ],
+      [
+        -0.9,
+        2.1746
+      ],
+      [
+        -5.6734,
+        1.6433
+      ],
+      [
+        -10.2586,
+        -9.3613
+      ],
+      [
+        -8.9337,
+        -8.0942
+      ],
+      [
+        -9.0409,
+        -8.0957
+      ],
+      [
+        -8.7518,
+        -5.8959
+      ],
+      [
+        -5.8733,
+        5.4798
+      ]
+    ],
+    "latitude_min": -10.36,
+    "latitude_max": 5.4798,
+    "equator_relation": "crosses",
+    "tropical_relation": "inside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "PH",
+    "natural_earth_admin": "Philippines",
+    "latitude_intervals": [
+      [
+        12.2056,
+        13.4664
+      ],
+      [
+        9.0222,
+        11.2327
+      ],
+      [
+        5.581,
+        9.7603
+      ],
+      [
+        8.3675,
+        11.3697
+      ],
+      [
+        12.5367,
+        18.5052
+      ],
+      [
+        10.441,
+        11.8918
+      ],
+      [
+        10.1347,
+        12.5578
+      ]
+    ],
+    "latitude_min": 5.581,
+    "latitude_max": 18.5052,
+    "equator_relation": "north",
+    "tropical_relation": "inside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "IN",
+    "natural_earth_admin": "India",
+    "latitude_intervals": [
+      [
+        7.9655,
+        35.494
+      ]
+    ],
+    "latitude_min": 7.9655,
+    "latitude_max": 35.494,
+    "equator_relation": "north",
+    "tropical_relation": "mixed",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "LK",
+    "natural_earth_admin": "Sri Lanka",
+    "latitude_intervals": [
+      [
+        5.9684,
+        9.8241
+      ]
+    ],
+    "latitude_min": 5.9684,
+    "latitude_max": 9.8241,
+    "equator_relation": "north",
+    "tropical_relation": "inside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "MN",
+    "natural_earth_admin": "Mongolia",
+    "latitude_intervals": [
+      [
+        41.5974,
+        52.0474
+      ]
+    ],
+    "latitude_min": 41.5974,
+    "latitude_max": 52.0474,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "US",
+    "natural_earth_admin": "United States of America",
+    "latitude_intervals": [
+      [
+        25.08,
+        49.389
+      ],
+      [
+        18.9162,
+        20.2672
+      ],
+      [
+        20.5724,
+        21.0125
+      ],
+      [
+        21.0687,
+        21.2196
+      ],
+      [
+        21.2644,
+        21.717
+      ],
+      [
+        21.883,
+        22.2362
+      ],
+      [
+        59.7544,
+        60.3842
+      ],
+      [
+        56.7347,
+        57.969
+      ],
+      [
+        54.4042,
+        71.3578
+      ],
+      [
+        62.9769,
+        63.7825
+      ]
+    ],
+    "latitude_min": 18.9162,
+    "latitude_max": 71.3578,
+    "equator_relation": "north",
+    "tropical_relation": "mixed",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "CA",
+    "natural_earth_admin": "Canada",
+    "latitude_intervals": [
+      [
+        41.6751,
+        71.9205
+      ],
+      [
+        62.1592,
+        62.9141
+      ],
+      [
+        72.7422,
+        73.7597
+      ],
+      [
+        61.6331,
+        62.3856
+      ],
+      [
+        74.5923,
+        75.6472
+      ],
+      [
+        77.4913,
+        77.8346
+      ],
+      [
+        77.8506,
+        78.8719
+      ],
+      [
+        74.3923,
+        77.1614
+      ],
+      [
+        77.4092,
+        78.153
+      ],
+      [
+        78.4069,
+        78.85
+      ],
+      [
+        46.6183,
+        51.6321
+      ],
+      [
+        63.0524,
+        65.7388
+      ],
+      [
+        61.9309,
+        73.8038
+      ],
+      [
+        72.0246,
+        74.1349
+      ],
+      [
+        75.9,
+        77.6453
+      ],
+      [
+        52.1804,
+        54.17
+      ],
+      [
+        77.9075,
+        79.3016
+      ],
+      [
+        48.3708,
+        50.7706
+      ],
+      [
+        70.9016,
+        74.4489
+      ],
+      [
+        74.3943,
+        76.7942
+      ],
+      [
+        68.5355,
+        73.3146
+      ],
+      [
+        71.2729,
+        73.8439
+      ],
+      [
+        72.76,
+        73.64
+      ],
+      [
+        74.8974,
+        76.72
+      ],
+      [
+        78.2153,
+        81.2574
+      ],
+      [
+        76.1781,
+        83.2332
+      ],
+      [
+        67.0987,
+        68.2872
+      ],
+      [
+        68.757,
+        70.1435
+      ],
+      [
+        49.0872,
+        49.9572
+      ],
+      [
+        45.9682,
+        47.036
+      ]
+    ],
+    "latitude_min": 41.6751,
+    "latitude_max": 83.2332,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "MX",
+    "natural_earth_admin": "Mexico",
+    "latitude_intervals": [
+      [
+        14.5388,
+        32.7208
+      ]
+    ],
+    "latitude_min": 14.5388,
+    "latitude_max": 32.7208,
+    "equator_relation": "north",
+    "tropical_relation": "mixed",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "GT",
+    "natural_earth_admin": "Guatemala",
+    "latitude_intervals": [
+      [
+        13.7353,
+        17.8193
+      ]
+    ],
+    "latitude_min": 13.7353,
+    "latitude_max": 17.8193,
+    "equator_relation": "north",
+    "tropical_relation": "inside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "BR",
+    "natural_earth_admin": "Brazil",
+    "latitude_intervals": [
+      [
+        -33.7684,
+        5.2445
+      ]
+    ],
+    "latitude_min": -33.7684,
+    "latitude_max": 5.2445,
+    "equator_relation": "crosses",
+    "tropical_relation": "mixed",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "AR",
+    "natural_earth_admin": "Argentina",
+    "latitude_intervals": [
+      [
+        -55.25,
+        -52.6364
+      ],
+      [
+        -52.35,
+        -21.8323
+      ]
+    ],
+    "latitude_min": -55.25,
+    "latitude_max": -21.8323,
+    "equator_relation": "south",
+    "tropical_relation": "mixed",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "CL",
+    "natural_earth_admin": "Chile",
+    "latitude_intervals": [
+      [
+        -55.6118,
+        -52.5183
+      ],
+      [
+        -53.8565,
+        -17.58
+      ]
+    ],
+    "latitude_min": -55.6118,
+    "latitude_max": -17.58,
+    "equator_relation": "south",
+    "tropical_relation": "mixed",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "PE",
+    "natural_earth_admin": "Peru",
+    "latitude_intervals": [
+      [
+        -18.348,
+        -0.0572
+      ]
+    ],
+    "latitude_min": -18.348,
+    "latitude_max": -0.0572,
+    "equator_relation": "south",
+    "tropical_relation": "inside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "BO",
+    "natural_earth_admin": "Bolivia",
+    "latitude_intervals": [
+      [
+        -22.8729,
+        -9.762
+      ]
+    ],
+    "latitude_min": -22.8729,
+    "latitude_max": -9.762,
+    "equator_relation": "south",
+    "tropical_relation": "inside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "CO",
+    "natural_earth_admin": "Colombia",
+    "latitude_intervals": [
+      [
+        -4.2982,
+        12.4373
+      ]
+    ],
+    "latitude_min": -4.2982,
+    "latitude_max": 12.4373,
+    "equator_relation": "crosses",
+    "tropical_relation": "inside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "EC",
+    "natural_earth_admin": "Ecuador",
+    "latitude_intervals": [
+      [
+        -4.9591,
+        1.3809
+      ]
+    ],
+    "latitude_min": -4.9591,
+    "latitude_max": 1.3809,
+    "equator_relation": "crosses",
+    "tropical_relation": "inside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "UY",
+    "natural_earth_admin": "Uruguay",
+    "latitude_intervals": [
+      [
+        -34.9526,
+        -30.1097
+      ]
+    ],
+    "latitude_min": -34.9526,
+    "latitude_max": -30.1097,
+    "equator_relation": "south",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "GB",
+    "natural_earth_admin": "United Kingdom",
+    "latitude_intervals": [
+      [
+        53.8676,
+        55.1729
+      ],
+      [
+        49.96,
+        58.635
+      ]
+    ],
+    "latitude_min": 49.96,
+    "latitude_max": 58.635,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "IE",
+    "natural_earth_admin": "Ireland",
+    "latitude_intervals": [
+      [
+        51.6693,
+        55.1316
+      ]
+    ],
+    "latitude_min": 51.6693,
+    "latitude_max": 55.1316,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "FR",
+    "natural_earth_admin": "France",
+    "latitude_intervals": [
+      [
+        2.0534,
+        5.7565
+      ],
+      [
+        42.3434,
+        51.1485
+      ],
+      [
+        41.38,
+        43.01
+      ]
+    ],
+    "latitude_min": 2.0534,
+    "latitude_max": 51.1485,
+    "equator_relation": "north",
+    "tropical_relation": "mixed",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz. Geometri Fransız Guyanası dahil parçalar içerir; Avrupa Fransası ile karıştırma."
+  },
+  {
+    "country_code": "ES",
+    "natural_earth_admin": "Spain",
+    "latitude_intervals": [
+      [
+        35.9468,
+        43.7483
+      ]
+    ],
+    "latitude_min": 35.9468,
+    "latitude_max": 43.7483,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "PT",
+    "natural_earth_admin": "Portugal",
+    "latitude_intervals": [
+      [
+        36.8383,
+        42.2805
+      ]
+    ],
+    "latitude_min": 36.8383,
+    "latitude_max": 42.2805,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "IT",
+    "natural_earth_admin": "Italy",
+    "latitude_intervals": [
+      [
+        37.9088,
+        47.1154
+      ],
+      [
+        36.62,
+        38.2312
+      ],
+      [
+        38.9066,
+        41.21
+      ]
+    ],
+    "latitude_min": 36.62,
+    "latitude_max": 47.1154,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "DE",
+    "natural_earth_admin": "Germany",
+    "latitude_intervals": [
+      [
+        47.3025,
+        54.9831
+      ]
+    ],
+    "latitude_min": 47.3025,
+    "latitude_max": 54.9831,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "NL",
+    "natural_earth_admin": "Netherlands",
+    "latitude_intervals": [
+      [
+        50.8037,
+        53.5104
+      ]
+    ],
+    "latitude_min": 50.8037,
+    "latitude_max": 53.5104,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "BE",
+    "natural_earth_admin": "Belgium",
+    "latitude_intervals": [
+      [
+        49.5295,
+        51.475
+      ]
+    ],
+    "latitude_min": 49.5295,
+    "latitude_max": 51.475,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "CH",
+    "natural_earth_admin": "Switzerland",
+    "latitude_intervals": [
+      [
+        45.7769,
+        47.8308
+      ]
+    ],
+    "latitude_min": 45.7769,
+    "latitude_max": 47.8308,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "AT",
+    "natural_earth_admin": "Austria",
+    "latitude_intervals": [
+      [
+        46.4318,
+        49.0391
+      ]
+    ],
+    "latitude_min": 46.4318,
+    "latitude_max": 49.0391,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "DK",
+    "natural_earth_admin": "Denmark",
+    "latitude_intervals": [
+      [
+        54.8309,
+        57.73
+      ],
+      [
+        54.8,
+        56.1114
+      ]
+    ],
+    "latitude_min": 54.8,
+    "latitude_max": 57.73,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "NO",
+    "natural_earth_admin": "Norway",
+    "latitude_intervals": [
+      [
+        76.7704,
+        80.0509
+      ],
+      [
+        58.0789,
+        71.1855
+      ],
+      [
+        79.4,
+        80.6571
+      ],
+      [
+        77.4449,
+        78.4549
+      ]
+    ],
+    "latitude_min": 58.0789,
+    "latitude_max": 80.6571,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "SE",
+    "natural_earth_admin": "Sweden",
+    "latitude_intervals": [
+      [
+        55.3617,
+        69.1062
+      ]
+    ],
+    "latitude_min": 55.3617,
+    "latitude_max": 69.1062,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "FI",
+    "natural_earth_admin": "Finland",
+    "latitude_intervals": [
+      [
+        59.8464,
+        70.1642
+      ]
+    ],
+    "latitude_min": 59.8464,
+    "latitude_max": 70.1642,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "PL",
+    "natural_earth_admin": "Poland",
+    "latitude_intervals": [
+      [
+        49.0274,
+        54.8515
+      ]
+    ],
+    "latitude_min": 49.0274,
+    "latitude_max": 54.8515,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "CZ",
+    "natural_earth_admin": "Czechia",
+    "latitude_intervals": [
+      [
+        48.5553,
+        51.1173
+      ]
+    ],
+    "latitude_min": 48.5553,
+    "latitude_max": 51.1173,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "RO",
+    "natural_earth_admin": "Romania",
+    "latitude_intervals": [
+      [
+        43.6884,
+        48.2209
+      ]
+    ],
+    "latitude_min": 43.6884,
+    "latitude_max": 48.2209,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "HU",
+    "natural_earth_admin": "Hungary",
+    "latitude_intervals": [
+      [
+        45.7595,
+        48.6239
+      ]
+    ],
+    "latitude_min": 45.7595,
+    "latitude_max": 48.6239,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "GR",
+    "natural_earth_admin": "Greece",
+    "latitude_intervals": [
+      [
+        34.92,
+        35.705
+      ],
+      [
+        36.41,
+        41.8269
+      ]
+    ],
+    "latitude_min": 34.92,
+    "latitude_max": 41.8269,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "ZA",
+    "natural_earth_admin": "South Africa",
+    "latitude_intervals": [
+      [
+        -34.8192,
+        -22.0913
+      ]
+    ],
+    "latitude_min": -34.8192,
+    "latitude_max": -22.0913,
+    "equator_relation": "south",
+    "tropical_relation": "mixed",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "KE",
+    "natural_earth_admin": "Kenya",
+    "latitude_intervals": [
+      [
+        -4.6768,
+        5.506
+      ]
+    ],
+    "latitude_min": -4.6768,
+    "latitude_max": 5.506,
+    "equator_relation": "crosses",
+    "tropical_relation": "inside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "AU",
+    "natural_earth_admin": "Australia",
+    "latitude_intervals": [
+      [
+        -43.6346,
+        -40.704
+      ],
+      [
+        -39.0358,
+        -10.6682
+      ]
+    ],
+    "latitude_min": -43.6346,
+    "latitude_max": -10.6682,
+    "equator_relation": "south",
+    "tropical_relation": "mixed",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "NZ",
+    "natural_earth_admin": "New Zealand",
+    "latitude_intervals": [
+      [
+        -41.6883,
+        -34.4507
+      ],
+      [
+        -46.6412,
+        -40.494
+      ]
+    ],
+    "latitude_min": -46.6412,
+    "latitude_max": -34.4507,
+    "equator_relation": "south",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "RU",
+    "natural_earth_admin": "Russia",
+    "latitude_intervals": [
+      [
+        70.7811,
+        71.5157
+      ],
+      [
+        41.1514,
+        77.6979
+      ],
+      [
+        78.7562,
+        81.2504
+      ],
+      [
+        77.921,
+        79.3464
+      ],
+      [
+        74.6115,
+        76.1368
+      ],
+      [
+        74.6889,
+        75.4968
+      ],
+      [
+        73.2054,
+        73.8576
+      ],
+      [
+        80.0102,
+        80.9189
+      ],
+      [
+        54.3125,
+        55.1905
+      ],
+      [
+        70.6327,
+        76.9397
+      ],
+      [
+        45.9668,
+        54.3659
+      ],
+      [
+        64.2527,
+        68.9636
+      ],
+      [
+        70.8322,
+        71.5576
+      ],
+      [
+        44.3615,
+        46.2196
+      ]
+    ],
+    "latitude_min": 41.1514,
+    "latitude_max": 81.2504,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  },
+  {
+    "country_code": "UA",
+    "natural_earth_admin": "Ukraine",
+    "latitude_intervals": [
+      [
+        45.2933,
+        52.3351
+      ]
+    ],
+    "latitude_min": 45.2933,
+    "latitude_max": 52.3351,
+    "equator_relation": "north",
+    "tropical_relation": "outside",
+    "source_id": "src-natural-earth",
+    "coverage_mask": false,
+    "note_tr": "1:110m genelleştirilmiş ülke geometrisi. Küçük adalar/denizaşırı topraklar eksik olabilir. Street View kapsaması veya siyasi sınır otoritesi değildir; eleme yapmaz."
+  }
+]

@@ -1,0 +1,773 @@
+{
+  "country": {
+    "code": "CL",
+    "name_tr": "Şili",
+    "slug": "chile",
+    "region_group": "Amerika",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "cl-001",
+      "cl-002",
+      "cl-003",
+      "cl-004",
+      "cl-005",
+      "cl-006",
+      "cl-007",
+      "cl-008",
+      "cl-009",
+      "cl-010",
+      "cl-011",
+      "cl-012",
+      "cl-013",
+      "cl-014",
+      "cl-015",
+      "cl-016",
+      "cl-017",
+      "cl-018",
+      "cl-019",
+      "cl-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "direk",
+      "levha",
+      "peyzaj",
+      "plaka",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "dil",
+      "kamera",
+      "mimari",
+      "sokak",
+      "telefon",
+      "trafik_yonu"
+    ]
+  },
+  "observations": [
+    {
+      "id": "cl-001",
+      "country_code": "CL",
+      "category": "yol_cizgisi",
+      "observation_tr": "Yol çizgileri çoğunlukla tümü beyaz; karlı alanlarda tümü sarı olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Sarı-beyaz karışımı seyrektir ama istisnalar vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cl"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/cl-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-cl-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cl-002",
+      "country_code": "CL",
+      "category": "direk",
+      "observation_tr": "İki yanında uzun girinti bulunan kare beton direkler görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Brezilya’daki çok basamaklı oyuklarla karıştırma.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cl"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/cl-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-cl-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cl-003",
+      "country_code": "CL",
+      "category": "plaka",
+      "observation_tr": "Özel araçlarda beyaz, ticari araç ve taksilerde turuncu plakalar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Ekvador’da da turuncu plakalar bulunur.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cl"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/cl-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-cl-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cl-004",
+      "country_code": "CL",
+      "category": "levha",
+      "observation_tr": "Levha ayaklarının üst ucunda uzun yarıklar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Yarığın gerçekten levha ayağına ait olduğundan emin ol.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cl"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/cl-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-cl-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cl-005",
+      "country_code": "CL",
+      "category": "levha",
+      "observation_tr": "Sarı zeminli siyah viraj okları yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Pek çok ülkede aynı renk düzeni vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cl"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/cl-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-cl-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cl-006",
+      "country_code": "CL",
+      "category": "altyapi",
+      "observation_tr": "Köprülerin çit direkleri kırmızı boyalı olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Her köprüde aynı renk düzenini bekleme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cl"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/cl-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-cl-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cl-007",
+      "country_code": "CL",
+      "category": "yol_numarasi",
+      "observation_tr": "Bölgesel yol kodunun ilk harfi genel olarak kuzeyde A'dan güneyde Y'ye ilerler.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "JwjE",
+      "source_url": "https://www.plonkit.net/chile",
+      "source_item_sha256": "f181db3988063e8bf279cc0fd1265fc1e4028a87c24a80ec82ae4767b34546a5",
+      "image": "assets/diagrams/cl-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "kuzey A → güney Y"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cl-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cl-008",
+      "country_code": "CL",
+      "category": "peyzaj",
+      "observation_tr": "Neredeyse bitkisiz kum ve çıplak kaya kuzeydeki Atacama kuşağını destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Atacama",
+      "source_ids": [
+        "src-cl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "DDG0",
+      "source_url": "https://www.plonkit.net/chile",
+      "source_item_sha256": "56b6c2a62d1a43701a44676a4a2697d19070992fcdcaf54b6abd137bbfef7a86",
+      "image": "assets/diagrams/cl-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "soil",
+        "labels": [
+          "bitkisiz kum ve kaya"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cl-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cl-009",
+      "country_code": "CL",
+      "category": "peyzaj",
+      "observation_tr": "Yuvarlak aşınmış kumlu dağlar ve aradaki vadiler Arica y Parinacota lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Arica y Parinacota",
+      "source_ids": [
+        "src-cl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "UfwZ",
+      "source_url": "https://www.plonkit.net/chile",
+      "source_item_sha256": "33b80e0ea55b622f0761253529e35f4acf594c4dbc958f8999069c061f4efe32",
+      "image": "assets/diagrams/cl-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "yumuşak kumlu dağ biçimi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cl-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cl-010",
+      "country_code": "CL",
+      "category": "peyzaj",
+      "observation_tr": "Pürüzlü ve kayalık dağlar Atacama ile kuzey Coquimbo'yu destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Atacama / kuzey Coquimbo",
+      "source_ids": [
+        "src-cl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "8vz6",
+      "source_url": "https://www.plonkit.net/chile",
+      "source_item_sha256": "73f856d4f37b760e8e956cbed40f93a0f7e4c059183343c0b9ddfcda9c20128e",
+      "image": "assets/diagrams/cl-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "pürüzlü kayalık dağ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cl-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cl-011",
+      "country_code": "CL",
+      "category": "peyzaj",
+      "observation_tr": "Nispeten kuru iklimde okaliptüs plantasyonları güneybatı Valparaíso lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "GB Valparaíso",
+      "source_ids": [
+        "src-cl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ylGg",
+      "source_url": "https://www.plonkit.net/chile",
+      "source_item_sha256": "07687d58589d8c32a4bb84bea5934d99310dfdedd9161c59afbd7e376aa9225a",
+      "image": "assets/diagrams/cl-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "trees",
+        "labels": [
+          "okaliptüs plantasyonu"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cl-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cl-012",
+      "country_code": "CL",
+      "category": "peyzaj",
+      "observation_tr": "Kuru tepeler ve seyrek çalılarla yarı kurak görünüm Santiago çevresine uygundur.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Santiago",
+      "source_ids": [
+        "src-cl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "rsYl",
+      "source_url": "https://www.plonkit.net/chile",
+      "source_item_sha256": "103e6efcb05cfc617fcf99c0bcb32b61464319fc4c821d4dbc63f53227200d8a",
+      "image": "assets/diagrams/cl-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "shrub",
+        "labels": [
+          "kuru tepe",
+          "seyrek çalı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cl-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cl-013",
+      "country_code": "CL",
+      "category": "peyzaj",
+      "observation_tr": "Santiago çevresinden daha yeşil Akdeniz tarımı ve bağlar Maule lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Maule",
+      "source_ids": [
+        "src-cl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "2h86",
+      "source_url": "https://www.plonkit.net/chile",
+      "source_item_sha256": "79a72b3ca18fc4cae4a032a5bb2485ffabd6d4a1ab6fc52383585e47a72b8936",
+      "image": "assets/diagrams/cl-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "vineyard",
+        "labels": [
+          "Akdeniz bağı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cl-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cl-014",
+      "country_code": "CL",
+      "category": "peyzaj",
+      "observation_tr": "Sık iğneli radiata çamı plantasyonları özellikle Biobío lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Biobío",
+      "source_ids": [
+        "src-cl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "1mL6",
+      "source_url": "https://www.plonkit.net/chile",
+      "source_item_sha256": "3cbcce60e0d423889073186b14778273efcd1fb5978cc4420c597803d5fa0f5b",
+      "image": "assets/diagrams/cl-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "conifer",
+        "labels": [
+          "radiata çamı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cl-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cl-015",
+      "country_code": "CL",
+      "category": "altyapi",
+      "observation_tr": "İki yanında sık ağaç bulunan dar yollar Biobío ve Araucanía'da görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Biobío / Araucanía",
+      "source_ids": [
+        "src-cl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "dcv9",
+      "source_url": "https://www.plonkit.net/chile",
+      "source_item_sha256": "bb13393897b58de8a8eabc1d2b27899c19252070676090b50c177d6e68f512c6",
+      "image": "assets/diagrams/cl-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "forest",
+        "labels": [
+          "dar yol",
+          "iki yanda ağaç"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cl-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cl-016",
+      "country_code": "CL",
+      "category": "peyzaj",
+      "observation_tr": "Sert katlı dallı araucaria ağaçları uzak doğu Araucanía lehinedir; Arjantin tarafında da bulunurlar.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Doğu Araucanía",
+      "source_ids": [
+        "src-cl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Jl4B",
+      "source_url": "https://www.plonkit.net/chile",
+      "source_item_sha256": "37467d5625a30bcacb07f46840674bf02825a9db53b5db84256953d7c424b20c",
+      "image": "assets/diagrams/cl-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "conifer",
+        "labels": [
+          "araucaria",
+          "katlı dallar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cl-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cl-017",
+      "country_code": "CL",
+      "category": "peyzaj",
+      "observation_tr": "Yeşil dalgalı tarım arazisi Chiloé adasını destekleyebilir; tek başına ada kanıtı değildir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Chiloé",
+      "source_ids": [
+        "src-cl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Dq9Y",
+      "source_url": "https://www.plonkit.net/chile",
+      "source_item_sha256": "1e29ca1085af9f12ca349b7ca5a9f48983f335a2b18389df675d5a062d8ea2f9",
+      "image": "assets/diagrams/cl-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "field",
+        "labels": [
+          "yeşil dalgalı tarla"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cl-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cl-018",
+      "country_code": "CL",
+      "category": "peyzaj",
+      "observation_tr": "Çok iri lahana benzeri yapraklı Şili ravendi Chiloé ve karşı anakarada görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Chiloé çevresi",
+      "source_ids": [
+        "src-cl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Gw6y",
+      "source_url": "https://www.plonkit.net/chile",
+      "source_item_sha256": "fa3e457202dcce2ab3bcfbb8b64549d6fa0a5e24d8e3ac9ea4ec2e1378692df1",
+      "image": "assets/diagrams/cl-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "leaves",
+        "labels": [
+          "çok iri geniş yaprak"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cl-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cl-019",
+      "country_code": "CL",
+      "category": "peyzaj",
+      "observation_tr": "Yeşil vadiler ve kayalık dağlar güney Los Lagos veya kuzey Aysén lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güney Los Lagos / kuzey Aysén",
+      "source_ids": [
+        "src-cl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "C3HY",
+      "source_url": "https://www.plonkit.net/chile",
+      "source_item_sha256": "74c6399e8fa54c884d0a5ae15582574201f11fcf5a7f1de603bc490c8758eef2",
+      "image": "assets/diagrams/cl-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "valley",
+        "labels": [
+          "yeşil vadi",
+          "kayalık dağ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cl-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cl-020",
+      "country_code": "CL",
+      "category": "peyzaj",
+      "observation_tr": "Turuncu-kırmızı sonbahar bitki örtüsü güney Aysén'in bazı çekimlerinde görülür; mevsimseldir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güney Aysén",
+      "source_ids": [
+        "src-cl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "CYSq",
+      "source_url": "https://www.plonkit.net/chile",
+      "source_item_sha256": "c29f51981b6135a04c4b4ed79f347aac3ceb0200d277f4d51090d2fc77f700d3",
+      "image": "assets/diagrams/cl-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "forest",
+        "labels": [
+          "sonbahar rengi",
+          "mevsimsel"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cl-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

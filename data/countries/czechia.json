@@ -1,0 +1,779 @@
+{
+  "country": {
+    "code": "CZ",
+    "name_tr": "Çekya",
+    "slug": "czechia",
+    "region_group": "Avrupa",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "cz-001",
+      "cz-002",
+      "cz-003",
+      "cz-004",
+      "cz-005",
+      "cz-006",
+      "cz-007",
+      "cz-008",
+      "cz-009",
+      "cz-010",
+      "cz-011",
+      "cz-012",
+      "cz-013",
+      "cz-014",
+      "cz-015",
+      "cz-016",
+      "cz-017",
+      "cz-018",
+      "cz-019",
+      "cz-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "adres",
+      "altyapi",
+      "dil",
+      "direk",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "sokak",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "arac",
+      "kamera",
+      "plaka",
+      "telefon",
+      "trafik_yonu"
+    ]
+  },
+  "observations": [
+    {
+      "id": "cz-001",
+      "country_code": "CZ",
+      "category": "altyapi",
+      "observation_tr": "Yol dikmelerinde önde çift turuncu, arkada tek beyaz reflektör görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Slovakya ile ortaktır; bu ipucu iki ülkeyi tek başına ayırmaz.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cz"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/cz-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-cz-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cz-002",
+      "country_code": "CZ",
+      "category": "altyapi",
+      "observation_tr": "Normalden geniş B tipi metal bariyerler görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Slovakya ile ortaktır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cz"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/cz-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-cz-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cz-003",
+      "country_code": "CZ",
+      "category": "direk",
+      "observation_tr": "Yan yana çift, kalın yuvarlak beton direkler yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Slovakya’da da yaygındır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cz"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/cz-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-cz-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cz-004",
+      "country_code": "CZ",
+      "category": "levha",
+      "observation_tr": "Beyaz zeminli kırmızı viraj okları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Avrupa’da birçok ülkeyle ortaktır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cz"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/cz-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-cz-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cz-005",
+      "country_code": "CZ",
+      "category": "dil",
+      "observation_tr": "Çekçe metinlerde ř, ě ve ů harfleri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Slovakçadan ayrımda yardımcıdır; kısa bir kelimede yoklukları eleme değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cz"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/cz-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-cz-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cz-006",
+      "country_code": "CZ",
+      "category": "mimari",
+      "observation_tr": "Bakımlı ve canlı renklerle boyanmış panel apartmanlar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Slovakya, Polonya ve Macaristan’da da benzerleri vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cz"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/cz-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-cz-006",
+        "commons-112623531"
+      ],
+      "visual_status": "teaching_diagram_plus_licensed_photo",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cz-007",
+      "country_code": "CZ",
+      "category": "adres",
+      "observation_tr": "Kırmızı ev numarasında ayırıcı çizgiyle birlikte Roma rakamı Liberec lehinedir; yalnız Roma rakamı yeterli değildir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "region",
+      "region_tr": "Liberec",
+      "source_ids": [
+        "src-cz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "1Tsw",
+      "source_url": "https://www.plonkit.net/czechia",
+      "source_item_sha256": "dd91098f2d376b4a5c4b08d52bb26029796c02e60127b8e2005b98f7a2000451",
+      "image": "assets/diagrams/cz-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "adres",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "house_number",
+        "labels": [
+          "kırmızı",
+          "ayırıcı çizgi",
+          "Roma rakamı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cz-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cz-008",
+      "country_code": "CZ",
+      "category": "direk",
+      "observation_tr": "Üst traversi alttan tutan iki çapraz çubuk ters üçgen oluşturabilir; birçok Avrupa ülkesinde de bulunur.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "r4zS",
+      "source_url": "https://www.plonkit.net/czechia",
+      "source_item_sha256": "4c9b8acee4da4d5cc8f981855c21e24c611bf63baed4a86f161c30658d034e2f",
+      "image": "assets/diagrams/cz-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_triangle",
+        "labels": [
+          "ters üçgen destek"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cz-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cz-009",
+      "country_code": "CZ",
+      "category": "direk",
+      "observation_tr": "İki kolu yukarı açılan üç çatallı beton direk üstleri görülebilir; ayrıntı ve izolatör sayısı değişir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "LS8m",
+      "source_url": "https://www.plonkit.net/czechia",
+      "source_item_sha256": "705b104576ceee943971a14a9d18c8fb61fcb8f013828c48e5e57f457f3b04b4",
+      "image": "assets/diagrams/cz-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_insulator",
+        "labels": [
+          "yukarı açılan üç çatallı kol"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cz-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cz-010",
+      "country_code": "CZ",
+      "category": "mimari",
+      "observation_tr": "Küçük köy meydanındaki yoğun süslü halk baroğu cepheler České Budějovice çevresini destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "České Budějovice çevresi",
+      "source_ids": [
+        "src-cz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "NS13",
+      "source_url": "https://www.plonkit.net/czechia",
+      "source_item_sha256": "017c1c49c72a85c31094f30d287c73f0dc4c2892f51575618cce61f22a529c69",
+      "image": "assets/diagrams/cz-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "house_color",
+        "labels": [
+          "süslü halk baroğu cephe"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cz-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cz-011",
+      "country_code": "CZ",
+      "category": "levha",
+      "observation_tr": "Geçici kare levha ayaklarında kırmızı-beyaz kaplama görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "7uBV",
+      "source_url": "https://www.plonkit.net/czechia",
+      "source_item_sha256": "bf2c65b2326313bdb7b222a72c6443ae5e5fb757bd1a7f1248306c8bdd744a16",
+      "image": "assets/diagrams/cz-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_band",
+        "labels": [
+          "kare kesit",
+          "kırmızı-beyaz"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cz-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cz-012",
+      "country_code": "CZ",
+      "category": "altyapi",
+      "observation_tr": "Gri-beyaz mermerin kare mozaikler hâlinde döşenmesi Prag merkezini destekleyebilir; başka kentlerde de örnekleri vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Prag",
+      "source_ids": [
+        "src-cz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "GyNy",
+      "source_url": "https://www.plonkit.net/czechia",
+      "source_item_sha256": "0c7f9d3bd7f5d5e3f5d9d5d7b5d7a227bafd5a318029af35c1bf341669ada3a4",
+      "image": "assets/diagrams/cz-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "cobble",
+        "labels": [
+          "gri-beyaz",
+          "kare mozaik"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cz-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cz-013",
+      "country_code": "CZ",
+      "category": "levha",
+      "observation_tr": "İki beyaz çizgi arasındaki tek renkli yürüyüş yolu işareti Çekya-Slovakya lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ShNI",
+      "source_url": "https://www.plonkit.net/czechia",
+      "source_item_sha256": "e481080ba24686b98d9fac2842e7454c202f9f1a09a344c21f266bc6a8e25cf6",
+      "image": "assets/diagrams/cz-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "stripes",
+        "labels": [
+          "beyaz",
+          "renkli",
+          "beyaz"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cz-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cz-014",
+      "country_code": "CZ",
+      "category": "mimari",
+      "observation_tr": "Baklava biçimli çatı kaplamaları Çekya ve Slovakya'da görülebilir; Macaristan'da da rastlanır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "xG48",
+      "source_url": "https://www.plonkit.net/czechia",
+      "source_item_sha256": "39df32ba490b450fc4f89026791a730c953df57913e0fffe8f6c861aef4ecef1",
+      "image": "assets/diagrams/cz-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "house_roof",
+        "labels": [
+          "baklava biçimli kaplama"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cz-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cz-015",
+      "country_code": "CZ",
+      "category": "yol_numarasi",
+      "observation_tr": "Köprü sonundaki siyah bilgi levhasının solunda yol numarası yazabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "AWb6",
+      "source_url": "https://www.plonkit.net/czechia",
+      "source_item_sha256": "88df9a3447b9d1d49614a0e5827b42fe7226506da861b23b8fc0bc5fbf053fb5",
+      "image": "assets/diagrams/cz-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "code",
+        "labels": [
+          "siyah levha",
+          "solda yol numarası"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cz-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cz-016",
+      "country_code": "CZ",
+      "category": "peyzaj",
+      "observation_tr": "Sık yükselti değişimli dalgalı arazi Çekya'ya uygundur; Slovakya'da hem daha yüksek dağlar hem daha geniş düzlükler bulunur.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "VqUC",
+      "source_url": "https://www.plonkit.net/czechia",
+      "source_item_sha256": "84340964d09645eee9a197111c0d19583ce670fb7ffaa3c4a954bfed5ff86cf5",
+      "image": "assets/diagrams/cz-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "grass",
+        "labels": [
+          "dalgalı ve tepeli arazi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cz-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cz-017",
+      "country_code": "CZ",
+      "category": "yol_cizgisi",
+      "observation_tr": "İki sürekli kenar çizgisine rağmen orta çizgisiz yollar görülebilir; Almanya ve komşularda da bulunur.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "THqa",
+      "source_url": "https://www.plonkit.net/czechia",
+      "source_item_sha256": "dd37c7490b4f8d5f0bbeb56d1b38c598089a21a5b5e255ef014f470802b1b381",
+      "image": "assets/diagrams/cz-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "road_no_middle",
+        "labels": [
+          "beyaz kenar",
+          "orta çizgi yok"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cz-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cz-018",
+      "country_code": "CZ",
+      "category": "levha",
+      "observation_tr": "Yön levhasındaki okun dolu ucu, Slovakya'nın küçük beyaz oklarından farklı olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "k92w",
+      "source_url": "https://www.plonkit.net/czechia",
+      "source_item_sha256": "7d777a53a9469f9ec926653a49cd9f0f3f6c94f6b675e3be906dc4b1f2417979",
+      "image": "assets/diagrams/cz-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "street_arrow",
+        "labels": [
+          "dolu ok ucu"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "source_example_location": {
+        "lat": 48.4606372,
+        "lon": 17.9419945,
+        "meaning_tr": "Yalnız kaynaktaki tek örnek konumu; dağılım haritası veya münhasır bölge sınırı değildir."
+      },
+      "visual_ids": [
+        "diagram-cz-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cz-019",
+      "country_code": "CZ",
+      "category": "sokak",
+      "observation_tr": "Parlak kırmızı sokak levhaları duvarda veya ince direk üstünde bulunabilir; her kent aynı tasarımı kullanmaz.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "CR8x",
+      "source_url": "https://www.plonkit.net/czechia",
+      "source_item_sha256": "3f364caf969597881406720c9d5adc694ba628e2f17d28b129f05aab5e6ff31c",
+      "image": "assets/diagrams/cz-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "street_arrow",
+        "labels": [
+          "parlak kırmızı",
+          "beyaz yazı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "source_example_location": {
+        "lat": 49.1989638,
+        "lon": 16.6165572,
+        "meaning_tr": "Yalnız kaynaktaki tek örnek konumu; dağılım haritası veya münhasır bölge sınırı değildir."
+      },
+      "visual_ids": [
+        "diagram-cz-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "cz-020",
+      "country_code": "CZ",
+      "category": "adres",
+      "observation_tr": "Ev numarası kırmızı veya mavi zeminde ince beyaz çerçeveli olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-cz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ZA6H",
+      "source_url": "https://www.plonkit.net/czechia",
+      "source_item_sha256": "8f21334ad0dc1c138d51aa3d4e813ebc49c044aa0878db04d8f081beecc1a8c8",
+      "image": "assets/diagrams/cz-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "adres",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "house_number",
+        "labels": [
+          "kırmızı / mavi",
+          "ince beyaz kenar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-cz-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

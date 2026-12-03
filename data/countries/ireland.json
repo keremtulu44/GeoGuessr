@@ -1,0 +1,768 @@
+{
+  "country": {
+    "code": "IE",
+    "name_tr": "İrlanda",
+    "slug": "ireland",
+    "region_group": "Avrupa",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "ie-001",
+      "ie-002",
+      "ie-003",
+      "ie-004",
+      "ie-005",
+      "ie-006",
+      "ie-007",
+      "ie-008",
+      "ie-009",
+      "ie-010",
+      "ie-011",
+      "ie-012",
+      "ie-013",
+      "ie-014",
+      "ie-015",
+      "ie-016",
+      "ie-017",
+      "ie-018",
+      "ie-019",
+      "ie-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "dil",
+      "direk",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "trafik_yonu",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "kamera",
+      "sokak",
+      "telefon"
+    ]
+  },
+  "observations": [
+    {
+      "id": "ie-001",
+      "country_code": "IE",
+      "category": "trafik_yonu",
+      "observation_tr": "Trafik soldan akar.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Birleşik Krallık ile ortaktır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ie"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ie-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "trafik_yonu",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ie-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ie-002",
+      "country_code": "IE",
+      "category": "plaka",
+      "observation_tr": "Ön ve arka plakalar beyaz; solda mavi şerit bulunur.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Birleşik Krallık’ın sarı arka plakasıyla karşılaştır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ie"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ie-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ie-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ie-003",
+      "country_code": "IE",
+      "category": "yol_cizgisi",
+      "observation_tr": "Yol kenarında kesik sarı çizgiler sık görülür.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Yeni Zelanda’da da görülebilir; coğrafi bağlam önemlidir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ie"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ie-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ie-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ie-004",
+      "country_code": "IE",
+      "category": "levha",
+      "observation_tr": "Siyah levha üzerinde sarı viraj okları bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Birleşik Krallık’ta yaygın oklar beyazdır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ie"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ie-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ie-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ie-005",
+      "country_code": "IE",
+      "category": "levha",
+      "observation_tr": "Uyarı levhaları sarı eşkenar dörtgen biçiminde olabilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Avrupa içinde çok ayırt edicidir; dünya genelinde yaygın bir şekildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ie"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ie-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ie-005",
+        "ie-warning"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ie-006",
+      "country_code": "IE",
+      "category": "levha",
+      "observation_tr": "Yol ver levhasında YIELD yazısı görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "ABD gibi ülkeler de kullanır; soldan trafik ve Avrupa bağlamıyla birleştir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ie"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ie-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ie-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ie-007",
+      "country_code": "IE",
+      "category": "mimari",
+      "observation_tr": "Krem beyaz duvarlar ve koyu çatılar sık görülebilir; bazen köşeler gri taşla çevrilidir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ie"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Iiqc",
+      "source_url": "https://www.plonkit.net/ireland",
+      "source_item_sha256": "6c1a0eccaa08c02d749e4c30e1fe6ca3d662ca0345735e788f4f7bd03c6207f8",
+      "image": "assets/diagrams/ie-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "house_roof",
+        "labels": [
+          "krem duvar",
+          "koyu çatı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ie-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ie-008",
+      "country_code": "IE",
+      "category": "dil",
+      "observation_tr": "İngilizce yer adına eşlik eden italik İrlandaca, resmî yön levhalarında önemli bir dil ipucudur.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ie"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "7jug",
+      "source_url": "https://www.plonkit.net/ireland",
+      "source_item_sha256": "f673262f086db78343935dab43dc87a61a37ebab445842f813671c7e795735f0",
+      "image": "assets/diagrams/ie-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "English",
+          "Gaeilge"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ie-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ie-009",
+      "country_code": "IE",
+      "category": "direk",
+      "observation_tr": "Sarı elektrik uyarı etiketi yıldırım taşıyıp çarpılan insanı göstermeyebilir; Birleşik Krallık etiketiyle karşılaştırılır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ie"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "liz2",
+      "source_url": "https://www.plonkit.net/ireland",
+      "source_item_sha256": "010c96ba7a060bba75d1c69029db1c1e23fb764846d9ca49ab1c2b6122df956b",
+      "image": "assets/diagrams/ie-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "warning_person",
+        "labels": [
+          "yıldırım",
+          "insan figürü yok"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ie-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ie-010",
+      "country_code": "IE",
+      "category": "altyapi",
+      "observation_tr": "Yeşil-beyaz yol dikmeleri İrlanda lehine olabilir; tümüyle ülkeye özgü değildir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ie"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "FO2a",
+      "source_url": "https://www.plonkit.net/ireland",
+      "source_item_sha256": "1877782f0414e1cda8719fa91dec5c9b4d9ec467c6368a369657d22cf6eeba6a",
+      "image": "assets/diagrams/ie-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "bollard",
+        "labels": [
+          "yeşil",
+          "beyaz"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ie-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ie-011",
+      "country_code": "IE",
+      "category": "altyapi",
+      "observation_tr": "Yuvarlatılmış köşeli kırsal metal kapılar İrlanda lehinedir; Kuzey İrlanda'da da yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ie"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "wBpf",
+      "source_url": "https://www.plonkit.net/ireland",
+      "source_item_sha256": "6d22fbcd57832220d9ef84a8c5771656d04488ff2d6055bf2d550930a2c31336",
+      "image": "assets/diagrams/ie-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "gate",
+        "labels": [
+          "yuvarlak köşe"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ie-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ie-012",
+      "country_code": "IE",
+      "category": "altyapi",
+      "observation_tr": "Çok dar kırsal yolun ortasında devam eden ot şeridi boreen tipi yola işaret edebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ie"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Gvq4",
+      "source_url": "https://www.plonkit.net/ireland",
+      "source_item_sha256": "3b23fb24f73ee364572a7b3d9870b78967cfb010cf2d83b1d7f93e8b1fc44880",
+      "image": "assets/diagrams/ie-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "tracks",
+        "labels": [
+          "ortada ot şeridi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ie-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ie-013",
+      "country_code": "IE",
+      "category": "direk",
+      "observation_tr": "Ahşap elektrik direğindeki ince yatay tırmanma çubukları görülebilir; Birleşik Krallıkla ortaktır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ie"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Kiq5",
+      "source_url": "https://www.plonkit.net/ireland",
+      "source_item_sha256": "7c041ff43f7bf53efc62b63c353e77fe9754d70158a12ba43dfe83c5df8b3343",
+      "image": "assets/diagrams/ie-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_steps",
+        "labels": [
+          "ahşap",
+          "yatay basamak"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ie-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ie-014",
+      "country_code": "IE",
+      "category": "yol_cizgisi",
+      "observation_tr": "Kent kenarındaki çift sarı çizgiler park yasağını belirtebilir; Britanya'dan ayırıcı değildir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ie"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Ottv",
+      "source_url": "https://www.plonkit.net/ireland",
+      "source_item_sha256": "33ae75c2f197ad928dab933c0310543c1f13f0ec74a6ae8b72ccdd4be7e44894",
+      "image": "assets/diagrams/ie-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "road_double_edge",
+        "labels": [
+          "çift sarı kenar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ie-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ie-015",
+      "country_code": "IE",
+      "category": "altyapi",
+      "observation_tr": "Siyah-beyaz direk üstünde sarı küreli yaya geçidi lambası görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ie"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "koXg",
+      "source_url": "https://www.plonkit.net/ireland",
+      "source_item_sha256": "8b7e07002159fb8f9aaa27fcd385b1fc893f687614e435c5e40400523145cc34",
+      "image": "assets/diagrams/ie-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "globe_light",
+        "labels": [
+          "sarı küre",
+          "şeritli direk"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ie-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ie-016",
+      "country_code": "IE",
+      "category": "yol_numarasi",
+      "observation_tr": "Üç haneli bölgesel yol numarasının ilk hanesi ada içinde bölgesel kümelenme gösterir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ie"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "N93o",
+      "source_url": "https://www.plonkit.net/ireland",
+      "source_item_sha256": "92060f607db7a60053ea5f5c399d0c9095711d85ec0e76166f39e971cf4f60d5",
+      "image": "assets/diagrams/ie-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "code",
+        "labels": [
+          "R123",
+          "ilk hane bölgesel"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ie-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ie-017",
+      "country_code": "IE",
+      "category": "peyzaj",
+      "observation_tr": "Yabanıl otlu, kayalık ve engebeli kıyı arazisi batı kıyısını destekler; Wicklow benzeri iç dağlar da vardır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Batı kıyısı",
+      "source_ids": [
+        "src-ie"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "2Zr0",
+      "source_url": "https://www.plonkit.net/ireland",
+      "source_item_sha256": "3ac7505a31cc5e8fe4b246c61b7e672a20265403430234acb31272218da397d9",
+      "image": "assets/diagrams/ie-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "kayalık kıyı",
+          "yabanıl ot"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ie-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ie-018",
+      "country_code": "IE",
+      "category": "peyzaj",
+      "observation_tr": "Düz tepeli iri dağlar kuzey Sligo ve Leitrim lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Sligo / Leitrim",
+      "source_ids": [
+        "src-ie"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "k4AI",
+      "source_url": "https://www.plonkit.net/ireland",
+      "source_item_sha256": "57a46b50f0260cdc8c529235e0f53bac27e60d6eee0c5fe9961291ea6cc10091",
+      "image": "assets/diagrams/ie-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mesa",
+        "labels": [
+          "düz tepeli dağ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ie-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ie-019",
+      "country_code": "IE",
+      "category": "peyzaj",
+      "observation_tr": "Geniş açık gri kireçtaşı yüzeyleri Burren karst arazisini destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Burren",
+      "source_ids": [
+        "src-ie"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Y78L",
+      "source_url": "https://www.plonkit.net/ireland",
+      "source_item_sha256": "44f08976751caab79a477fd14528ea278455fe96bdc91c442f8313f68cf5c99b",
+      "image": "assets/diagrams/ie-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "soil",
+        "labels": [
+          "gri çıplak kireçtaşı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ie-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ie-020",
+      "country_code": "IE",
+      "category": "peyzaj",
+      "observation_tr": "Büyük kent içinde belirgin dik sokaklar Cork lehine destekleyici olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Cork",
+      "source_ids": [
+        "src-ie"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "R9jd",
+      "source_url": "https://www.plonkit.net/ireland",
+      "source_item_sha256": "b0d6c5010d0f77842fdf30793130f48d944566a8662e18969b3fb4fc427cc319",
+      "image": "assets/diagrams/ie-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "ridge",
+        "labels": [
+          "dik kent sokakları"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ie-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

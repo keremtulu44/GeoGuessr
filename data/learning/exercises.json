@@ -1,0 +1,98 @@
+[
+  {
+    "id": "s1",
+    "prompt_tr": "Güneşin ekranda yukarıda olması neyi kanıtlar?",
+    "options_tr": [
+      "Kesin Ekvator",
+      "Hiçbir şey; kamera eğimi ve ufuk bilinmeli",
+      "Kesin Kuzey Yarımküre"
+    ],
+    "correct_index": 1,
+    "evidence_id": "solar-01",
+    "scenario_type": "synthetic_teaching_example_not_real_location"
+  },
+  {
+    "id": "s2",
+    "prompt_tr": "Tarih/saat bilinmiyor, güneş gerçekten 80° yüksekte. Gerekli kaba enlem sınırı?",
+    "options_tr": [
+      "Yaklaşık ±33,44°",
+      "Kesin ±10°",
+      "Kesin Güney Yarımküre"
+    ],
+    "correct_index": 0,
+    "evidence_id": "solar-06",
+    "scenario_type": "synthetic_teaching_example_not_real_location"
+  },
+  {
+    "id": "s3",
+    "prompt_tr": "Güneş kuzeyde fakat saat bilinmiyor. Ne yapmalısın?",
+    "options_tr": [
+      "Kuzey Yarımküreyi ele",
+      "Yalnız güneş yönüyle yarımküreyi kesinleştirme",
+      "Afrika seç"
+    ],
+    "correct_index": 1,
+    "evidence_id": "solar-10",
+    "scenario_type": "synthetic_teaching_example_not_real_location"
+  },
+  {
+    "id": "s4",
+    "prompt_tr": "Öğle kesin, deklinasyon +23,44°, güneş kuzeyde 80°. Enlem?",
+    "options_tr": [
+      "13,44° Kuzey",
+      "33,44° Güney",
+      "10° Güney"
+    ],
+    "correct_index": 0,
+    "evidence_id": "solar-08",
+    "scenario_type": "synthetic_teaching_example_not_real_location"
+  },
+  {
+    "id": "s5",
+    "prompt_tr": "Güneş 10° yüksekte. Kesin yüksek enlem midir?",
+    "options_tr": [
+      "Evet",
+      "Hayır; sabah veya akşam da olabilir",
+      "Yalnız kışın evet"
+    ],
+    "correct_index": 1,
+    "evidence_id": "solar-11",
+    "scenario_type": "synthetic_teaching_example_not_real_location"
+  },
+  {
+    "id": "a1",
+    "prompt_tr": "Cra. yazısını tek bir tabelada gördün. Ne yapmalısın?",
+    "options_tr": [
+      "Kesin Kolombiya",
+      "Calle/numara düzenini ve bağımsız yerel ipucunu kontrol et",
+      "Kesin Kosta Rika"
+    ],
+    "correct_index": 1,
+    "evidence_id": "co-007",
+    "scenario_type": "synthetic_teaching_example_not_real_location"
+  },
+  {
+    "id": "a2",
+    "prompt_tr": "Kore/Tayvan/Japonya arasında çapraz direk şeridi gördün. Hangisi doğru?",
+    "options_tr": [
+      "Japonya kesin elenir",
+      "Şeridin zemine uzanmasını ve yazı sistemini kontrol et",
+      "Yalnız Kore olabilir"
+    ],
+    "correct_index": 1,
+    "evidence_id": "jp-004",
+    "scenario_type": "synthetic_teaching_example_not_real_location"
+  },
+  {
+    "id": "a3",
+    "prompt_tr": "İki siyah plakalı araç aynı sokakta. Bu iki bağımsız ipucu mu?",
+    "options_tr": [
+      "Kesinlikle evet",
+      "Aynı tür gözlemin tekrarıdır; güveni artırabilir ama farklı kanıt türü değildir",
+      "İki ülke var demektir"
+    ],
+    "correct_index": 1,
+    "evidence_id": "my-001",
+    "scenario_type": "synthetic_teaching_example_not_real_location"
+  }
+]

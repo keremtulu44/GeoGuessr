@@ -1,0 +1,920 @@
+{
+  "countries": 50,
+  "observations": 1000,
+  "baseline": 355,
+  "new": 645,
+  "target_per_country": 20,
+  "country_min": 20,
+  "country_max": 20,
+  "counting_rule_tr": "Yalnız bireysel gözlemler sayılır. Görseller, quizler, rotalar ve ortak güneş kuralları ek gözlem değildir. Aynı maddede birden fazla ayrıntı bir gözlem olarak tutulur. Kategoriler arası ve bölgesel ipuçları istatistiksel bağımsız sayılmaz.",
+  "category_counts": {
+    "trafik_yonu": 12,
+    "dil": 74,
+    "plaka": 41,
+    "direk": 102,
+    "kamera": 10,
+    "yol_cizgisi": 55,
+    "altyapi": 127,
+    "levha": 134,
+    "sokak": 32,
+    "peyzaj": 262,
+    "mimari": 70,
+    "arac": 7,
+    "adres": 19,
+    "telefon": 22,
+    "yol_numarasi": 33
+  },
+  "per_country": [
+    {
+      "country_code": "JP",
+      "name_tr": "Japonya",
+      "observations": 20,
+      "categories": 9,
+      "regional_observations": 8,
+      "category_counts": {
+        "trafik_yonu": 1,
+        "dil": 1,
+        "plaka": 1,
+        "direk": 10,
+        "kamera": 1,
+        "yol_cizgisi": 1,
+        "altyapi": 3,
+        "yol_numarasi": 1,
+        "telefon": 1
+      }
+    },
+    {
+      "country_code": "KR",
+      "name_tr": "Güney Kore",
+      "observations": 20,
+      "categories": 11,
+      "regional_observations": 4,
+      "category_counts": {
+        "dil": 1,
+        "trafik_yonu": 1,
+        "direk": 1,
+        "levha": 3,
+        "plaka": 1,
+        "yol_cizgisi": 3,
+        "sokak": 3,
+        "peyzaj": 3,
+        "altyapi": 1,
+        "mimari": 2,
+        "telefon": 1
+      }
+    },
+    {
+      "country_code": "TW",
+      "name_tr": "Tayvan",
+      "observations": 20,
+      "categories": 11,
+      "regional_observations": 7,
+      "category_counts": {
+        "dil": 1,
+        "direk": 1,
+        "trafik_yonu": 1,
+        "yol_cizgisi": 2,
+        "altyapi": 3,
+        "mimari": 1,
+        "levha": 1,
+        "telefon": 1,
+        "yol_numarasi": 1,
+        "adres": 1,
+        "peyzaj": 7
+      }
+    },
+    {
+      "country_code": "TR",
+      "name_tr": "Türkiye",
+      "observations": 20,
+      "categories": 10,
+      "regional_observations": 8,
+      "category_counts": {
+        "dil": 1,
+        "levha": 2,
+        "plaka": 1,
+        "direk": 1,
+        "altyapi": 1,
+        "yol_cizgisi": 1,
+        "peyzaj": 7,
+        "telefon": 1,
+        "yol_numarasi": 3,
+        "mimari": 2
+      }
+    },
+    {
+      "country_code": "TH",
+      "name_tr": "Tayland",
+      "observations": 20,
+      "categories": 10,
+      "regional_observations": 11,
+      "category_counts": {
+        "trafik_yonu": 1,
+        "dil": 1,
+        "direk": 2,
+        "yol_cizgisi": 1,
+        "levha": 1,
+        "altyapi": 1,
+        "telefon": 1,
+        "yol_numarasi": 2,
+        "mimari": 1,
+        "peyzaj": 9
+      }
+    },
+    {
+      "country_code": "KH",
+      "name_tr": "Kamboçya",
+      "observations": 20,
+      "categories": 9,
+      "regional_observations": 14,
+      "category_counts": {
+        "trafik_yonu": 1,
+        "dil": 2,
+        "direk": 1,
+        "levha": 1,
+        "yol_cizgisi": 1,
+        "mimari": 2,
+        "peyzaj": 8,
+        "altyapi": 3,
+        "yol_numarasi": 1
+      }
+    },
+    {
+      "country_code": "MY",
+      "name_tr": "Malezya",
+      "observations": 20,
+      "categories": 8,
+      "regional_observations": 13,
+      "category_counts": {
+        "plaka": 1,
+        "yol_cizgisi": 1,
+        "levha": 2,
+        "direk": 8,
+        "dil": 1,
+        "yol_numarasi": 1,
+        "sokak": 4,
+        "peyzaj": 2
+      }
+    },
+    {
+      "country_code": "ID",
+      "name_tr": "Endonezya",
+      "observations": 20,
+      "categories": 9,
+      "regional_observations": 14,
+      "category_counts": {
+        "trafik_yonu": 1,
+        "plaka": 1,
+        "yol_cizgisi": 1,
+        "arac": 1,
+        "direk": 7,
+        "dil": 1,
+        "peyzaj": 4,
+        "mimari": 2,
+        "altyapi": 2
+      }
+    },
+    {
+      "country_code": "PH",
+      "name_tr": "Filipinler",
+      "observations": 20,
+      "categories": 10,
+      "regional_observations": 11,
+      "category_counts": {
+        "trafik_yonu": 1,
+        "altyapi": 4,
+        "direk": 1,
+        "dil": 1,
+        "yol_cizgisi": 1,
+        "adres": 1,
+        "telefon": 1,
+        "plaka": 1,
+        "peyzaj": 7,
+        "mimari": 2
+      }
+    },
+    {
+      "country_code": "IN",
+      "name_tr": "Hindistan",
+      "observations": 20,
+      "categories": 6,
+      "regional_observations": 14,
+      "category_counts": {
+        "trafik_yonu": 1,
+        "plaka": 1,
+        "dil": 14,
+        "direk": 2,
+        "levha": 1,
+        "arac": 1
+      }
+    },
+    {
+      "country_code": "LK",
+      "name_tr": "Sri Lanka",
+      "observations": 20,
+      "categories": 11,
+      "regional_observations": 5,
+      "category_counts": {
+        "plaka": 1,
+        "dil": 2,
+        "direk": 1,
+        "altyapi": 2,
+        "levha": 1,
+        "kamera": 1,
+        "yol_cizgisi": 1,
+        "peyzaj": 7,
+        "mimari": 2,
+        "arac": 1,
+        "telefon": 1
+      }
+    },
+    {
+      "country_code": "MN",
+      "name_tr": "Moğolistan",
+      "observations": 20,
+      "categories": 7,
+      "regional_observations": 14,
+      "category_counts": {
+        "plaka": 1,
+        "dil": 1,
+        "kamera": 1,
+        "peyzaj": 11,
+        "altyapi": 3,
+        "mimari": 1,
+        "direk": 2
+      }
+    },
+    {
+      "country_code": "US",
+      "name_tr": "Amerika Birleşik Devletleri",
+      "observations": 20,
+      "categories": 8,
+      "regional_observations": 11,
+      "category_counts": {
+        "levha": 3,
+        "dil": 1,
+        "yol_cizgisi": 1,
+        "altyapi": 1,
+        "plaka": 1,
+        "yol_numarasi": 1,
+        "telefon": 1,
+        "peyzaj": 11
+      }
+    },
+    {
+      "country_code": "CA",
+      "name_tr": "Kanada",
+      "observations": 20,
+      "categories": 6,
+      "regional_observations": 16,
+      "category_counts": {
+        "levha": 4,
+        "yol_cizgisi": 1,
+        "altyapi": 8,
+        "dil": 1,
+        "yol_numarasi": 1,
+        "direk": 5
+      }
+    },
+    {
+      "country_code": "MX",
+      "name_tr": "Meksika",
+      "observations": 20,
+      "categories": 7,
+      "regional_observations": 12,
+      "category_counts": {
+        "direk": 1,
+        "levha": 2,
+        "yol_cizgisi": 1,
+        "altyapi": 1,
+        "peyzaj": 13,
+        "telefon": 1,
+        "adres": 1
+      }
+    },
+    {
+      "country_code": "GT",
+      "name_tr": "Guatemala",
+      "observations": 20,
+      "categories": 12,
+      "regional_observations": 13,
+      "category_counts": {
+        "kamera": 1,
+        "levha": 1,
+        "yol_cizgisi": 1,
+        "direk": 2,
+        "mimari": 2,
+        "plaka": 1,
+        "peyzaj": 5,
+        "adres": 1,
+        "telefon": 2,
+        "altyapi": 2,
+        "yol_numarasi": 1,
+        "sokak": 1
+      }
+    },
+    {
+      "country_code": "BR",
+      "name_tr": "Brezilya",
+      "observations": 20,
+      "categories": 8,
+      "regional_observations": 11,
+      "category_counts": {
+        "peyzaj": 12,
+        "direk": 1,
+        "levha": 2,
+        "yol_cizgisi": 1,
+        "sokak": 1,
+        "telefon": 1,
+        "yol_numarasi": 1,
+        "adres": 1
+      }
+    },
+    {
+      "country_code": "AR",
+      "name_tr": "Arjantin",
+      "observations": 20,
+      "categories": 7,
+      "regional_observations": 12,
+      "category_counts": {
+        "plaka": 1,
+        "kamera": 1,
+        "direk": 2,
+        "levha": 1,
+        "yol_cizgisi": 1,
+        "altyapi": 3,
+        "peyzaj": 11
+      }
+    },
+    {
+      "country_code": "CL",
+      "name_tr": "Şili",
+      "observations": 20,
+      "categories": 7,
+      "regional_observations": 13,
+      "category_counts": {
+        "yol_cizgisi": 1,
+        "direk": 1,
+        "plaka": 1,
+        "levha": 2,
+        "altyapi": 2,
+        "yol_numarasi": 1,
+        "peyzaj": 12
+      }
+    },
+    {
+      "country_code": "PE",
+      "name_tr": "Peru",
+      "observations": 20,
+      "categories": 7,
+      "regional_observations": 13,
+      "category_counts": {
+        "plaka": 1,
+        "levha": 1,
+        "yol_cizgisi": 1,
+        "altyapi": 2,
+        "peyzaj": 13,
+        "yol_numarasi": 1,
+        "mimari": 1
+      }
+    },
+    {
+      "country_code": "BO",
+      "name_tr": "Bolivya",
+      "observations": 20,
+      "categories": 6,
+      "regional_observations": 14,
+      "category_counts": {
+        "plaka": 1,
+        "mimari": 4,
+        "altyapi": 3,
+        "levha": 1,
+        "direk": 1,
+        "peyzaj": 10
+      }
+    },
+    {
+      "country_code": "CO",
+      "name_tr": "Kolombiya",
+      "observations": 20,
+      "categories": 7,
+      "regional_observations": 10,
+      "category_counts": {
+        "plaka": 1,
+        "levha": 1,
+        "altyapi": 5,
+        "direk": 3,
+        "arac": 1,
+        "adres": 6,
+        "peyzaj": 3
+      }
+    },
+    {
+      "country_code": "EC",
+      "name_tr": "Ekvador",
+      "observations": 20,
+      "categories": 7,
+      "regional_observations": 9,
+      "category_counts": {
+        "plaka": 2,
+        "direk": 2,
+        "altyapi": 5,
+        "levha": 2,
+        "yol_numarasi": 1,
+        "mimari": 1,
+        "peyzaj": 7
+      }
+    },
+    {
+      "country_code": "UY",
+      "name_tr": "Uruguay",
+      "observations": 20,
+      "categories": 8,
+      "regional_observations": 8,
+      "category_counts": {
+        "peyzaj": 7,
+        "plaka": 1,
+        "direk": 1,
+        "altyapi": 4,
+        "mimari": 3,
+        "levha": 2,
+        "yol_cizgisi": 1,
+        "sokak": 1
+      }
+    },
+    {
+      "country_code": "GB",
+      "name_tr": "Birleşik Krallık",
+      "observations": 20,
+      "categories": 10,
+      "regional_observations": 3,
+      "category_counts": {
+        "trafik_yonu": 1,
+        "plaka": 1,
+        "levha": 5,
+        "yol_cizgisi": 2,
+        "altyapi": 2,
+        "direk": 2,
+        "sokak": 2,
+        "mimari": 3,
+        "peyzaj": 1,
+        "yol_numarasi": 1
+      }
+    },
+    {
+      "country_code": "IE",
+      "name_tr": "İrlanda",
+      "observations": 20,
+      "categories": 10,
+      "regional_observations": 4,
+      "category_counts": {
+        "trafik_yonu": 1,
+        "plaka": 1,
+        "yol_cizgisi": 2,
+        "levha": 3,
+        "mimari": 1,
+        "dil": 1,
+        "direk": 2,
+        "altyapi": 4,
+        "yol_numarasi": 1,
+        "peyzaj": 4
+      }
+    },
+    {
+      "country_code": "FR",
+      "name_tr": "Fransa",
+      "observations": 20,
+      "categories": 8,
+      "regional_observations": 12,
+      "category_counts": {
+        "direk": 2,
+        "levha": 6,
+        "altyapi": 3,
+        "yol_cizgisi": 1,
+        "adres": 1,
+        "sokak": 4,
+        "yol_numarasi": 1,
+        "peyzaj": 2
+      }
+    },
+    {
+      "country_code": "ES",
+      "name_tr": "İspanya",
+      "observations": 20,
+      "categories": 8,
+      "regional_observations": 13,
+      "category_counts": {
+        "plaka": 1,
+        "altyapi": 1,
+        "levha": 4,
+        "yol_cizgisi": 1,
+        "peyzaj": 6,
+        "yol_numarasi": 1,
+        "telefon": 1,
+        "dil": 5
+      }
+    },
+    {
+      "country_code": "PT",
+      "name_tr": "Portekiz",
+      "observations": 20,
+      "categories": 8,
+      "regional_observations": 5,
+      "category_counts": {
+        "plaka": 1,
+        "levha": 4,
+        "altyapi": 4,
+        "mimari": 4,
+        "dil": 2,
+        "direk": 1,
+        "telefon": 1,
+        "peyzaj": 3
+      }
+    },
+    {
+      "country_code": "IT",
+      "name_tr": "İtalya",
+      "observations": 20,
+      "categories": 9,
+      "regional_observations": 5,
+      "category_counts": {
+        "plaka": 1,
+        "direk": 2,
+        "levha": 4,
+        "altyapi": 3,
+        "sokak": 2,
+        "yol_cizgisi": 1,
+        "dil": 3,
+        "mimari": 2,
+        "peyzaj": 2
+      }
+    },
+    {
+      "country_code": "DE",
+      "name_tr": "Almanya",
+      "observations": 20,
+      "categories": 9,
+      "regional_observations": 6,
+      "category_counts": {
+        "dil": 2,
+        "levha": 7,
+        "sokak": 1,
+        "peyzaj": 3,
+        "telefon": 1,
+        "adres": 1,
+        "altyapi": 3,
+        "direk": 1,
+        "arac": 1
+      }
+    },
+    {
+      "country_code": "NL",
+      "name_tr": "Hollanda",
+      "observations": 20,
+      "categories": 10,
+      "regional_observations": 12,
+      "category_counts": {
+        "peyzaj": 6,
+        "yol_cizgisi": 1,
+        "altyapi": 3,
+        "levha": 2,
+        "telefon": 1,
+        "yol_numarasi": 1,
+        "dil": 1,
+        "direk": 2,
+        "mimari": 2,
+        "sokak": 1
+      }
+    },
+    {
+      "country_code": "BE",
+      "name_tr": "Belçika",
+      "observations": 20,
+      "categories": 9,
+      "regional_observations": 7,
+      "category_counts": {
+        "plaka": 1,
+        "altyapi": 5,
+        "direk": 1,
+        "levha": 4,
+        "yol_cizgisi": 2,
+        "mimari": 2,
+        "sokak": 2,
+        "dil": 2,
+        "peyzaj": 1
+      }
+    },
+    {
+      "country_code": "CH",
+      "name_tr": "İsviçre",
+      "observations": 20,
+      "categories": 10,
+      "regional_observations": 7,
+      "category_counts": {
+        "kamera": 1,
+        "plaka": 1,
+        "yol_cizgisi": 2,
+        "levha": 5,
+        "altyapi": 2,
+        "mimari": 3,
+        "sokak": 1,
+        "dil": 1,
+        "peyzaj": 3,
+        "adres": 1
+      }
+    },
+    {
+      "country_code": "AT",
+      "name_tr": "Avusturya",
+      "observations": 20,
+      "categories": 10,
+      "regional_observations": 10,
+      "category_counts": {
+        "plaka": 1,
+        "altyapi": 2,
+        "levha": 6,
+        "direk": 2,
+        "peyzaj": 2,
+        "mimari": 1,
+        "dil": 1,
+        "yol_numarasi": 2,
+        "sokak": 2,
+        "yol_cizgisi": 1
+      }
+    },
+    {
+      "country_code": "DK",
+      "name_tr": "Danimarka",
+      "observations": 20,
+      "categories": 10,
+      "regional_observations": 3,
+      "category_counts": {
+        "yol_cizgisi": 2,
+        "levha": 4,
+        "mimari": 4,
+        "plaka": 1,
+        "peyzaj": 1,
+        "dil": 2,
+        "altyapi": 2,
+        "direk": 1,
+        "yol_numarasi": 2,
+        "sokak": 1
+      }
+    },
+    {
+      "country_code": "NO",
+      "name_tr": "Norveç",
+      "observations": 20,
+      "categories": 8,
+      "regional_observations": 6,
+      "category_counts": {
+        "peyzaj": 6,
+        "mimari": 1,
+        "levha": 4,
+        "dil": 3,
+        "plaka": 1,
+        "yol_cizgisi": 1,
+        "altyapi": 3,
+        "yol_numarasi": 1
+      }
+    },
+    {
+      "country_code": "SE",
+      "name_tr": "İsveç",
+      "observations": 20,
+      "categories": 8,
+      "regional_observations": 6,
+      "category_counts": {
+        "yol_cizgisi": 1,
+        "altyapi": 3,
+        "levha": 3,
+        "mimari": 1,
+        "peyzaj": 7,
+        "plaka": 1,
+        "dil": 2,
+        "direk": 2
+      }
+    },
+    {
+      "country_code": "FI",
+      "name_tr": "Finlandiya",
+      "observations": 20,
+      "categories": 9,
+      "regional_observations": 5,
+      "category_counts": {
+        "dil": 3,
+        "levha": 4,
+        "altyapi": 4,
+        "yol_cizgisi": 2,
+        "plaka": 2,
+        "direk": 1,
+        "peyzaj": 2,
+        "kamera": 1,
+        "yol_numarasi": 1
+      }
+    },
+    {
+      "country_code": "PL",
+      "name_tr": "Polonya",
+      "observations": 20,
+      "categories": 10,
+      "regional_observations": 3,
+      "category_counts": {
+        "plaka": 1,
+        "altyapi": 3,
+        "yol_cizgisi": 1,
+        "levha": 5,
+        "dil": 3,
+        "direk": 1,
+        "peyzaj": 2,
+        "mimari": 2,
+        "yol_numarasi": 1,
+        "telefon": 1
+      }
+    },
+    {
+      "country_code": "CZ",
+      "name_tr": "Çekya",
+      "observations": 20,
+      "categories": 10,
+      "regional_observations": 3,
+      "category_counts": {
+        "altyapi": 3,
+        "direk": 3,
+        "levha": 4,
+        "dil": 1,
+        "mimari": 3,
+        "adres": 2,
+        "yol_numarasi": 1,
+        "peyzaj": 1,
+        "yol_cizgisi": 1,
+        "sokak": 1
+      }
+    },
+    {
+      "country_code": "RO",
+      "name_tr": "Romanya",
+      "observations": 20,
+      "categories": 8,
+      "regional_observations": 3,
+      "category_counts": {
+        "plaka": 1,
+        "dil": 2,
+        "yol_cizgisi": 2,
+        "levha": 5,
+        "altyapi": 2,
+        "direk": 4,
+        "mimari": 3,
+        "peyzaj": 1
+      }
+    },
+    {
+      "country_code": "HU",
+      "name_tr": "Macaristan",
+      "observations": 20,
+      "categories": 10,
+      "regional_observations": 6,
+      "category_counts": {
+        "dil": 2,
+        "plaka": 1,
+        "altyapi": 2,
+        "levha": 5,
+        "direk": 1,
+        "yol_numarasi": 2,
+        "mimari": 1,
+        "yol_cizgisi": 1,
+        "sokak": 2,
+        "peyzaj": 3
+      }
+    },
+    {
+      "country_code": "GR",
+      "name_tr": "Yunanistan",
+      "observations": 20,
+      "categories": 11,
+      "regional_observations": 3,
+      "category_counts": {
+        "dil": 2,
+        "yol_cizgisi": 2,
+        "levha": 4,
+        "sokak": 1,
+        "mimari": 2,
+        "plaka": 1,
+        "direk": 3,
+        "arac": 1,
+        "altyapi": 2,
+        "telefon": 1,
+        "peyzaj": 1
+      }
+    },
+    {
+      "country_code": "ZA",
+      "name_tr": "Güney Afrika",
+      "observations": 20,
+      "categories": 11,
+      "regional_observations": 8,
+      "category_counts": {
+        "yol_cizgisi": 3,
+        "kamera": 1,
+        "dil": 1,
+        "levha": 2,
+        "mimari": 1,
+        "trafik_yonu": 1,
+        "direk": 4,
+        "yol_numarasi": 1,
+        "plaka": 1,
+        "telefon": 1,
+        "peyzaj": 4
+      }
+    },
+    {
+      "country_code": "KE",
+      "name_tr": "Kenya",
+      "observations": 20,
+      "categories": 11,
+      "regional_observations": 8,
+      "category_counts": {
+        "kamera": 1,
+        "plaka": 1,
+        "sokak": 1,
+        "yol_cizgisi": 1,
+        "direk": 2,
+        "levha": 2,
+        "arac": 1,
+        "peyzaj": 5,
+        "adres": 2,
+        "altyapi": 1,
+        "mimari": 3
+      }
+    },
+    {
+      "country_code": "AU",
+      "name_tr": "Avustralya",
+      "observations": 20,
+      "categories": 8,
+      "regional_observations": 13,
+      "category_counts": {
+        "trafik_yonu": 1,
+        "yol_cizgisi": 1,
+        "levha": 3,
+        "kamera": 1,
+        "telefon": 1,
+        "sokak": 1,
+        "peyzaj": 8,
+        "direk": 4
+      }
+    },
+    {
+      "country_code": "NZ",
+      "name_tr": "Yeni Zelanda",
+      "observations": 20,
+      "categories": 8,
+      "regional_observations": 12,
+      "category_counts": {
+        "altyapi": 4,
+        "plaka": 1,
+        "yol_cizgisi": 1,
+        "levha": 1,
+        "peyzaj": 10,
+        "yol_numarasi": 1,
+        "telefon": 1,
+        "direk": 1
+      }
+    },
+    {
+      "country_code": "RU",
+      "name_tr": "Rusya",
+      "observations": 20,
+      "categories": 8,
+      "regional_observations": 6,
+      "category_counts": {
+        "plaka": 1,
+        "dil": 3,
+        "direk": 1,
+        "levha": 2,
+        "yol_cizgisi": 1,
+        "altyapi": 4,
+        "mimari": 3,
+        "peyzaj": 5
+      }
+    },
+    {
+      "country_code": "UA",
+      "name_tr": "Ukrayna",
+      "observations": 20,
+      "categories": 9,
+      "regional_observations": 6,
+      "category_counts": {
+        "plaka": 1,
+        "direk": 3,
+        "levha": 2,
+        "altyapi": 3,
+        "dil": 3,
+        "mimari": 2,
+        "peyzaj": 4,
+        "telefon": 1,
+        "adres": 1
+      }
+    }
+  ]
+}

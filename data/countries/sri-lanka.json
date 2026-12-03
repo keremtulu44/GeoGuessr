@@ -1,0 +1,769 @@
+{
+  "country": {
+    "code": "LK",
+    "name_tr": "Sri Lanka",
+    "slug": "sri-lanka",
+    "region_group": "Asya",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "lk-001",
+      "lk-002",
+      "lk-003",
+      "lk-004",
+      "lk-005",
+      "lk-006",
+      "lk-007",
+      "lk-008",
+      "lk-009",
+      "lk-010",
+      "lk-011",
+      "lk-012",
+      "lk-013",
+      "lk-014",
+      "lk-015",
+      "lk-016",
+      "lk-017",
+      "lk-018",
+      "lk-019",
+      "lk-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "arac",
+      "dil",
+      "direk",
+      "kamera",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "telefon",
+      "yol_cizgisi"
+    ],
+    "missing_categories": [
+      "adres",
+      "sokak",
+      "trafik_yonu",
+      "yol_numarasi"
+    ]
+  },
+  "observations": [
+    {
+      "id": "lk-001",
+      "country_code": "LK",
+      "category": "plaka",
+      "observation_tr": "Önde uzun beyaz, arkada daha kısa sarı plakalar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Kenya’da da beyaz ön ve sarı arka plaka vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-lk"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/lk-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-lk-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "lk-002",
+      "country_code": "LK",
+      "category": "dil",
+      "observation_tr": "Sinhala yazısında belirgin yuvarlak ve kıvrımlı harfler bulunur.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Tamil ve İngilizce de görülür; yalnız Tamil ülkeyi kesinleştirmez.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-lk"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/lk-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-lk-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "lk-003",
+      "country_code": "LK",
+      "category": "direk",
+      "observation_tr": "Bazı beton direklerin alt yarısında içinden görülebilen büyük delikler vardır.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Küçük yüzey delikleriyle karıştırma; direğin tüm biçimini incele.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-lk"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/lk-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-lk-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "lk-004",
+      "country_code": "LK",
+      "category": "altyapi",
+      "observation_tr": "Altı siyah, üstü beyaz kısa ve geniş taş yol dikmeleri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Renkler tek başına değil, kısa ve daralan biçimle birlikte değerlendirilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-lk"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/lk-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-lk-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "lk-005",
+      "country_code": "LK",
+      "category": "levha",
+      "observation_tr": "Siyah-beyaz şeritli levha ayakları yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Hindistan ve Malezya gibi başka ülkelerle ortaktır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-lk"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/lk-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-lk-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "lk-006",
+      "country_code": "LK",
+      "category": "kamera",
+      "observation_tr": "Dördüncü nesil görüntülerde alçak kamera bakış açısı görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Üçüncü nesil görüntüler normal yükseklikte olabilir; ülkenin tüm görüntülerine genelleme. Kamera metası görüntü nesline/tarihine bağlıdır; yeni kapsamada değişebilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-lk"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/lk-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "kamera",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-lk-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "lk-007",
+      "country_code": "LK",
+      "category": "altyapi",
+      "observation_tr": "Uzun beyaz beton yol taşının alt oyuntusundaki sarı yol numarası Sri Lanka lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-lk"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "YaPp",
+      "source_url": "https://www.plonkit.net/sri-lanka",
+      "source_item_sha256": "4227bed335859925f098f26ef3d6cde6b12bb4e481f01e21172633e7ceb7c5d9",
+      "image": "assets/diagrams/lk-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "waystone",
+        "labels": [
+          "beyaz taş",
+          "sarı yol numarası"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-lk-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "lk-008",
+      "country_code": "LK",
+      "category": "yol_cizgisi",
+      "observation_tr": "Kırsalda orta çizgi olmadan iki beyaz kenar çizgisi görülebilir; küçük yollar tümüyle çizgisiz de olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-lk"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "7b7h",
+      "source_url": "https://www.plonkit.net/sri-lanka",
+      "source_item_sha256": "abd34d60d568f3e1fd25f34f6517e3c87e627c465127235cd16d3cbe530a12dd",
+      "image": "assets/diagrams/lk-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "road_no_middle",
+        "labels": [
+          "beyaz kenar",
+          "orta çizgi yok"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-lk-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "lk-009",
+      "country_code": "LK",
+      "category": "peyzaj",
+      "observation_tr": "Yoğun yeşillik ile küçük tarım parçalarının birleşimi Sri Lanka'nın tropikal yerleşim dokusuna uygundur.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-lk"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "HCRR",
+      "source_url": "https://www.plonkit.net/sri-lanka",
+      "source_item_sha256": "ba5b347ae3f098554fc9b7962603087a42f93210f8b270e751e30450e3003cad",
+      "image": "assets/diagrams/lk-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "field",
+        "labels": [
+          "küçük tarlalar",
+          "yoğun yeşil"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-lk-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "lk-010",
+      "country_code": "LK",
+      "category": "peyzaj",
+      "observation_tr": "Kırmızımsı toprak görülebilir; daha seyrek beyaz kumlu zemin de bulunur.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-lk"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "l3FA",
+      "source_url": "https://www.plonkit.net/sri-lanka",
+      "source_item_sha256": "7490009db7a1289557ea50f6b0f356abe63bc32e247798ac358ebac8e0f580a8",
+      "image": "assets/diagrams/lk-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "soil",
+        "labels": [
+          "kırmızımsı",
+          "beyaz kum da olabilir"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-lk-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "lk-011",
+      "country_code": "LK",
+      "category": "peyzaj",
+      "observation_tr": "Sık palmiye görülmesi Sri Lanka'yı destekleyebilir; Filipinler gibi ülkelerde de yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-lk"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "fnRY",
+      "source_url": "https://www.plonkit.net/sri-lanka",
+      "source_item_sha256": "c153f035f26cfd31f5b3230c0fa9c79c731e3cdea1c008e87f63a164968eedfb",
+      "image": "assets/diagrams/lk-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "palm",
+        "labels": [
+          "sık palmiye"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-lk-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "lk-012",
+      "country_code": "LK",
+      "category": "mimari",
+      "observation_tr": "Kırmızı-turuncu kiremit çatılar yaşlandıkça kahverengi görünebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-lk"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "A0Tf",
+      "source_url": "https://www.plonkit.net/sri-lanka",
+      "source_item_sha256": "218a8c7bbb7c8a5e5abb7a102e980a55beb746fc6ef9422a9f5e68913828f7fb",
+      "image": "assets/diagrams/lk-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "house_roof",
+        "labels": [
+          "kiremit",
+          "eskimiş kahverengi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-lk-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "lk-013",
+      "country_code": "LK",
+      "category": "mimari",
+      "observation_tr": "Stupa ve Buda heykelleri Budist yapılaşmayı gösterir; ülkeyi tek başına ayırt etmez.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-lk"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "I2B3",
+      "source_url": "https://www.plonkit.net/sri-lanka",
+      "source_item_sha256": "b0a4e804615b44ff9b8c3e414633ed5c575e372664e3ff594b3cd75bb63aafe2",
+      "image": "assets/diagrams/lk-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "stupa",
+        "labels": [
+          "stupa",
+          "Budist yapı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-lk-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "lk-014",
+      "country_code": "LK",
+      "category": "arac",
+      "observation_tr": "İri gövdeli ve siyah tavanlı kırmızı, sarı veya yeşil tuk-tuklar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-lk"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "5SaV",
+      "source_url": "https://www.plonkit.net/sri-lanka",
+      "source_item_sha256": "184489fa6bbd0f7aa40e37c5cf7be67278cc95893beac653cace68c1e91dc9a2",
+      "image": "assets/diagrams/lk-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "arac",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "vehicle",
+        "labels": [
+          "siyah tavan",
+          "renkli gövde"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-lk-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "lk-015",
+      "country_code": "LK",
+      "category": "telefon",
+      "observation_tr": "Sabit hat alan kodu üç hanelidir ve 0 ile başlar; 07 mobil numaraları bölgesel değildir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-lk"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "UbLa",
+      "source_url": "https://www.plonkit.net/sri-lanka",
+      "source_item_sha256": "d396f7551eb58f92bc0f2d7aa1b637d414ee132cb01bd1672205b15c27a7a647",
+      "image": "assets/diagrams/lk-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "telefon",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "0xx alan kodu",
+          "07 mobil"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-lk-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "lk-016",
+      "country_code": "LK",
+      "category": "dil",
+      "observation_tr": "Yalnız Tamilce yerel levhalar kuzey, doğu veya Nuwara Eliya çevresini destekleyebilir; çift dilli resmî levhalar ülke genelinde bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzey / doğu / Nuwara Eliya",
+      "source_ids": [
+        "src-lk"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "1YKV",
+      "source_url": "https://www.plonkit.net/sri-lanka",
+      "source_item_sha256": "95b3280964b15ae43f256c63146ae50c38d42322454cfb22685f59b48fe0a442",
+      "image": "assets/diagrams/lk-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "தமிழ்"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-lk-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "lk-017",
+      "country_code": "LK",
+      "category": "peyzaj",
+      "observation_tr": "Belirgin dağlık arazi orta-güneyde yoğunlaşır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Orta güney",
+      "source_ids": [
+        "src-lk"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "wS9v",
+      "source_url": "https://www.plonkit.net/sri-lanka",
+      "source_item_sha256": "12f622099ed42107a1a83943b68a85021c0d3a8dcc3ca736f3d66147d4954bb7",
+      "image": "assets/diagrams/lk-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "orta-güney dağ kuşağı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-lk-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "lk-018",
+      "country_code": "LK",
+      "category": "peyzaj",
+      "observation_tr": "Çok sık ve koyu yeşil bitki örtüsü daha yağışlı güneybatıyı destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güneybatı",
+      "source_ids": [
+        "src-lk"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "wbsP",
+      "source_url": "https://www.plonkit.net/sri-lanka",
+      "source_item_sha256": "15853235a2f142cda16ecd73fe5e9594bae2ecd7c89c5a12836d802e6cfb5926",
+      "image": "assets/diagrams/lk-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "forest",
+        "labels": [
+          "yoğun koyu yeşil"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-lk-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "lk-019",
+      "country_code": "LK",
+      "category": "peyzaj",
+      "observation_tr": "Sıralı küçük çay çalılarının kapladığı yamaçlar Nuwara Eliya'nın batısı ve merkez-güneybatı lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Merkez / güneybatı",
+      "source_ids": [
+        "src-lk"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "5c1p",
+      "source_url": "https://www.plonkit.net/sri-lanka",
+      "source_item_sha256": "470fcebc2bf4ea3dc459c176cc305adfcacef0853d64ab57af00b8a535d6f752",
+      "image": "assets/diagrams/lk-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "tea",
+        "labels": [
+          "sıralı kısa çay çalıları"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-lk-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "lk-020",
+      "country_code": "LK",
+      "category": "peyzaj",
+      "observation_tr": "Uzun otlu açık dalgalı düzlüklerle uzaktaki orman çizgisi Horton Plains lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Horton Plains",
+      "source_ids": [
+        "src-lk"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "52lk",
+      "source_url": "https://www.plonkit.net/sri-lanka",
+      "source_item_sha256": "c07d44036712e162b3d9ca8664b0c4ed7bab41e17440002cde3357bdc27b803b",
+      "image": "assets/diagrams/lk-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "grass",
+        "labels": [
+          "uzun ot",
+          "uzak orman"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-lk-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

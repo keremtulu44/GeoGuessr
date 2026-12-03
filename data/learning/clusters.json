@@ -1,0 +1,256 @@
+[
+  {
+    "id": "east-asia",
+    "title_tr": "Doğu Asya: yazı + trafik + direk",
+    "country_codes": [
+      "JP",
+      "KR",
+      "TW"
+    ],
+    "priority_categories": [
+      "trafik_yonu",
+      "dil",
+      "direk"
+    ],
+    "role": "learning_cluster_not_exclusive_filter"
+  },
+  {
+    "id": "se-asia",
+    "title_tr": "Güneydoğu Asya: trafik + plaka + yol",
+    "country_codes": [
+      "TH",
+      "KH",
+      "MY",
+      "ID",
+      "PH"
+    ],
+    "priority_categories": [
+      "trafik_yonu",
+      "plaka",
+      "yol_cizgisi"
+    ],
+    "role": "learning_cluster_not_exclusive_filter"
+  },
+  {
+    "id": "south-asia",
+    "title_tr": "Güney Asya: yazı + altyapı",
+    "country_codes": [
+      "IN",
+      "LK"
+    ],
+    "priority_categories": [
+      "dil",
+      "direk",
+      "plaka"
+    ],
+    "role": "learning_cluster_not_exclusive_filter"
+  },
+  {
+    "id": "north-america",
+    "title_tr": "Kuzey Amerika: hız levhası + birimler",
+    "country_codes": [
+      "US",
+      "CA"
+    ],
+    "priority_categories": [
+      "levha",
+      "dil"
+    ],
+    "role": "learning_cluster_not_exclusive_filter"
+  },
+  {
+    "id": "central-america",
+    "title_tr": "Orta Amerika: ALTO yeterli değil",
+    "country_codes": [
+      "MX",
+      "GT"
+    ],
+    "priority_categories": [
+      "levha",
+      "kamera",
+      "direk"
+    ],
+    "role": "learning_cluster_not_exclusive_filter"
+  },
+  {
+    "id": "andean",
+    "title_tr": "And ülkeleri: plaka + levha ayağı + adres",
+    "country_codes": [
+      "CO",
+      "EC",
+      "PE",
+      "BO",
+      "CL"
+    ],
+    "priority_categories": [
+      "plaka",
+      "levha",
+      "adres"
+    ],
+    "role": "learning_cluster_not_exclusive_filter"
+  },
+  {
+    "id": "southern-cone",
+    "title_tr": "Güney Amerika güneyi: yol + direk",
+    "country_codes": [
+      "AR",
+      "UY",
+      "CL"
+    ],
+    "priority_categories": [
+      "yol_cizgisi",
+      "direk"
+    ],
+    "role": "learning_cluster_not_exclusive_filter"
+  },
+  {
+    "id": "brazil",
+    "title_tr": "Brezilya: dil bağlamı + altyapı",
+    "country_codes": [
+      "BR"
+    ],
+    "priority_categories": [
+      "direk",
+      "levha",
+      "sokak"
+    ],
+    "role": "learning_cluster_not_exclusive_filter"
+  },
+  {
+    "id": "islands-english",
+    "title_tr": "Avrupa soldan trafik çifti",
+    "country_codes": [
+      "GB",
+      "IE"
+    ],
+    "priority_categories": [
+      "trafik_yonu",
+      "plaka",
+      "levha"
+    ],
+    "role": "learning_cluster_not_exclusive_filter"
+  },
+  {
+    "id": "western-europe",
+    "title_tr": "Batı Avrupa: levha arkası + plaka",
+    "country_codes": [
+      "FR",
+      "BE",
+      "NL"
+    ],
+    "priority_categories": [
+      "plaka",
+      "levha",
+      "direk"
+    ],
+    "role": "learning_cluster_not_exclusive_filter"
+  },
+  {
+    "id": "mediterranean",
+    "title_tr": "Akdeniz: dil + yön levhası",
+    "country_codes": [
+      "ES",
+      "PT",
+      "IT",
+      "GR",
+      "TR"
+    ],
+    "priority_categories": [
+      "dil",
+      "plaka",
+      "levha"
+    ],
+    "role": "learning_cluster_not_exclusive_filter"
+  },
+  {
+    "id": "german-alpine",
+    "title_tr": "Almanca/Alpler: plaka + kamera + yazı",
+    "country_codes": [
+      "DE",
+      "AT",
+      "CH"
+    ],
+    "priority_categories": [
+      "plaka",
+      "kamera",
+      "levha"
+    ],
+    "role": "learning_cluster_not_exclusive_filter"
+  },
+  {
+    "id": "nordics",
+    "title_tr": "Kuzey Avrupa: yol kenarı deseni + dil",
+    "country_codes": [
+      "DK",
+      "NO",
+      "SE",
+      "FI"
+    ],
+    "priority_categories": [
+      "yol_cizgisi",
+      "dil",
+      "levha",
+      "altyapi"
+    ],
+    "role": "learning_cluster_not_exclusive_filter"
+  },
+  {
+    "id": "central-east",
+    "title_tr": "Orta/doğu Avrupa: harfler + reflektörler",
+    "country_codes": [
+      "PL",
+      "CZ",
+      "RO",
+      "HU"
+    ],
+    "priority_categories": [
+      "dil",
+      "altyapi",
+      "levha"
+    ],
+    "role": "learning_cluster_not_exclusive_filter"
+  },
+  {
+    "id": "cyrillic",
+    "title_tr": "Kiril: plaka ve harf ayrıntıları",
+    "country_codes": [
+      "RU",
+      "UA",
+      "MN"
+    ],
+    "priority_categories": [
+      "dil",
+      "plaka",
+      "kamera"
+    ],
+    "role": "learning_cluster_not_exclusive_filter"
+  },
+  {
+    "id": "africa",
+    "title_tr": "Afrika seti: ülke varsayma; araç + yerel yazı",
+    "country_codes": [
+      "ZA",
+      "KE"
+    ],
+    "priority_categories": [
+      "kamera",
+      "levha",
+      "sokak"
+    ],
+    "role": "learning_cluster_not_exclusive_filter"
+  },
+  {
+    "id": "oceania",
+    "title_tr": "Okyanusya: çizgi + yol kalkanı + dikme",
+    "country_codes": [
+      "AU",
+      "NZ"
+    ],
+    "priority_categories": [
+      "yol_cizgisi",
+      "levha",
+      "altyapi"
+    ],
+    "role": "learning_cluster_not_exclusive_filter"
+  }
+]

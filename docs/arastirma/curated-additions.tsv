@@ -1,0 +1,646 @@
+country	source_item	category	observation_tr	region_tr	visual_kind	visual_labels
+JP	EIwA	altyapi	Beyaz boyalı metal yol bariyerleri Japonya adayını destekleyebilir.		barrier	beyaz bariyer
+JP	or2V	yol_numarasi	İl yolu numarası altıgen bir kalkan içinde yazılabilir; aynı numara farklı illerde tekrar eder.		sign	altıgen|12
+JP	Vpks	altyapi	Kırsal yamaç yollarında beton istinat duvarları görülebilir.		wall	beton|yamaç
+JP	LVv4	telefon	Sabit telefon alan kodları genel olarak güneye doğru büyür; 0120 gibi özel numaralar bu kurala sokulmaz.		sequence	kuzey → güney|alan kodu büyür|0120 hariç
+JP	acST	direk	Direkteki en üst plakanın üzerinde turuncu ok görülmesi Chugoku lehine bir ayrıntıdır.	Chugoku	pole_arrow	turuncu ok|üst plaka
+JP	nPKQ	direk	Turuncu-siyah direk bantları Shikoku için destekleyici bir bölge ipucudur.	Shikoku	pole_band	turuncu|siyah
+JP	tsJL	direk	Direkte yaklaşık 120 derecelik açılı bağlantı kolu Kansai lehine olabilir.	Kansai	angle	120°
+JP	9fGX	direk	Küçük, dik açılı direk bağlantıları Shikoku lehine olabilir.	Shikoku	angle	90°
+JP	FLxL	direk	Direğin yanındaki artı biçimli taşıyıcı Hokkaido trafo düzenlerinden biridir.	Hokkaido	pole_cross	+
+JP	O99c	direk	Trafoyu taşıyan ahşap plaka Kanto lehinedir; Hokkaido'nun çift çubuklu düzeniyle karıştırılmamalıdır.	Kanto	pole_board	ahşap taşıyıcı
+JP	ndLI	direk	Küçük lamba biçimli izolatörler Hokuriku lehine olabilir; Niigata'da Tohoku düzeni beklenebilir.	Hokuriku	pole_insulator	küçük izolatör
+JP	ZevZ	direk	Trafo üzerindeki sarı numaralar ve siyah bağlantılar Chubu adayını destekleyebilir.	Chubu	pole_label	12|sarı numara
+KR	syDX	yol_cizgisi	Yol yüzeyindeki kırmızı blok boyamalar Güney Kore'de görülebilir.		road_red	kırmızı blok
+KR	8REn	sokak	Mavi, ok biçimli sokak levhaları direğe bağlı yatay bir koldan asılabilir.		sign	mavi ok levha
+KR	eD76	levha	Yön levhalarında yeşil zemin üzerinde beyaz yazı görülür.		sign	yeşil|beyaz yazı
+KR	1jir	yol_cizgisi	Kasisler sarı-beyaz boyalı olabilir.		road_bump	sarı|beyaz
+KR	uhX5	altyapi	Siyah-beyaz kama biçimli yol dikmesinin önünde yuvarlak sarı, arkasında gri reflektör bulunabilir.		bollard	sarı ön|gri arka
+KR	Yc5y	peyzaj	Birçok yönde uzakta dahi tepe veya dağ görülmesi Güney Kore'nin genel engebesine uygundur.		mountain	tepeli ufuk
+KR	uvcQ	mimari	Kırmızı tuğla cepheler Güney Kore'de sık rastlanabilen bir yapı malzemesidir.		house_brick	kırmızı tuğla
+KR	Mihv	mimari	Geleneksel kiremit çatılarda yukarı kıvrılan kenarlar ve köşe süsleri görülebilir.		house_curved	kıvrık çatı kenarı
+KR	9dSM	telefon	02 Seul'ü, 064 Jeju'yu işaret eder; alan kodları genel olarak güneye doğru büyür.	Seul / Jeju	sequence	Seul 02|Jeju 064
+KR	fM0T	peyzaj	Çok düz ve açık sarı-yeşil tarlalar Gimje çevresini destekleyebilir.	Gimje	flat	geniş düz tarlalar
+KR	zUjA	sokak	Ev numarası levhasının üstündeki geniş beyaz bölüm Hampyeong için bölgesel bir ayrıntıdır.	Hampyeong	house_number	beyaz üst bölüm
+TW	m9ZV	levha	Viraj oklarında sarı zemin ve siyah ok kullanılabilir.		chevron	sarı|siyah
+TW	l3o2	altyapi	Kentlerde kutu biçimli, koyu yeşil veya gri dağıtım trafoları görülebilir.		box	koyu yeşil|gri
+TW	LVli	telefon	Sabit telefon alan kodları genel olarak kuzeyde 02'den güneyde 08'e ilerler; 09 mobil numaraları bölgesel değildir.		sequence	kuzey 02|güney 08|09 mobil
+TW	WWc3	yol_numarasi	Ulusal otoyollarda tek numaralar genellikle kuzey-güney, çift numaralar doğu-batı doğrultuludur.		axes	tek: K–G|çift: D–B
+TW	mvZD	adres	Direkteki mavi koordinat plakasında harf ve rakam grupları bulunabilir; bunlar sıradan ev numarası değildir.		blue_plaque	E3264|BE08
+TW	s6am	peyzaj	Orta batıdaki alçak ve hafif dalgalı ova, tarım alanlarıyla birlikte görülebilir.	Orta batı	flat	tarım ovası
+TW	hIN3	peyzaj	Orta-doğudaki yüksek ormanlı dağlarda bitki örtüsü kıyılara göre daha az tropikal görünebilir.	Orta doğu	mountain_forest	ormanlı yüksek dağ
+TW	tuU2	peyzaj	İki yandan ormanlı dağlarla çevrili uzun düz vadi Hualien-Taitung koridorunu destekler.	Hualien-Taitung	valley	iki yanda dağ|düz vadi tabanı
+TW	mxtA	peyzaj	Çeltik tarlaları ile kuzey, batı ve güneydeki dağlar birlikte Yilan Ovası lehine olabilir.	Yilan	valley	çeltik ovası|üç yönde dağ
+TW	AitK	peyzaj	İnce gövdeli areka palmiyesi kümeleri özellikle orta ve güney bölgelerde görülebilir.	Orta / güney	palm	areka kümeleri
+TW	Z5mI	peyzaj	Hindistan cevizi palmiyeleri özellikle adanın güney yarısındaki kıyıları destekler.	Güney kıyıları	palm	kıyı palmiyesi
+TW	syWO	peyzaj	Yol boyunca sık sıralanmış sütun biçimli Cook çamları Penghu lehine olabilir; ana adada da bulunurlar.	Penghu	conifer	sık sıralı dar ağaçlar
+TH	sHFO	telefon	Bangkok alan kodu 02'dir; diğer sabit hat alan kodları üç hanelidir.	Bangkok	sequence	Bangkok|02
+TH	aVcK	yol_numarasi	Ulusal yol numarasının ilk hanesi bölgeseldir: 1 kuzey, 2 kuzeydoğu, 3 merkez, 4 güney; uzun ana yollar bölge aşabilir.		quadrants	1 kuzey|2 kuzeydoğu|3 merkez|4 güney
+TH	03iF	yol_numarasi	İl yollarındaki işaretlerde Tay yazısıyla iki harfli il kısaltması bulunabilir; ulusal yol numarasıyla karıştırılmamalıdır.		code	iki harf|yol numarası
+TH	Lj1E	direk	Direklerdeki siyah kutularda üç harfli il kısaltması ve rakamlar bulunabilir.		pole_label	ABC|1234
+TH	UnwR	mimari	Cami, Arap kökenli Cavi yazısı ve yerel dinî mimari birlikte en güneyi destekleyebilir.	En güney	mosque	cami|minare
+TH	JvSJ	peyzaj	Bangkok'un kuzeyindeki ve daha doğudaki geniş ovalar çevredeki dağlık bölgelere göre düz ve daha kuru görünebilir.	Merkez / doğu	flat	geniş ova
+TH	OGfz	peyzaj	Yüksek dağlar özellikle kuzeybatı lehinedir; yarımadanın bazı kesimleri de dağlıktır.	Kuzeybatı	mountain	yüksek dağ sırası
+TH	g8on	peyzaj	Alçak, yuvarlak ve ormanlı dağlar orta-kuzey bölgeleri destekleyebilir.	Orta kuzey	mountain_forest	yuvarlak ormanlı tepeler
+TH	rOan	peyzaj	Dik ve açık kayalı dağ yüzeyleri batıda veya güney yarımadasında görülebilir.	Batı / yarımada	mountain	çıplak dik kaya
+TH	tqgy	peyzaj	Kırmızı toprak kuzeydoğuda daha sık görülebilir; ülke genelinde bulunduğu için tek başına bölge seçtirmez.	Kuzeydoğu	soil	kırmızı toprak
+TH	0BPM	peyzaj	Gövdeye takılı küçük toplama kapları olan kauçuk plantasyonları güney lehine olabilir.	Güney	rubber	gövdede toplama kabı
+TH	r6yh	peyzaj	Kurak mevsimde sulanan çeltik alanları merkez ovalarda daha olasıdır; dumanlı pus tek başına bölge kanıtı değildir.	Merkez	field	çeltik sıraları
+TH	5jsO	peyzaj	Yağışlı mevsimdeki çeltik tarımı doğu ovalarında yoğundur; mevsim ve sulama birlikte değerlendirilmelidir.	Doğu	field	mevsimsel çeltik
+TH	gQgT	peyzaj	Yağ palmiyesi plantasyonları Tayland içinde özellikle güney lehinedir.	Güney	palm	plantasyon sıraları
+KH	mhzQ	peyzaj	Merkezdeki alçak ova; düz tarlalar, köyler ve yoğun tarımsal araziyle tanınabilir.	Merkez	flat	düz tarım ovası
+KH	0dYP	peyzaj	Kuzeydoğuda ekili arazi azalırken doğal bitki örtüsü ve yer yer hafif tepeler artabilir.	Kuzeydoğu	shrub	daha doğal bitki örtüsü
+KH	NpbG	peyzaj	Güneybatıda alçak dağlar ve bazı iç yollarda sık orman görülür.	Güneybatı	mountain_forest	alçak dağ|sık orman
+KH	Bp20	peyzaj	Beyaz-bej kumlu toprak Phnom Penh çevresi ve güneydoğusu lehine olabilir.	Phnom Penh / güneydoğu	soil	beyaz-bej kum
+KH	cjig	peyzaj	Düz kırmızı topraklı arazinin kuzeyinde keskin bir dağ sırtı Tayland sınırını destekleyebilir.	Kuzey sınırı	mountain	kuzeyde sırt|düz ön plan
+KH	TMCo	peyzaj	Gövdeye bağlı toplama kapları olan kauçuk ağaçları 7/71 yolları, Ban Lung veya Pech Sreada çevresinde aranabilir.	Birden çok bölge	rubber	kauçuk ağacı|toplama kabı
+KH	j4t2	altyapi	Siyah-beyaz yol dikmeleri Tatai ile Yol 4 bağlantısı arasındaki Yol 48 kesimini destekleyebilir.	Yol 48	bollard	siyah|beyaz
+KH	xNF2	altyapi	Kırmızı çizgili üçgen kesitli yol dikmeleri güneybatıdaki Yol 4 ve bazı millî park yollarında görülebilir.	Güneybatı	bollard	üçgen kesit|kırmızı şerit
+KH	mBby	altyapi	Yolun iki yanında geniş kızıl-kahverengi banketler Yol 4 koridoru lehine olabilir.	Yol 4	road_shoulder	geniş kızıl banket
+KH	iFSu	peyzaj	Kamboçya kesinleştirildikten sonra yağ palmiyesi plantasyonu, Preah Nob'un kuzeyindeki Yol 4 çevresini destekleyebilir.	Preah Nob kuzeyi	palm	yağ palmiyesi sıraları
+KH	mIwy	peyzaj	Beyaz kayalı yüksek plato ile kısa koyu yeşil rüzgâr bodurları Preah Monivong Millî Parkı lehinedir.	Preah Monivong	shrub	beyaz kaya|bodur çalı
+KH	xU6h	yol_numarasi	Geniş gri çakıllı yüzeyli ve kuzey-kuzeydoğu doğrultulu Yol 41, düz tarım arazisinden geçer.	Yol 41	axes	K-KD yol doğrultusu|41
+KH	2RXL	dil	Khmerce yanında Çince yazı görülen kent levhaları Preah Sihanouk için destekleyici olabilir.	Preah Sihanouk	glyph	ភាសាខ្មែរ|中文
+KH	zw5H	mimari	Koyu ve aşınmış taş tapınak yapıları Angkor Wat trekker alanını destekleyebilir; bütün ülkeyi temsil etmez.	Angkor Wat	temple	koyu taş|tapınak
+MY	tGn7	yol_numarasi	Eyalet yollarında numaranın başındaki harf eyaleti daraltabilir; Sabah'taki A2 ve A7 istisnası unutulmamalıdır.		code	harf + yol numarası|A2 / A7 istisnası
+MY	DVpF	direk	Siyah direk etiketindeki TEL TNB yazısı Johor lehine güçlü bir yerel ayrıntıdır.	Johor	pole_label	TEL TNB
+MY	FqOz	direk	Beyaz elektrik direği etiketleri Borneo üzerindeki Sarawak lehine olabilir.	Sarawak	pole_label	beyaz etiket
+MY	c4nQ	direk	Aydınlatma kolundaki iki küçük halka yarımada Malezyası lehine olabilir.	Yarımada	pole_circles	iki küçük halka
+MY	PHYA	direk	Aydınlatma kolundaki üçgen metal destek yarımada Malezyasında sık görülen düzenlerden biridir.	Yarımada	pole_triangle	üçgen destek
+MY	4IDp	direk	2+1 izolatör düzeni ve uzun çapraz ahşap destek birlikte Sarawak lehine olabilir.	Sarawak	pole_insulator	2 + 1|ahşap çapraz destek
+MY	AlbW	direk	İki paralel üst traversli ince metal direkler Sabah lehine olabilir.	Sabah	pole_double	iki paralel travers
+MY	VXzD	direk	Bumerangı andıran sac taşıyıcılı sokak lambası Sarawak lehine bir ayrıntıdır.	Sarawak	angle	bumerang biçimli destek
+MY	SLFX	sokak	Çöp kutusundaki Alam Flora yazısı Pahang, Kuala Lumpur veya Putrajaya adaylarını destekler.	Pahang / KL / Putrajaya	box	Alam Flora
+MY	lopw	sokak	Siyah dış çizgili sarı ok biçimli sokak levhası Johor lehinedir; komşu güney Negeri Sembilan varyantları vardır.	Johor	street_arrow	sarı|siyah kenar
+MY	m7su	sokak	Yeşil ok levhada sarı altıgen içindeki JKR harfleri Sabah lehinedir.	Sabah	street_arrow	yeşil|JKR
+MY	ZWP5	peyzaj	Borneo içinde dik dağ yolları Sabah'ı, daha düz yollar Sarawak'ı destekleyebilir; kesin sınır değildir.	Borneo	mountain	dağlık Sabah|daha düz Sarawak
+MY	vYmT	peyzaj	Düz araziden tek başına yükselen kayalık kütleler Tayland sınırındaki Perlis lehinedir.	Perlis	mountain	izole kaya kütlesi
+MY	4Be2	sokak	Kent içinde çok sayıda mavi silindirik kap görülmesi Labuan için destekleyici bir ayrıntıdır.	Labuan	cylinders	mavi silindirler
+PH	QPqh	adres	Direkteki siyah veya beyaz kutuda bulunan üç harf yerel belediye adını kısaltabilir.		pole_label	üç harfli belediye kodu
+PH	f897	telefon	Sabit hatlarda baştaki 0'ı alan kodu izler; 09 ile başlayan mobil numara bölge belirlemez.		sequence	0 + alan kodu|09 mobil
+PH	3TK5	plaka	Motosiklet plakasındaki renkli bandın üstte veya altta oluşu kuzey-güney ayrımında yardımcı olabilir.		plate_bands	kuzey: üst bant|güney: alt bant
+PH	40U4	peyzaj	Çamlı ve nispeten kuru dağ yamaçları Kuzey Luzon lehinedir; Mindanao'nun yüksek kesimleri benzer görünebilir.	Kuzey Luzon	mountain_forest	çamlı dağ
+PH	9hUv	peyzaj	Mısır tarlaları özellikle Kuzey Luzon ve Mindanao'yu destekleyebilir; ülkenin başka yerlerinde de yetişir.	Luzon / Mindanao	field	mısır sıraları
+PH	2ctB	peyzaj	Yağ palmiyesi plantasyonları Filipinler içinde Mindanao lehinedir.	Mindanao	palm	yağ palmiyesi
+PH	GaHP	peyzaj	Geniş şeker kamışı alanları Negros ve Panay adalarını destekleyebilir.	Negros / Panay	field	şeker kamışı
+PH	lS7l	peyzaj	Ananas plantasyonları özellikle Mindanao lehine bir tarımsal ipucudur.	Mindanao	pineapple	ananas sıraları
+PH	2cMP	peyzaj	Büyük muz plantasyonları orta ve güney Mindanao lehinedir; tek tük yabani muz ağacı bu çıkarıma yetmez.	Orta / güney Mindanao	banana	plantasyon ≠ tek bitki
+PH	YkcX	peyzaj	Açık gövdeli ve tepe kısmında parçalı yapraklı albizia ağaçları özellikle orta-doğu Mindanao'da görülebilir.	Mindanao	trees	açık gövde|yüksek taç
+PH	ZiXa	mimari	Elmas desenli örme bambu duvarlar ülkenin güney yarısını destekleyebilir.	Güney yarı	woven	elmas örgü
+PH	XOvY	mimari	Çapraz örgülü sawali duvarları Palawan ve kuzey yarı lehine olabilir.	Palawan / kuzey	woven	çapraz örgü
+PH	qoLR	altyapi	Sarı-siyah şeritli beton bariyerler Cordillera bölgesini destekler.	Cordillera	barrier	sarı|siyah
+PH	yYbQ	altyapi	Tekrarlanan üç siyah çizgili beyaz bariyerler Luzon'un güneyindeki Bicol lehinedir.	Bicol	barrier	beyaz|üç siyah çizgi
+IN	EN0e	dil	Marathice yazıdaki ळ karakteri Maharashtra lehine olabilir; tek belirsiz harfle karar verilmez.	Maharashtra	glyph	ळ
+IN	hONE	dil	Gurmukhi yazısındaki ਨ, ਲ ve ਅ biçimleri Punjab lehine ayırt edici örneklerdir.	Punjab	glyph	ਨ  ਲ  ਅ
+IN	DSvA	dil	Gujarati yazısında Devanagari'deki kesintisiz üst çizgi bulunmaz; Gujarat adayını destekler.	Gujarat	glyph	ગુજરાતી
+IN	ex3H	dil	Bengalce yazıdaki sola bakan üçgensi biçimler kuzeydoğuyu destekleyebilir; Bangladeş ile de karşılaştırılmalıdır.	Kuzeydoğu	glyph	বাংলা
+IN	F2x8	dil	ৰ ve ৱ karakterleri Bengalceye benzeyen yazıda Assam lehine olabilir.	Assam	glyph	ৰ  ৱ
+IN	ljSa	dil	Yuvarlak Kannada harfleri ve kıvrımlı üst-sağ uzantılar Karnataka lehine olabilir.	Karnataka	glyph	ಕನ್ನಡ
+IN	0bOF	dil	Telugu yazısında harf üstündeki onay işaretini andıran ekler Telangana veya Andhra Pradesh'i destekler.	Telangana / Andhra Pradesh	glyph	తెలుగు
+IN	b5Ry	dil	Tamil yazısındaki eğrilerle dik açıların birleşimi Tamil Nadu lehinedir; Sri Lanka'da da Tamilce bulunur.	Tamil Nadu	glyph	தமிழ்
+IN	3DgL	dil	Odia yazısındaki geniş yuvarlak üst biçimler Odisha lehine olabilir.	Odisha	glyph	ଓଡ଼ିଆ
+IN	WJAr	dil	Malayalam yazısındaki yoğun yuvarlaklar ve ters U benzeri biçimler Kerala lehinedir.	Kerala	glyph	മലയാളം
+IN	TTvA	dil	Meitei yazısındaki dik çizgi ve köşeler Manipur için destekleyici olabilir.	Manipur	glyph	ꯃꯤꯇꯩ
+IN	J22J	dil	Latin harfli yerel Mizo yazısı Mizoram lehine olabilir; İngilizce metinle karıştırılmamalıdır.	Mizoram	glyph	Mizo
+IN	nEx6	arac	Sarı gövdeli, siyah tavanlı tuk-tuklar Telangana, Andhra Pradesh ve Tamil Nadu lehine olabilir.	Güney eyaletler	vehicle	sarı gövde|siyah tavan
+IN	71TX	direk	Büyük delikli beton direkler Gujarat ve komşu birlik toprakları lehine olabilir; küçük delikli direkler aynı ipucu değildir.	Gujarat ve komşuları	pole_holes	büyük gövde delikleri
+LK	YaPp	altyapi	Uzun beyaz beton yol taşının alt oyuntusundaki sarı yol numarası Sri Lanka lehine olabilir.		waystone	beyaz taş|sarı yol numarası
+LK	7b7h	yol_cizgisi	Kırsalda orta çizgi olmadan iki beyaz kenar çizgisi görülebilir; küçük yollar tümüyle çizgisiz de olabilir.		road_no_middle	beyaz kenar|orta çizgi yok
+LK	HCRR	peyzaj	Yoğun yeşillik ile küçük tarım parçalarının birleşimi Sri Lanka'nın tropikal yerleşim dokusuna uygundur.		field	küçük tarlalar|yoğun yeşil
+LK	l3FA	peyzaj	Kırmızımsı toprak görülebilir; daha seyrek beyaz kumlu zemin de bulunur.		soil	kırmızımsı|beyaz kum da olabilir
+LK	fnRY	peyzaj	Sık palmiye görülmesi Sri Lanka'yı destekleyebilir; Filipinler gibi ülkelerde de yaygındır.		palm	sık palmiye
+LK	A0Tf	mimari	Kırmızı-turuncu kiremit çatılar yaşlandıkça kahverengi görünebilir.		house_roof	kiremit|eskimiş kahverengi
+LK	I2B3	mimari	Stupa ve Buda heykelleri Budist yapılaşmayı gösterir; ülkeyi tek başına ayırt etmez.		stupa	stupa|Budist yapı
+LK	5SaV	arac	İri gövdeli ve siyah tavanlı kırmızı, sarı veya yeşil tuk-tuklar görülebilir.		vehicle	siyah tavan|renkli gövde
+LK	UbLa	telefon	Sabit hat alan kodu üç hanelidir ve 0 ile başlar; 07 mobil numaraları bölgesel değildir.		sequence	0xx alan kodu|07 mobil
+LK	1YKV	dil	Yalnız Tamilce yerel levhalar kuzey, doğu veya Nuwara Eliya çevresini destekleyebilir; çift dilli resmî levhalar ülke genelinde bulunabilir.	Kuzey / doğu / Nuwara Eliya	glyph	தமிழ்
+LK	wS9v	peyzaj	Belirgin dağlık arazi orta-güneyde yoğunlaşır.	Orta güney	mountain	orta-güney dağ kuşağı
+LK	wbsP	peyzaj	Çok sık ve koyu yeşil bitki örtüsü daha yağışlı güneybatıyı destekleyebilir.	Güneybatı	forest	yoğun koyu yeşil
+LK	5c1p	peyzaj	Sıralı küçük çay çalılarının kapladığı yamaçlar Nuwara Eliya'nın batısı ve merkez-güneybatı lehinedir.	Merkez / güneybatı	tea	sıralı kısa çay çalıları
+LK	52lk	peyzaj	Uzun otlu açık dalgalı düzlüklerle uzaktaki orman çizgisi Horton Plains lehine olabilir.	Horton Plains	grass	uzun ot|uzak orman
+MN	RIyc	peyzaj	Batıdaki iri kayalık dağlar, doğu ve güneydeki geniş düz alanlardan farklı bir bölge görünümüdür.	Batı / doğu karşılaştırması	mountain	batı dağlık|doğu-güney düz
+MN	NW0E	peyzaj	Çayırlıkların arasındaki karaçam, çam ve huş ormanları kuzey Moğolistan lehinedir.	Kuzey	forest	orman ve çayır
+MN	Lu1H	altyapi	Çok geniş düz otlaklardaki küçük toprak izleri uzak doğu bölgelerini destekleyebilir.	Uzak doğu	tracks	otlak içi iz
+MN	l0eQ	peyzaj	Kaba toprak, seyrek ot ve küçük çalılarla kurak bozkır güneybatı lehine olabilir.	Güneybatı	shrub	seyrek ot|küçük çalı
+MN	2TeD	peyzaj	Düzenli ekili tarlalar Selenge ve Ulan Batur yakınındaki Töv çevresini destekleyebilir.	Selenge / Töv	field	ekili tarla
+MN	vVxd	altyapi	Beton kent yolları ve güneydoğudaki büyük baca birlikte Choibalsan lehine olabilir.	Choibalsan	chimney	beton yol|GD baca
+MN	4wVe	peyzaj	Düz yeşil arazi ve uzaktaki büyük kılıç anıtı Khalkhgol lehine olabilir.	Khalkhgol	monument	kılıç anıtı
+MN	iKWh	peyzaj	Kent dokusunu bölen kuru sırt Sainshand için ayırt edici bir yer şeklidir.	Sainshand	ridge	kenti bölen kuru sırt
+MN	HXZm	direk	Yelkenli biçimli sokak lambaları ve altın renkli çiçeklikler Zamiin-Uud lehine olabilir.	Zamiin-Uud	streetlight	yelkenli biçimli kol
+MN	JXlt	peyzaj	Kuzeydeki ağaçlı, kayalık ve pürüzlü tepeler Tsetserleg lehinedir.	Tsetserleg	mountain_forest	kuzeyde kayalık tepe
+MN	niLB	peyzaj	Kuzeydoğudaki büyük göl ile göl kıyısı yerleşimi Hatgal lehine olabilir.	Hatgal	lake	KD yönünde göl
+MN	iRdb	direk	Dalga biçimli sokak lambaları ve kızıl tonlu yollar Tosontsengel lehinedir.	Tosontsengel	streetlight	dalgalı lamba kolu
+MN	F9MC	peyzaj	Kentin kuzeyindeki kızıl kayalık tepeler Khovd lehine olabilir; yakındaki küçük yerleşimler benzer görünebilir.	Khovd	mountain	kuzeyde kızıl kayalık
+MN	R6l0	peyzaj	Parlak turuncu kum ve kumullar Gobi Gurvan Saikhan Millî Parkı trekker alanlarını destekler.	Gobi Gurvan Saikhan	dunes	turuncu kumullar
+US	kNBA	plaka	Kısa dikdörtgen plakalar kullanılır; ön plakanın zorunlu olup olmaması eyalete göre değişir.		plate_bands	kısa plaka|ön plaka değişken
+US	WgiF	yol_numarasi	İki haneli Interstate numaralarında tekler genel olarak kuzey-güney, çiftler doğu-batı uzanır.		axes	tek K–G|çift D–B
+US	WxTi	telefon	Telefon numarasının ilk üç hanesi alan kodudur; yalnız ilk rakamdan düzenli bir eyalet sırası çıkarılamaz.		sequence	3 haneli alan kodu|ilk rakam tek başına yetmez
+US	XccN	peyzaj	Ağaçların azaldığı geniş düz otlak ve tarım arazileri Great Plains kuşağını destekler.	Great Plains	grass	açık düz otlak
+US	g6RJ	peyzaj	Alçak ve geniş yapraklı ormanlarla örtülü dağlar doğudaki Appalachian kuşağını destekler.	Appalachians	mountain_forest	alçak ormanlı dağ
+US	bdkQ	peyzaj	Sivri kayalık doruklar, çamlar ve yükseklerde kalan kar Rocky Mountains lehine olabilir.	Rocky Mountains	mountain	sivri doruk|yüksekte kar
+US	a9s6	peyzaj	Kurak çalı düzlüklerinin ardındaki iri dağ sıraları Nevada merkezli Great Basin lehinedir.	Great Basin	mountain	kurak ova|uzak sıra dağ
+US	NHlY	peyzaj	Sarıdan koyu kırmızıya değişen toprak Deep South'un bazı kesimlerinde görülebilir.	Deep South	soil	sarı-kırmızı toprak
+US	Znxn	peyzaj	Çayırlıkta çok sayıda küçük sığ gölet ve sazlık, kuzeydeki prairie pothole kuşağını destekler.	Kuzey ovaları	lake	küçük göletler|sazlık
+US	jQ4N	peyzaj	Çayırla kaplı dalgalı kum tepeleri kuzey-orta Nebraska'daki Sandhills lehinedir.	Nebraska Sandhills	dunes	otla kaplı alçak tepeler
+US	785L	peyzaj	Kırmızı kayalı düz tepeli masalar Four Corners çevresindeki güneybatı lehinedir.	Four Corners	mesa	kırmızı düz tepeli kaya
+US	1p2i	peyzaj	İri iğne yapraklılar, geniş yapraklılar ve eğreltilerin birleştiği ılıman yağmur ormanları Pasifik kuzeybatı kıyısını destekler.	Pasifik kuzeybatısı	forest	yoğun orman|eğrelti
+US	v4sG	peyzaj	Geniş altın renkli tarla alanları doğu Washington lehine olabilir; kuzey-doğu Oregon da benzer görünebilir.	Doğu Washington	field	altın renkli tarla
+US	EPc4	peyzaj	Akdeniz karakterli tarım, bağlar ve kenarlarda tepeler California Central Valley lehine olabilir.	Central Valley	vineyard	bağ|vadi kenarı tepeler
+CA	hHgh	dil	Yoğun yerel Fransızca Québec veya New Brunswick'in bazı kesimlerini destekler; federal çift dilli levhalar ülke genelinde görülebilir.	Québec / New Brunswick	glyph	Français|English / Français
+CA	iAnh	yol_numarasi	Yeşil Trans-Canada kalkanı birçok eyalette ortak kullanılır; tek başına eyalet belirlemez.		sign	Trans-Canada|yeşil kalkan
+CA	a1P6	altyapi	Kilometre işaretinin altındaki beyaz kare Ontario lehine bir ayrıntıdır.	Ontario	waystone	altta beyaz kare
+CA	wU9H	levha	Hız levhasının altındaki siyah kutuda beyaz km/h veya begins yazısı Ontario lehine olabilir.	Ontario	sign	MAXIMUM|km/h|begins
+CA	GAxI	altyapi	İki siyah bantlı beyaz silindirik yol dikmeleri Alberta'da kavşaklarda görülebilir.	Alberta	bollard	beyaz silindir|iki siyah bant
+CA	GjWG	altyapi	Siyah-gri boyalı yol dikmesi ve altındaki turuncu çizgi Manitoba lehine olabilir.	Manitoba	bollard	siyah|gri|turuncu çizgi
+CA	8sEO	altyapi	İnce, hafif eğri gövde ve aralıklı siyah bantlar British Columbia yol dikmelerini destekler.	British Columbia	bollard	ince eğri gövde|siyah bantlar
+CA	X21k	altyapi	Bariyere bağlı uzun ince beyaz çubuğun tepesindeki kırmızı veya yeşil reflektör Québec lehinedir.	Québec	bollard	bariyere bağlı|kırmızı / yeşil reflektör
+CA	dCuR	altyapi	Levha direğinin üstündeki sarı yangın musluğu işaretleyicisi Québec lehine olabilir; Edmundston istisnası vardır.	Québec	pole_label	sarı musluk işaretleyicisi
+CA	pK0p	direk	Trafo kutusunun yola dönük oluşu British Columbia veya New Brunswick'i destekleyebilir; kavşak düzenleri kontrol edilmelidir.	BC / New Brunswick	axes	trafo yüzü → yol
+CA	W97X	direk	Trafoların yola yaklaşık 45 derece açıyla yerleşmesi Prince Edward Island veya Nova Scotia lehine olabilir.	PEI / Nova Scotia	angle	45°
+CA	L8XW	direk	Ardışık direklerde 1+2 ve 2+1 izolatör düzeninin dönüşmesi Saskatchewan lehine olabilir; Manitoba'da da seyrek görülebilir.	Saskatchewan	pole_insulator	1 + 2|2 + 1
+CA	UjZq	direk	İki sarkık izolatörlü direk üstleri Manitoba için destekleyici olabilir.	Manitoba	pole_insulator	iki sarkık izolatör
+CA	vONr	direk	Siyah-sarı dikey etiketteki küçük Q harfi Québec lehine bir ayrıntıdır.	Québec	pole_label	Q|siyah-sarı etiket
+MX	gtmC	telefon	Alan kodunun ilk hanesi coğrafi daraltma için kullanılabilir; tam kod tablosuyla doğrulanmalıdır.		sequence	alan kodu → bölge|tam kodu kontrol et
+MX	sf65	adres	Sokak levhasının altındaki posta kodu eyaleti daraltabilir; eyalet adlarının alfabetik düzeniyle ilişkilidir.		code	posta kodu|eyalet kontrolü
+MX	QJWC	peyzaj	Yassı oval yapraklı Opuntia kaktüsleri merkezde daha sık, güney ve kıyılarda daha seyrek olabilir.	Merkez	cactus	yassı oval parçalar
+MX	X6cJ	peyzaj	Geniş ve kıvrık yapraklı pulque agavları orta plato ve San Luis Potosí lehine olabilir.	Orta plato	agave	geniş kıvrık yaprak
+MX	ORWw	peyzaj	Sıralar hâlindeki mavi agav tarlaları Jalisco ve Nayarit lehinedir.	Jalisco / Nayarit	agave	mavi agav sıraları
+MX	Rr0V	peyzaj	Dallanan tek gövde üstündeki sivri yaprak rozetleri ağaç yukkasını gösterir; San Luis Potosí-Zacatecas çevresini destekleyebilir.	San Luis Potosí / Zacatecas	yucca	dallı gövde|sivri rozet
+MX	u1UV	peyzaj	İri, oluklu ve çok kollu cardón kaktüsleri Baja California yarımadasını destekler.	Baja California	cactus	iri kollu cardón
+MX	3nP6	peyzaj	Ana gövdeden çıkan kısa kıvrık kollarıyla saguaro kaktüsü batı Sonora lehinedir.	Batı Sonora	cactus	kısa kıvrık kollar
+MX	gyjK	peyzaj	Yere yakın noktadan çok sayıda ince dik gövde çıkaran organ borusu kaktüsleri Sonora lehinedir.	Sonora	cactus	çok sayıda dik gövde
+MX	8Ipc	peyzaj	Şeker kamışı ülke içinde özellikle Veracruz lehine olabilir; başka eyaletlerde de yetişir.	Veracruz	field	şeker kamışı
+MX	jCer	peyzaj	Büyük Hindistan cevizi palmiyesi kümeleri Guerrero ve Colima kıyılarını destekleyebilir.	Guerrero / Colima	palm	kıyı palmiye kümeleri
+MX	Ok3w	peyzaj	Güneş gibi yelpaze taçlı sabal palmiyeleri doğu kıyısı, Yucatán veya Nayarit lehine olabilir.	Doğu kıyısı / Yucatán / Nayarit	palm	yelpaze taç
+MX	AkFp	peyzaj	Yağ palmiyesi plantasyonları özellikle Chiapas ve yakın sınır bölgelerini destekler.	Chiapas	palm	yağ palmiyesi sıraları
+MX	Cits	peyzaj	Uzun, dar ve düzensiz uzuvlu boojum ağaçları Baja California'nın güney yarısı lehine olabilir.	Baja California güney yarısı	trees	ince düzensiz boojum gövdesi
+GT	HmBj	peyzaj	Çok düz ve yoğun tarımlı arazi Guatemala'nın güney kıyı ovasını destekler.	Güney	flat	yoğun tarımlı düz ova
+GT	rIJc	peyzaj	Belirgin dağlık arazi ülkenin orta kuşağını destekler.	Merkez	mountain	orta kuşak dağları
+GT	gNVA	peyzaj	Düzlüğün içinde hafif tepeler görülmesi, güneyin çok düz ovalarına karşı kuzeyi destekleyebilir.	Kuzey	grass	hafif dalgalı ova
+GT	urVz	peyzaj	Yağ palmiyesi plantasyonları güneybatı veya merkez dağlarının kuzeyini destekler.	Güneybatı / merkez kuzeyi	palm	yağ palmiyesi sıraları
+GT	wuun	direk	Bütünüyle yeşil boyalı elektrik direkleri çoğunlukla güneydoğuda görülür; doğu ve kuzeydoğuda istisnalar vardır.	Güneydoğu	pole_band	yeşil gövde
+GT	7t14	adres	Yeşil direkteki beyaz plakanın ilk iki karakteri yerel yol koduna bağlanabilir.		pole_label	ilk iki karakter|yol kodu
+GT	VLvK	telefon	2 ile başlayan yerel telefon numaraları Guatemala City lehinedir.	Guatemala City	sequence	2…|Guatemala City
+GT	acEC	telefon	6 ile başlayan yerel telefon numaraları Guatemala ili lehinedir; 3, 4 ve 5 mobil grupları aynı bölgesel çıkarımı vermez.	Guatemala ili	sequence	6…|3 / 4 / 5 bölgesel değil
+GT	hIlm	peyzaj	Dağlar ve volkanlarla çevrili iri göl Lago de Atitlán lehinedir.	Atitlán	lake	dağlarla çevrili göl
+GT	QYdU	altyapi	İki siyah çizgili küçük beyaz yol dikmeleri Quetzaltenango'nun kuzeydoğusundaki Yol 1 lehine olabilir.	Yol 1 / Quetzaltenango	bollard	beyaz|iki siyah çizgi
+GT	eusx	yol_numarasi	Hafif dalgalı arazide tam kuzey-güney doğrultusu PET-11'in Las Pozas güneyini destekleyebilir.	PET-11	axes	K–G doğrultusu|PET-11
+GT	lw5V	altyapi	Beton kaplamalı bölünmüş yol Escuintla ile kıyı arasındaki CA9 lehine olabilir.	CA9	road_bump	bölünmüş beton yol
+GT	xmWF	mimari	Birden çok büyük Maya tapınağının bulunduğu trekker alanı Tikal lehinedir; başka arkeolojik alanlar da vardır.	Tikal	temple	basamaklı taş tapınaklar
+GT	Wu24	sokak	Beyaz dikdörtgen etiketteki electricista yazısı Guatemala City için yerel bir ayrıntı olabilir.	Guatemala City	glyph	electricista
+BR	otjB	telefon	İki haneli DDD alan kodu parantez içinde bulunabilir; başında alan kodu olmayan yerel numara bölgeyi vermez.		sequence	(DD)|alan kodu
+BR	avhC	yol_numarasi	Eyalet yol numarasının başındaki iki harf eyalet kısaltmasıdır; BR ise federal yol ağına işaret eder.		code	SP-123|BR-101
+BR	sjAl	adres	CEP posta kodunun ilk iki rakamı bölgesel daraltmada kullanılabilir; dizilim São Paulo'dan güney yönüne saat tersinde ilerler.		code	CEP|ilk iki rakam
+BR	cZMu	peyzaj	Dikenli çalılar, sukulentler ve kuru toprak kuzeydoğudaki Caatinga lehinedir; yağışlı mevsimde çalılar yeşerebilir.	Caatinga	shrub	dikenli kuru çalı
+BR	BuMI	peyzaj	Çok sık tropikal orman Amazon kuşağını destekler; açık otlaklı kesimler de bulunduğu için tek görünüm beklenmemelidir.	Amazon	forest	tropikal sık orman
+BR	aYGO	peyzaj	Yolun etrafından dolaşmak yerine aştığı küçük çayırlık tepeler Acre lehine olabilir; Pará'da benzer kesimler vardır.	Acre	grass	yolun aştığı küçük tepeler
+BR	rQrQ	peyzaj	İnce kümeli otların kapladığı açık düzlük ve uzaktaki iri dağlar Roraima lehine olabilir.	Roraima	grass	kümeli ince ot|uzak dağ
+BR	vUCq	peyzaj	Yeşil tarım ve çayır arazileri Rio Grande do Sul lehine olabilir; Uruguay benzerliği ayrıca kontrol edilmelidir.	Rio Grande do Sul	field	yeşil açık tarla
+BR	ejN1	peyzaj	Çayırlı yuvarlak tepeler Minas Gerais, Rio de Janeiro veya Espírito Santo kuşağını destekleyebilir.	Güneydoğu	grass	yuvarlak çayırlı tepeler
+BR	OvbB	peyzaj	İri çıplak kaya yüzeyli dağlar Espírito Santo ve çevresini destekleyebilir.	Espírito Santo	mountain	iri açık kaya yüzeyi
+BR	JlDz	peyzaj	Yatay katmanlı dalların yalnız uçlarında yaprak bulunan Paraná çamları güney eyaletlerini destekler.	Paraná / Santa Catarina / RS	conifer	yatay katlı dallar
+BR	X9sq	peyzaj	Yelpaze yapraklı ve alt gövdesi dikenli carnaúba palmiyesi Ceará, Piauí veya Rio Grande do Norte lehinedir.	Kuzeydoğu	palm	yelpaze yaprak|alt gövdede diken
+BR	j038	peyzaj	Çok ince gövdeli ve sarkık yaprakçıklı açaí palmiyeleri özellikle Belém ve Amazon çevresini destekler.	Belém / Amazon	palm	ince gövde|sarkık yaprak
+BR	ipTk	peyzaj	Çok uzun yol kenarı otları Tocantins, Goiás, Bahia ve Minas Gerais kuşağında görülebilir.	Merkez	grass	çok uzun ot
+AR	ouvs	direk	Ahşap A biçimli elektrik direkleri Arjantin lehine ayırt edici bir yapı olabilir.		pole_triangle	ahşap A direk
+AR	bekw	altyapi	Bariyer üzerindeki küçük dikdörtgen sarı veya kırmızı reflektörler Arjantin'de görülür; Uruguay ile destek biçimi karşılaştırılır.		barrier	sarı / kırmızı reflektör
+AR	VfW1	peyzaj	İri dağ sıraları ülkenin uzak batısını destekler; doğuda dağ görülmesi daha seyrektir.	Batı	mountain	batı dağ kuşağı
+AR	46I8	peyzaj	Belirgin kırmızı toprak Misiones lehinedir; Brezilya sınır görünümüyle karışabilir.	Misiones	soil	kırmızı toprak
+AR	fy4M	peyzaj	Kumlu toprak ile alçak ağaç ve çalı bolluğu Chaco veya Formosa lehine olabilir.	Chaco / Formosa	shrub	kumlu zemin|alçak ağaç
+AR	KgOC	peyzaj	Yol kenarındaki küçük göller Buenos Aires eyaletinin bazı düz kesimlerinde görülebilir.	Buenos Aires	lake	küçük yol kenarı gölü
+AR	xvu6	altyapi	Kızılımsı yol kaplaması ile uzun iğnemsi otlar San Luis lehine olabilir.	San Luis	road_red	kızıl kaplama|uzun ot
+AR	BOTl	peyzaj	Düz ve neredeyse çıplak kurak arazi orta-güney Patagonya lehinedir.	Orta güney	flat	çıplak düz bozkır
+AR	WFi2	peyzaj	Düz otluklar ve az sayıdaki alçak çalı Tierra del Fuego veya güneydoğu Santa Cruz lehine olabilir.	Tierra del Fuego / GD Santa Cruz	grass	alçak çalılı düz otluk
+AR	IrVr	peyzaj	Geniş düzenli ağaç plantasyonları Entre Ríos lehine olabilir; Uruguay ve Brezilya'da da benzerleri vardır.	Entre Ríos	forest	düzenli ağaç sıraları
+AR	HSWC	peyzaj	Geniş kayın ormanları Tierra del Fuego lehinedir.	Tierra del Fuego	forest	kayın ormanı
+AR	2ZIl	peyzaj	Şamdan biçimli iri cardón kaktüsleri yüksek kuzeybatı eyaletlerini destekler.	Kuzeybatı	cactus	şamdan biçimli kaktüs
+AR	HidJ	peyzaj	Uzun kümeli saplar ve beyaz tüylü çiçek başları pampas otunu gösterir; Pampas kuşağını destekleyebilir.	Pampas	grass	beyaz tüylü başak
+AR	uYP9	peyzaj	Büyük şeker kamışı plantasyonları özellikle Tucumán lehinedir; Salta ve Jujuy'da da bulunur.	Tucumán	field	şeker kamışı sıraları
+CL	JwjE	yol_numarasi	Bölgesel yol kodunun ilk harfi genel olarak kuzeyde A'dan güneyde Y'ye ilerler.		sequence	kuzey A → güney Y
+CL	DDG0	peyzaj	Neredeyse bitkisiz kum ve çıplak kaya kuzeydeki Atacama kuşağını destekler.	Atacama	soil	bitkisiz kum ve kaya
+CL	UfwZ	peyzaj	Yuvarlak aşınmış kumlu dağlar ve aradaki vadiler Arica y Parinacota lehine olabilir.	Arica y Parinacota	mountain	yumuşak kumlu dağ biçimi
+CL	8vz6	peyzaj	Pürüzlü ve kayalık dağlar Atacama ile kuzey Coquimbo'yu destekler.	Atacama / kuzey Coquimbo	mountain	pürüzlü kayalık dağ
+CL	ylGg	peyzaj	Nispeten kuru iklimde okaliptüs plantasyonları güneybatı Valparaíso lehine olabilir.	GB Valparaíso	trees	okaliptüs plantasyonu
+CL	rsYl	peyzaj	Kuru tepeler ve seyrek çalılarla yarı kurak görünüm Santiago çevresine uygundur.	Santiago	shrub	kuru tepe|seyrek çalı
+CL	2h86	peyzaj	Santiago çevresinden daha yeşil Akdeniz tarımı ve bağlar Maule lehine olabilir.	Maule	vineyard	Akdeniz bağı
+CL	1mL6	peyzaj	Sık iğneli radiata çamı plantasyonları özellikle Biobío lehinedir.	Biobío	conifer	radiata çamı
+CL	dcv9	altyapi	İki yanında sık ağaç bulunan dar yollar Biobío ve Araucanía'da görülebilir.	Biobío / Araucanía	forest	dar yol|iki yanda ağaç
+CL	Jl4B	peyzaj	Sert katlı dallı araucaria ağaçları uzak doğu Araucanía lehinedir; Arjantin tarafında da bulunurlar.	Doğu Araucanía	conifer	araucaria|katlı dallar
+CL	Dq9Y	peyzaj	Yeşil dalgalı tarım arazisi Chiloé adasını destekleyebilir; tek başına ada kanıtı değildir.	Chiloé	field	yeşil dalgalı tarla
+CL	Gw6y	peyzaj	Çok iri lahana benzeri yapraklı Şili ravendi Chiloé ve karşı anakarada görülebilir.	Chiloé çevresi	leaves	çok iri geniş yaprak
+CL	C3HY	peyzaj	Yeşil vadiler ve kayalık dağlar güney Los Lagos veya kuzey Aysén lehinedir.	Güney Los Lagos / kuzey Aysén	valley	yeşil vadi|kayalık dağ
+CL	CYSq	peyzaj	Turuncu-kırmızı sonbahar bitki örtüsü güney Aysén'in bazı çekimlerinde görülür; mevsimseldir.	Güney Aysén	forest	sonbahar rengi|mevsimsel
+PE	ztvL	yol_numarasi	Ana yol numaraları genel olarak kuzeyden güneye artar; 1, 3 ve 5 birden çok bölgeden geçen uzun koridorlardır.		sequence	kuzey → güney|1 / 3 / 5 uzun koridor
+PE	IidK	peyzaj	Kumlu toprakla yeşil veya kurumuş çalılar Tumbes çevresindeki tali yolları destekleyebilir.	Tumbes	shrub	kumlu zemin|çalı
+PE	40vq	peyzaj	Az çalılı ve çoğunlukla düz kuru arazi güneybatı Piura lehinedir.	GB Piura	flat	az çalılı kuru düzlük
+PE	OFne	peyzaj	Piura kentinin kuzeybatısında benzer kuru çalılıkların arasında belirgin tepeler görülebilir.	KB Piura	shrub	kuru çalı|daha tepeli
+PE	CeBf	peyzaj	Kıyı tarım alanlarındaki uzun palmiyeler özellikle Lima'nın kuzeyini destekleyebilir.	Lima kuzeyi	palm	kıyı tarımı|uzun palmiye
+PE	j7qH	peyzaj	Zeytin plantasyonları uzak güneyde Tacna lehinedir.	Tacna	olive	zeytin sıraları
+PE	Fr59	peyzaj	Geniş şeker kamışı tarlaları kuzey kıyısında Chiclayo-Trujillo kuşağını destekler.	Chiclayo / Trujillo	field	şeker kamışı
+PE	CeXj	peyzaj	Düzenli muz tarımı ülkenin kuzey yarısındaki kıyı tarım alanlarını destekler.	Kuzey kıyısı	banana	muz sıraları
+PE	e8pi	peyzaj	Dağlar arasındaki çok düz yüksek otlak Puno veya Chinchaycocha Gölü çevresini destekleyebilir; Bolivya ile karışabilir.	Puno / Chinchaycocha	grass	yüksek düz otlak
+PE	j9zr	mimari	Alçak ot, köylerde taş duvarlar ve kahverengi kerpiç yapılar Titicaca'nın güney çevresini destekleyebilir.	Titicaca güneyi	house_brick	kerpiç|taş duvar
+PE	mbNm	peyzaj	Çalı ve küçük ağaçlı dağ yamaçları uzak kuzeye uygundur; kıyıya ve Ekvador sınırına yaklaştıkça kuruyabilir.	Uzak kuzey	mountain	çalılı dağ yamacı
+PE	Bs5J	peyzaj	Düzenli çam plantasyonları çöl kıyısı veya Amazon yerine yüksek iç bölgeleri destekler.	Yüksek iç bölgeler	conifer	çam plantasyonu
+PE	Zzyx	peyzaj	Tropikal yeşil bitki örtülü orta yükseklikte dağlar Tarapoto çevresini destekleyebilir.	Tarapoto	mountain_forest	yeşil orta dağ
+PE	5e7H	peyzaj	Yamaçtaki çıplak kaya çıkıntıları Junín'den Ayacucho yönüne yüksek iç kuşakta görülebilir.	Junín / Ayacucho	mountain	çıplak kaya çıkıntısı
+BO	1ybL	peyzaj	Yüksek ve geniş çayırlık plato batıdaki Altiplano lehinedir; Peru'da da devam eder.	Altiplano	grass	yüksek plato
+BO	KhV3	peyzaj	Daha yeşil yüksek otlaklar kuzey Altiplano'da La Paz-El Alto çevresini destekleyebilir; çekim mevsimi kontrol edilir.	Kuzey Altiplano	grass	daha yeşil yüksek otlak
+BO	Z8Ei	peyzaj	Çok kuru Altiplano görünümü Oruro ve Şili yönündeki güneybatı yollarını destekleyebilir.	Güney Altiplano	soil	çok kuru plato
+BO	EPdA	peyzaj	Desaguadero-Guaqui arasındaki Ruta 1 üzerinde Titicaca Gölü yolun kuzeyinde kalır.	Ruta 1 / Titicaca	lake	kuzeyde Titicaca
+BO	xLWH	peyzaj	Düz tropikal tarım arazisi ve pembemsi toprak Andların doğusu, özellikle Santa Cruz lehinedir.	Santa Cruz	soil	pembemsi zemin|tropikal düzlük
+BO	ZO0c	altyapi	Düzenli taş sıralı döşeme yollar özellikle Cochabamba'nın içi ve güneydoğusunda yoğunlaşır.	Cochabamba	cobble	taş döşeli yol
+BO	WzWu	peyzaj	Kıvrımlı vadilere yerleşen, sokakları dik ve çevresi yeşil yamaçlı kent La Paz lehinedir.	La Paz	valley	dik kent vadisi
+BO	N4Rl	peyzaj	Sarı-bej ve sütun gibi aşınmış kumtaşı yamaçları La Paz için ayırt edici olabilir.	La Paz	ridge	sarı-bej aşınma sütunları
+BO	K0y8	mimari	Düz, tozlu ve ızgara sokaklı yüksek platoda yoğun yarım kalmış kırmızı tuğla yapılar El Alto lehinedir.	El Alto	house_brick	düz plato|yoğun tuğla
+BO	RTyP	mimari	Çok renkli ve gösterişli Neo-Andean cepheler El Alto lehine güçlü bir yerel mimari ayrıntıdır.	El Alto	house_color	çok renkli geometrik cephe
+BO	Cx1O	peyzaj	Geniş düz vadinin kuzeyindeki belirgin dağ duvarı Cochabamba lehinedir.	Cochabamba	valley	kuzeyde dağ duvarı
+BO	EDdZ	peyzaj	Çok kuru düz kent arazisinin batısındaki iri kuru tepe Oruro lehine olabilir.	Oruro	mountain	batıda kuru tepe
+BO	tbQH	mimari	Tarihî merkezde beyaz duvarlar ve turuncu kiremit çatılar Sucre lehinedir.	Sucre	house_roof	beyaz duvar|turuncu çatı
+BO	hZLQ	peyzaj	Yüzeyi madencilikle açılmış iri piramit biçimli Cerro Rico dağı Potosí lehinedir.	Potosí	mountain	Cerro Rico|piramit dağ
+CO	A1PS	peyzaj	Beyaz kumlu zemin ve kurak görünüm ülkenin kuzey kıyı bölgelerini destekleyebilir.	Kuzey	soil	beyaz kum|kurak arazi
+CO	mZY9	peyzaj	Andların doğusundaki açık tropikal otlak, seyrek ağaç ve mevsimsel su Llanos lehinedir.	Llanos	grass	tropikal açık otlak
+CO	fexW	direk	Uzun sarı bölümün üst-altındaki kısa siyah bantlar Antioquia lehinedir; Córdoba'da da bulunabilir.	Antioquia	pole_band	siyah|uzun sarı|siyah
+CO	AsK1	peyzaj	Düz arazideki şeker kamışı tarlaları Cauca Irmağı vadisinde Valle del Cauca lehine olabilir.	Valle del Cauca	field	şeker kamışı
+CO	44Li	altyapi	Çok kuru dümdüz yolda doğudaki paralel demiryolu Uribia-Puerto Bolívar koridorunu destekler.	La Guajira	tracks	doğuda demiryolu|kuru düz yol
+CO	4oTi	altyapi	Sığ sular arasındaki dar kara şeridi ve kuzeyde deniz Ruta 90'ın Barranquilla-Ciénaga kesimini destekler.	Ruta 90	lake	iki yanda sığ su|kuzeyde deniz
+CO	kWTr	adres	Sokak adlarının yazıldığı küçük beton kavşak babaları Barranquilla lehine olabilir.	Barranquilla	waystone	Carrera 42|Calle 68
+CO	5AfA	altyapi	Yol kenarındaki uzun beton bloklar Leticia'nın kuzey yolunu tanımaya yardımcı olabilir.	Leticia kuzeyi	barrier	uzun beton bloklar
+CO	PQZi	direk	Yeşil lambadaki trapez sac destek Providencia lehine olabilir; destek biçimi Barranquilla'da da görülür.	Providencia	streetlight	yeşil|trapez sac destek
+EC	cF1l	altyapi	Kırmızı çift bant veya siyah alan üzerinde çift kırmızı reflektör taşıyan yol dikmeleri Ekvador'da görülebilir.		bollard	çift kırmızı reflektör
+EC	8XgY	altyapi	Beton panelli yollar Ekvador'da sık rastlanabilen bir kaplama türüdür.		road_bump	beton paneller
+EC	4F5m	yol_numarasi	Yeşil kilometre işaretinde Ekvador'a özgü yol kalkanı bulunabilir.		waystone	yeşil|yol kalkanı
+EC	r9a6	mimari	Gri blok duvarlar ve metal çatılar görülebilir; Peru ve Bolivya'daki yaygın kırmızı tuğlayla karşılaştırılır.		house_brick	gri blok|metal çatı
+EC	ifrx	altyapi	Kent içi döşemede altıgen taşlar görülebilir.		cobble	altıgen taş
+EC	g3pY	peyzaj	And dağ kuşağı ülkenin ortasından geçer; doğu ve batıda daha alçak araziler bulunur.	Merkez	mountain	ortada Andlar
+EC	4Cwf	peyzaj	Muz plantasyonları özellikle güneybatı lehinedir.	Güneybatı	banana	muz plantasyonu
+EC	ohfM	peyzaj	Çok kuru kıyı manzarası Guayaquil-Manta arasını destekleyebilir.	Guayaquil / Manta	soil	çok kuru kıyı
+EC	dewU	peyzaj	Çok düz tarım arazisi Guayaquil çevresindeki E25 ve E48 kesimlerini destekleyebilir.	Guayaquil	flat	çok düz ova
+EC	T07k	peyzaj	Tropikal yeşil fakat belirgin tepeli görünüm, düz Amazon arazisine karşı Esmeraldas lehine olabilir.	Esmeraldas	mountain_forest	tropikal tepeler
+EC	blv0	peyzaj	Yarı kurak dağ arazisinde çam bolluğu Chimborazo lehinedir.	Chimborazo	conifer	yarı kurak|çam
+EC	QajZ	direk	Oval, içi görünen delikli beton direkler özellikle Loja lehinedir; komşu illerde de bulunur.	Loja	pole_holes	oval gövde delikleri
+EC	6GsD	altyapi	Siyah-sarı boyalı bariyerler Guayas lehine olabilir.	Guayas	barrier	siyah|sarı
+EC	N2lV	peyzaj	Volkanik zemin, kısa çalılar ve kraterler Galápagos trekker alanlarını destekleyebilir; anakaradan uzaktadır.	Galápagos	crater	volkanik zemin|krater
+UY	07Np	levha	Kalın beyaz ahşap levha direğinin arkasında dört adede kadar dikdörtgen oyuk görülebilir.		pole_holes	beyaz ahşap|arka oyuklar
+UY	ZQG4	yol_cizgisi	İki sarı sürekli çizginin arasında kesik beyaz çizgi Uruguay için ayırt edici bir düzen olabilir.		road_triple	sarı|kesik beyaz|sarı
+UY	HRMl	altyapi	Bariyer taşıyıcısının üç kenarlı kesitine ek olarak içeri kıvrılan iki uç bulunabilir; Arjantin desteğiyle karşılaştırılır.		profile	üç kenar|içe kıvrılan uçlar
+UY	rYkI	levha	Sarı zemindeki siyah viraj okları, komşu Arjantin'in kırmızı-beyaz oklarından ayrılır.		chevron	sarı|siyah
+UY	lQlm	peyzaj	Pembe-kırmızı toprak Uruguay'ı destekleyebilir; sınırdaki Brezilya ve Arjantin bölgelerinde de bulunur.		soil	pembe-kırmızı
+UY	FChw	peyzaj	Kısa ve kalın gövdeli palmiyeler bazı kırsal alanlarda görülebilir.		palm	kısa kalın gövde
+UY	sGGa	peyzaj	Çıplak kayalı yüksekçe tepeler ve sık çalılar Minas çevresini destekler.	Minas	mountain	çıplak kayalı tepe
+UY	RpLA	peyzaj	Koyu topraklı, belirgin çıplak kayası az tepeler uzak kuzey lehine olabilir.	Uzak kuzey	mountain	koyu zemin|az çıplak kaya
+UY	MSWj	peyzaj	Çok yoğun ağaç plantasyonları kuzey ve kuzeybatıyı destekleyebilir.	Kuzey / kuzeybatı	forest	yoğun düzenli ağaç sıraları
+UY	D8A0	peyzaj	Olağan hafif dalgalanmaların kaybolduğu çok düz arazi Lagoa Mirim-Brezilya sınırı lehinedir.	Güneydoğu	flat	çok düz sınır ovası
+UY	nX58	altyapi	Uzun bölünmüş ana yolların çoğu Montevideo çevresindedir; Ruta 1, IB ve 5 koridorları karşılaştırılır.	Montevideo çevresi	road_bump	bölünmüş yol
+UY	prxs	sokak	Siyah çöp kutusundaki turuncu kapak Rocha ili lehine olabilir; yalnız siyah gövde yeterli değildir.	Rocha	box	siyah kutu|turuncu kapak
+UY	CX3t	mimari	Kumlu sahil yanındaki çok katlı modern tatil apartmanları Punta del Este lehinedir.	Punta del Este	house_tall	sahil|yüksek apartman
+UY	xQPs	mimari	Küçük adadaki terk edilmiş yapılar ve deniz feneri Isla de Flores trekker alanı lehine olabilir.	Isla de Flores	lighthouse	terk edilmiş yapı|fener
+GB	0Ton	yol_cizgisi	Kent içi yol kenarındaki çift sarı çizgi park kısıtlamasını gösterir; İrlanda'da da bulunur.		road_double_edge	kenarda çift sarı
+GB	REyn	yol_cizgisi	Uzun beyaz kesiklerin aralarında yol reflektörleri bulunması Birleşik Krallık lehine olabilir.		road_reflectors	uzun kesik|arada reflektör
+GB	ecrT	altyapi	Altı ve üstü siyah, ortası beyaz yuvarlak yol dikmesinde önde kırmızı, arkada beyaz reflektör görülebilir.		bollard	siyah-beyaz-siyah|kırmızı ön
+GB	WwjT	direk	Ahşap direğe takılı ince yatay tırmanma çubukları görülebilir; İrlanda'da da yaygındır.		pole_steps	ahşap|tırmanma çubukları
+GB	WwWL	sokak	Alçakta duran, iki küçük ayakla taşınan beyaz zeminli siyah yazılı sokak levhaları görülebilir.		street_low	beyaz levha|iki kısa ayak
+GB	UeRJ	direk	Sarı elektrik uyarı etiketinde yıldırımın çarptığı insan figürü, İrlanda'nın yalnız yıldırımlı etiketinden ayrılabilir.		warning_person	yıldırım|insan figürü
+GB	IJy2	altyapi	Yaya geçidindeki siyah-beyaz direğin tepesinde sarı küre lamba görülebilir; İrlanda'da da kullanılır.		globe_light	siyah-beyaz direk|sarı küre
+GB	iLwq	sokak	Sokak adının siyah, posta kodu ve borough adının kırmızı yazılması Londra levhalarını destekler.	Londra	street_arrow	siyah sokak adı|kırmızı posta kodu
+GB	aUlL	mimari	Ortak yan duvarlı bitişik sıra evler yerleşim dokusunda sık görülebilir.		house_row	ortak yan duvarlar
+GB	UmZq	mimari	Bir bacanın üstünde birden çok yuvarlak tuğla renkli baca başlığı görülebilir.		chimney	çoklu baca başlığı
+GB	wdhk	mimari	Siyah ahşap çerçeveli beyaz duvarlar bazı geleneksel veya taklit yapılarda görülebilir.		house_frame	siyah iskelet|beyaz dolgu
+GB	rm9B	peyzaj	Yarı çıplak iri dağlar ve açık fundalık Scottish Highlands lehinedir; kahverengi ton çekim mevsimine bağlı olabilir.	Scottish Highlands	mountain	açık fundalık|iri dağ
+GB	Jiou	levha	Baklava biçimli Passing Place levhası özellikle İskoçya'daki dar yol geçiş ceplerini destekler.	İskoçya	sign	Passing Place|baklava biçimi
+GB	QHOv	yol_numarasi	A ve B yol numaralarının ilk hanesi bölgesel ağla ilişkilidir; Kuzey İrlanda numaraları aynı ada şemasına zorlanmaz.		code	A380|B3217|bölgesel ağ
+IE	Iiqc	mimari	Krem beyaz duvarlar ve koyu çatılar sık görülebilir; bazen köşeler gri taşla çevrilidir.		house_roof	krem duvar|koyu çatı
+IE	7jug	dil	İngilizce yer adına eşlik eden italik İrlandaca, resmî yön levhalarında önemli bir dil ipucudur.		glyph	English|Gaeilge
+IE	liz2	direk	Sarı elektrik uyarı etiketi yıldırım taşıyıp çarpılan insanı göstermeyebilir; Birleşik Krallık etiketiyle karşılaştırılır.		warning_person	yıldırım|insan figürü yok
+IE	FO2a	altyapi	Yeşil-beyaz yol dikmeleri İrlanda lehine olabilir; tümüyle ülkeye özgü değildir.		bollard	yeşil|beyaz
+IE	wBpf	altyapi	Yuvarlatılmış köşeli kırsal metal kapılar İrlanda lehinedir; Kuzey İrlanda'da da yaygındır.		gate	yuvarlak köşe
+IE	Gvq4	altyapi	Çok dar kırsal yolun ortasında devam eden ot şeridi boreen tipi yola işaret edebilir.		tracks	ortada ot şeridi
+IE	Kiq5	direk	Ahşap elektrik direğindeki ince yatay tırmanma çubukları görülebilir; Birleşik Krallıkla ortaktır.		pole_steps	ahşap|yatay basamak
+IE	Ottv	yol_cizgisi	Kent kenarındaki çift sarı çizgiler park yasağını belirtebilir; Britanya'dan ayırıcı değildir.		road_double_edge	çift sarı kenar
+IE	koXg	altyapi	Siyah-beyaz direk üstünde sarı küreli yaya geçidi lambası görülebilir.		globe_light	sarı küre|şeritli direk
+IE	N93o	yol_numarasi	Üç haneli bölgesel yol numarasının ilk hanesi ada içinde bölgesel kümelenme gösterir.		code	R123|ilk hane bölgesel
+IE	2Zr0	peyzaj	Yabanıl otlu, kayalık ve engebeli kıyı arazisi batı kıyısını destekler; Wicklow benzeri iç dağlar da vardır.	Batı kıyısı	mountain	kayalık kıyı|yabanıl ot
+IE	k4AI	peyzaj	Düz tepeli iri dağlar kuzey Sligo ve Leitrim lehine olabilir.	Sligo / Leitrim	mesa	düz tepeli dağ
+IE	Y78L	peyzaj	Geniş açık gri kireçtaşı yüzeyleri Burren karst arazisini destekler.	Burren	soil	gri çıplak kireçtaşı
+IE	R9jd	peyzaj	Büyük kent içinde belirgin dik sokaklar Cork lehine destekleyici olabilir.	Cork	ridge	dik kent sokakları
+FR	3Q5x	adres	Beş haneli posta kodunun ilk iki hanesi genellikle departmanı gösterir; plakanın sağındaki departman tercihi konumu kanıtlamaz.		code	posta kodu ilk 2|plaka tercihi ≠ konum
+FR	k4sk	sokak	Kırmızı-sarı Occitan haçı ve şeritli bölge logosu Occitanie altyapısında görülebilir.	Occitanie	logo_cross	kırmızı-sarı|Occitan haçı
+FR	A0j5	sokak	Yatay kırmızı-sarı şeritli yerel arma Pyrénées-Orientales lehine olabilir; dik şeritli Provence varyantıyla karıştırılmaz.	Pyrénées-Orientales	stripes	yatay kırmızı-sarı
+FR	Ducm	altyapi	Bordo-kızıl yol kaplaması Paris-Dijon kuşağında daha sık olabilir; Normandiya gibi istisnalar vardır.	Paris / Dijon	road_red	bordo kaplama
+FR	rGE0	levha	Koyu yeşil levha arkası ve direği Bretagne veya Paris çevresini destekleyebilir; ülkenin başka yerlerinde de görülür.	Bretagne / Paris	sign_back	koyu yeşil arka|koyu yeşil direk
+FR	6TPW	yol_numarasi	Üst simge veya ondalık uzantılı D yol numarası Eure-et-Loir lehine olabilir; D134.10 gibi harita gösterimleri vardır.	Eure-et-Loir	code	D134.10|D121.9
+FR	jkin	levha	Hem direği hem arka yüzü kahverengi levhalar Seine-et-Marne lehine olabilir; başka bölgelerde de örnekleri vardır.	Seine-et-Marne	sign_back	kahverengi arka|kahverengi direk
+FR	Wop3	levha	Bordo renkli yön levhası bağlantıları ve süsleri Haute-Garonne lehine olabilir.	Haute-Garonne	sign_back	bordo bağlantı
+FR	drHI	levha	Yerleşim giriş-çıkış levhalarının tek kalın blokta birleşmesi Marne lehine bir yerel biçimdir.	Marne	sign	giriş / çıkış|tek kalın blok
+FR	4ocl	sokak	Sokak levhasında belediye adının da yazması Paris metropol çevresinde sık görülebilen bir ayrıntıdır.	Paris çevresi	street_arrow	sokak adı|belediye adı
+FR	F1Hp	altyapi	Harçlı taşlardan yapılmış dikdörtgen yol kenarı blokları Akdeniz peyzajıyla birlikte Korsika'yı destekleyebilir.	Korsika	wall	dikdörtgen taş blok
+FR	xk28	peyzaj	En yüksek dağlar güneydoğu Alpler ve İspanya sınırındaki Pireneler kuşağındadır.	Alpler / Pireneler	mountain	yüksek dağ kuşağı
+FR	nPXX	peyzaj	Yolu görüşü kapatacak ölçüde çevreleyen çit bitkileri özellikle kuzeybatı ve Normandiya lehine olabilir.	Normandiya	hedge	yüksek yol kenarı çiti
+FR	lVS8	sokak	Otobüs durağı veya kilometre işaretindeki departman adı/logosu yerel idarî birimi doğrudan daraltabilir.		code	departman adı|yerel logo
+ES	CAu9	yol_numarasi	Bölgesel yol kodundaki harfler il veya özerk topluluğu daraltabilir; SG örneği Segovia'ya aittir.	Segovia örneği	code	SG|Segovia
+ES	RiC9	telefon	9 ile başlayan coğrafi sabit hatların sonraki rakamları tarihî bölgesel atamayı daraltabilir; mobil ve yeni numara planları ayrıca kontrol edilir.		sequence	9 + bölgesel rakamlar|tam kodu doğrula
+ES	NHoP	dil	Sokak adındaki carrer sözcüğü Katalanca bölgeleri, özellikle Katalonya ve Balearları destekleyebilir.	Katalanca bölgeler	glyph	carrer
+ES	lQAo	levha	Garaj geçiş yasağındaki Gual permanent yazısı Katalanca konuşulan bölgeler lehinedir.	Katalanca bölgeler	glyph	Gual permanent
+ES	rcrC	dil	Sokak adındaki kalea Bask bölgesi veya kuzey Navarra lehine olabilir.	Bask ülkesi / kuzey Navarra	glyph	kalea
+ES	NyOz	dil	Rúa sözcüğündeki vurgu Galicia lehinedir; Portekizce Rua genellikle vurgusuz yazılır.	Galicia	glyph	Rúa|Rua
+ES	7jLe	dil	A Pena veya O Burgo gibi A/O/As/Os ile başlayan yer adları Galicia lehine olabilir.	Galicia	glyph	A Pena|O Burgo|As Cruces
+ES	FDKM	peyzaj	Çok yeşil çayırlı ve çit bitkili engebeli arazi uzak kuzeyin Atlantik kuşağını destekler.	Uzak kuzey	grass	yeşil çayır|çit bitkisi
+ES	df4l	peyzaj	Açık gri kayalı yüksek dağlar ve çamlar Fransa sınırındaki Pireneleri destekler.	Pireneler	mountain_forest	gri kaya|çam
+ES	rjCb	peyzaj	Tarla ve otlakların arasındaki küçük dağlarda yoğun çam ormanı Bask ülkesi veya Navarra lehine olabilir.	Bask ülkesi / Navarra	conifer	küçük dağ|yoğun çam
+ES	JhZA	peyzaj	Çok az yükselti farkı olan tahıl tarlaları merkez Castilla y León lehinedir.	Castilla y León	field	düz tahıl ovası
+ES	lFNR	levha	Kalın siyah çerçeveli iki dilli ek levhalar Bask ülkesi ve Navarra'da görülebilir.	Bask ülkesi / Navarra	sign	iki dil|kalın siyah çerçeve
+ES	Pgs1	peyzaj	Yüksek rakımlı fakat çoğunlukla düz tarım platosu merkezdeki Meseta lehinedir; çevrede dağlar bulunur.	Meseta Central	flat	yüksek düz plato
+ES	yAfo	dil	Yerel yazıda yoğun k ve z harfleri, İspanyolca olmayan Baskça biçimleriyle birlikte Bask bölgesini destekleyebilir.	Bask ülkesi	glyph	k  z|Baskça yer adı
+PT	WrlL	dil	ã, õ ve ç içeren Portekizce yazım, İspanyolcadaki ñ ile karşılaştırılarak okunabilir.		glyph	ã  õ  ç|ñ ile karşılaştır
+PT	S7ov	dil	Sokak adındaki Rua sözcüğü Portekizceyi destekler; Galicia'daki Rúa varyantı ayrıca kontrol edilir.		glyph	Rua|Rúa
+PT	fbSP	direk	Uzun basamak aralıklı beton merdiven direklerde küçük içi görünen delikler bulunabilir.		pole_holes	uzun aralık|küçük delik
+PT	DGfn	levha	Kırmızı-beyaz avcılık işaretleri, İspanya'nın siyah-beyaz işaretleriyle karşılaştırılabilir.		sign	kırmızı|beyaz
+PT	aXLK	levha	Beyaz yön levhasındaki siyah ok genellikle dış çerçeveye değmez.		street_arrow	beyaz zemin|kenara değmeyen ok
+PT	FxrH	altyapi	Kilometre işaretinin solundaki renkli bölüm beyaz bölümden çapraz çizgiyle ayrılabilir.		waystone	sol renkli alan|çapraz ayrım
+PT	x15t	levha	Yaya geçidi levhasında beş şerit ve yüksek konumda kemer ayrıntısı görülebilir.		pedestrian	5 şerit|yüksek kemer
+PT	U3KE	altyapi	Metal bariyerde kırmızı reflektörler Portekiz lehine olabilir; İspanya'nın sarı reflektörleriyle karşılaştırılır.		barrier	kırmızı reflektör
+PT	oTO0	telefon	2 ile başlayan üç haneli sabit hat kodları bölgeseldir; 29 grubu Azorlar veya Madeira için kontrol edilir.		sequence	2xx bölgesel|29 adalar
+PT	csJJ	mimari	Küçük sivri tepeli süslü bacalar özellikle Algarve'deki Faro çevresini destekler.	Faro / Algarve	chimney	süslü sivri baca
+PT	TydI	mimari	Beyaz harçla örülmüş kare taş/blok duvarlar kuzey Portekiz lehine olabilir.	Kuzey	house_brick	kare blok|beyaz harç
+PT	1SD6	peyzaj	Açık arazide seyrek kısa mantar ve pırnal meşeleri güneydoğudaki montado görünümünü destekler.	Güneydoğu	trees	seyrek küçük meşe
+PT	Sc7E	peyzaj	Dik yamaçlarda basamaklı üzüm bağları Porto'nun doğusundaki Douro vadisini destekler.	Douro	vineyard	teraslı dik bağ
+PT	7JpO	peyzaj	Çok beyaz kumlu toprak üstündeki çam ormanları Setúbal-Sines kıyı kuşağını destekleyebilir.	Setúbal / Sines	conifer	beyaz kum|çam
+IT	BBrE	altyapi	Üçgen kesitli beyaz yol dikmesinin üstü siyah, ön reflektörü kırmızı ve arkası beyaz olabilir.		bollard	üçgen kesit|siyah üst|kırmızı ön
+IT	GY26	yol_cizgisi	Orta çizgisiz fakat iki beyaz sürekli kenar çizgili yollar İtalya'da görülebilir.		road_no_middle	beyaz kenar|orta çizgi yok
+IT	clmq	dil	Çift ünsüzler ve çok sayıda i harfi İtalyanca okumayı destekleyebilir; tek bir kısa sözcük yeterli değildir.		glyph	ss  tt  ll|i  ì
+IT	CcGf	mimari	Pastel taş duvarlar, terakota çatılar ve ahşap kepenkler sık görülebilir.		house_roof	pastel duvar|terakota çatı
+IT	Qtgc	direk	Ahşap direkteki küçük beyaz etiket İtalya'da görülebilen bir ayrıntıdır; başka ülkelerde de benzer etiketler vardır.		pole_label	küçük beyaz etiket
+IT	6adv	altyapi	Üst üste çift metal bariyerler İtalya'da sık görülebilir.		barrier	çift kat bariyer
+IT	7zlG	levha	Siyah zemin üzerindeki beyaz viraj okları İtalya'da kullanılır; Yunanistan ve bazı İspanya yollarında da vardır.		chevron	siyah|beyaz
+IT	TyCh	sokak	Sokak levhası beyaz, ince mavi çerçeveli ve siyah yazılı olabilir.		street_arrow	beyaz|ince mavi çerçeve
+IT	TXiT	levha	Yaya levhasında beş geçiş şeridi ve kemersiz sade insan figürü görülebilir.		pedestrian	5 şerit|kemersiz figür
+IT	ZxGw	dil	İtalyanca-Almanca çift dilli yer adları Güney Tirol lehine olabilir.	Güney Tirol	glyph	Italiano|Deutsch
+IT	IZSl	dil	Aynı sokak levhasında via ve rue görülmesi Aosta Vadisi lehinedir.	Aosta Vadisi	glyph	via|rue
+IT	T4R2	peyzaj	Çok düz geniş tarım ovası Po Vadisi lehine olabilir; puslu çekimler yardımcı fakat mevsimseldir.	Po Vadisi	flat	çok düz tarım ovası
+IT	zq9T	mimari	Konik taş çatılı trullo evleri özellikle Alberobello çevresindeki Itria Vadisi lehinedir.	Itria Vadisi	trullo	konik taş çatı
+IT	8uch	peyzaj	Geniş yüksek dağ sıraları ve derin vadiler kuzeydeki Alp kuşağını destekler.	Kuzey Alpler	valley	yüksek dağ|derin vadi
+DE	KfVL	peyzaj	Kuzey özellikle kuzeybatı çok düz, merkez daha tepeli, Avusturya sınırına yakın uzak güney yüksek dağlıktır.	Kuzey / merkez / güney	sequence	kuzey düz|merkez tepeli|güney Alpler
+DE	CnFf	telefon	Sabit hat alan kodlarının ilk hanesi bölgesel gruplar oluşturur; tam alan koduyla daraltma yapılmalıdır.		sequence	alan kodu|bölgesel küme
+DE	0QTU	adres	Posta kodları Saksonya çevresindeki 0 grubundan kuzey Bavyera çevresindeki 9 grubuna bölgesel bir düzen izler.		sequence	0 Saksonya çevresi|9 kuzey Bavyera
+DE	8CJo	dil	-ow ve -itz yer adı sonları doğuyu; -weiler ve -ach güney yarısını destekleyebilir.	Doğu / güney	glyph	-ow  -itz|-weiler  -ach
+DE	O4bv	altyapi	A tipi metal bariyerler kuzeybatı, Rheinland-Pfalz ve Bavyera'nın bazı kesimlerinde daha sık olabilir.	Birden çok bölge	profile	A tipi bariyer profili
+DE	n3r2	levha	Beyaz bisiklet yön levhasında kırmızı yazı Hamburg, Nordrhein-Westfalen ve komşu Niedersachsen kesimlerini destekleyebilir.	Hamburg / NRW çevresi	street_arrow	beyaz|kırmızı bisiklet yönü
+DE	jGsh	peyzaj	Turuncumsu gövdeli sarıçamlar kuzeydoğuda daha yoğun olabilir; dağılım sınırı kesin değildir.	Kuzeydoğu	conifer	turuncumsu gövde
+DE	sp9A	peyzaj	Gövdesinin altı beyaza boyanmış yol ağaçları kuzeydoğu lehine olabilir; seyrek istisnalar vardır.	Kuzeydoğu	trees	gövdenin altı beyaz
+DE	vbHB	direk	Ahşap direkte beyaz dikdörtgen etiket bulunabilir; tek başına Almanya'yı kanıtlamaz.		pole_label	beyaz dikdörtgen
+DE	2QHh	levha	Levha arkası siyah veya koyu gri olabilir; Avrupa'da daha az yaygın bir görünüm olduğundan diğer ipuçlarıyla karşılaştırılır.		sign_back	siyah / koyu gri
+DE	pJU0	altyapi	Otoyol kilometre işaretleri beyaz çerçeveli mavi dikdörtgen olabilir; B yollarındaki beyaz işaretlerden ayrılır.		waystone	otoyol: mavi|B yolu: beyaz
+DE	gWFG	levha	Duraklama ve park kısıtlaması levhalarında beyaz yön okları bulunabilir.		sign	beyaz küçük ok
+DE	T3Bx	arac	Ön camın alt köşesindeki çoğunlukla yeşil yuvarlak çevre etiketi Almanya'da görülebilir; görüntü netliği sınırlayıcıdır.		windshield	yeşil yuvarlak etiket
+DE	iPnK	altyapi	Çok sayıda rüzgâr türbini Almanya adayını destekleyebilir; komşu ülkelerde de yaygındır.		turbine	rüzgâr türbini
+NL	hcMa	telefon	Sabit hat alan kodu üç veya dört hanelidir; 06 mobil numaraları konum vermez.		sequence	3–4 haneli alan kodu|06 mobil
+NL	PKNI	yol_numarasi	N yolu numarası kilometre işaretinde sarı kutu içinde bulunabilir; bazı işaretlerde il tasarımı da vardır.		code	sarı kutuda N numarası
+NL	Jaik	dil	Frizce çift yer adları ve -wei/-leane gibi sokak sonları Friesland lehine olabilir.	Friesland	glyph	-wei|-leane
+NL	r0hh	direk	Lambadaki dikey beyaz ve üç-dört rakamlı uzun etiket Limburg lehinedir.	Limburg	pole_label	dikey|1234
+NL	15kd	direk	Lambadaki yatay beyaz ve bir-iki rakamlı etiket Noord-Brabant lehinedir.	Noord-Brabant	pole_label	yatay|12
+NL	5Rdh	peyzaj	Bataklık görünümlü tarlalar ve çok sayıda küçük su kanalı kuzey-batıdaki polderleri destekler.	Kuzey / batı	canals	tarla arası çok kanal
+NL	keUQ	peyzaj	Daha az bataklık görünümlü düz tarım alanları güney ve doğuyu destekleyebilir.	Güney / doğu	field	düz ama daha kuru tarla
+NL	KAD1	peyzaj	Ülkenin olağan düzlüğünden ayrılan alçak tepeler güney Limburg lehinedir.	Güney Limburg	grass	alçak tepeler
+NL	FPtB	peyzaj	Yoğun orman, fundalık ve yer yer kumlu zemin Veluwe lehine olabilir.	Veluwe	forest	orman|fundalık|kum
+NL	TXoh	altyapi	Çok uzun düz yollar ve büyük geometrik tarlalar denizden kazanılmış Flevoland arazisine uygundur.	Flevoland	field	çok düz yol|iri geometrik tarla
+NL	OL78	peyzaj	Kıyıdaki otlu kumullar Kuzey Denizi kıyı kuşağını destekler.	Kuzey Denizi kıyısı	dunes	otlu kıyı kumulu
+NL	ZZh6	mimari	Çok büyük çatı yüzeyli çiftlik yapıları kuzey Hollanda lehine olabilir.	Kuzey	house_roof	çok büyük çatı yüzeyi
+NL	ABWw	sokak	Sokak adının altında küçük yazıyla kent mahallesi bulunması Amsterdam levhası lehine olabilir.	Amsterdam	street_arrow	sokak adı|altta mahalle
+NL	kG3k	mimari	Yeşil-siyah ahşap cephe ve beyaz kenarlar Amsterdam kuzeyindeki Zaanstreek lehinedir.	Zaanstreek	house_frame	yeşil ahşap|beyaz kenar
+BE	aGFv	altyapi	Metal bariyerlerde sarı reflektörler görülür; İspanya ve Andorra da benzerini kullanır.		barrier	sarı reflektör
+BE	rJDM	levha	Yön levhaları çoğunlukla mavi veya beyaz olabilir; tek başına Belçika ayrımı yapmaz.		sign	mavi|beyaz
+BE	ecIc	altyapi	Kırsalda beton panel yollar görülebilir; Hollanda'da da bulunduğundan diğer ipuçları aranır.		road_bump	beton yol panelleri
+BE	nGOp	yol_cizgisi	Beyaz yol çizgilerine yolun iki yanında bisiklet şeritleri eşlik edebilir.		road_white	beyaz çizgi|yan bisiklet şeridi
+BE	xzJZ	mimari	Kırmızı tuğla yapılar kuzey ve batıda daha sık olabilir.	Kuzey / batı	house_brick	kırmızı tuğla
+BE	Qz6K	mimari	Gri taşlı ve Fransız mimarisini andıran yapılar güney lehine olabilir.	Güney	house_brick	gri taş cephe
+BE	9KhQ	sokak	Sarı durak direkleri ve bazı duraklardaki sarı çatı Belçika'da görülebilir.		bus_stop	sarı direk|sarı durak çatısı
+BE	6eFr	altyapi	Küçük yollarda dahi iki yandaki belirgin su olukları Belçika lehine olabilir.		canals	yolun iki yanında oluk
+BE	by58	yol_cizgisi	Bisiklet yolunun dışındaki çok kısa beyaz kesikler görülebilir.		road_reflectors	kısa kesikli bisiklet kenarı
+BE	U0Ti	dil	Yerel Hollandaca kuzey Flandre'yi, Fransızca güney Valonya'yı destekler; doğuda Almanca alan da vardır.	Dil bölgeleri	glyph	Nederlands|Français|Deutsch
+BE	Wopz	dil	Aynı levhadaki Fransızca-Hollandaca çift adlar Brüksel lehine olabilir.	Brüksel	glyph	Rue / Straat
+BE	t75X	sokak	Durak levhasının üstü Flandre-Brüksel'de beyaz, Valonya'da sarı olabilir.	Flandre / Valonya	bus_stop	beyaz üst|sarı üst
+BE	rJaC	altyapi	Sarı-siyah trafik ışığı direkleri Flandre'yi; kırmızı-beyazlar Valonya veya Brüksel'i destekleyebilir.	Flandre / Valonya	pole_band	sarı-siyah|kırmızı-beyaz
+BE	Iq0Z	peyzaj	Dik tepeler, sık orman ve vadiler güneydoğudaki Ardenler lehinedir; komşu ülkelere de uzanır.	Ardenler	valley	sık ormanlı dik vadi
+CH	WZTx	yol_cizgisi	Uzun kesikli sarı çizgiler İsviçre'yi destekleyebilir; Lihtenştayn'da da kullanılır.		road_yellow_dashes	uzun sarı kesikler
+CH	PEET	levha	Yol levhasının etrafındaki yuvarlak gri metal çerçeve İsviçre-Lihtenştayn karşılaştırmasında aranabilir.		sign	gri metal dış çerçeve
+CH	waGu	levha	Yerleşim levhasının altındaki iki harfli kanton kısaltması bölgeyi daraltabilir.		code	yerleşim adı|kanton kısaltması
+CH	JMIW	levha	Siyah zeminde beyaz viraj oku sık kullanılır; beyaz zeminde siyah varyant da vardır.		chevron	siyah|beyaz
+CH	aYNF	mimari	Açık duvar, ahşap ayrıntı ve iki yana açılan kepenkli Alp evleri görülebilir.		house_roof	açık duvar|ahşap|kepenk
+CH	kRj5	sokak	Durak levhasını çevresinden dolaşan kalın metal ayak İsviçre lehine ayırt edici olabilir.		bus_stop	levhayı saran metal çerçeve
+CH	Oo4G	dil	Almanca, Fransızca, İtalyanca ve Romanşça bölgesel ipuçlarıdır; İsviçre Almancası yazımında ß yerine ss kullanılır.	Dil bölgeleri	glyph	Deutsch|Français|Italiano|Rumantsch
+CH	9xai	peyzaj	Ormanlı tepelerden dışarı çıkan açık kireçtaşı kayaları Jura Dağları lehine olabilir.	Jura	mountain_forest	ormanlı tepe|açık kireçtaşı
+CH	EEdr	adres	Posta kodunun ilk rakamları genel olarak batıdan doğuya artan bölgesel bir düzen gösterir.		sequence	batı → doğu|posta kodu artışı
+CH	nUOq	peyzaj	Kuzeybatıda orta yüksek ormanlı uzun dağ zinciri ve önünde daha düz arazi Jura'nın güneyini destekler.	Jura güneyi	mountain_forest	KB yönünde Jura sırası
+CH	pdKy	mimari	Pürüzsüz sarı-turuncu duvarlar ve İtalyan tarzı kiremit çatılar güneyde Ticino lehinedir.	Ticino	house_roof	sarı-turuncu duvar
+CH	YE3t	mimari	Ayrıntılı ve çoğu zaman kırmızı boyalı ahşap karkas cepheler kuzeydoğu lehine olabilir.	Kuzeydoğu	house_frame	kırmızı ahşap karkas
+CH	hdVS	peyzaj	İki yanında iri dağlar olan geniş düz vadide sık küçük meyve ağaçları Martigny Vadisi lehinedir.	Martigny	valley	meyve bahçesi|geniş düz vadi
+CH	DapV	altyapi	Kalın kare veya silindirik ahşap yol dikmeleri Valais lehine olabilir.	Valais	bollard	kalın ahşap dikme
+AT	XNJA	direk	Yuvarlak ahşap elektrik direkleri yaygındır; Alp komşularında da bulunduğundan tek başına ayırt etmez.		pole_wood	yuvarlak ahşap gövde
+AT	3ouy	peyzaj	Merkez ve batı daha dağlık-ormanlı, doğu ve kuzeydoğu daha düz-tarımsal görünür.	Batı / doğu	sequence	batı dağlık|doğu daha düz
+AT	zryZ	mimari	Açık duvar, ahşap balkon ve geniş saçaklı koyu çatı Alp mimarisinin tipik bileşimlerindendir.	Alp kuşağı	house_roof	ahşap balkon|geniş saçak
+AT	PGTR	dil	Almancadaki ä, ö, ü ve ß harfleri okunabilir; Almanya ve İsviçre ile ek ipuçları gerekir.		glyph	ä  ö  ü  ß
+AT	Lxtx	levha	Mavi çıkmaz yol levhasında beyaz ters T biçimi görülebilir; eski İsviçre görüntülerinde de vardır.		sign	beyaz ters T
+AT	9j96	yol_numarasi	A otoyol numaraları genel olarak doğudan batıya artar; tek başına numara bölgeyi kesinleştirmez.		sequence	doğu → batı|A yol numarası
+AT	pdDS	yol_numarasi	B yol numarası mavi kutuda beyaz yazılabilir; 222–230 aralığının Viyana istisnası vardır.	Viyana istisnası	code	mavi kutuda B numarası|222–230
+AT	mNtb	sokak	Neon sarı durak direkleri Vorarlberg lehinedir.	Vorarlberg	bus_stop	neon sarı direk
+AT	6K4Z	direk	Direk ve levha ayaklarındaki sarı-beyaz bantlar Vorarlberg lehinedir.	Vorarlberg	pole_band	sarı|beyaz
+AT	UnOK	yol_cizgisi	Kilometre işareti yanında yol ortasına çizilmiş büyük beyaz kare Salzburg lehine olabilir.	Salzburg	road_red	büyük beyaz kare
+AT	yHR2	levha	Yeşil Güterweg levhası Burgenland lehinedir.	Burgenland	sign	Güterweg|yeşil
+AT	FhCj	levha	Siyah çerçeveli beyaz Güterweg levhası Oberösterreich lehinedir.	Oberösterreich	sign	Güterweg|beyaz-siyah
+AT	scuj	peyzaj	Bağlar uzak doğu, özellikle Viyana ve Neusiedl Gölü çevresini destekler.	Uzak doğu	vineyard	üzüm bağı
+AT	auEK	sokak	Koyu mavi sokak levhasının başındaki sayı Viyana'nın kent bölgesini gösterebilir.	Viyana	street_arrow	bölge numarası|sokak adı
+DK	I8Xz	plaka	Özel araç plakası beyaz, ticari plaka sarı olabilir; yalnız sol bölümü sarı parrot plakalar da görülür.		plate_bands	beyaz|sarı|solu sarı
+DK	dC2V	peyzaj	Geniş açık tarlalar ve alçak-düz arazi Danimarka adayını destekleyebilir.		flat	açık düz tarlalar
+DK	qCU5	dil	Sokak adının -vej ile bitmesi Danca lehinedir.		glyph	-vej
+DK	6bR5	altyapi	Beyaz yol dikmesindeki sarı reflektör ve koyu turuncu bant Danimarka lehine ayırt edici olabilir.		bollard	sarı reflektör|turuncu bant
+DK	mA1R	dil	Æ, Ø ve Å Dancada kullanılır; Norveççeyle ortak olduğundan ek ayrım gerekir.		glyph	Æ  Ø  Å
+DK	ctgh	mimari	Kırsal yapılarda kalın saz çatılar görülebilir.		house_thatch	kalın saz çatı
+DK	MZX3	mimari	Eski yapılarda ahşap karkas duvarlar görülebilir; komşu ülkelerde de bulunur.		house_frame	ahşap karkas
+DK	Dfcn	altyapi	B tipi metal bariyerlerde reflektör bulunmayabilir; görünmeyen reflektör yok sayılmadan uzun kesit kontrol edilir.		barrier	B tipi|reflektörsüz örnek
+DK	sRx7	levha	Yaya levhasındaki beş çizginin ilk ve sonuncusu beyaz üçgenin kenarına değebilir.		pedestrian	5 şerit|dış şeritler kenara değer
+DK	5z6w	direk	Kırsalda sokak tipi küçük elektrik direklerinden çok iri yüksek gerilim hatları görülebilir.		pylon	iri yüksek gerilim hattı
+DK	Hx8L	yol_numarasi	Yol numaraları genel olarak doğudan batıya bölgesel kümelenir; 1 ile başlayan uzun yollar istisna olabilir.		sequence	doğu → batı|numara kümeleri
+DK	Wd1V	yol_numarasi	O1–O4 çevre yolu numaraları kent merkezinden dışa doğru büyüyen halkaları gösterebilir.	Büyük kentler	code	O1|O2|O3|O4
+DK	bVRk	sokak	Yeşil-kırmızı-beyaz durak levhası Bornholm lehinedir.	Bornholm	bus_stop	yeşil|kırmızı|beyaz
+DK	95gK	mimari	Çok kalın deniz çayırı çatılar Læsø adasının geleneksel mimarisini destekler.	Læsø	house_thatch	kalın deniz çayırı çatı
+NO	HrQE	yol_numarasi	Yol numarasının ilk hanesi bölgesel olabilir; tek ve iki haneli uzun yolların istisnaları vardır.		code	ilk hane bölgesel|uzun yol istisnası
+NO	4foM	dil	Sámi çift dilli yer adları, Á ve Đ harfleriyle birlikte kuzey bölgeleri destekleyebilir.	Kuzey	glyph	Á  Đ|Sámi çift ad
+NO	HfAL	peyzaj	Uzun gövdeden çıkan geniş parçalı yapraklı kartal eğreltisi özellikle güney lehinedir; diğer eğreltiler kuzeyde de vardır.	Güney	fern	parçalı geniş yaprak
+NO	7dqj	peyzaj	Geniş düz-dalgalı tarım alanı ve uzaktaki yuvarlak ormanlı tepeler Oslo çevresi lehinedir.	Oslo çevresi	field	geniş tarla|yuvarlak ormanlı tepe
+NO	Leu7	peyzaj	Tarlaların dik ve düzensiz tepeler üzerine yayılması Trondheim çevresi lehinedir.	Trondheim	field	dik yamaçta tarlalar
+NO	0DaH	peyzaj	Açık otlak ve iri yuvarlak taşlardan duvarlar Stavanger'ın güneyini destekler.	Stavanger güneyi	wall	iri yuvarlak taş|açık otlak
+NO	Iw1G	peyzaj	Ağaçların az olduğu sivri ve kayalık dağlar Lofoten adaları lehine olabilir.	Lofoten	mountain	sivri çıplak kayalık
+FI	lvu5	yol_numarasi	Üç-dört haneli bölgesel yol numarasının ilk hanesi genellikle güneyde 1'den kuzeyde 9'a ilerler.		sequence	güney 1 → kuzey 9
+FI	Aq7N	altyapi	İki uzun reflektörlü kar direkleri Lapland ana yollarında 2023 ve sonrası çekimlerde görülebilir.	Lapland	bollard	iki uzun reflektör|2023+
+FI	myrR	peyzaj	Tarım alanları batı ve güney kıyılarına yakın kuşakta daha yoğundur.	Batı / güney kıyısı	field	kıyı yakınında tarla
+FI	zivD	dil	Fince-İsveççe çift dilli yer adları güney veya batı kıyısını destekler; iç bölgeye doğrudan taşınmaz.	Güney / batı kıyısı	glyph	Suomi|Svenska
+FI	EIZt	altyapi	Kızıl asfalt ve kesikli dış çizgiler birlikte Åland yollarını destekleyebilir.	Åland	road_red	kızıl asfalt|kesikli kenar
+FI	RwDU	plaka	Kısa, mavi yazılı beyaz ve sol AB bandı olmayan plakalar Åland lehine olabilir.	Åland	plate_bands	kısa beyaz|mavi yazı|AB bandı yok
+SE	AK7h	plaka	Uzun beyaz ve sol mavi bantlı plakaların yanında taksilerde sarı zemin görülebilir.		plate_bands	özel beyaz|taksi sarı
+SE	TMZ2	dil	Å, Ä ve Ö İsveççe yazımı destekler; Norveççe ve Dancadaki Æ/Ø ile karşılaştırılır.		glyph	Å  Ä  Ö|Æ  Ø ile karşılaştır
+SE	Wh27	altyapi	Turuncu kar direğinin orta üstünde uzun beyaz reflektör bulunabilir; üstte ikinci ince reflektör de görülebilir.		bollard	turuncu|uzun beyaz reflektör
+SE	oUKS	direk	Ahşap elektrik direğinin tepesindeki küçük siyah metal başlık Nordik komşularla ortak bir ayrıntıdır.		pole_label	tepede siyah metal başlık
+SE	mRCn	direk	Ahşap direğe bağlı lamba genellikle tepenin biraz altında çift bağlantıyla tutulur.		streetlight	tepenin altında|çift bağlantı
+SE	r30o	altyapi	Tepe kısmında mavi ve beyaz bant olan ahşap elektrik hattı işaretleyicileri İsveç lehine olabilir.		bollard	ahşap|mavi-beyaz üst bant
+SE	YK4r	levha	Yaya geçidi levhasında dört şerit bulunabilir; kadın siluetli varyant da vardır.		pedestrian	4 şerit
+SE	4Tj8	dil	Sokak adlarında -vägen ve -gatan sonları, bazen v veya g kısaltmaları görülebilir.		glyph	-vägen|-gatan|v / g
+SE	zbLV	peyzaj	Üstünde ağaç olmayan dağlar İsveç içinde kuzeybatı lehinedir.	Kuzeybatı	mountain	ağaçsız dağ üstü
+SE	HT91	peyzaj	Orman parçalarının çok azaldığı geniş açık ve çeşitli tarım arazisi Skåne lehinedir.	Skåne	field	çok açık geniş tarla
+SE	qE6m	peyzaj	Düz orta boy tarlaların ortasındaki küçük ağaç-çalı adacıkları Mälaren çevresini destekler.	Mälaren	field	tarla içinde ağaç adacığı
+SE	N8or	peyzaj	Geniş ve yer yer dik tepeler içindeki büyük tarlalar Storsjön çevresi ve Jämtland lehinedir.	Jämtland	field	geniş yamaç tarlası
+SE	gwEG	peyzaj	Ormanlı kayalık dağların arasındaki kıvrımlı tarım vadileri High Coast lehinedir.	High Coast	valley	ormanlı kaya|kıvrımlı tarım vadisi
+SE	YJez	peyzaj	Yol kenarındaki beyaz kum özellikle kuzey Gotland ve Fårö lehine olabilir.	Gotland / Fårö	soil	beyaz kum
+PL	doge	direk	İnce beton direğin içi görünen delikleri dibe kadar inmeyebilir; çift veya A biçimli düzenler de vardır.		pole_holes	ince gövde|delikler altta bitebilir
+PL	mshS	altyapi	B tipi metal bariyerde yuvarlak kırmızı reflektör görülebilir.		barrier	yuvarlak kırmızı reflektör
+PL	LdxT	levha	Sarı üçgen uyarı levhasının kırmızı çerçevesi belirgin biçimde ince olabilir.		sign	sarı üçgen|ince kırmızı kenar
+PL	6stB	levha	Yeşil yer adı levhasına ayrı beyaz-siyah yapı siluetli yerleşim işareti eşlik edebilir.		sign	yeşil yer adı|siyah yerleşim silueti
+PL	4nMB	levha	Viraj oklarında beyaz zemin üzerinde kırmızı oklar kullanılır.		chevron	beyaz|kırmızı
+PL	8spo	dil	Ł, Ą, Ę ve Ń gibi harfler Lehçe ayrımında yararlıdır; sz/cz birleşimlerinin yanında kontrol edilir.		glyph	Ł  Ą  Ę  Ń
+PL	1VXO	peyzaj	Yoğun meyve bahçeleri Grójec ve Sandomierz çevresini destekleyebilir.	Grójec / Sandomierz	orchard	düzenli küçük meyve ağaçları
+PL	EKCR	altyapi	Gri veya açık kırmızı düzenli kaldırım taşları ve bazen taş kaplı yollar görülebilir.		cobble	gri|açık kırmızı taş
+PL	kRKi	mimari	Açık pastel sıvalı cepheler ve düzgün kırmızı, siyah veya kahverengi çatılar görülebilir.		house_roof	pastel duvar|düzgün çatı
+PL	E5c9	mimari	Yol kenarındaki küçük Hristiyan tapınakçıkları ve dinî figürler sık görülebilir; komşu ülkelerde de vardır.		shrine	küçük yol kenarı tapınakçığı
+PL	OH23	yol_numarasi	Sarı kutudaki üç haneli bölgesel yol numarasının ilk hanesi coğrafi kümelenme gösterir.		code	sarı kutu|üç haneli yol
+PL	hZvJ	telefon	Dokuz haneli sabit hat numarasının ilk iki rakamı alan kodudur ve bölgesel daraltmaya yardımcı olur.		sequence	ilk iki rakam|alan kodu
+PL	dcsB	dil	-owo yer adı sonları daha çok kuzeyi, -ów daha çok güneyi destekleyebilir; kesin kural değildir.	Kuzey / güney	glyph	kuzey -owo|güney -ów
+PL	RD4g	peyzaj	Yüksek dağ ve belirgin engebe ülkenin güney sınır kuşağını destekler.	Güney sınırı	mountain	güneyde dağ
+CZ	1Tsw	adres	Kırmızı ev numarasında ayırıcı çizgiyle birlikte Roma rakamı Liberec lehinedir; yalnız Roma rakamı yeterli değildir.	Liberec	house_number	kırmızı|ayırıcı çizgi|Roma rakamı
+CZ	r4zS	direk	Üst traversi alttan tutan iki çapraz çubuk ters üçgen oluşturabilir; birçok Avrupa ülkesinde de bulunur.		pole_triangle	ters üçgen destek
+CZ	LS8m	direk	İki kolu yukarı açılan üç çatallı beton direk üstleri görülebilir; ayrıntı ve izolatör sayısı değişir.		pole_insulator	yukarı açılan üç çatallı kol
+CZ	NS13	mimari	Küçük köy meydanındaki yoğun süslü halk baroğu cepheler České Budějovice çevresini destekler.	České Budějovice çevresi	house_color	süslü halk baroğu cephe
+CZ	7uBV	levha	Geçici kare levha ayaklarında kırmızı-beyaz kaplama görülebilir.		pole_band	kare kesit|kırmızı-beyaz
+CZ	GyNy	altyapi	Gri-beyaz mermerin kare mozaikler hâlinde döşenmesi Prag merkezini destekleyebilir; başka kentlerde de örnekleri vardır.	Prag	cobble	gri-beyaz|kare mozaik
+CZ	ShNI	levha	İki beyaz çizgi arasındaki tek renkli yürüyüş yolu işareti Çekya-Slovakya lehine olabilir.		stripes	beyaz|renkli|beyaz
+CZ	xG48	mimari	Baklava biçimli çatı kaplamaları Çekya ve Slovakya'da görülebilir; Macaristan'da da rastlanır.		house_roof	baklava biçimli kaplama
+CZ	AWb6	yol_numarasi	Köprü sonundaki siyah bilgi levhasının solunda yol numarası yazabilir.		code	siyah levha|solda yol numarası
+CZ	VqUC	peyzaj	Sık yükselti değişimli dalgalı arazi Çekya'ya uygundur; Slovakya'da hem daha yüksek dağlar hem daha geniş düzlükler bulunur.		grass	dalgalı ve tepeli arazi
+CZ	THqa	yol_cizgisi	İki sürekli kenar çizgisine rağmen orta çizgisiz yollar görülebilir; Almanya ve komşularda da bulunur.		road_no_middle	beyaz kenar|orta çizgi yok
+CZ	k92w	levha	Yön levhasındaki okun dolu ucu, Slovakya'nın küçük beyaz oklarından farklı olabilir.		street_arrow	dolu ok ucu
+CZ	CR8x	sokak	Parlak kırmızı sokak levhaları duvarda veya ince direk üstünde bulunabilir; her kent aynı tasarımı kullanmaz.		street_arrow	parlak kırmızı|beyaz yazı
+CZ	ZA6H	adres	Ev numarası kırmızı veya mavi zeminde ince beyaz çerçeveli olabilir.		house_number	kırmızı / mavi|ince beyaz kenar
+RO	r5OO	direk	Büyük delikleri zemine kadar uzanan beton direkler Romanya lehinedir; Macaristan'ın daha dar delikleriyle karşılaştırılır.		pole_holes	büyük delik|zemine kadar
+RO	xdQ8	direk	Yuvarlak beton direkler de yaygındır; Bulgaristan'dakilere benzer olabilir.		pole_concrete	yuvarlak beton
+RO	7JK8	direk	Ağaç ve direk gövdelerinin alt kısmı beyaza boyalı olabilir; Ukrayna ve Rusya'da da görülür.		pole_band	alt gövde beyaz
+RO	Z6QV	direk	Çok büyük sarı direk etiketinin ortasında yerleşim adı yazabilir; küçük sarı etiket aynı ipucu değildir.		pole_label	büyük sarı etiket|yerleşim adı
+RO	Avi5	altyapi	İri yol taşının kenarındaki kırmızı veya mavi çerçeve ve yan yüzündeki yol numarası birlikte aranabilir.		waystone	kırmızı / mavi kenar|yan yol kodu
+RO	un8E	yol_cizgisi	Orta çizginin belirgin kalınlığı Romanya-Bulgaristan karşılaştırmasında yardımcı olabilir.		road_white	kalın orta çizgi
+RO	QdP9	levha	Sarı hız/yerleşim silueti levhasının altındaki beyaz yer adı levhası Romanya'da görülebilir; üst levhanın varyantları vardır.		sign	sarı üst panel|beyaz yer adı
+RO	khtk	levha	Siyah levha arkaları Romanya'yı destekleyebilir; İtalya ve Almanya gibi ülkelerde de bulunur.		sign_back	siyah arka yüz
+RO	7f9M	levha	Çok kalın kırmızı kenar ve dıştaki ince beyaz hat bazı Romanya yol ver levhalarında görülür.		sign	çok kalın kırmızı üçgen|ince beyaz dış hat
+RO	piI6	mimari	Pastel taş evler ile turuncu kiremitten gri metale değişen çatılar görülebilir.		house_roof	pastel ev|kiremit veya metal
+RO	8US1	peyzaj	Ortadan geçen dik kazıklı ot yığınları Romanya'nın kırsal manzarasında görülebilir.		haystack	ot yığını|orta kazık
+RO	EaaX	mimari	Bir köyde turuncu kiremit çatıların ezici çoğunlukta olması batı yarısını destekleyebilir.	Batı	house_roof	turuncu kiremit yoğunluğu
+RO	bBQ3	mimari	Çoğu çatının metal veya taklit kiremit kaplamalı oluşu doğu yarısını destekleyebilir.	Doğu	house_roof	metal çatı yoğunluğu
+RO	MZtj	dil	Macarca çift dilli yer adları Covasna, Harghita ve Mureș çevresini veya Macaristan sınırını destekleyebilir.	Merkez / batı sınırı	glyph	Română|Magyar
+HU	dM2y	direk	Dar uzun delikleri zemine kadar uzanan beton direkler Macaristan lehine olabilir.		pole_holes	dar delik|zemine kadar
+HU	Vhaj	levha	Kırmızı zemin üzerinde beyaz viraj okları yaygındır; siyah-beyaz varyantlar da vardır.		chevron	kırmızı|beyaz
+HU	N7yw	levha	Bazı levha direkleri kamera görüşünün üstüne uzanacak kadar yüksek olabilir.		pole_tall	olağandan yüksek levha
+HU	Tbty	levha	Yaya levhasında beş şeritli ve alçak kemerli insan figürü görülebilir; dört şeritli çantalı varyant da vardır.		pedestrian	5 şerit|alçak kemer
+HU	s2B8	yol_numarasi	Otoyol numarası M ile başlar ve mavi yön levhasında gösterilir; diğer numaralı yollar yeşil levhada olabilir.		code	M otoyol: mavi|diğer: yeşil
+HU	XwNR	levha	Yön levhasındaki beyaz iç çerçevenin dışında zeminle aynı renk ikinci kenar payı bulunabilir.		sign	beyaz iç kenar|dış renk payı
+HU	94Xz	mimari	Açık renkli, çoğunlukla tek katlı banliyö evlerinde kırmızı kiremit çatı görülebilir.		house_roof	açık duvar|kırmızı çatı
+HU	NJDC	yol_cizgisi	Bisiklet yolu çizgileri sarı olabilir; motorlu yolun beyaz çizgilerinden ayrılır.		road_yellow_dashes	bisiklet şeridinde sarı
+HU	ktc7	yol_numarasi	Numaralı yolların ilk hanesi Budapeşte merkezli çevresel kümelenme gösterir.	Budapeşte merkezli ağ	code	ilk hane|başkent çevresel ağı
+HU	xpQW	sokak	Sokak levhasının etrafındaki kalın metal çerçeve batı bölgeleri lehine olabilir.	Batı	street_arrow	kalın metal çerçeve
+HU	8FCa	sokak	Direğe takılı mavi veya yeşil ok biçimli sokak levhası Szabolcs-Szatmár-Bereg lehinedir; Dunakanyar istisnası vardır.	Szabolcs-Szatmár-Bereg	street_arrow	mavi / yeşil ok
+HU	Ad5o	peyzaj	Güneydoğu çok düzken kuzey ve batıda ormanlı tepeler artar; en yüksek kesimler kuzeydedir.	Kuzey / güneydoğu	sequence	GD düz|kuzey ormanlı dağ
+HU	C5sq	peyzaj	Yerleşimli ve hafif tepeli çevredeki çok büyük göl Balaton lehinedir.	Balaton	lake	büyük göl|hafif tepeli çevre
+HU	d5CC	peyzaj	Ekili tarla yerine doğal, yer yer ıslak açık çayırlık Puszta ve Hortobágy lehinedir.	Hortobágy	grass	doğal ıslak çayır
+GR	rFeU	plaka	Beyaz plaka yaygındır; taksiler sarı plaka taşıyabilir ve sol AB bandı her eski plakada bulunmayabilir.		plate_bands	özel beyaz|taksi sarı
+GR	iK1n	direk	Uzun ve koyu kahverengi ahşap elektrik direkleri sık görülebilir.		pole_wood	uzun koyu ahşap
+GR	stIX	direk	Arpı andıran metal direk üstü taşıyıcısı Yunanistan-Kıbrıs karşılaştırmasında yararlıdır.		pole_harp	arp biçimli metal üst
+GR	9EGM	direk	Yan yana beş dikey izolatör direğe veya metal taşıyıcıya takılı olabilir.		pole_insulator	beş dikey izolatör
+GR	EurJ	arac	Sarı gövdeli taksiler Atina lehinedir; Yunanistan genelindeki sarı plakayla karıştırılmaz.	Atina	vehicle	sarı taksi gövdesi
+GR	W9N2	yol_cizgisi	Sarı yol çizgileri de görülebilir; tüm yol çizgilerinin beyaz olması zorunlu değildir.		road_yellow_dashes	sarı çizgi varyantı
+GR	P33J	altyapi	Kama biçimli yol dikmesinde kareye yakın kırmızı ön ve beyaz arka reflektör görülebilir.		bollard	kareye yakın|kırmızı ön
+GR	Pz7M	dil	Yunan alfabesindeki α, θ, ξ ve ψ biçimleri Latin veya Kiril yazısından ayrılabilir; tek belirsiz karakterle karar verilmez.		glyph	α  θ  ξ  ψ
+GR	ui2d	levha	Yerleşim levhasının üstünde ve altında kalın yatay mavi şerit bulunabilir.		sign	beyaz|üst-alt mavi şerit
+GR	2vBM	altyapi	Mavi kilometre işaretinde km hem Latin hem Yunan harfleriyle yazılabilir.		waystone	km|χλμ
+GR	9dRJ	levha	Yaya levhasında zebra çizgileri yerine iki yatay noktalı çizgi bulunabilir.		pedestrian	iki noktalı yatay çizgi
+GR	4veg	telefon	Coğrafi sabit hat kodları 2 ile başlar; devamındaki bir-üç rakam yerel alanı daraltabilir.		sequence	2 + bölgesel rakamlar
+GR	gZjk	mimari	Tümüyle beyaz duvarlar ve mavi kapı-kepenkler özellikle merkez Kiklad adalarını destekler.	Kikladlar	house_roof	beyaz duvar|mavi kepenk
+GR	czh8	peyzaj	Zeytin plantasyonları özellikle Girit ve güney Peloponez kıyı bölgelerini destekler.	Girit / güney Peloponez	olive	zeytin sıraları
+ZA	nLmo	trafik_yonu	Trafik soldan akar; Botswana, Esvatini, Lesotho ve Namibya gibi komşularla ortaktır.		traffic_left	soldan trafik
+ZA	Btnv	yol_cizgisi	Sarı dış kenar çizgileri ile beyaz orta çizgiler güney Afrika grubunu destekler; Güney Afrika'ya özgü değildir.		road_yellow_edge	sarı kenar|beyaz orta
+ZA	riHx	direk	Yatay traverslerde kuş sırası gibi görünen ince beyaz izolatörler bulunabilir.		pole_insulator	yatay sıra|beyaz izolatör
+ZA	x5Nk	yol_numarasi	Yeşil yön levhasındaki sarı N veya R yol kodları Güney Afrika lehine olabilir.		code	yeşil levha|sarı N / R
+ZA	Hx3k	levha	Kırmızı kenarlı beyaz üçgen uyarılar kullanılır; Avustralya-Yeni Zelanda'nın sarı baklava levhalarından ayrılır.		sign	beyaz üçgen|kırmızı kenar
+ZA	iZzK	plaka	Plaka tasarımı eyalete göre değişir; yeşilimsi Free State ve mavimsi KwaZulu-Natal renkleri dikkatle kontrol edilebilir.	Free State / KwaZulu-Natal	plate_bands	yeşilimsi|mavimsi
+ZA	pn0o	telefon	Sabit hat kodu baştaki 0 ile üç hanelidir; ikinci ve üçüncü rakamlar bölgesel daraltma sağlayabilir.		sequence	0 + iki rakam|bölgesel alan kodu
+ZA	UxL1	direk	A biçimli üst taşıyıcıdaki alt izolatörlerin ayrı yatay çubuğun uçlarına bağlanması Western Cape lehinedir.	Western Cape	pole_triangle	A destek|altta yatay çubuk
+ZA	RWlO	direk	Üç çatallı direk üstleri KwaZulu-Natal lehine olabilir.	KwaZulu-Natal	pole_insulator	üç çatallı üst
+ZA	KDMw	direk	Tepedeki üç yatay izolatörün sağ-sol dönüşümlü dizilmesi kuzey eyaletlerini destekler.	Kuzey eyaletleri	pole_insulator	üç dönüşümlü yatay kol
+ZA	nSzl	peyzaj	Üzüm bağları özellikle Western Cape vadilerini destekler; Upington çevresinde de bulunur.	Western Cape / Upington	vineyard	vadi içinde bağ
+ZA	Q1UD	peyzaj	Çok kuru arazi ve kırmızı toprak Northern Cape lehine olabilir.	Northern Cape	soil	kuru kırmızı zemin
+ZA	58eY	peyzaj	Şeker kamışı plantasyonları KwaZulu-Natal kıyısı veya Mozambik sınırındaki Mpumalanga lehinedir.	KwaZulu-Natal / Mpumalanga	field	şeker kamışı
+ZA	UBPX	peyzaj	Ağaçsız, dik ve sivri kayalık dağlar Western Cape lehine olabilir; Lesotho çevresiyle karışabilir.	Western Cape	mountain	dik çıplak kaya doruğu
+KE	aCQP	levha	Üçgen yol uyarılarında kırmızı-beyaz düzen görülebilir.		sign	kırmızı-beyaz uyarı
+KE	7mU2	arac	Renkli kaplamalı minibüsler matatu ulaşımına işaret edebilir; Uganda'da da farklı tasarımlar bulunur.		vehicle	renkli minibüs
+KE	pGmv	peyzaj	Pürüzsüz kabuklu ve uzun yaprak kümeli okaliptüsler Kenya adayını destekleyebilir; birçok ülkede yetişir.		trees	pürüzsüz açık gövde|uzun yaprak
+KE	BMtm	direk	Direk etiketinde kafatası ve tehlike uyarısı bulunabilir.		warning_person	kafatası|tehlike uyarısı
+KE	LuwZ	adres	Tabela veya afişteki county adı idarî bölgeyi doğrudan daraltabilir.		code	county adı|idarî bölge
+KE	Nnps	adres	PO BOX satırındaki posta kodu ve kent adı konum için yararlıdır; posta kutusu sıra numarasıyla karıştırılmaz.		code	PO BOX|posta kodu|kent adı
+KE	akOH	peyzaj	Doğu ve kuzeyin geniş kesimleri daha düzken güneybatıya doğru yükselti genel olarak artar.	Doğu / güneybatı	sequence	doğu-kuzey düz|GB daha yüksek
+KE	fUkM	peyzaj	Yoğun tarım, çayırlı tepeler ve uzun okaliptüsler Kisumu'nun kuzeybatı veya güneybatısını destekler.	Kisumu çevresi	field	tarım|yeşil tepe|okaliptüs
+KE	t60C	peyzaj	Açık turuncu kumlu toprak ve yarı kurak tepeler Kitui lehinedir.	Kitui	soil	turuncu kum|yarı kurak tepe
+KE	2BIS	peyzaj	Hindistan cevizi palmiyeleri özellikle kıyı lehinedir; Taita-Taveta'da da seyrek bulunabilir.	Kıyı	palm	Hindistan cevizi palmiyesi
+KE	1b3E	altyapi	Çok uzun devam eden ince çubuk çitler Narok çevresini destekleyebilir.	Narok	fence	uzun çubuk çit
+KE	keVS	mimari	Kırmızı tuğla yapılar batı veya Nairobi'nin doğusundaki geniş kuşakta görülebilir.	Batı / Nairobi doğusu	house_brick	kırmızı tuğla
+KE	A27G	mimari	Çubuk iskeletli kerpiç evler batı ve kıyı bölgelerini destekleyebilir.	Batı / kıyı	house_frame	çubuk iskelet|kerpiç
+KE	Rz26	mimari	Çok harçlı açık renk blok duvarlar kıyı bölgeleri lehine olabilir.	Kıyı	house_brick	açık blok|çok harç
+AU	8smD	telefon	Sabit hat numarası önündeki iki haneli alan kodu bölgeseldir; her yerel numarada kod yazılı olmayabilir.		sequence	iki haneli alan kodu|yerel numarada eksik olabilir
+AU	6oil	sokak	Beton otobüs durak sığınakları Darwin lehine olabilir; diğer eyaletlerin farklı durak tasarımları vardır.	Darwin	bus_stop	beton sığınak
+AU	SH9t	peyzaj	Hafif turuncu kumlu toprak, kuru çalı ve geniş taçlı okaliptüsler Warramboo-Madura kuşağına uygundur.	SA / WA güney kuşağı	shrub	turuncu kum|geniş taçlı okaliptüs
+AU	lxhc	peyzaj	Geniş yeşil veya altın tarlalar Yorke Yarımadası güneyinden Echuca'ya uzanan kuşağı destekler.	SA / Victoria tarım kuşağı	field	yeşil-altın tarlalar
+AU	0lXU	peyzaj	Palmiyeli ve koyu yeşil tropikal bitki örtüsü kuzey Queensland kıyısını destekler.	Kuzey Queensland kıyısı	palm	tropikal kıyı palmiyesi
+AU	5dWF	peyzaj	Düz-kuru arazide iç kesimlere doğru artan kırmızı toprak ve soluk çalılar iç New South Wales lehinedir.	İç NSW	soil	kırmızı zemin|soluk çalı
+AU	3wyr	peyzaj	Koyu kırmızı toprak üstündeki canlı yeşil otlar ve koyu ağaç gövdeleri Darwin çevresini destekler.	Darwin	soil	koyu kırmızı toprak|canlı yeşil ot
+AU	Fm8m	peyzaj	Yeşil dalgalı tepeler ve okaliptüslerle serin ılıman görünüm Tasmania lehine olabilir; Yeni Zelanda ile ek karşılaştırma gerekir.	Tasmania	grass	yeşil dalgalı tepe|okaliptüs
+AU	S44S	peyzaj	Yerden sivri kahverengi tümsekler şeklinde yükselen termit yuvaları Northern Territory veya kuzey WA/QLD lehinedir.	Tropikal kuzey	termite	sivri kahverengi termit yuvası
+AU	LyHG	peyzaj	Geniş şeker kamışı tarlaları özellikle kuzey Queensland lehinedir; kuzey NSW'ye kadar da görülebilir.	Kuzey Queensland	field	şeker kamışı
+AU	xuhU	direk	Çelik yan parçalar ve beton dolgunun birleştiği Stobie direği South Australia lehinedir; başka eyaletlerde az sayıda örnek vardır.	South Australia	pole_stobie	çelik yanlar|beton dolgu
+AU	Pbiz	direk	Paslı ve delikli metal direkler Northern Territory lehinedir; kuzey WA'da da görülebilir.	Northern Territory	pole_holes	paslı metal|gövde delikleri
+AU	dHGl	direk	Üst traversin yanlarındaki yukarı açılı bobin/izolatör kolları Queensland lehinedir.	Queensland	pole_insulator	yukarı açılı yan kollar
+AU	tILb	direk	Yuvarlak mavi direk etiketi Queensland lehine olabilir; rengi solmuş örnekler ve başka ülkelerde benzerleri vardır.	Queensland	pole_label	yuvarlak mavi etiket
+NZ	2F6z	yol_numarasi	İki haneli devlet yolu numaraları genel olarak kuzeyden güneye artar; tek haneli uzun koridorlar ayrı değerlendirilir.		sequence	kuzey → güney|iki haneli yol numarası
+NZ	fUk2	telefon	Sabit hat önündeki iki haneli alan kodu bölgesel olabilir; 02 ile başlayan mobil numaralar bölge vermez.		sequence	iki haneli alan kodu|02 mobil
+NZ	9ga3	peyzaj	Daha kuru ve dalgalı tepeler Waikato veya Northland lehine olabilir; Kuzey Ada'nın başka yerleri de benzeyebilir.	Waikato / Northland	grass	kuru dalgalı tepeler
+NZ	Nr89	peyzaj	Koyu sık ılıman yağmur ormanları ve sarp arazi Güney Ada'nın batı kıyısı veya Tasman'ın bazı kesimlerini destekler.	West Coast / Tasman	forest	sık yağmur ormanı|sarp arazi
+NZ	IXZs	peyzaj	Bodur bitkili, serin ve eğimli Alp tepeleri Southland veya Otago'nun daha düz kesimlerine uygundur.	Southland / Otago	grass	bodur bitki|Alp eteği
+NZ	C3QC	peyzaj	Uzun karlı yüksek dağ sırası Güney Ada boyunca uzanan Southern Alps lehinedir.	Southern Alps	mountain	karlı yüksek dağ sırası
+NZ	RcrP	peyzaj	Kuru altın renkli ot tepeleri Hawke's Bay lehine olabilir.	Hawke's Bay	grass	altın kuru ot tepeleri
+NZ	mDBz	peyzaj	Açık kum renkli uçurumlar Manawatū-Whanganui merkezini destekler; komşu bölgelerde de örnekler vardır.	Manawatū-Whanganui	ridge	açık kumlu uçurum
+NZ	2qIN	peyzaj	Berrak turkuaz buzul gölleri Queenstown'un kuzey ve güneyindeki Alp kuşağını destekler.	Queenstown çevresi	lake	turkuaz buzul gölü
+NZ	ynPy	peyzaj	Düz çevreden tek başına yükselen düzgün konili ve karlı doruk Mount Taranaki lehinedir.	Taranaki	volcano	tek başına düzgün volkan konisi
+NZ	T8cO	altyapi	Çok düz iri tarlaların çevresindeki yüksek ağaç çitleri Canterbury Ovası lehinedir.	Canterbury	hedge	büyük düz tarla|yüksek çit
+NZ	PPp1	altyapi	Özellikle çok yüksek çit bitkileri Bay of Plenty, bilhassa Tauranga lehine olabilir.	Tauranga	hedge	çok yüksek bitki duvarı
+NZ	dqVU	peyzaj	Bağlar özellikle Marlborough veya Hawke's Bay lehinedir; ülke genelinde başka bağlar da vardır.	Marlborough / Hawke's Bay	vineyard	üzüm bağı
+NZ	qFtc	direk	Uzun kare kesitli zeytin-kahverengi possum koruyucu kılıfı Marlborough direklerinde görülebilir.	Marlborough	pole_guard	uzun kare kılıf|zeytin-kahverengi
+RU	aRud	dil	Sokak sözcüğü улица veya ул. biçimindedir; Ukraynacadaki baştaki в harfi burada bulunmaz.		glyph	улица|ул.
+RU	cqfa	dil	Kent sözcüğü город veya г. kısaltmasıyla adresten ayırt edilebilir; Ukraynacadaki місто ile karşılaştırılır.		glyph	город|г.
+RU	zEsz	altyapi	Siyah üst bölüm altında dik kırmızı reflektör taşıyan yol dikmeleri Rusya'daki tiplerden biridir.		bollard	siyah üst|dikey kırmızı reflektör
+RU	bXD0	levha	Levha ayağının altı siyaha boyalı olabilir; Kazakistan'da da yaygındır.		pole_band	levha ayağı|siyah alt
+RU	ssZ0	mimari	Büyük dikdörtgen beton apartman blokları kent dokusunda görülebilir; eski Sovyet coğrafyasında ortaktır.		house_tall	dikdörtgen beton apartman
+RU	vyBb	mimari	Kırsalda sade ahşap gövdeli ve metal çatılı evler görülebilir.		house_roof	ahşap duvar|metal çatı
+RU	tnNR	mimari	Ahşap evlerin oyma süslü pencere çerçeveleri, bazen mavi boyayla birlikte görülebilir.		house_window	oyma pencere çerçevesi
+RU	OYvI	altyapi	Dikey ayaklar üstünde yerden yükselen büyük borular kentlerde görülebilir; Ukrayna ve Gürcistan'da da vardır.		pipes	yer üstü boru|dikey destek
+RU	EAAw	altyapi	Karayolu kenarındaki siyah-beyaz şeritli direk kalkanları özellikle Avrupa Rusyasında görülebilir.	Avrupa Rusyası	pole_band	siyah-beyaz kalkan
+RU	LP1h	peyzaj	Çok sık ve yalnız huşlardan oluşan ormanlar Uralların doğusu, özellikle Çelyabinsk-Novosibirsk kuşağını destekler.	Urallar doğusu	birch	sık beyaz huş gövdeleri
+RU	8PIl	peyzaj	Çok iri geniş yapraklı giant butterbur özellikle güney Sakhalin lehinedir; benzer akrabalar başka yerlerde de vardır.	Sakhalin	leaves	çok iri geniş yaprak
+RU	lb3J	peyzaj	Gövdesinde tek beyaz bant bulunan sıralı meşeler Kaliningrad lehine olabilir.	Kaliningrad	trees	sıralı meşe|tek beyaz gövde bandı
+RU	K6A7	peyzaj	Gri çakıllı volkanik zemin ve görünür volkanlar Kamçatka lehinedir.	Kamçatka	volcano	gri çakıl|volkan konisi
+RU	4aKj	peyzaj	Dalgalı arazide canlı ve çeşitli ormanlar daha sıcak Vladivostok çevresini destekleyebilir.	Vladivostok	forest	canlı çeşitli orman
+UA	CdRn	altyapi	Mavi-sarı boyalı çitler ve sokak nesneleri Ukrayna lehine olabilir; her örnek ülke kanıtı değildir.		fence	mavi|sarı
+UA	sSrn	dil	Є, Ґ, І ve Ї harfleri Ukraynacayı Rusçadan ayırmaya yardımcı olur.		glyph	Є  Ґ  І  Ї
+UA	MArz	dil	Sokak sözcüğü вулиця veya вул. biçimindedir; Rusçadaki улица sözcüğünden baştaki в ile ayrılır.		glyph	вулиця|вул.
+UA	c205	dil	Kent sözcüğü місто veya м. kısaltmasıyla adreslerde görülebilir.		glyph	місто|м.
+UA	J6ak	mimari	Açık gri tuğla veya prefabrik beton apartman blokları kentlerde görülebilir; Rusya ve diğer komşularda da vardır.		house_tall	gri prefabrik apartman
+UA	YsNh	mimari	Çitli, çoğunlukla tuğla ve oluklu çatılı tek aile evleri küçük kentlerde ve banliyölerde görülebilir.		house_roof	tuğla ev|oluklu çatı|çit
+UA	Hkd1	peyzaj	Çok uzun dar kavaklar birçok bölgede görülebilir; bazı Rusya bölgelerinde de bulunduğundan tek başına ayırt etmez.		trees	uzun dar kavak
+UA	uPIf	telefon	Coğrafi alan kodu oblastı daraltabilir; koddan sonraki üçüncü rakam 2 ise oblast merkezi için kontrol edilir.		sequence	oblast alan kodu|sonraki 2 merkez için kontrol
+UA	nLtW	adres	Yerel web alan adındaki .te.ua gibi alt alanlar oblastı daraltabilir; .te.ua Ternopil örneğidir.	Ternopil örneği	glyph	.te.ua|Ternopil
+UA	7Sho	peyzaj	Sık ormanlı, tarımı az ve virajlı dağ yolları batıdaki Karpat kuşağını destekler.	Karpatlar	mountain_forest	ormanlı dağ|virajlı yol
+UA	clFO	peyzaj	Turuncu-kırmızı gövdeli sarıçam ormanları özellikle Belarus sınırına yakın kuzeyi destekler.	Kuzey	conifer	turuncu-kırmızı çam gövdesi
+UA	INTC	peyzaj	Daha açık tarla ve çalılarla sıcak-kuru görünüm güneye doğru artabilir; mevsim farkı ayrıca kontrol edilir.	Güney	shrub	açık kuru tarla|çalı
+UA	QxHe	direk	Direkteki belirgin kırmızı bant Kryvyi Rih lehine yerel bir ayrıntı olabilir.	Kryvyi Rih	pole_band	kırmızı bant
+UA	Wve0	altyapi	Çevresini dolaşan kırmızı reflektörlü Polonya tipi yol dikmeleri Zakarpattia'da da bulunabilir.	Zakarpattia	bollard	çevreyi saran kırmızı bant

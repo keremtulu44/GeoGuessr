@@ -1,0 +1,785 @@
+{
+  "country": {
+    "code": "HU",
+    "name_tr": "Macaristan",
+    "slug": "hungary",
+    "region_group": "Avrupa",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "hu-001",
+      "hu-002",
+      "hu-003",
+      "hu-004",
+      "hu-005",
+      "hu-006",
+      "hu-007",
+      "hu-008",
+      "hu-009",
+      "hu-010",
+      "hu-011",
+      "hu-012",
+      "hu-013",
+      "hu-014",
+      "hu-015",
+      "hu-016",
+      "hu-017",
+      "hu-018",
+      "hu-019",
+      "hu-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "dil",
+      "direk",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "sokak",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "kamera",
+      "telefon",
+      "trafik_yonu"
+    ]
+  },
+  "observations": [
+    {
+      "id": "hu-001",
+      "country_code": "HU",
+      "category": "dil",
+      "observation_tr": "Macarca metinlerde çift akut aksanlı ő ve ű harfleri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Komşu ülkelerin Macarca konuşulan bölgelerinde de bulunur.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-hu"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/hu-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-hu-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "hu-002",
+      "country_code": "HU",
+      "category": "dil",
+      "observation_tr": "Sokak adlarında utca veya út kelimeleri bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Dil ipucudur; sınır dışındaki Macarca bölgeleri hesaba kat.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-hu"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/hu-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-hu-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "hu-003",
+      "country_code": "HU",
+      "category": "plaka",
+      "observation_tr": "Beyaz özel araç, sarı taksi ve bazı yeşil elektrikli araç plakaları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Tek araç rengiyle kesin sonuç çıkarma.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-hu"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/hu-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-hu-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "hu-004",
+      "country_code": "HU",
+      "category": "altyapi",
+      "observation_tr": "Siyah-beyaz kama biçimli yol dikmelerinde kırmızı ön reflektör görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Mavi reflektör varyantları da vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-hu"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/hu-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-hu-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "hu-005",
+      "country_code": "HU",
+      "category": "altyapi",
+      "observation_tr": "Yollarda yeşil kilometre işaretleri bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Başka ülkelerde de yeşil işaretler vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-hu"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/hu-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-hu-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "hu-006",
+      "country_code": "HU",
+      "category": "levha",
+      "observation_tr": "Levhalar uzun dikdörtgen düzenindeki dört cıvatayla direğe bağlanabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Cıvataları net göremiyorsan kullanma.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-hu"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/hu-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-hu-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "hu-007",
+      "country_code": "HU",
+      "category": "direk",
+      "observation_tr": "Dar uzun delikleri zemine kadar uzanan beton direkler Macaristan lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-hu"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "dM2y",
+      "source_url": "https://www.plonkit.net/hungary",
+      "source_item_sha256": "4c153fa3faaec95e73232ed66ce8f7d941fcdf41cf3bbe8e991f61135ca12ed3",
+      "image": "assets/diagrams/hu-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_holes",
+        "labels": [
+          "dar delik",
+          "zemine kadar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "source_example_location": {
+        "lat": 49.9926761,
+        "lon": 18.7114721,
+        "meaning_tr": "Yalnız kaynaktaki tek örnek konumu; dağılım haritası veya münhasır bölge sınırı değildir."
+      },
+      "visual_ids": [
+        "diagram-hu-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "hu-008",
+      "country_code": "HU",
+      "category": "levha",
+      "observation_tr": "Kırmızı zemin üzerinde beyaz viraj okları yaygındır; siyah-beyaz varyantlar da vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-hu"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Vhaj",
+      "source_url": "https://www.plonkit.net/hungary",
+      "source_item_sha256": "de46a27e59932f77323eeb8eb8af89893ce6cf7d9238046b737aefe1f3d00afb",
+      "image": "assets/diagrams/hu-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "chevron",
+        "labels": [
+          "kırmızı",
+          "beyaz"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "source_example_location": {
+        "lat": 47.2517674,
+        "lon": 16.9392096,
+        "meaning_tr": "Yalnız kaynaktaki tek örnek konumu; dağılım haritası veya münhasır bölge sınırı değildir."
+      },
+      "visual_ids": [
+        "diagram-hu-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "hu-009",
+      "country_code": "HU",
+      "category": "levha",
+      "observation_tr": "Bazı levha direkleri kamera görüşünün üstüne uzanacak kadar yüksek olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-hu"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "N7yw",
+      "source_url": "https://www.plonkit.net/hungary",
+      "source_item_sha256": "5269d3ec0ab4099075b4fee570f32f771299c2fab63992d7b103a47035125b3e",
+      "image": "assets/diagrams/hu-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_tall",
+        "labels": [
+          "olağandan yüksek levha"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-hu-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "hu-010",
+      "country_code": "HU",
+      "category": "levha",
+      "observation_tr": "Yaya levhasında beş şeritli ve alçak kemerli insan figürü görülebilir; dört şeritli çantalı varyant da vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-hu"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Tbty",
+      "source_url": "https://www.plonkit.net/hungary",
+      "source_item_sha256": "90ff0b9bfed6235e159c25ceef475ec71bedf69559092e2e22cae4f4ef365f54",
+      "image": "assets/diagrams/hu-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pedestrian",
+        "labels": [
+          "5 şerit",
+          "alçak kemer"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-hu-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "hu-011",
+      "country_code": "HU",
+      "category": "yol_numarasi",
+      "observation_tr": "Otoyol numarası M ile başlar ve mavi yön levhasında gösterilir; diğer numaralı yollar yeşil levhada olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-hu"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "s2B8",
+      "source_url": "https://www.plonkit.net/hungary",
+      "source_item_sha256": "4f18f8877cc58c6a6c683b566930da0c0dc540a1ca08caf3ae2000bcd6496824",
+      "image": "assets/diagrams/hu-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "code",
+        "labels": [
+          "M otoyol: mavi",
+          "diğer: yeşil"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-hu-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "hu-012",
+      "country_code": "HU",
+      "category": "levha",
+      "observation_tr": "Yön levhasındaki beyaz iç çerçevenin dışında zeminle aynı renk ikinci kenar payı bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-hu"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "XwNR",
+      "source_url": "https://www.plonkit.net/hungary",
+      "source_item_sha256": "aff4f1569a2cef9f9e9ec4bce7aae0044cdc8b3381642e75e06e538ce0125b11",
+      "image": "assets/diagrams/hu-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sign",
+        "labels": [
+          "beyaz iç kenar",
+          "dış renk payı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-hu-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "hu-013",
+      "country_code": "HU",
+      "category": "mimari",
+      "observation_tr": "Açık renkli, çoğunlukla tek katlı banliyö evlerinde kırmızı kiremit çatı görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-hu"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "94Xz",
+      "source_url": "https://www.plonkit.net/hungary",
+      "source_item_sha256": "170f32a789c4a02814852236fb18a3e41f3229e08f291f68d1f18d8bd5e4e84a",
+      "image": "assets/diagrams/hu-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "house_roof",
+        "labels": [
+          "açık duvar",
+          "kırmızı çatı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-hu-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "hu-014",
+      "country_code": "HU",
+      "category": "yol_cizgisi",
+      "observation_tr": "Bisiklet yolu çizgileri sarı olabilir; motorlu yolun beyaz çizgilerinden ayrılır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-hu"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "NJDC",
+      "source_url": "https://www.plonkit.net/hungary",
+      "source_item_sha256": "dfcb912c374b9c66732d1631fb74a0f4386897465b92843f6fa7e4fcce447048",
+      "image": "assets/diagrams/hu-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "road_yellow_dashes",
+        "labels": [
+          "bisiklet şeridinde sarı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-hu-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "hu-015",
+      "country_code": "HU",
+      "category": "yol_numarasi",
+      "observation_tr": "Numaralı yolların ilk hanesi Budapeşte merkezli çevresel kümelenme gösterir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Budapeşte merkezli ağ",
+      "source_ids": [
+        "src-hu"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ktc7",
+      "source_url": "https://www.plonkit.net/hungary",
+      "source_item_sha256": "314d31dd533c4280b8a644b9ca639c2563342d0272532d42ebd07f982e8acb99",
+      "image": "assets/diagrams/hu-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "code",
+        "labels": [
+          "ilk hane",
+          "başkent çevresel ağı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-hu-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "hu-016",
+      "country_code": "HU",
+      "category": "sokak",
+      "observation_tr": "Sokak levhasının etrafındaki kalın metal çerçeve batı bölgeleri lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Batı",
+      "source_ids": [
+        "src-hu"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "xpQW",
+      "source_url": "https://www.plonkit.net/hungary",
+      "source_item_sha256": "7b064436afbc804c0dba815e7313ea33f7522f3aca7ed0180fb2ae04acb680ef",
+      "image": "assets/diagrams/hu-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "street_arrow",
+        "labels": [
+          "kalın metal çerçeve"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-hu-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "hu-017",
+      "country_code": "HU",
+      "category": "sokak",
+      "observation_tr": "Direğe takılı mavi veya yeşil ok biçimli sokak levhası Szabolcs-Szatmár-Bereg lehinedir; Dunakanyar istisnası vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Szabolcs-Szatmár-Bereg",
+      "source_ids": [
+        "src-hu"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "8FCa",
+      "source_url": "https://www.plonkit.net/hungary",
+      "source_item_sha256": "3ccec000b07a2328acd9819046710b099fad960efec6b985cbeb29987480f4d8",
+      "image": "assets/diagrams/hu-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "street_arrow",
+        "labels": [
+          "mavi / yeşil ok"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "source_example_location": {
+        "lat": 47.6290186,
+        "lon": 19.1549932,
+        "meaning_tr": "Yalnız kaynaktaki tek örnek konumu; dağılım haritası veya münhasır bölge sınırı değildir."
+      },
+      "visual_ids": [
+        "diagram-hu-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "hu-018",
+      "country_code": "HU",
+      "category": "peyzaj",
+      "observation_tr": "Güneydoğu çok düzken kuzey ve batıda ormanlı tepeler artar; en yüksek kesimler kuzeydedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzey / güneydoğu",
+      "source_ids": [
+        "src-hu"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Ad5o",
+      "source_url": "https://www.plonkit.net/hungary",
+      "source_item_sha256": "b64504c89e034ae8e8e512342aed57022546c4b808bd4d56f7fcb919a52dcb3a",
+      "image": "assets/diagrams/hu-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "GD düz",
+          "kuzey ormanlı dağ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-hu-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "hu-019",
+      "country_code": "HU",
+      "category": "peyzaj",
+      "observation_tr": "Yerleşimli ve hafif tepeli çevredeki çok büyük göl Balaton lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Balaton",
+      "source_ids": [
+        "src-hu"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "C5sq",
+      "source_url": "https://www.plonkit.net/hungary",
+      "source_item_sha256": "24c4113a1252d2c09707b83ef61938be592b7fe002c84e6f95b83c7910b0f036",
+      "image": "assets/diagrams/hu-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "lake",
+        "labels": [
+          "büyük göl",
+          "hafif tepeli çevre"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-hu-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "hu-020",
+      "country_code": "HU",
+      "category": "peyzaj",
+      "observation_tr": "Ekili tarla yerine doğal, yer yer ıslak açık çayırlık Puszta ve Hortobágy lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Hortobágy",
+      "source_ids": [
+        "src-hu"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "d5CC",
+      "source_url": "https://www.plonkit.net/hungary",
+      "source_item_sha256": "bfd6893d50b20dd7e99f126b4ed1355d8fd13d70f746b02879e8c4f6e43321f3",
+      "image": "assets/diagrams/hu-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "grass",
+        "labels": [
+          "doğal ıslak çayır"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-hu-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

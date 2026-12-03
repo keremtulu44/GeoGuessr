@@ -1,0 +1,772 @@
+{
+  "country": {
+    "code": "CH",
+    "name_tr": "İsviçre",
+    "slug": "switzerland",
+    "region_group": "Avrupa",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "ch-001",
+      "ch-002",
+      "ch-003",
+      "ch-004",
+      "ch-005",
+      "ch-006",
+      "ch-007",
+      "ch-008",
+      "ch-009",
+      "ch-010",
+      "ch-011",
+      "ch-012",
+      "ch-013",
+      "ch-014",
+      "ch-015",
+      "ch-016",
+      "ch-017",
+      "ch-018",
+      "ch-019",
+      "ch-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "adres",
+      "altyapi",
+      "dil",
+      "kamera",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "sokak",
+      "yol_cizgisi"
+    ],
+    "missing_categories": [
+      "arac",
+      "direk",
+      "telefon",
+      "trafik_yonu",
+      "yol_numarasi"
+    ]
+  },
+  "observations": [
+    {
+      "id": "ch-001",
+      "country_code": "CH",
+      "category": "kamera",
+      "observation_tr": "Alçak kamera yüksekliği ve geniş alt bulanıklık belirgin olabilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Japonya ve Lihtenştayn’da da alçak kamera vardır. Kamera metası görüntü nesline/tarihine bağlıdır; yeni kapsamada değişebilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ch"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ch-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "kamera",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ch-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ch-002",
+      "country_code": "CH",
+      "category": "plaka",
+      "observation_tr": "Ön plaka çok kısadır ve Avrupa tipi mavi şerit bulunmaz.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Arka plaka uzun veya yüksek olabilir; tek yabancı araç yanıltabilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ch"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ch-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ch-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ch-003",
+      "country_code": "CH",
+      "category": "yol_cizgisi",
+      "observation_tr": "Yaya geçidi çizgileri sarı boyalı olabilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Lihtenştayn’da da aynı özellik vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ch"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ch-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ch-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ch-004",
+      "country_code": "CH",
+      "category": "levha",
+      "observation_tr": "Mavi, uzun dikdörtgen yaya levhasında yedi şerit görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Lihtenştayn ile ortaktır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ch"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ch-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ch-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ch-005",
+      "country_code": "CH",
+      "category": "levha",
+      "observation_tr": "Ana yol yön levhaları mavi, daha küçük yollarınkiler beyaz olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Renkleri yer adı büyüklüğüyle kesin eşleştirme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ch"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ch-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ch-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ch-006",
+      "country_code": "CH",
+      "category": "altyapi",
+      "observation_tr": "Siyah-beyaz yol dikmeleri beyaz veya gri reflektör taşır.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Lihtenştayn’da çok benzerleri vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ch"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ch-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ch-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ch-007",
+      "country_code": "CH",
+      "category": "yol_cizgisi",
+      "observation_tr": "Uzun kesikli sarı çizgiler İsviçre'yi destekleyebilir; Lihtenştayn'da da kullanılır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ch"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "WZTx",
+      "source_url": "https://www.plonkit.net/switzerland",
+      "source_item_sha256": "b65fe66039c9bdc4aaf9a6cee0dc5d22adc503479aca5abce115c5775a112ac1",
+      "image": "assets/diagrams/ch-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "road_yellow_dashes",
+        "labels": [
+          "uzun sarı kesikler"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ch-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ch-008",
+      "country_code": "CH",
+      "category": "levha",
+      "observation_tr": "Yol levhasının etrafındaki yuvarlak gri metal çerçeve İsviçre-Lihtenştayn karşılaştırmasında aranabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ch"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "PEET",
+      "source_url": "https://www.plonkit.net/switzerland",
+      "source_item_sha256": "0f2fa0153d8c6dcb7fe0b32105d7e72239a9d2b4ff9e9fb084337d18089f289e",
+      "image": "assets/diagrams/ch-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sign",
+        "labels": [
+          "gri metal dış çerçeve"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ch-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ch-009",
+      "country_code": "CH",
+      "category": "levha",
+      "observation_tr": "Yerleşim levhasının altındaki iki harfli kanton kısaltması bölgeyi daraltabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ch"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "waGu",
+      "source_url": "https://www.plonkit.net/switzerland",
+      "source_item_sha256": "bf8a5c202e3a62cc58db175a5b3733ffe356c8ab057e07e048ee3a9049c01844",
+      "image": "assets/diagrams/ch-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "code",
+        "labels": [
+          "yerleşim adı",
+          "kanton kısaltması"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ch-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ch-010",
+      "country_code": "CH",
+      "category": "levha",
+      "observation_tr": "Siyah zeminde beyaz viraj oku sık kullanılır; beyaz zeminde siyah varyant da vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ch"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "JMIW",
+      "source_url": "https://www.plonkit.net/switzerland",
+      "source_item_sha256": "646e385da8c766f9ba5ce6b6a97407dcb0d765458aa8933e4af7543bfb8d0ed2",
+      "image": "assets/diagrams/ch-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "chevron",
+        "labels": [
+          "siyah",
+          "beyaz"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ch-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ch-011",
+      "country_code": "CH",
+      "category": "mimari",
+      "observation_tr": "Açık duvar, ahşap ayrıntı ve iki yana açılan kepenkli Alp evleri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ch"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "aYNF",
+      "source_url": "https://www.plonkit.net/switzerland",
+      "source_item_sha256": "3f71aba84c6cd5c5bbfce724289374cc54dac21ff1e9c0030d1944b037ee9339",
+      "image": "assets/diagrams/ch-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "house_roof",
+        "labels": [
+          "açık duvar",
+          "ahşap",
+          "kepenk"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ch-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ch-012",
+      "country_code": "CH",
+      "category": "sokak",
+      "observation_tr": "Durak levhasını çevresinden dolaşan kalın metal ayak İsviçre lehine ayırt edici olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ch"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "kRj5",
+      "source_url": "https://www.plonkit.net/switzerland",
+      "source_item_sha256": "83c1361e8cb1c092b05e275aa959805d34e4d9c7448e425ba6cd965f4e03e327",
+      "image": "assets/diagrams/ch-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "bus_stop",
+        "labels": [
+          "levhayı saran metal çerçeve"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ch-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ch-013",
+      "country_code": "CH",
+      "category": "dil",
+      "observation_tr": "Almanca, Fransızca, İtalyanca ve Romanşça bölgesel ipuçlarıdır; İsviçre Almancası yazımında ß yerine ss kullanılır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Dil bölgeleri",
+      "source_ids": [
+        "src-ch"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Oo4G",
+      "source_url": "https://www.plonkit.net/switzerland",
+      "source_item_sha256": "f3080cf8363462caaa1964ec94a7dc911f6b862e095fe6d1e6518575695cf6d4",
+      "image": "assets/diagrams/ch-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "Deutsch",
+          "Français",
+          "Italiano",
+          "Rumantsch"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ch-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ch-014",
+      "country_code": "CH",
+      "category": "peyzaj",
+      "observation_tr": "Ormanlı tepelerden dışarı çıkan açık kireçtaşı kayaları Jura Dağları lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Jura",
+      "source_ids": [
+        "src-ch"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "9xai",
+      "source_url": "https://www.plonkit.net/switzerland",
+      "source_item_sha256": "1a4083234dc95284457d4561e52ba9e6d02b4d27ef75457422bec78327df5e1f",
+      "image": "assets/diagrams/ch-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain_forest",
+        "labels": [
+          "ormanlı tepe",
+          "açık kireçtaşı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ch-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ch-015",
+      "country_code": "CH",
+      "category": "adres",
+      "observation_tr": "Posta kodunun ilk rakamları genel olarak batıdan doğuya artan bölgesel bir düzen gösterir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ch"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "EEdr",
+      "source_url": "https://www.plonkit.net/switzerland",
+      "source_item_sha256": "b20974d785fd719a4d4038d86095bc52cf03cc5e4543a374df66e5db61a9fd72",
+      "image": "assets/diagrams/ch-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "adres",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "batı → doğu",
+          "posta kodu artışı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ch-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ch-016",
+      "country_code": "CH",
+      "category": "peyzaj",
+      "observation_tr": "Kuzeybatıda orta yüksek ormanlı uzun dağ zinciri ve önünde daha düz arazi Jura'nın güneyini destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Jura güneyi",
+      "source_ids": [
+        "src-ch"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "nUOq",
+      "source_url": "https://www.plonkit.net/switzerland",
+      "source_item_sha256": "521eccfffcfdc17f599774d405e4638b1bbc391b5c300ca34b4204a5d59f25d0",
+      "image": "assets/diagrams/ch-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain_forest",
+        "labels": [
+          "KB yönünde Jura sırası"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ch-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ch-017",
+      "country_code": "CH",
+      "category": "mimari",
+      "observation_tr": "Pürüzsüz sarı-turuncu duvarlar ve İtalyan tarzı kiremit çatılar güneyde Ticino lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Ticino",
+      "source_ids": [
+        "src-ch"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "pdKy",
+      "source_url": "https://www.plonkit.net/switzerland",
+      "source_item_sha256": "54bb231a50f15a4ecf59f05c169906b65e77e3d0ee4fd7a35e1314e104c924dc",
+      "image": "assets/diagrams/ch-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "house_roof",
+        "labels": [
+          "sarı-turuncu duvar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ch-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ch-018",
+      "country_code": "CH",
+      "category": "mimari",
+      "observation_tr": "Ayrıntılı ve çoğu zaman kırmızı boyalı ahşap karkas cepheler kuzeydoğu lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzeydoğu",
+      "source_ids": [
+        "src-ch"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "YE3t",
+      "source_url": "https://www.plonkit.net/switzerland",
+      "source_item_sha256": "eaf718a1f97a9450cb51a97c5ad807d6b20cb1b8f2ab2dd5f9b40af71593f4d4",
+      "image": "assets/diagrams/ch-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "house_frame",
+        "labels": [
+          "kırmızı ahşap karkas"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ch-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ch-019",
+      "country_code": "CH",
+      "category": "peyzaj",
+      "observation_tr": "İki yanında iri dağlar olan geniş düz vadide sık küçük meyve ağaçları Martigny Vadisi lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Martigny",
+      "source_ids": [
+        "src-ch"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "hdVS",
+      "source_url": "https://www.plonkit.net/switzerland",
+      "source_item_sha256": "5c04d41683ff6e9e41eaf5e0c1a8bf0989bafe5091b57e170a2229c78abbf45b",
+      "image": "assets/diagrams/ch-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "valley",
+        "labels": [
+          "meyve bahçesi",
+          "geniş düz vadi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ch-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ch-020",
+      "country_code": "CH",
+      "category": "altyapi",
+      "observation_tr": "Kalın kare veya silindirik ahşap yol dikmeleri Valais lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Valais",
+      "source_ids": [
+        "src-ch"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "DapV",
+      "source_url": "https://www.plonkit.net/switzerland",
+      "source_item_sha256": "b8106326819ab7fe6729d1b671c71da5f3a3adf9d93a43f4bec1ab23331552a7",
+      "image": "assets/diagrams/ch-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "bollard",
+        "labels": [
+          "kalın ahşap dikme"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ch-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

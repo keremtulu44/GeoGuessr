@@ -1,0 +1,32 @@
+GEOGUESSR ÖĞRENME — TÜRKÇE / 0.4
+================================
+
+1. ZIP dosyasını tamamen bir klasöre çıkar.
+2. index.html dosyasını tarayıcıda aç.
+3. Kurulum ve internet gerekmez; dış kaynak bağlantıları internet ister.
+
+DOSYA DÜZENİ
+------------
+index.html       → Açılacak öğrenme arayüzü; görseller içine gömülü.
+README.md        → Kullanım, kapsam, veri yapısı ve sınırlamalar.
+data/            → Ülkeler, 1.000 gözlem, kaynaklar ve öğrenme ilişkileri.
+assets/          → Şemalar, fotoğraflar ve lisanslı levha görselleri.
+docs/            → Kalite notları, test raporu ve kaynak inceleme kayıtları.
+docs/arastirma/  → Eklenen kayıtların çalışma tabloları.
+docs/devir/      → Sonraki oturum için devam notu.
+scripts/         → Arayüzü yeniden üretme ve teknik test araçları.
+ATTRIBUTION.md   → Görsellerin yazarları, kaynakları ve lisansları.
+LICENSE          → Özgün kod/metin ve üçüncü taraf lisans ayrımı.
+manifest.json    → Dosya bütünlüğü için SHA-256 listesi.
+
+GITHUB'A KOYARKEN
+-----------------
+Bu klasörün İÇİNDEKİ dosya ve klasörleri depo köküne koy.
+GitHub Pages açılacaksa index.html depo kökünde kalmalı.
+Build adımı, API anahtarı ve veritabanı gerekmez.
+
+NOT
+---
+Her gözlemde açıklayıcı şema vardır. Bu, her gözlemde gerçek fotoğraf
+olduğu anlamına gelmez. Fotoğraf kapsamı %1,8'dir. Ayrıntılı sınırlar
+README.md ve docs/QUALITY.md içinde açıklanmıştır.

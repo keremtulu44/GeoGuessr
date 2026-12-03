@@ -1,0 +1,773 @@
+{
+  "country": {
+    "code": "UY",
+    "name_tr": "Uruguay",
+    "slug": "uruguay",
+    "region_group": "Amerika",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "uy-001",
+      "uy-002",
+      "uy-003",
+      "uy-004",
+      "uy-005",
+      "uy-006",
+      "uy-007",
+      "uy-008",
+      "uy-009",
+      "uy-010",
+      "uy-011",
+      "uy-012",
+      "uy-013",
+      "uy-014",
+      "uy-015",
+      "uy-016",
+      "uy-017",
+      "uy-018",
+      "uy-019",
+      "uy-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "direk",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "sokak",
+      "yol_cizgisi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "dil",
+      "kamera",
+      "telefon",
+      "trafik_yonu",
+      "yol_numarasi"
+    ]
+  },
+  "observations": [
+    {
+      "id": "uy-001",
+      "country_code": "UY",
+      "category": "peyzaj",
+      "observation_tr": "Açık çayırlıklar, alçak dalgalı tepeler ve yer yer ağaç plantasyonları görülür.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Arjantin’in bazı kesimleri benzerdir; bulutlu hava zorunlu değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-uy"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/uy-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-uy-001",
+        "commons-7086020"
+      ],
+      "visual_status": "teaching_diagram_plus_licensed_photo",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "uy-002",
+      "country_code": "UY",
+      "category": "plaka",
+      "observation_tr": "Beyaz zeminli koyu yazılı plakalar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Bu genel görünüm birçok ülkeyle ortaktır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-uy"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/uy-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-uy-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "uy-003",
+      "country_code": "UY",
+      "category": "direk",
+      "observation_tr": "Üste doğru duran üç izolatörlü çatal direk başlıkları yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Çatal başlığı tek başına ülke belirlemez.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-uy"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/uy-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-uy-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "uy-004",
+      "country_code": "UY",
+      "category": "altyapi",
+      "observation_tr": "Bir yüzü sarı olabilen beyaz yol dikmeleri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Şekil ve çevredeki altyapıyla birlikte değerlendir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-uy"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/uy-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-uy-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "uy-005",
+      "country_code": "UY",
+      "category": "altyapi",
+      "observation_tr": "Yeşile boyanmış taş kilometre işaretleri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Yeşil metal levha ile taş işareti birbirine karıştırma.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-uy"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/uy-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-uy-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "uy-006",
+      "country_code": "UY",
+      "category": "mimari",
+      "observation_tr": "Düz çatılı, kutu biçimli ve zamanla solmuş renkli beton evler görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Arjantin’de de benzer evler vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-uy"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/uy-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-uy-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "uy-007",
+      "country_code": "UY",
+      "category": "levha",
+      "observation_tr": "Kalın beyaz ahşap levha direğinin arkasında dört adede kadar dikdörtgen oyuk görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-uy"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "07Np",
+      "source_url": "https://www.plonkit.net/uruguay",
+      "source_item_sha256": "35cdfe1d691319ab0ad89d7504730b1d27ceb2eb4e87809a58713e5075ddf347",
+      "image": "assets/diagrams/uy-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_holes",
+        "labels": [
+          "beyaz ahşap",
+          "arka oyuklar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-uy-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "uy-008",
+      "country_code": "UY",
+      "category": "yol_cizgisi",
+      "observation_tr": "İki sarı sürekli çizginin arasında kesik beyaz çizgi Uruguay için ayırt edici bir düzen olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-uy"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ZQG4",
+      "source_url": "https://www.plonkit.net/uruguay",
+      "source_item_sha256": "f46cbeeeae0bd2a18b45cde9ed398a4a489ffb1e96f49677d85f99c0dca84473",
+      "image": "assets/diagrams/uy-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "road_triple",
+        "labels": [
+          "sarı",
+          "kesik beyaz",
+          "sarı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-uy-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "uy-009",
+      "country_code": "UY",
+      "category": "altyapi",
+      "observation_tr": "Bariyer taşıyıcısının üç kenarlı kesitine ek olarak içeri kıvrılan iki uç bulunabilir; Arjantin desteğiyle karşılaştırılır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-uy"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "HRMl",
+      "source_url": "https://www.plonkit.net/uruguay",
+      "source_item_sha256": "bf3bbe169b9fd325e972927980cd7c2554f836ad4b6a9e2643b5d22972b4b6cc",
+      "image": "assets/diagrams/uy-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "profile",
+        "labels": [
+          "üç kenar",
+          "içe kıvrılan uçlar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-uy-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "uy-010",
+      "country_code": "UY",
+      "category": "levha",
+      "observation_tr": "Sarı zemindeki siyah viraj okları, komşu Arjantin'in kırmızı-beyaz oklarından ayrılır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-uy"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "rYkI",
+      "source_url": "https://www.plonkit.net/uruguay",
+      "source_item_sha256": "075b1b000e833e39fa46217e97b14d5e777bd52e9c22a3b25f826cc0a51c0999",
+      "image": "assets/diagrams/uy-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "chevron",
+        "labels": [
+          "sarı",
+          "siyah"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-uy-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "uy-011",
+      "country_code": "UY",
+      "category": "peyzaj",
+      "observation_tr": "Pembe-kırmızı toprak Uruguay'ı destekleyebilir; sınırdaki Brezilya ve Arjantin bölgelerinde de bulunur.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-uy"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "lQlm",
+      "source_url": "https://www.plonkit.net/uruguay",
+      "source_item_sha256": "a13672d68e37b788066e6ea6516b7d6c9f20fc065053237da68c59a0959c6a09",
+      "image": "assets/diagrams/uy-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "soil",
+        "labels": [
+          "pembe-kırmızı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-uy-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "uy-012",
+      "country_code": "UY",
+      "category": "peyzaj",
+      "observation_tr": "Kısa ve kalın gövdeli palmiyeler bazı kırsal alanlarda görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-uy"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "FChw",
+      "source_url": "https://www.plonkit.net/uruguay",
+      "source_item_sha256": "7235d7e2ae0c37f96569c651c2940a462d1a054c194069affe70155391ea3464",
+      "image": "assets/diagrams/uy-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "palm",
+        "labels": [
+          "kısa kalın gövde"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-uy-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "uy-013",
+      "country_code": "UY",
+      "category": "peyzaj",
+      "observation_tr": "Çıplak kayalı yüksekçe tepeler ve sık çalılar Minas çevresini destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Minas",
+      "source_ids": [
+        "src-uy"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "sGGa",
+      "source_url": "https://www.plonkit.net/uruguay",
+      "source_item_sha256": "0c123b33a3c55873526927065a37d9b3805343604b2c94bda8a92a1e485bf0d2",
+      "image": "assets/diagrams/uy-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "çıplak kayalı tepe"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-uy-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "uy-014",
+      "country_code": "UY",
+      "category": "peyzaj",
+      "observation_tr": "Koyu topraklı, belirgin çıplak kayası az tepeler uzak kuzey lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Uzak kuzey",
+      "source_ids": [
+        "src-uy"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "RpLA",
+      "source_url": "https://www.plonkit.net/uruguay",
+      "source_item_sha256": "6610e1e83884f4dd6ff1998ecfeb024949bcbfc69563253e5ceb32e5d67f7a1f",
+      "image": "assets/diagrams/uy-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "koyu zemin",
+          "az çıplak kaya"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-uy-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "uy-015",
+      "country_code": "UY",
+      "category": "peyzaj",
+      "observation_tr": "Çok yoğun ağaç plantasyonları kuzey ve kuzeybatıyı destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzey / kuzeybatı",
+      "source_ids": [
+        "src-uy"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "MSWj",
+      "source_url": "https://www.plonkit.net/uruguay",
+      "source_item_sha256": "a4cde3bbcb50cdf5ecbb1078d3a44ce4862aa786afbced8fbbbaef7ce95d9e49",
+      "image": "assets/diagrams/uy-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "forest",
+        "labels": [
+          "yoğun düzenli ağaç sıraları"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-uy-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "uy-016",
+      "country_code": "UY",
+      "category": "peyzaj",
+      "observation_tr": "Olağan hafif dalgalanmaların kaybolduğu çok düz arazi Lagoa Mirim-Brezilya sınırı lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güneydoğu",
+      "source_ids": [
+        "src-uy"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "D8A0",
+      "source_url": "https://www.plonkit.net/uruguay",
+      "source_item_sha256": "9159b491cb494700ac8794e51ccb83400a1ae925d22e1e07d6bee6cbc7920ff9",
+      "image": "assets/diagrams/uy-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "flat",
+        "labels": [
+          "çok düz sınır ovası"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-uy-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "uy-017",
+      "country_code": "UY",
+      "category": "altyapi",
+      "observation_tr": "Uzun bölünmüş ana yolların çoğu Montevideo çevresindedir; Ruta 1, IB ve 5 koridorları karşılaştırılır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Montevideo çevresi",
+      "source_ids": [
+        "src-uy"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "nX58",
+      "source_url": "https://www.plonkit.net/uruguay",
+      "source_item_sha256": "457674092c8d10316ac33b8fc7c949a18b5187e30491bb2d8303783d3e9882c1",
+      "image": "assets/diagrams/uy-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "road_bump",
+        "labels": [
+          "bölünmüş yol"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-uy-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "uy-018",
+      "country_code": "UY",
+      "category": "sokak",
+      "observation_tr": "Siyah çöp kutusundaki turuncu kapak Rocha ili lehine olabilir; yalnız siyah gövde yeterli değildir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Rocha",
+      "source_ids": [
+        "src-uy"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "prxs",
+      "source_url": "https://www.plonkit.net/uruguay",
+      "source_item_sha256": "3c5c9e680eb2f8a3ab8369a47aa6db5517153b512cc0beb34e4be684877e53f0",
+      "image": "assets/diagrams/uy-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "box",
+        "labels": [
+          "siyah kutu",
+          "turuncu kapak"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-uy-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "uy-019",
+      "country_code": "UY",
+      "category": "mimari",
+      "observation_tr": "Kumlu sahil yanındaki çok katlı modern tatil apartmanları Punta del Este lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Punta del Este",
+      "source_ids": [
+        "src-uy"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "CX3t",
+      "source_url": "https://www.plonkit.net/uruguay",
+      "source_item_sha256": "d2f5bdd715d9c1fe5e6a7a0fed4fe0158ead5b695d8a7817161e99def3e9b08b",
+      "image": "assets/diagrams/uy-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "house_tall",
+        "labels": [
+          "sahil",
+          "yüksek apartman"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-uy-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "uy-020",
+      "country_code": "UY",
+      "category": "mimari",
+      "observation_tr": "Küçük adadaki terk edilmiş yapılar ve deniz feneri Isla de Flores trekker alanı lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Isla de Flores",
+      "source_ids": [
+        "src-uy"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "xQPs",
+      "source_url": "https://www.plonkit.net/uruguay",
+      "source_item_sha256": "768b1648e9a6bff9d1142a7d78a18186e3fb89c5d32f0a564740e234a9e1dc6f",
+      "image": "assets/diagrams/uy-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "lighthouse",
+        "labels": [
+          "terk edilmiş yapı",
+          "fener"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-uy-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

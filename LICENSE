@@ -1,0 +1,8 @@
+Original software code: MIT License
+Copyright (c) 2026 Atlas learning project contributors
+Permission is hereby granted, free of charge, to any person obtaining a copy of the original software and associated documentation files, to deal in the Software without restriction, including without limitation rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies, subject to inclusion of this copyright and permission notice.
+THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM USE OF THE SOFTWARE.
+
+Original Turkish educational text and original explanatory diagrams: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/ . Credit: Atlas learning project, release 0.4 (2026-12-02). Indicate modifications.
+
+Third-party visual assets retain their individual licenses in data/visuals.json and ATTRIBUTION.md, including applicable attribution and ShareAlike obligations. This license does not relicense Plonk It or any other referenced website. Natural Earth is public domain. Noto fonts are SIL OFL 1.1; see docs/Noto-OFL.txt.

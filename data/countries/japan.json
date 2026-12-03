@@ -1,0 +1,750 @@
+{
+  "country": {
+    "code": "JP",
+    "name_tr": "Japonya",
+    "slug": "japan",
+    "region_group": "Asya",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "jp-001",
+      "jp-002",
+      "jp-003",
+      "jp-004",
+      "jp-005",
+      "jp-006",
+      "jp-007",
+      "jp-008",
+      "jp-009",
+      "jp-010",
+      "jp-011",
+      "jp-012",
+      "jp-013",
+      "jp-014",
+      "jp-015",
+      "jp-016",
+      "jp-017",
+      "jp-018",
+      "jp-019",
+      "jp-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "dil",
+      "direk",
+      "kamera",
+      "plaka",
+      "telefon",
+      "trafik_yonu",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "sokak"
+    ]
+  },
+  "observations": [
+    {
+      "id": "jp-001",
+      "country_code": "JP",
+      "category": "trafik_yonu",
+      "observation_tr": "Trafik soldan akar.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Hong Kong da soldan trafik kullanır; tek başına Japonya demek değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-jp"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/jp-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "trafik_yonu",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-jp-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "jp-002",
+      "country_code": "JP",
+      "category": "dil",
+      "observation_tr": "Kanji ile birlikte daha sade hiragana ve katakana işaretleri görülür.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Yalnızca kanji içeren kısa bir tabeladan Japonca–Çince ayrımı yapılamaz.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-jp"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/jp-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-jp-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "jp-003",
+      "country_code": "JP",
+      "category": "plaka",
+      "observation_tr": "Kısa beyaz plakaların yanında kısa sarı Kei araç plakaları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Sarı plaka tek başına ülke belirlemez.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-jp"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/jp-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-jp-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "jp-004",
+      "country_code": "JP",
+      "category": "direk",
+      "observation_tr": "Direklerde kısa dikey veya çapraz sarı şeritli reflektörler bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Çapraz şerit Japonya’yı elemez; şeritler genellikle zemine ulaşmaz.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-jp"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/jp-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-jp-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "jp-005",
+      "country_code": "JP",
+      "category": "kamera",
+      "observation_tr": "Düşük kamera yüksekliği, geniş alt bulanıklık ve alçak bakış açısı görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Başka ülkelerde de düşük kamera vardır; büyük bulanıklık tek başına yetmez. Kamera metası görüntü nesline/tarihine bağlıdır; yeni kapsamada değişebilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-jp"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/jp-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "kamera",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-jp-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "jp-006",
+      "country_code": "JP",
+      "category": "yol_cizgisi",
+      "observation_tr": "Beyaz kenar çizgileriyle beyaz veya sarı orta çizgi kombinasyonları yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Çizgi rengi tek başına ülkeye özgü değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-jp"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/jp-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-jp-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "jp-007",
+      "country_code": "JP",
+      "category": "direk",
+      "observation_tr": "Yuvarlak beton direklerde basamak benzeri çıkıntılar ve küçük elektrik etiketleri bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Etiketleri okuyamamak Japonya’yı elemez.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-jp"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/jp-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-jp-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "jp-008",
+      "country_code": "JP",
+      "category": "altyapi",
+      "observation_tr": "Beyaz yol kenarı dikmelerinde yuvarlak reflektörler görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Benzer tasarımlar başka ülkelerde bulunur.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-jp"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/jp-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-jp-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "jp-009",
+      "country_code": "JP",
+      "category": "altyapi",
+      "observation_tr": "Beyaz boyalı metal yol bariyerleri Japonya adayını destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-jp"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "EIwA",
+      "source_url": "https://www.plonkit.net/japan",
+      "source_item_sha256": "93352dfcdb84aed71032d1a20ce9421fdd82430515a5943d9e44b4a6d4c3c13d",
+      "image": "assets/diagrams/jp-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "barrier",
+        "labels": [
+          "beyaz bariyer"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-jp-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "jp-010",
+      "country_code": "JP",
+      "category": "yol_numarasi",
+      "observation_tr": "İl yolu numarası altıgen bir kalkan içinde yazılabilir; aynı numara farklı illerde tekrar eder.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-jp"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "or2V",
+      "source_url": "https://www.plonkit.net/japan",
+      "source_item_sha256": "4947852017342dffd33553a24447a00961e1533e8e6f66ad9193c5deee0c794d",
+      "image": "assets/diagrams/jp-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sign",
+        "labels": [
+          "altıgen",
+          "12"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-jp-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "jp-011",
+      "country_code": "JP",
+      "category": "altyapi",
+      "observation_tr": "Kırsal yamaç yollarında beton istinat duvarları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-jp"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Vpks",
+      "source_url": "https://www.plonkit.net/japan",
+      "source_item_sha256": "1ac103ab2f4888a34e25ee93d13d982d3ad7ba8a6566d6c8e384b19278b92239",
+      "image": "assets/diagrams/jp-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "wall",
+        "labels": [
+          "beton",
+          "yamaç"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-jp-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "jp-012",
+      "country_code": "JP",
+      "category": "telefon",
+      "observation_tr": "Sabit telefon alan kodları genel olarak güneye doğru büyür; 0120 gibi özel numaralar bu kurala sokulmaz.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-jp"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "LVv4",
+      "source_url": "https://www.plonkit.net/japan",
+      "source_item_sha256": "51172c62d3ce60168716f55913c7f8515e7f9fe0c419a5339c685e9cd43ab365",
+      "image": "assets/diagrams/jp-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "telefon",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "kuzey → güney",
+          "alan kodu büyür",
+          "0120 hariç"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-jp-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "jp-013",
+      "country_code": "JP",
+      "category": "direk",
+      "observation_tr": "Direkteki en üst plakanın üzerinde turuncu ok görülmesi Chugoku lehine bir ayrıntıdır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Chugoku",
+      "source_ids": [
+        "src-jp"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "acST",
+      "source_url": "https://www.plonkit.net/japan",
+      "source_item_sha256": "5a6ca87faeabac8fa985554e47f88abdcaaf2316688d482ddff28094320d5335",
+      "image": "assets/diagrams/jp-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_arrow",
+        "labels": [
+          "turuncu ok",
+          "üst plaka"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-jp-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "jp-014",
+      "country_code": "JP",
+      "category": "direk",
+      "observation_tr": "Turuncu-siyah direk bantları Shikoku için destekleyici bir bölge ipucudur.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Shikoku",
+      "source_ids": [
+        "src-jp"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "nPKQ",
+      "source_url": "https://www.plonkit.net/japan",
+      "source_item_sha256": "ed88710881db872e33211b1736bdf3965f7a522203bca7e525b5f9a68218d946",
+      "image": "assets/diagrams/jp-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_band",
+        "labels": [
+          "turuncu",
+          "siyah"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-jp-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "jp-015",
+      "country_code": "JP",
+      "category": "direk",
+      "observation_tr": "Direkte yaklaşık 120 derecelik açılı bağlantı kolu Kansai lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kansai",
+      "source_ids": [
+        "src-jp"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "tsJL",
+      "source_url": "https://www.plonkit.net/japan",
+      "source_item_sha256": "2976ec642bef7d6af9830ea3d6a304f1fe0771b9c2acfed1109ca81662200d7f",
+      "image": "assets/diagrams/jp-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "angle",
+        "labels": [
+          "120°"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-jp-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "jp-016",
+      "country_code": "JP",
+      "category": "direk",
+      "observation_tr": "Küçük, dik açılı direk bağlantıları Shikoku lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Shikoku",
+      "source_ids": [
+        "src-jp"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "9fGX",
+      "source_url": "https://www.plonkit.net/japan",
+      "source_item_sha256": "452b2873ea3deacee5168293c5d7c7c17671b794278472250f64fbba1c94883e",
+      "image": "assets/diagrams/jp-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "angle",
+        "labels": [
+          "90°"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-jp-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "jp-017",
+      "country_code": "JP",
+      "category": "direk",
+      "observation_tr": "Direğin yanındaki artı biçimli taşıyıcı Hokkaido trafo düzenlerinden biridir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Hokkaido",
+      "source_ids": [
+        "src-jp"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "FLxL",
+      "source_url": "https://www.plonkit.net/japan",
+      "source_item_sha256": "65dcec18cdf5622cd65695cd60b12bb0cf5f81afd89189e9393632ab02442784",
+      "image": "assets/diagrams/jp-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_cross",
+        "labels": [
+          "+"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-jp-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "jp-018",
+      "country_code": "JP",
+      "category": "direk",
+      "observation_tr": "Trafoyu taşıyan ahşap plaka Kanto lehinedir; Hokkaido'nun çift çubuklu düzeniyle karıştırılmamalıdır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kanto",
+      "source_ids": [
+        "src-jp"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "O99c",
+      "source_url": "https://www.plonkit.net/japan",
+      "source_item_sha256": "d96e18baf1854f26bd0b4b677488c3cd1280a359b01f56082fd8fd37278b9aaa",
+      "image": "assets/diagrams/jp-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_board",
+        "labels": [
+          "ahşap taşıyıcı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-jp-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "jp-019",
+      "country_code": "JP",
+      "category": "direk",
+      "observation_tr": "Küçük lamba biçimli izolatörler Hokuriku lehine olabilir; Niigata'da Tohoku düzeni beklenebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Hokuriku",
+      "source_ids": [
+        "src-jp"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ndLI",
+      "source_url": "https://www.plonkit.net/japan",
+      "source_item_sha256": "7b72dc871ae525556fd841d13aff8464fd15e69893988c54fa20d7340eb3826b",
+      "image": "assets/diagrams/jp-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_insulator",
+        "labels": [
+          "küçük izolatör"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-jp-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "jp-020",
+      "country_code": "JP",
+      "category": "direk",
+      "observation_tr": "Trafo üzerindeki sarı numaralar ve siyah bağlantılar Chubu adayını destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Chubu",
+      "source_ids": [
+        "src-jp"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ZevZ",
+      "source_url": "https://www.plonkit.net/japan",
+      "source_item_sha256": "0a2f84318aec489cfcff33249c782db40eae9fdf2d7acca9f006de04a5be559e",
+      "image": "assets/diagrams/jp-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_label",
+        "labels": [
+          "12",
+          "sarı numara"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-jp-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

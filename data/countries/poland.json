@@ -1,0 +1,767 @@
+{
+  "country": {
+    "code": "PL",
+    "name_tr": "Polonya",
+    "slug": "poland",
+    "region_group": "Avrupa",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "pl-001",
+      "pl-002",
+      "pl-003",
+      "pl-004",
+      "pl-005",
+      "pl-006",
+      "pl-007",
+      "pl-008",
+      "pl-009",
+      "pl-010",
+      "pl-011",
+      "pl-012",
+      "pl-013",
+      "pl-014",
+      "pl-015",
+      "pl-016",
+      "pl-017",
+      "pl-018",
+      "pl-019",
+      "pl-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "dil",
+      "direk",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "telefon",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "kamera",
+      "sokak",
+      "trafik_yonu"
+    ]
+  },
+  "observations": [
+    {
+      "id": "pl-001",
+      "country_code": "PL",
+      "category": "plaka",
+      "observation_tr": "Uzun beyaz Avrupa plakaları ve bazı elektrikli araçlarda yeşil plakalar görülür.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Yeşil plaka başka ülkelerde de vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pl"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/pl-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-pl-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pl-002",
+      "country_code": "PL",
+      "category": "altyapi",
+      "observation_tr": "Beyaz yol dikmesinin çevresini kırmızı bant sarar.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Önde kırmızı, arkada beyaz reflektör bulunabilir; biçimi de kontrol et.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pl"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/pl-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-pl-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pl-003",
+      "country_code": "PL",
+      "category": "yol_cizgisi",
+      "observation_tr": "Beyaz çift orta çizgiler yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Danimarka ve Yunanistan ile ortak olabilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pl"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/pl-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-pl-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pl-004",
+      "country_code": "PL",
+      "category": "levha",
+      "observation_tr": "Yaya geçidi levhasında zebra yerine tek yatay çizgi görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Avusturya ve Belçika’nın iki yatay çizgili tasarımlarıyla karıştırma.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pl"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/pl-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-pl-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pl-005",
+      "country_code": "PL",
+      "category": "levha",
+      "observation_tr": "Normal yön levhaları yeşil zeminli olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Otoyol/ekspres yol levhaları farklı olabilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pl"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/pl-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-pl-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pl-006",
+      "country_code": "PL",
+      "category": "dil",
+      "observation_tr": "Metinlerde sz, cz gibi ünsüz kümeleri ve sık W harfi görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Yazı görünümünü birden fazla kelimeyle değerlendir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pl"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/pl-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-pl-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pl-007",
+      "country_code": "PL",
+      "category": "direk",
+      "observation_tr": "İnce beton direğin içi görünen delikleri dibe kadar inmeyebilir; çift veya A biçimli düzenler de vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "doge",
+      "source_url": "https://www.plonkit.net/poland",
+      "source_item_sha256": "b525e44ae79fa6bdb97338cb42e863f0a96b25fc6560befc5889e2717888f14f",
+      "image": "assets/diagrams/pl-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_holes",
+        "labels": [
+          "ince gövde",
+          "delikler altta bitebilir"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pl-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pl-008",
+      "country_code": "PL",
+      "category": "altyapi",
+      "observation_tr": "B tipi metal bariyerde yuvarlak kırmızı reflektör görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "mshS",
+      "source_url": "https://www.plonkit.net/poland",
+      "source_item_sha256": "048323cb6f01effcb255e9a944a3cb43c7216d1f1ae1f5d5b78dd408b4fdedfb",
+      "image": "assets/diagrams/pl-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "barrier",
+        "labels": [
+          "yuvarlak kırmızı reflektör"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pl-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pl-009",
+      "country_code": "PL",
+      "category": "levha",
+      "observation_tr": "Sarı üçgen uyarı levhasının kırmızı çerçevesi belirgin biçimde ince olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "LdxT",
+      "source_url": "https://www.plonkit.net/poland",
+      "source_item_sha256": "d38938610545166eba47e13a6a09201c2bb1c19c08f5df035737fd6059ef48ee",
+      "image": "assets/diagrams/pl-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sign",
+        "labels": [
+          "sarı üçgen",
+          "ince kırmızı kenar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pl-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pl-010",
+      "country_code": "PL",
+      "category": "levha",
+      "observation_tr": "Yeşil yer adı levhasına ayrı beyaz-siyah yapı siluetli yerleşim işareti eşlik edebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "6stB",
+      "source_url": "https://www.plonkit.net/poland",
+      "source_item_sha256": "6c27441088e0110329f2acdeeb7f311fd1b29f368051129385e8378b6d153238",
+      "image": "assets/diagrams/pl-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sign",
+        "labels": [
+          "yeşil yer adı",
+          "siyah yerleşim silueti"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pl-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pl-011",
+      "country_code": "PL",
+      "category": "levha",
+      "observation_tr": "Viraj oklarında beyaz zemin üzerinde kırmızı oklar kullanılır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "4nMB",
+      "source_url": "https://www.plonkit.net/poland",
+      "source_item_sha256": "da4f34f5e9bb209d9f23d64addd936d2002a3bcf62e590b949a885fe8fcf8393",
+      "image": "assets/diagrams/pl-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "chevron",
+        "labels": [
+          "beyaz",
+          "kırmızı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pl-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pl-012",
+      "country_code": "PL",
+      "category": "dil",
+      "observation_tr": "Ł, Ą, Ę ve Ń gibi harfler Lehçe ayrımında yararlıdır; sz/cz birleşimlerinin yanında kontrol edilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "8spo",
+      "source_url": "https://www.plonkit.net/poland",
+      "source_item_sha256": "e6d512d7798200756d64fa6b69b0978a210242387bb7c3263a4e615113480cbe",
+      "image": "assets/diagrams/pl-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "Ł  Ą  Ę  Ń"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pl-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pl-013",
+      "country_code": "PL",
+      "category": "peyzaj",
+      "observation_tr": "Yoğun meyve bahçeleri Grójec ve Sandomierz çevresini destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Grójec / Sandomierz",
+      "source_ids": [
+        "src-pl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "1VXO",
+      "source_url": "https://www.plonkit.net/poland",
+      "source_item_sha256": "89b6ecc6bf18af7cd85f131661d792aa19e8d1965172924f045c2c9c2555e20c",
+      "image": "assets/diagrams/pl-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "orchard",
+        "labels": [
+          "düzenli küçük meyve ağaçları"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pl-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pl-014",
+      "country_code": "PL",
+      "category": "altyapi",
+      "observation_tr": "Gri veya açık kırmızı düzenli kaldırım taşları ve bazen taş kaplı yollar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "EKCR",
+      "source_url": "https://www.plonkit.net/poland",
+      "source_item_sha256": "6a747c4a5e2c12cc3ad631f6cb9ca4e6c44314853a06185d8cd73775d76af752",
+      "image": "assets/diagrams/pl-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "cobble",
+        "labels": [
+          "gri",
+          "açık kırmızı taş"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pl-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pl-015",
+      "country_code": "PL",
+      "category": "mimari",
+      "observation_tr": "Açık pastel sıvalı cepheler ve düzgün kırmızı, siyah veya kahverengi çatılar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "kRKi",
+      "source_url": "https://www.plonkit.net/poland",
+      "source_item_sha256": "2838951f8b9fae44973a80f9c3d8197a9189c25ccb2848e9b7f483204e87e8ec",
+      "image": "assets/diagrams/pl-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "house_roof",
+        "labels": [
+          "pastel duvar",
+          "düzgün çatı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pl-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pl-016",
+      "country_code": "PL",
+      "category": "mimari",
+      "observation_tr": "Yol kenarındaki küçük Hristiyan tapınakçıkları ve dinî figürler sık görülebilir; komşu ülkelerde de vardır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "E5c9",
+      "source_url": "https://www.plonkit.net/poland",
+      "source_item_sha256": "913d96fd464b26c22aa8f5270325c9d0f6eb1f7e7a65331857b36d5b9ebcecd0",
+      "image": "assets/diagrams/pl-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "shrine",
+        "labels": [
+          "küçük yol kenarı tapınakçığı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pl-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pl-017",
+      "country_code": "PL",
+      "category": "yol_numarasi",
+      "observation_tr": "Sarı kutudaki üç haneli bölgesel yol numarasının ilk hanesi coğrafi kümelenme gösterir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "OH23",
+      "source_url": "https://www.plonkit.net/poland",
+      "source_item_sha256": "1e5c2465a6dd37809f7d688dac229dc642fc51bff72af04f5e97f4ccd8038f75",
+      "image": "assets/diagrams/pl-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "code",
+        "labels": [
+          "sarı kutu",
+          "üç haneli yol"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pl-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pl-018",
+      "country_code": "PL",
+      "category": "telefon",
+      "observation_tr": "Dokuz haneli sabit hat numarasının ilk iki rakamı alan kodudur ve bölgesel daraltmaya yardımcı olur.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "hZvJ",
+      "source_url": "https://www.plonkit.net/poland",
+      "source_item_sha256": "70a0424850b472a3290a25e57731a68b762da31325084f45535710b59b97e4e0",
+      "image": "assets/diagrams/pl-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "telefon",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "ilk iki rakam",
+          "alan kodu"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pl-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pl-019",
+      "country_code": "PL",
+      "category": "dil",
+      "observation_tr": "-owo yer adı sonları daha çok kuzeyi, -ów daha çok güneyi destekleyebilir; kesin kural değildir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzey / güney",
+      "source_ids": [
+        "src-pl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "dcsB",
+      "source_url": "https://www.plonkit.net/poland",
+      "source_item_sha256": "382254b03487422915fb0078fc842fb6661430d5ae8214f8b36154cc54dd2f22",
+      "image": "assets/diagrams/pl-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "kuzey -owo",
+          "güney -ów"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pl-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pl-020",
+      "country_code": "PL",
+      "category": "peyzaj",
+      "observation_tr": "Yüksek dağ ve belirgin engebe ülkenin güney sınır kuşağını destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güney sınırı",
+      "source_ids": [
+        "src-pl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "RD4g",
+      "source_url": "https://www.plonkit.net/poland",
+      "source_item_sha256": "42bd08b9926591b03770f5cb9babc8303b6ce66dc52adfe8eda86c0614d766eb",
+      "image": "assets/diagrams/pl-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "güneyde dağ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pl-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

@@ -1,0 +1,779 @@
+{
+  "country": {
+    "code": "EC",
+    "name_tr": "Ekvador",
+    "slug": "ecuador",
+    "region_group": "Amerika",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "ec-001",
+      "ec-002",
+      "ec-003",
+      "ec-004",
+      "ec-005",
+      "ec-006",
+      "ec-007",
+      "ec-008",
+      "ec-009",
+      "ec-010",
+      "ec-011",
+      "ec-012",
+      "ec-013",
+      "ec-014",
+      "ec-015",
+      "ec-016",
+      "ec-017",
+      "ec-018",
+      "ec-019",
+      "ec-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "direk",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "dil",
+      "kamera",
+      "sokak",
+      "telefon",
+      "trafik_yonu",
+      "yol_cizgisi"
+    ]
+  },
+  "observations": [
+    {
+      "id": "ec-001",
+      "country_code": "EC",
+      "category": "plaka",
+      "observation_tr": "Kısa ve uzun beyaz plakalar bir arada görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Tek bir araçtan bütün ülkenin plaka düzenini çıkarma.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ec"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ec-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ec-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ec-002",
+      "country_code": "EC",
+      "category": "plaka",
+      "observation_tr": "Ticari araçlarda eski tam turuncu veya üstü turuncu bantlı plakalar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Şili’de de turuncu plakalar vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ec"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ec-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ec-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ec-003",
+      "country_code": "EC",
+      "category": "direk",
+      "observation_tr": "Çok sayıda küçük basamak oyuğu bulunan beton direkler görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Brezilya’daki daha az sayıda uzun oyuktan ayır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ec"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ec-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ec-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ec-004",
+      "country_code": "EC",
+      "category": "altyapi",
+      "observation_tr": "Üst üste çift metal bariyerler sık görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Tek başına kesin değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ec"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ec-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ec-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ec-005",
+      "country_code": "EC",
+      "category": "levha",
+      "observation_tr": "Bir viraj boyunca çok sayıda yön oku sıralanabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Kolombiya’da da benzer yoğunluklar vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ec"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ec-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ec-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ec-006",
+      "country_code": "EC",
+      "category": "levha",
+      "observation_tr": "Bazı levhaların arka yüzü turkuaz-mavi boyalıdır.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Bu boyama her levhada bulunmaz.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ec"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ec-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ec-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ec-007",
+      "country_code": "EC",
+      "category": "altyapi",
+      "observation_tr": "Kırmızı çift bant veya siyah alan üzerinde çift kırmızı reflektör taşıyan yol dikmeleri Ekvador'da görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ec"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "cF1l",
+      "source_url": "https://www.plonkit.net/ecuador",
+      "source_item_sha256": "a12302faa94ce14153cc3142492512e7d5f922c7027f1f448616ce7f19772ded",
+      "image": "assets/diagrams/ec-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "bollard",
+        "labels": [
+          "çift kırmızı reflektör"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ec-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ec-008",
+      "country_code": "EC",
+      "category": "altyapi",
+      "observation_tr": "Beton panelli yollar Ekvador'da sık rastlanabilen bir kaplama türüdür.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ec"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "8XgY",
+      "source_url": "https://www.plonkit.net/ecuador",
+      "source_item_sha256": "be5c81b3bbeee846201c98abd2e7709ec3118b95465fe9deb16ca38bf3aa3c9e",
+      "image": "assets/diagrams/ec-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "road_bump",
+        "labels": [
+          "beton paneller"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ec-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ec-009",
+      "country_code": "EC",
+      "category": "yol_numarasi",
+      "observation_tr": "Yeşil kilometre işaretinde Ekvador'a özgü yol kalkanı bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ec"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "4F5m",
+      "source_url": "https://www.plonkit.net/ecuador",
+      "source_item_sha256": "ab63063c99c13ee601d8fa3da0e66492f536d127e374f7de951ed64c58f794ff",
+      "image": "assets/diagrams/ec-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "waystone",
+        "labels": [
+          "yeşil",
+          "yol kalkanı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ec-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ec-010",
+      "country_code": "EC",
+      "category": "mimari",
+      "observation_tr": "Gri blok duvarlar ve metal çatılar görülebilir; Peru ve Bolivya'daki yaygın kırmızı tuğlayla karşılaştırılır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ec"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "r9a6",
+      "source_url": "https://www.plonkit.net/ecuador",
+      "source_item_sha256": "7a60666d7033dd39dfae004c59a5d92051673a8a3e9ada5b48268bcf4b8906a4",
+      "image": "assets/diagrams/ec-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "house_brick",
+        "labels": [
+          "gri blok",
+          "metal çatı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ec-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ec-011",
+      "country_code": "EC",
+      "category": "altyapi",
+      "observation_tr": "Kent içi döşemede altıgen taşlar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ec"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ifrx",
+      "source_url": "https://www.plonkit.net/ecuador",
+      "source_item_sha256": "ef957dd9aab78c230caaba538366a14ed713a3acb9605089c08175066b2f378c",
+      "image": "assets/diagrams/ec-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "cobble",
+        "labels": [
+          "altıgen taş"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ec-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ec-012",
+      "country_code": "EC",
+      "category": "peyzaj",
+      "observation_tr": "And dağ kuşağı ülkenin ortasından geçer; doğu ve batıda daha alçak araziler bulunur.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Merkez",
+      "source_ids": [
+        "src-ec"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "g3pY",
+      "source_url": "https://www.plonkit.net/ecuador",
+      "source_item_sha256": "0838f1311fa0455baf87033e83ab74ee578cfc416150e859a5aba940ff56ed93",
+      "image": "assets/diagrams/ec-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "ortada Andlar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ec-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ec-013",
+      "country_code": "EC",
+      "category": "peyzaj",
+      "observation_tr": "Muz plantasyonları özellikle güneybatı lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güneybatı",
+      "source_ids": [
+        "src-ec"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "4Cwf",
+      "source_url": "https://www.plonkit.net/ecuador",
+      "source_item_sha256": "6ba034092f3cc75ee623b533aa89f45aa1c5cb9a88ab75a93b48d316db093367",
+      "image": "assets/diagrams/ec-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "banana",
+        "labels": [
+          "muz plantasyonu"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ec-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ec-014",
+      "country_code": "EC",
+      "category": "peyzaj",
+      "observation_tr": "Çok kuru kıyı manzarası Guayaquil-Manta arasını destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Guayaquil / Manta",
+      "source_ids": [
+        "src-ec"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ohfM",
+      "source_url": "https://www.plonkit.net/ecuador",
+      "source_item_sha256": "251370940dfa78df3a4c88ec8b8e5349b31ed204e2817ecb0f148430658e92eb",
+      "image": "assets/diagrams/ec-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "soil",
+        "labels": [
+          "çok kuru kıyı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ec-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ec-015",
+      "country_code": "EC",
+      "category": "peyzaj",
+      "observation_tr": "Çok düz tarım arazisi Guayaquil çevresindeki E25 ve E48 kesimlerini destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Guayaquil",
+      "source_ids": [
+        "src-ec"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "dewU",
+      "source_url": "https://www.plonkit.net/ecuador",
+      "source_item_sha256": "7c407d4c7af4bf832670ea16dd652da8053d304810ba28024eba71da1da3a9c4",
+      "image": "assets/diagrams/ec-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "flat",
+        "labels": [
+          "çok düz ova"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "source_example_location": {
+        "lat": -2.3393014,
+        "lon": -79.635075,
+        "meaning_tr": "Yalnız kaynaktaki tek örnek konumu; dağılım haritası veya münhasır bölge sınırı değildir."
+      },
+      "visual_ids": [
+        "diagram-ec-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ec-016",
+      "country_code": "EC",
+      "category": "peyzaj",
+      "observation_tr": "Tropikal yeşil fakat belirgin tepeli görünüm, düz Amazon arazisine karşı Esmeraldas lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Esmeraldas",
+      "source_ids": [
+        "src-ec"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "T07k",
+      "source_url": "https://www.plonkit.net/ecuador",
+      "source_item_sha256": "32fb36f1b02f5393659e6e74b97adbd0a5ad7e7fa676add9d32eba9faff559f1",
+      "image": "assets/diagrams/ec-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain_forest",
+        "labels": [
+          "tropikal tepeler"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ec-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ec-017",
+      "country_code": "EC",
+      "category": "peyzaj",
+      "observation_tr": "Yarı kurak dağ arazisinde çam bolluğu Chimborazo lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Chimborazo",
+      "source_ids": [
+        "src-ec"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "blv0",
+      "source_url": "https://www.plonkit.net/ecuador",
+      "source_item_sha256": "f2fbb7a8fc610affa89a568ec8eadbd0692cfb51dd7ba5ac38355cca2b78b5c9",
+      "image": "assets/diagrams/ec-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "conifer",
+        "labels": [
+          "yarı kurak",
+          "çam"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ec-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ec-018",
+      "country_code": "EC",
+      "category": "direk",
+      "observation_tr": "Oval, içi görünen delikli beton direkler özellikle Loja lehinedir; komşu illerde de bulunur.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Loja",
+      "source_ids": [
+        "src-ec"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "QajZ",
+      "source_url": "https://www.plonkit.net/ecuador",
+      "source_item_sha256": "b9bfa4cdd3e65a6fc65b2ceff305ff9ff555d762afcf7f97c82f272dfe87cbd5",
+      "image": "assets/diagrams/ec-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_holes",
+        "labels": [
+          "oval gövde delikleri"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ec-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ec-019",
+      "country_code": "EC",
+      "category": "altyapi",
+      "observation_tr": "Siyah-sarı boyalı bariyerler Guayas lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Guayas",
+      "source_ids": [
+        "src-ec"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "6GsD",
+      "source_url": "https://www.plonkit.net/ecuador",
+      "source_item_sha256": "b67ea99453a0164af5a6a040f27ca1644b7a72e68f4df525dcb1bcd2a60b5ab9",
+      "image": "assets/diagrams/ec-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "barrier",
+        "labels": [
+          "siyah",
+          "sarı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ec-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ec-020",
+      "country_code": "EC",
+      "category": "peyzaj",
+      "observation_tr": "Volkanik zemin, kısa çalılar ve kraterler Galápagos trekker alanlarını destekleyebilir; anakaradan uzaktadır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Galápagos",
+      "source_ids": [
+        "src-ec"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "N2lV",
+      "source_url": "https://www.plonkit.net/ecuador",
+      "source_item_sha256": "0b032d7086079548d607090124ede29bcf77289891e2b09fe6c54299ce51be91",
+      "image": "assets/diagrams/ec-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "crater",
+        "labels": [
+          "volkanik zemin",
+          "krater"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "source_example_location": {
+        "lat": -0.383106,
+        "lon": -90.4233344,
+        "meaning_tr": "Yalnız kaynaktaki tek örnek konumu; dağılım haritası veya münhasır bölge sınırı değildir."
+      },
+      "visual_ids": [
+        "diagram-ec-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

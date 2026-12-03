@@ -1,0 +1,650 @@
+[
+  {
+    "feature_id": "left-traffic",
+    "country_code": "JP",
+    "relation": "supports",
+    "clue_ids": [
+      "jp-001"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "left-traffic",
+    "country_code": "TH",
+    "relation": "supports",
+    "clue_ids": [
+      "th-001"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "left-traffic",
+    "country_code": "ID",
+    "relation": "supports",
+    "clue_ids": [
+      "id-001"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "left-traffic",
+    "country_code": "IN",
+    "relation": "supports",
+    "clue_ids": [
+      "in-001"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "left-traffic",
+    "country_code": "GB",
+    "relation": "supports",
+    "clue_ids": [
+      "gb-001"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "left-traffic",
+    "country_code": "IE",
+    "relation": "supports",
+    "clue_ids": [
+      "ie-001"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "left-traffic",
+    "country_code": "AU",
+    "relation": "supports",
+    "clue_ids": [
+      "au-001"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "right-traffic",
+    "country_code": "KR",
+    "relation": "supports",
+    "clue_ids": [
+      "kr-002"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "right-traffic",
+    "country_code": "TW",
+    "relation": "supports",
+    "clue_ids": [
+      "tw-003"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "right-traffic",
+    "country_code": "KH",
+    "relation": "supports",
+    "clue_ids": [
+      "kh-001"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "right-traffic",
+    "country_code": "PH",
+    "relation": "supports",
+    "clue_ids": [
+      "ph-001"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "pole-diagonal",
+    "country_code": "JP",
+    "relation": "supports",
+    "clue_ids": [
+      "jp-004"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "pole-diagonal",
+    "country_code": "KR",
+    "relation": "supports",
+    "clue_ids": [
+      "kr-003"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "pole-diagonal",
+    "country_code": "TW",
+    "relation": "supports",
+    "clue_ids": [
+      "tw-002"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "yellow-centre",
+    "country_code": "JP",
+    "relation": "supports",
+    "clue_ids": [
+      "jp-006"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "yellow-centre",
+    "country_code": "KR",
+    "relation": "supports",
+    "clue_ids": [
+      "kr-007"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "yellow-centre",
+    "country_code": "TW",
+    "relation": "supports",
+    "clue_ids": [
+      "tw-004"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "yellow-centre",
+    "country_code": "TH",
+    "relation": "supports",
+    "clue_ids": [
+      "th-004"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "yellow-centre",
+    "country_code": "KH",
+    "relation": "supports",
+    "clue_ids": [
+      "kh-005"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "yellow-centre",
+    "country_code": "ID",
+    "relation": "supports",
+    "clue_ids": [
+      "id-003"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "yellow-centre",
+    "country_code": "PH",
+    "relation": "supports",
+    "clue_ids": [
+      "ph-005"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "yellow-centre",
+    "country_code": "US",
+    "relation": "supports",
+    "clue_ids": [
+      "us-005"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "yellow-centre",
+    "country_code": "CA",
+    "relation": "supports",
+    "clue_ids": [
+      "ca-003"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "yellow-centre",
+    "country_code": "MX",
+    "relation": "supports",
+    "clue_ids": [
+      "mx-003"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "yellow-centre",
+    "country_code": "GT",
+    "relation": "supports",
+    "clue_ids": [
+      "gt-003"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "yellow-centre",
+    "country_code": "BR",
+    "relation": "supports",
+    "clue_ids": [
+      "br-005"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "yellow-centre",
+    "country_code": "AR",
+    "relation": "supports",
+    "clue_ids": [
+      "ar-005"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "yellow-centre",
+    "country_code": "KE",
+    "relation": "supports",
+    "clue_ids": [
+      "ke-004"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "yellow-centre",
+    "country_code": "NZ",
+    "relation": "supports",
+    "clue_ids": [
+      "nz-003"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "double-white",
+    "country_code": "MY",
+    "relation": "supports",
+    "clue_ids": [
+      "my-002"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "double-white",
+    "country_code": "DK",
+    "relation": "supports",
+    "clue_ids": [
+      "dk-001"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "double-white",
+    "country_code": "PL",
+    "relation": "supports",
+    "clue_ids": [
+      "pl-003"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "double-white",
+    "country_code": "GR",
+    "relation": "supports",
+    "clue_ids": [
+      "gr-002"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "concrete-road",
+    "country_code": "TH",
+    "relation": "supports",
+    "clue_ids": [
+      "th-006"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "concrete-road",
+    "country_code": "PH",
+    "relation": "supports",
+    "clue_ids": [
+      "ph-002"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "black-plate",
+    "country_code": "MY",
+    "relation": "supports",
+    "clue_ids": [
+      "my-001"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "black-plate",
+    "country_code": "ID",
+    "relation": "supports",
+    "clue_ids": [
+      "id-002"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "alto",
+    "country_code": "MX",
+    "relation": "supports",
+    "clue_ids": [
+      "mx-002"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "alto",
+    "country_code": "GT",
+    "relation": "supports",
+    "clue_ids": [
+      "gt-002"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "white-yellow-plate",
+    "country_code": "GB",
+    "relation": "supports",
+    "clue_ids": [
+      "gb-002"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "white-yellow-plate",
+    "country_code": "LK",
+    "relation": "supports",
+    "clue_ids": [
+      "lk-001"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "white-yellow-plate",
+    "country_code": "KE",
+    "relation": "supports",
+    "clue_ids": [
+      "ke-002"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "blue-white-chevron",
+    "country_code": "FR",
+    "relation": "supports",
+    "clue_ids": [
+      "fr-004"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "blue-white-chevron",
+    "country_code": "ES",
+    "relation": "supports",
+    "clue_ids": [
+      "es-003"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "black-yellow-chevron",
+    "country_code": "KH",
+    "relation": "supports",
+    "clue_ids": [
+      "kh-004"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "black-yellow-chevron",
+    "country_code": "BR",
+    "relation": "supports",
+    "clue_ids": [
+      "br-004"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "black-yellow-chevron",
+    "country_code": "IE",
+    "relation": "supports",
+    "clue_ids": [
+      "ie-004"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "black-yellow-chevron",
+    "country_code": "PT",
+    "relation": "supports",
+    "clue_ids": [
+      "pt-002"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "white-black-chevron",
+    "country_code": "GB",
+    "relation": "supports",
+    "clue_ids": [
+      "gb-003"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "white-black-chevron",
+    "country_code": "ES",
+    "relation": "supports",
+    "clue_ids": [
+      "es-003"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "white-black-chevron",
+    "country_code": "GR",
+    "relation": "supports",
+    "clue_ids": [
+      "gr-004"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "yellow-warning",
+    "country_code": "KR",
+    "relation": "supports",
+    "clue_ids": [
+      "kr-004"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "yellow-warning",
+    "country_code": "SE",
+    "relation": "supports",
+    "clue_ids": [
+      "se-003"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "yellow-warning",
+    "country_code": "FI",
+    "relation": "supports",
+    "clue_ids": [
+      "fi-002"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "yellow-warning",
+    "country_code": "GR",
+    "relation": "supports",
+    "clue_ids": [
+      "gr-003"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "low-camera",
+    "country_code": "JP",
+    "relation": "supports",
+    "clue_ids": [
+      "jp-005"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "low-camera",
+    "country_code": "CH",
+    "relation": "supports",
+    "clue_ids": [
+      "ch-001"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "low-camera",
+    "country_code": "LK",
+    "relation": "supports",
+    "clue_ids": [
+      "lk-006"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "snorkel",
+    "country_code": "MN",
+    "relation": "supports",
+    "clue_ids": [
+      "mn-003"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "snorkel",
+    "country_code": "KE",
+    "relation": "supports",
+    "clue_ids": [
+      "ke-001"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "cyrillic",
+    "country_code": "MN",
+    "relation": "supports",
+    "clue_ids": [
+      "mn-002"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "cyrillic",
+    "country_code": "RU",
+    "relation": "supports",
+    "clue_ids": [
+      "ru-002"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "german-language",
+    "country_code": "DE",
+    "relation": "supports",
+    "clue_ids": [
+      "de-005"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "german-language",
+    "country_code": "AT",
+    "relation": "supports",
+    "clue_ids": [
+      "at-003"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "red-wooden-house",
+    "country_code": "NO",
+    "relation": "supports",
+    "clue_ids": [
+      "no-002"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "red-wooden-house",
+    "country_code": "SE",
+    "relation": "supports",
+    "clue_ids": [
+      "se-005"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "black-white-signpost",
+    "country_code": "IN",
+    "relation": "supports",
+    "clue_ids": [
+      "in-006"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "black-white-signpost",
+    "country_code": "LK",
+    "relation": "supports",
+    "clue_ids": [
+      "lk-005"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "black-white-signpost",
+    "country_code": "PE",
+    "relation": "supports",
+    "clue_ids": [
+      "pe-002"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "all-white-lines",
+    "country_code": "AU",
+    "relation": "supports",
+    "clue_ids": [
+      "au-002"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "all-white-lines",
+    "country_code": "CL",
+    "relation": "supports",
+    "clue_ids": [
+      "cl-001"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  },
+  {
+    "feature_id": "all-white-lines",
+    "country_code": "NL",
+    "relation": "supports",
+    "clue_ids": [
+      "nl-002"
+    ],
+    "evidence_note": "Yalnız bu özelliği doğrudan destekleyen gözlem kaydı."
+  }
+]

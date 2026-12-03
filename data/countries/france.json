@@ -1,0 +1,775 @@
+{
+  "country": {
+    "code": "FR",
+    "name_tr": "Fransa",
+    "slug": "france",
+    "region_group": "Avrupa",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "fr-001",
+      "fr-002",
+      "fr-003",
+      "fr-004",
+      "fr-005",
+      "fr-006",
+      "fr-007",
+      "fr-008",
+      "fr-009",
+      "fr-010",
+      "fr-011",
+      "fr-012",
+      "fr-013",
+      "fr-014",
+      "fr-015",
+      "fr-016",
+      "fr-017",
+      "fr-018",
+      "fr-019",
+      "fr-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "adres",
+      "altyapi",
+      "direk",
+      "levha",
+      "peyzaj",
+      "sokak",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "arac",
+      "dil",
+      "kamera",
+      "mimari",
+      "plaka",
+      "telefon",
+      "trafik_yonu"
+    ]
+  },
+  "observations": [
+    {
+      "id": "fr-001",
+      "country_code": "FR",
+      "category": "direk",
+      "observation_tr": "Beton direklerde basamak benzeri girintiler bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "İspanya’da da yaygındır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fr"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/fr-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-fr-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fr-002",
+      "country_code": "FR",
+      "category": "direk",
+      "observation_tr": "Elektrik direklerinde küçük mavi dikdörtgen metal etiketler görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Etiketin gerçek rengini ve direk üzerindeki yerini kontrol et.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fr"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/fr-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-fr-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fr-003",
+      "country_code": "FR",
+      "category": "levha",
+      "observation_tr": "Beyaz yön levhalarında siyah sınır çizgisi ok ucunda kalınlaşır.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Levhanın biçimi ve yazı düzeni birlikte değerlendirilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fr"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/fr-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-fr-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fr-004",
+      "country_code": "FR",
+      "category": "levha",
+      "observation_tr": "Mavi zemin üzerinde beyaz viraj okları kullanılır.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "İspanya’da da vardır; ok sayısı ek ipucu olabilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fr"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/fr-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-fr-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fr-005",
+      "country_code": "FR",
+      "category": "altyapi",
+      "observation_tr": "Kilometre taşlarında beyaz alt bölümün üstünde sarı veya kırmızı yuvarlak tepe görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Düz levha biçimleri de vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fr"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/fr-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-fr-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fr-006",
+      "country_code": "FR",
+      "category": "yol_cizgisi",
+      "observation_tr": "Kenar çizgileri uzun ve aralıklı beyaz kesiklerden oluşabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Bütün yollar aynı çizgi düzeninde değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fr"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/fr-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-fr-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fr-007",
+      "country_code": "FR",
+      "category": "adres",
+      "observation_tr": "Beş haneli posta kodunun ilk iki hanesi genellikle departmanı gösterir; plakanın sağındaki departman tercihi konumu kanıtlamaz.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "3Q5x",
+      "source_url": "https://www.plonkit.net/france",
+      "source_item_sha256": "8af040c1f2c91738caea26eab71e876949650db01bb08ab7188a352a9d1108d4",
+      "image": "assets/diagrams/fr-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "adres",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "code",
+        "labels": [
+          "posta kodu ilk 2",
+          "plaka tercihi ≠ konum"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-fr-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fr-008",
+      "country_code": "FR",
+      "category": "sokak",
+      "observation_tr": "Kırmızı-sarı Occitan haçı ve şeritli bölge logosu Occitanie altyapısında görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Occitanie",
+      "source_ids": [
+        "src-fr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "k4sk",
+      "source_url": "https://www.plonkit.net/france",
+      "source_item_sha256": "67d0e48c80d39d0b22babb6e774065277eb12f61c506135f43cecf11cbb92c13",
+      "image": "assets/diagrams/fr-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "logo_cross",
+        "labels": [
+          "kırmızı-sarı",
+          "Occitan haçı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-fr-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fr-009",
+      "country_code": "FR",
+      "category": "sokak",
+      "observation_tr": "Yatay kırmızı-sarı şeritli yerel arma Pyrénées-Orientales lehine olabilir; dik şeritli Provence varyantıyla karıştırılmaz.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Pyrénées-Orientales",
+      "source_ids": [
+        "src-fr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "A0j5",
+      "source_url": "https://www.plonkit.net/france",
+      "source_item_sha256": "c04837cba7020d259327e92e6df23535483d92fda66bbab499f6c17fa8db5ee7",
+      "image": "assets/diagrams/fr-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "stripes",
+        "labels": [
+          "yatay kırmızı-sarı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-fr-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fr-010",
+      "country_code": "FR",
+      "category": "altyapi",
+      "observation_tr": "Bordo-kızıl yol kaplaması Paris-Dijon kuşağında daha sık olabilir; Normandiya gibi istisnalar vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Paris / Dijon",
+      "source_ids": [
+        "src-fr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Ducm",
+      "source_url": "https://www.plonkit.net/france",
+      "source_item_sha256": "255a82d4c0ecac1807bde02ae2bfa0be4b80395a5263931375abbd93d953797c",
+      "image": "assets/diagrams/fr-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "road_red",
+        "labels": [
+          "bordo kaplama"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-fr-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fr-011",
+      "country_code": "FR",
+      "category": "levha",
+      "observation_tr": "Koyu yeşil levha arkası ve direği Bretagne veya Paris çevresini destekleyebilir; ülkenin başka yerlerinde de görülür.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Bretagne / Paris",
+      "source_ids": [
+        "src-fr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "rGE0",
+      "source_url": "https://www.plonkit.net/france",
+      "source_item_sha256": "7362b1fd4f17580752610ea6d9bfd7f1c6827d387099b1faf92080c2f429a48d",
+      "image": "assets/diagrams/fr-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "sign_back",
+        "labels": [
+          "koyu yeşil arka",
+          "koyu yeşil direk"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-fr-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fr-012",
+      "country_code": "FR",
+      "category": "yol_numarasi",
+      "observation_tr": "Üst simge veya ondalık uzantılı D yol numarası Eure-et-Loir lehine olabilir; D134.10 gibi harita gösterimleri vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Eure-et-Loir",
+      "source_ids": [
+        "src-fr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "6TPW",
+      "source_url": "https://www.plonkit.net/france",
+      "source_item_sha256": "22449800bc3ab655c4055afbb7f80f550ca0012665b881ca28f97e6eee3e02c6",
+      "image": "assets/diagrams/fr-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "code",
+        "labels": [
+          "D134.10",
+          "D121.9"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-fr-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fr-013",
+      "country_code": "FR",
+      "category": "levha",
+      "observation_tr": "Hem direği hem arka yüzü kahverengi levhalar Seine-et-Marne lehine olabilir; başka bölgelerde de örnekleri vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Seine-et-Marne",
+      "source_ids": [
+        "src-fr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "jkin",
+      "source_url": "https://www.plonkit.net/france",
+      "source_item_sha256": "8c57e34c5085010b133729aa78c49154a50eaf9087d574d68d26a17218606c9d",
+      "image": "assets/diagrams/fr-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "sign_back",
+        "labels": [
+          "kahverengi arka",
+          "kahverengi direk"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-fr-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fr-014",
+      "country_code": "FR",
+      "category": "levha",
+      "observation_tr": "Bordo renkli yön levhası bağlantıları ve süsleri Haute-Garonne lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Haute-Garonne",
+      "source_ids": [
+        "src-fr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Wop3",
+      "source_url": "https://www.plonkit.net/france",
+      "source_item_sha256": "f7fff3d6b4cb1c4b3c09c665f3b7374bb837c4e2519d4472a0ed634d51862c8b",
+      "image": "assets/diagrams/fr-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "sign_back",
+        "labels": [
+          "bordo bağlantı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-fr-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fr-015",
+      "country_code": "FR",
+      "category": "levha",
+      "observation_tr": "Yerleşim giriş-çıkış levhalarının tek kalın blokta birleşmesi Marne lehine bir yerel biçimdir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Marne",
+      "source_ids": [
+        "src-fr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "drHI",
+      "source_url": "https://www.plonkit.net/france",
+      "source_item_sha256": "3fdd6d44e2a3c018e22c60b1b4d2b289c2ee0fa6ad7ce6e93e22827cda925e1c",
+      "image": "assets/diagrams/fr-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "sign",
+        "labels": [
+          "giriş / çıkış",
+          "tek kalın blok"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-fr-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fr-016",
+      "country_code": "FR",
+      "category": "sokak",
+      "observation_tr": "Sokak levhasında belediye adının da yazması Paris metropol çevresinde sık görülebilen bir ayrıntıdır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Paris çevresi",
+      "source_ids": [
+        "src-fr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "4ocl",
+      "source_url": "https://www.plonkit.net/france",
+      "source_item_sha256": "830964001617be779cf1f76d082f7f1ed848a911326390db17961b74dc243e87",
+      "image": "assets/diagrams/fr-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "street_arrow",
+        "labels": [
+          "sokak adı",
+          "belediye adı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-fr-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fr-017",
+      "country_code": "FR",
+      "category": "altyapi",
+      "observation_tr": "Harçlı taşlardan yapılmış dikdörtgen yol kenarı blokları Akdeniz peyzajıyla birlikte Korsika'yı destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Korsika",
+      "source_ids": [
+        "src-fr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "F1Hp",
+      "source_url": "https://www.plonkit.net/france",
+      "source_item_sha256": "3912c592c9e15b45bd115931ef047fdb7ea6debac5b4b3c47f10673fb67c0e22",
+      "image": "assets/diagrams/fr-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "wall",
+        "labels": [
+          "dikdörtgen taş blok"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-fr-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fr-018",
+      "country_code": "FR",
+      "category": "peyzaj",
+      "observation_tr": "En yüksek dağlar güneydoğu Alpler ve İspanya sınırındaki Pireneler kuşağındadır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Alpler / Pireneler",
+      "source_ids": [
+        "src-fr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "xk28",
+      "source_url": "https://www.plonkit.net/france",
+      "source_item_sha256": "fa690fb21916d5b170564ca40b6ff5976c75160faf95d660f2b7b8e569369ee2",
+      "image": "assets/diagrams/fr-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "yüksek dağ kuşağı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-fr-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fr-019",
+      "country_code": "FR",
+      "category": "peyzaj",
+      "observation_tr": "Yolu görüşü kapatacak ölçüde çevreleyen çit bitkileri özellikle kuzeybatı ve Normandiya lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Normandiya",
+      "source_ids": [
+        "src-fr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "nPXX",
+      "source_url": "https://www.plonkit.net/france",
+      "source_item_sha256": "d7b08fc763e12f80e115c9cc2975ac01bbc40ecbfa3485cfc8b6c5ed5179cd74",
+      "image": "assets/diagrams/fr-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "hedge",
+        "labels": [
+          "yüksek yol kenarı çiti"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-fr-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fr-020",
+      "country_code": "FR",
+      "category": "sokak",
+      "observation_tr": "Otobüs durağı veya kilometre işaretindeki departman adı/logosu yerel idarî birimi doğrudan daraltabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "lVS8",
+      "source_url": "https://www.plonkit.net/france",
+      "source_item_sha256": "32eefb94555527c44d88da586b8cc5ee34d4efcfb1392c8ad1ab2d6e6e454cdf",
+      "image": "assets/diagrams/fr-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "code",
+        "labels": [
+          "departman adı",
+          "yerel logo"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-fr-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

@@ -1,0 +1,774 @@
+{
+  "country": {
+    "code": "KE",
+    "name_tr": "Kenya",
+    "slug": "kenya",
+    "region_group": "Afrika",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "ke-001",
+      "ke-002",
+      "ke-003",
+      "ke-004",
+      "ke-005",
+      "ke-006",
+      "ke-007",
+      "ke-008",
+      "ke-009",
+      "ke-010",
+      "ke-011",
+      "ke-012",
+      "ke-013",
+      "ke-014",
+      "ke-015",
+      "ke-016",
+      "ke-017",
+      "ke-018",
+      "ke-019",
+      "ke-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "adres",
+      "altyapi",
+      "arac",
+      "direk",
+      "kamera",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "sokak",
+      "yol_cizgisi"
+    ],
+    "missing_categories": [
+      "dil",
+      "telefon",
+      "trafik_yonu",
+      "yol_numarasi"
+    ]
+  },
+  "observations": [
+    {
+      "id": "ke-001",
+      "country_code": "KE",
+      "category": "kamera",
+      "observation_tr": "Street View aracında şnorkel veya pickup parçaları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Moğolistan da şnorkelli araç kullanır; bütün görüntülerde görünmeyebilir. Kamera metası görüntü nesline/tarihine bağlıdır; yeni kapsamada değişebilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ke"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ke-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "kamera",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ke-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ke-002",
+      "country_code": "KE",
+      "category": "plaka",
+      "observation_tr": "Ön plaka uzun beyaz, arka plaka kareye yakın sarı olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Sri Lanka ve başka ülkeler de beyaz ön/sarı arka kullanır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ke"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ke-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ke-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ke-003",
+      "country_code": "KE",
+      "category": "sokak",
+      "observation_tr": "Safaricom markalı yerel dükkân veya reklamlar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Yerel sabit reklam olduğundan emin ol.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ke"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ke-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ke-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ke-004",
+      "country_code": "KE",
+      "category": "yol_cizgisi",
+      "observation_tr": "Beyaz dış çizgiler ve sarı orta çizgiler görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Birçok ülkeyle ortak bir düzendir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ke"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ke-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ke-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ke-005",
+      "country_code": "KE",
+      "category": "direk",
+      "observation_tr": "Ahşap veya beton direklerde L biçimli çapraz kol görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Gana’da da benzer direkler vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ke"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ke-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ke-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ke-006",
+      "country_code": "KE",
+      "category": "levha",
+      "observation_tr": "Yön levhaları yeşil zemin, beyaz yazı ve çerçeve taşıyabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Birçok ülke aynı renk düzenini kullanır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ke"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ke-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ke-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ke-007",
+      "country_code": "KE",
+      "category": "levha",
+      "observation_tr": "Üçgen yol uyarılarında kırmızı-beyaz düzen görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ke"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "aCQP",
+      "source_url": "https://www.plonkit.net/kenya",
+      "source_item_sha256": "5507a5311473c7e9c525c8ce3e59852c7b60d11f6f77b5a241271a2a44b839d3",
+      "image": "assets/diagrams/ke-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sign",
+        "labels": [
+          "kırmızı-beyaz uyarı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ke-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ke-008",
+      "country_code": "KE",
+      "category": "arac",
+      "observation_tr": "Renkli kaplamalı minibüsler matatu ulaşımına işaret edebilir; Uganda'da da farklı tasarımlar bulunur.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ke"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "7mU2",
+      "source_url": "https://www.plonkit.net/kenya",
+      "source_item_sha256": "0e66c1d7f60962d15e10f4d788afc8a41f2c8be248704e5f44766b77e950c78d",
+      "image": "assets/diagrams/ke-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "arac",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "vehicle",
+        "labels": [
+          "renkli minibüs"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ke-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ke-009",
+      "country_code": "KE",
+      "category": "peyzaj",
+      "observation_tr": "Pürüzsüz kabuklu ve uzun yaprak kümeli okaliptüsler Kenya adayını destekleyebilir; birçok ülkede yetişir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ke"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "pGmv",
+      "source_url": "https://www.plonkit.net/kenya",
+      "source_item_sha256": "504e48d7f17e1c4b4926c806f03985cb8e755502e22fcd92bfd57ea0978fdc7d",
+      "image": "assets/diagrams/ke-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "trees",
+        "labels": [
+          "pürüzsüz açık gövde",
+          "uzun yaprak"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ke-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ke-010",
+      "country_code": "KE",
+      "category": "direk",
+      "observation_tr": "Direk etiketinde kafatası ve tehlike uyarısı bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ke"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "BMtm",
+      "source_url": "https://www.plonkit.net/kenya",
+      "source_item_sha256": "af55ce6aee799b52fb219c35b6278e1c41d568f3e9a2ad4b968004a7aa9aba4f",
+      "image": "assets/diagrams/ke-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "warning_person",
+        "labels": [
+          "kafatası",
+          "tehlike uyarısı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ke-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ke-011",
+      "country_code": "KE",
+      "category": "adres",
+      "observation_tr": "Tabela veya afişteki county adı idarî bölgeyi doğrudan daraltabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ke"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "LuwZ",
+      "source_url": "https://www.plonkit.net/kenya",
+      "source_item_sha256": "2a81ad10cd5b76a1d238617a93a236b5fb324f5dbd2e192f2140cc5ec21a1928",
+      "image": "assets/diagrams/ke-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "adres",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "code",
+        "labels": [
+          "county adı",
+          "idarî bölge"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ke-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ke-012",
+      "country_code": "KE",
+      "category": "adres",
+      "observation_tr": "PO BOX satırındaki posta kodu ve kent adı konum için yararlıdır; posta kutusu sıra numarasıyla karıştırılmaz.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ke"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Nnps",
+      "source_url": "https://www.plonkit.net/kenya",
+      "source_item_sha256": "6492661982f61158bb1d896345ca37cee39dc191363b1aba59db71cddbfecd4c",
+      "image": "assets/diagrams/ke-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "adres",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "code",
+        "labels": [
+          "PO BOX",
+          "posta kodu",
+          "kent adı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ke-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ke-013",
+      "country_code": "KE",
+      "category": "peyzaj",
+      "observation_tr": "Doğu ve kuzeyin geniş kesimleri daha düzken güneybatıya doğru yükselti genel olarak artar.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Doğu / güneybatı",
+      "source_ids": [
+        "src-ke"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "akOH",
+      "source_url": "https://www.plonkit.net/kenya",
+      "source_item_sha256": "f503c0f27ea44b2da710c40f31cd4aeca3ed01b406f07304252017817f0d9354",
+      "image": "assets/diagrams/ke-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "doğu-kuzey düz",
+          "GB daha yüksek"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ke-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ke-014",
+      "country_code": "KE",
+      "category": "peyzaj",
+      "observation_tr": "Yoğun tarım, çayırlı tepeler ve uzun okaliptüsler Kisumu'nun kuzeybatı veya güneybatısını destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kisumu çevresi",
+      "source_ids": [
+        "src-ke"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "fUkM",
+      "source_url": "https://www.plonkit.net/kenya",
+      "source_item_sha256": "11dac0f9323505067b71f566ffd87252c1fce307359e3a3df0c7267294e2a5e7",
+      "image": "assets/diagrams/ke-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "field",
+        "labels": [
+          "tarım",
+          "yeşil tepe",
+          "okaliptüs"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ke-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ke-015",
+      "country_code": "KE",
+      "category": "peyzaj",
+      "observation_tr": "Açık turuncu kumlu toprak ve yarı kurak tepeler Kitui lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kitui",
+      "source_ids": [
+        "src-ke"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "t60C",
+      "source_url": "https://www.plonkit.net/kenya",
+      "source_item_sha256": "3da0d97b018c9ef645a86d0f1a206e7204c3dd54a54a6aeb4595d4a80a229e8d",
+      "image": "assets/diagrams/ke-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "soil",
+        "labels": [
+          "turuncu kum",
+          "yarı kurak tepe"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ke-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ke-016",
+      "country_code": "KE",
+      "category": "peyzaj",
+      "observation_tr": "Hindistan cevizi palmiyeleri özellikle kıyı lehinedir; Taita-Taveta'da da seyrek bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kıyı",
+      "source_ids": [
+        "src-ke"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "2BIS",
+      "source_url": "https://www.plonkit.net/kenya",
+      "source_item_sha256": "92e9245bb310a57b086611bce3848f8facd6e43739df77a1c8dcf9e07cef6d0e",
+      "image": "assets/diagrams/ke-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "palm",
+        "labels": [
+          "Hindistan cevizi palmiyesi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ke-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ke-017",
+      "country_code": "KE",
+      "category": "altyapi",
+      "observation_tr": "Çok uzun devam eden ince çubuk çitler Narok çevresini destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Narok",
+      "source_ids": [
+        "src-ke"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "1b3E",
+      "source_url": "https://www.plonkit.net/kenya",
+      "source_item_sha256": "201caeaaeac7f5a536f8e7d23e9063d23c8635d240d55488c0574ca1a6191639",
+      "image": "assets/diagrams/ke-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "fence",
+        "labels": [
+          "uzun çubuk çit"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ke-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ke-018",
+      "country_code": "KE",
+      "category": "mimari",
+      "observation_tr": "Kırmızı tuğla yapılar batı veya Nairobi'nin doğusundaki geniş kuşakta görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Batı / Nairobi doğusu",
+      "source_ids": [
+        "src-ke"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "keVS",
+      "source_url": "https://www.plonkit.net/kenya",
+      "source_item_sha256": "3b14b75bc1a92bc2744758a670df0b8a13202803df8e58e470430a672e7c9cc6",
+      "image": "assets/diagrams/ke-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "house_brick",
+        "labels": [
+          "kırmızı tuğla"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ke-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ke-019",
+      "country_code": "KE",
+      "category": "mimari",
+      "observation_tr": "Çubuk iskeletli kerpiç evler batı ve kıyı bölgelerini destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Batı / kıyı",
+      "source_ids": [
+        "src-ke"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "A27G",
+      "source_url": "https://www.plonkit.net/kenya",
+      "source_item_sha256": "94f43274a822794b2be104bf04622982b6a3888a5c2de6f58c93a359497f01b9",
+      "image": "assets/diagrams/ke-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "house_frame",
+        "labels": [
+          "çubuk iskelet",
+          "kerpiç"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ke-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ke-020",
+      "country_code": "KE",
+      "category": "mimari",
+      "observation_tr": "Çok harçlı açık renk blok duvarlar kıyı bölgeleri lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kıyı",
+      "source_ids": [
+        "src-ke"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Rz26",
+      "source_url": "https://www.plonkit.net/kenya",
+      "source_item_sha256": "43003142fa49f20e7b9b58d211c62263db645549c60525c5747e4bf830b81ffd",
+      "image": "assets/diagrams/ke-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "house_brick",
+        "labels": [
+          "açık blok",
+          "çok harç"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ke-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

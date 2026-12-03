@@ -1,0 +1,776 @@
+{
+  "country": {
+    "code": "RO",
+    "name_tr": "Romanya",
+    "slug": "romania",
+    "region_group": "Avrupa",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "ro-001",
+      "ro-002",
+      "ro-003",
+      "ro-004",
+      "ro-005",
+      "ro-006",
+      "ro-007",
+      "ro-008",
+      "ro-009",
+      "ro-010",
+      "ro-011",
+      "ro-012",
+      "ro-013",
+      "ro-014",
+      "ro-015",
+      "ro-016",
+      "ro-017",
+      "ro-018",
+      "ro-019",
+      "ro-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "dil",
+      "direk",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "yol_cizgisi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "kamera",
+      "sokak",
+      "telefon",
+      "trafik_yonu",
+      "yol_numarasi"
+    ]
+  },
+  "observations": [
+    {
+      "id": "ro-001",
+      "country_code": "RO",
+      "category": "plaka",
+      "observation_tr": "Uzun beyaz plakalarda solda mavi şerit bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Avrupa genelinde yaygındır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ro"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ro-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ro-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ro-002",
+      "country_code": "RO",
+      "category": "dil",
+      "observation_tr": "Rumencede ă, ș ve ț harfleri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Birden fazla kelime ve yer adını kontrol et; Moldova da Rumence kullanır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ro"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ro-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ro-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ro-003",
+      "country_code": "RO",
+      "category": "yol_cizgisi",
+      "observation_tr": "Kısa ve dar aralıklı kesik kenar çizgileri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Farklı çizgi düzenleri de bulunur.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ro"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ro-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ro-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ro-004",
+      "country_code": "RO",
+      "category": "levha",
+      "observation_tr": "Mavi ok biçimli yön levhalarında kırmızı veya mavi yol numarası kutuları bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Renkleri ve levha biçimini birlikte değerlendir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ro"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ro-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ro-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ro-005",
+      "country_code": "RO",
+      "category": "levha",
+      "observation_tr": "Kırmızı-beyaz viraj levhalarında sarı dış çerçeve sık görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Başka ülkelerde de sarı çerçeve vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ro"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ro-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ro-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ro-006",
+      "country_code": "RO",
+      "category": "altyapi",
+      "observation_tr": "İnce beyaz yol dikmelerinde üstte kırmızı dikey şerit bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Dikmelerin seyrek olması ülkeyi elemez.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ro"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ro-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ro-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ro-007",
+      "country_code": "RO",
+      "category": "direk",
+      "observation_tr": "Büyük delikleri zemine kadar uzanan beton direkler Romanya lehinedir; Macaristan'ın daha dar delikleriyle karşılaştırılır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ro"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "r5OO",
+      "source_url": "https://www.plonkit.net/romania",
+      "source_item_sha256": "126aeb74cd048b46b2cc24564a8ef68dcec4bac11f4bbae069e6c24c567ea3f2",
+      "image": "assets/diagrams/ro-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_holes",
+        "labels": [
+          "büyük delik",
+          "zemine kadar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "source_example_location": {
+        "lat": 47.6425626,
+        "lon": 20.0330594,
+        "meaning_tr": "Yalnız kaynaktaki tek örnek konumu; dağılım haritası veya münhasır bölge sınırı değildir."
+      },
+      "visual_ids": [
+        "diagram-ro-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ro-008",
+      "country_code": "RO",
+      "category": "direk",
+      "observation_tr": "Yuvarlak beton direkler de yaygındır; Bulgaristan'dakilere benzer olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ro"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "xdQ8",
+      "source_url": "https://www.plonkit.net/romania",
+      "source_item_sha256": "9c96ebc2a55ef91ae58fa55afcf0448f3c95f4a30d1259333af0067142637d80",
+      "image": "assets/diagrams/ro-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_concrete",
+        "labels": [
+          "yuvarlak beton"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ro-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ro-009",
+      "country_code": "RO",
+      "category": "direk",
+      "observation_tr": "Ağaç ve direk gövdelerinin alt kısmı beyaza boyalı olabilir; Ukrayna ve Rusya'da da görülür.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ro"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "7JK8",
+      "source_url": "https://www.plonkit.net/romania",
+      "source_item_sha256": "28b2d95fed1e98678be26ee6b7c3adb2c62afb0def9f125f1c37f8a54d338100",
+      "image": "assets/diagrams/ro-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_band",
+        "labels": [
+          "alt gövde beyaz"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ro-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ro-010",
+      "country_code": "RO",
+      "category": "direk",
+      "observation_tr": "Çok büyük sarı direk etiketinin ortasında yerleşim adı yazabilir; küçük sarı etiket aynı ipucu değildir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ro"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Z6QV",
+      "source_url": "https://www.plonkit.net/romania",
+      "source_item_sha256": "b467fb654ea8e96fad65d7b807a44a9797471ba97c32f84c5ff48f0550fc832a",
+      "image": "assets/diagrams/ro-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_label",
+        "labels": [
+          "büyük sarı etiket",
+          "yerleşim adı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ro-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ro-011",
+      "country_code": "RO",
+      "category": "altyapi",
+      "observation_tr": "İri yol taşının kenarındaki kırmızı veya mavi çerçeve ve yan yüzündeki yol numarası birlikte aranabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ro"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Avi5",
+      "source_url": "https://www.plonkit.net/romania",
+      "source_item_sha256": "e60cb316c7902ac816905a163079727bd01af982451ae7a06611c62255974e22",
+      "image": "assets/diagrams/ro-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "waystone",
+        "labels": [
+          "kırmızı / mavi kenar",
+          "yan yol kodu"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ro-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ro-012",
+      "country_code": "RO",
+      "category": "yol_cizgisi",
+      "observation_tr": "Orta çizginin belirgin kalınlığı Romanya-Bulgaristan karşılaştırmasında yardımcı olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ro"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "un8E",
+      "source_url": "https://www.plonkit.net/romania",
+      "source_item_sha256": "2c73c7f3242e0e36ab1ce8d64010983a6ab45ffb9a889592951c85965775a0c7",
+      "image": "assets/diagrams/ro-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "road_white",
+        "labels": [
+          "kalın orta çizgi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ro-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ro-013",
+      "country_code": "RO",
+      "category": "levha",
+      "observation_tr": "Sarı hız/yerleşim silueti levhasının altındaki beyaz yer adı levhası Romanya'da görülebilir; üst levhanın varyantları vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ro"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "QdP9",
+      "source_url": "https://www.plonkit.net/romania",
+      "source_item_sha256": "87491e62d3bb5f2ee1609390ac04cc2c47c5897cb09f041be82479a3f6c5c9a3",
+      "image": "assets/diagrams/ro-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sign",
+        "labels": [
+          "sarı üst panel",
+          "beyaz yer adı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "source_example_location": {
+        "lat": 43.9295577,
+        "lon": 23.865666,
+        "meaning_tr": "Yalnız kaynaktaki tek örnek konumu; dağılım haritası veya münhasır bölge sınırı değildir."
+      },
+      "visual_ids": [
+        "diagram-ro-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ro-014",
+      "country_code": "RO",
+      "category": "levha",
+      "observation_tr": "Siyah levha arkaları Romanya'yı destekleyebilir; İtalya ve Almanya gibi ülkelerde de bulunur.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ro"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "khtk",
+      "source_url": "https://www.plonkit.net/romania",
+      "source_item_sha256": "e1a1fc24afe4ae504551f8e7c1a05b8402e5b503fc85ed5e9a38c6bbbd482f6d",
+      "image": "assets/diagrams/ro-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sign_back",
+        "labels": [
+          "siyah arka yüz"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ro-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ro-015",
+      "country_code": "RO",
+      "category": "levha",
+      "observation_tr": "Çok kalın kırmızı kenar ve dıştaki ince beyaz hat bazı Romanya yol ver levhalarında görülür.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ro"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "7f9M",
+      "source_url": "https://www.plonkit.net/romania",
+      "source_item_sha256": "a3115aab7f98c37ba1370e6e32e0ac0fad294e6032774e4e3ea1e4d89c9fc996",
+      "image": "assets/diagrams/ro-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sign",
+        "labels": [
+          "çok kalın kırmızı üçgen",
+          "ince beyaz dış hat"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ro-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ro-016",
+      "country_code": "RO",
+      "category": "mimari",
+      "observation_tr": "Pastel taş evler ile turuncu kiremitten gri metale değişen çatılar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ro"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "piI6",
+      "source_url": "https://www.plonkit.net/romania",
+      "source_item_sha256": "51ccc7272056d7d29b5f50288c6d9bfb710bb9d300c2f9293bee5a71b0111b0b",
+      "image": "assets/diagrams/ro-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "house_roof",
+        "labels": [
+          "pastel ev",
+          "kiremit veya metal"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ro-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ro-017",
+      "country_code": "RO",
+      "category": "peyzaj",
+      "observation_tr": "Ortadan geçen dik kazıklı ot yığınları Romanya'nın kırsal manzarasında görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ro"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "8US1",
+      "source_url": "https://www.plonkit.net/romania",
+      "source_item_sha256": "ade4be3d7c7474861427e20b682653dff467c7275d57d0bf7c73f0162d1159af",
+      "image": "assets/diagrams/ro-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "haystack",
+        "labels": [
+          "ot yığını",
+          "orta kazık"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ro-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ro-018",
+      "country_code": "RO",
+      "category": "mimari",
+      "observation_tr": "Bir köyde turuncu kiremit çatıların ezici çoğunlukta olması batı yarısını destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Batı",
+      "source_ids": [
+        "src-ro"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "EaaX",
+      "source_url": "https://www.plonkit.net/romania",
+      "source_item_sha256": "33031d98a6c25abdd045791359f0def5743aba5c2d37b7fc3df0aa0c3b0fa801",
+      "image": "assets/diagrams/ro-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "house_roof",
+        "labels": [
+          "turuncu kiremit yoğunluğu"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ro-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ro-019",
+      "country_code": "RO",
+      "category": "mimari",
+      "observation_tr": "Çoğu çatının metal veya taklit kiremit kaplamalı oluşu doğu yarısını destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Doğu",
+      "source_ids": [
+        "src-ro"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "bBQ3",
+      "source_url": "https://www.plonkit.net/romania",
+      "source_item_sha256": "02c3745636037cbd741ffb578708ee37920846620f6f3553be3c0b05800fd013",
+      "image": "assets/diagrams/ro-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "house_roof",
+        "labels": [
+          "metal çatı yoğunluğu"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ro-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ro-020",
+      "country_code": "RO",
+      "category": "dil",
+      "observation_tr": "Macarca çift dilli yer adları Covasna, Harghita ve Mureș çevresini veya Macaristan sınırını destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Merkez / batı sınırı",
+      "source_ids": [
+        "src-ro"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "MZtj",
+      "source_url": "https://www.plonkit.net/romania",
+      "source_item_sha256": "dbf9bab2565e26293ebc49c2a50733f473a163479e6fe086a976d0b0528408e5",
+      "image": "assets/diagrams/ro-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "Română",
+          "Magyar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ro-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

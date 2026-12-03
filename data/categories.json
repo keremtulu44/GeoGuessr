@@ -1,0 +1,17 @@
+{
+  "trafik_yonu": "Trafik yönü",
+  "dil": "Alfabe ve dil",
+  "plaka": "Plakalar",
+  "yol_cizgisi": "Yol çizgileri",
+  "levha": "Trafik ve yön levhaları",
+  "direk": "Direkler ve aydınlatma",
+  "altyapi": "Yol kenarı altyapısı",
+  "mimari": "Mimari",
+  "peyzaj": "Bitki örtüsü ve peyzaj",
+  "kamera": "Street View kamera metası",
+  "arac": "Araç ayrıntıları",
+  "sokak": "Sokak, adres ve markalar",
+  "adres": "Adres sistemi",
+  "telefon": "Telefon kodları",
+  "yol_numarasi": "Yol numarası sistemi"
+}

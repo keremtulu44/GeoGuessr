@@ -1,0 +1,778 @@
+{
+  "country": {
+    "code": "ES",
+    "name_tr": "İspanya",
+    "slug": "spain",
+    "region_group": "Avrupa",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "es-001",
+      "es-002",
+      "es-003",
+      "es-004",
+      "es-005",
+      "es-006",
+      "es-007",
+      "es-008",
+      "es-009",
+      "es-010",
+      "es-011",
+      "es-012",
+      "es-013",
+      "es-014",
+      "es-015",
+      "es-016",
+      "es-017",
+      "es-018",
+      "es-019",
+      "es-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "dil",
+      "levha",
+      "peyzaj",
+      "plaka",
+      "telefon",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "direk",
+      "kamera",
+      "mimari",
+      "sokak",
+      "trafik_yonu"
+    ]
+  },
+  "observations": [
+    {
+      "id": "es-001",
+      "country_code": "ES",
+      "category": "plaka",
+      "observation_tr": "Uzun beyaz plakalarda sol mavi şerit bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Avrupa genelinde yaygındır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-es"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/es-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-es-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "es-002",
+      "country_code": "ES",
+      "category": "altyapi",
+      "observation_tr": "Beyaz yol dikmelerinde önde sarı-turuncu reflektör, arkada iki beyaz nokta görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Andorra yakınında farklı bir tasarım görülebilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-es"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/es-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-es-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "es-003",
+      "country_code": "ES",
+      "category": "levha",
+      "observation_tr": "Siyah veya mavi zemin üzerinde beyaz viraj okları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Mavi-beyaz tasarım Fransa ile ortaktır; tek ok seyrektir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-es"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/es-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-es-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "es-004",
+      "country_code": "ES",
+      "category": "levha",
+      "observation_tr": "Beyaz yön levhalarında renkli yol numarası kutuları bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Kutu rengi yol sınıfına veya bölgeye göre değişir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-es"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/es-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-es-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "es-005",
+      "country_code": "ES",
+      "category": "yol_cizgisi",
+      "observation_tr": "Bazı kırsal yollarda kesik dış kenar çizgileri bulunur.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Düz kenar çizgileri de yaygındır; yokluğu eleme değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-es"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/es-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-es-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "es-006",
+      "country_code": "ES",
+      "category": "peyzaj",
+      "observation_tr": "Kurak Akdeniz alanları yanında yeşil Atlantik ormanları ve yüksek platolar da vardır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "İspanya’yı yalnız çöl görünümüne indirgeme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-es"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/es-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-es-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "es-007",
+      "country_code": "ES",
+      "category": "yol_numarasi",
+      "observation_tr": "Bölgesel yol kodundaki harfler il veya özerk topluluğu daraltabilir; SG örneği Segovia'ya aittir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Segovia örneği",
+      "source_ids": [
+        "src-es"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "CAu9",
+      "source_url": "https://www.plonkit.net/spain",
+      "source_item_sha256": "006e2a79eda2e398de99e0dc6aaadb68fc76cc9a4a1ecdf553c271558ba5f81e",
+      "image": "assets/diagrams/es-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "code",
+        "labels": [
+          "SG",
+          "Segovia"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-es-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "es-008",
+      "country_code": "ES",
+      "category": "telefon",
+      "observation_tr": "9 ile başlayan coğrafi sabit hatların sonraki rakamları tarihî bölgesel atamayı daraltabilir; mobil ve yeni numara planları ayrıca kontrol edilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-es"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "RiC9",
+      "source_url": "https://www.plonkit.net/spain",
+      "source_item_sha256": "6eea7f7cc494d35b1b08f63432bf701cd993414d735882bfaf3df30afb409073",
+      "image": "assets/diagrams/es-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "telefon",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "9 + bölgesel rakamlar",
+          "tam kodu doğrula"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-es-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "es-009",
+      "country_code": "ES",
+      "category": "dil",
+      "observation_tr": "Sokak adındaki carrer sözcüğü Katalanca bölgeleri, özellikle Katalonya ve Balearları destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Katalanca bölgeler",
+      "source_ids": [
+        "src-es"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "NHoP",
+      "source_url": "https://www.plonkit.net/spain",
+      "source_item_sha256": "d2c8f2a80dc1b67ff45c4b8c3ba4cdacdc6f48ac468e8094995d85f4b2f54220",
+      "image": "assets/diagrams/es-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "carrer"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-es-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "es-010",
+      "country_code": "ES",
+      "category": "levha",
+      "observation_tr": "Garaj geçiş yasağındaki Gual permanent yazısı Katalanca konuşulan bölgeler lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Katalanca bölgeler",
+      "source_ids": [
+        "src-es"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "lQAo",
+      "source_url": "https://www.plonkit.net/spain",
+      "source_item_sha256": "930d453b1deea323a5b73dab0ec3d6f5c3ee73d9cf026c6100d96f810837f445",
+      "image": "assets/diagrams/es-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "Gual permanent"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-es-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "es-011",
+      "country_code": "ES",
+      "category": "dil",
+      "observation_tr": "Sokak adındaki kalea Bask bölgesi veya kuzey Navarra lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Bask ülkesi / kuzey Navarra",
+      "source_ids": [
+        "src-es"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "rcrC",
+      "source_url": "https://www.plonkit.net/spain",
+      "source_item_sha256": "f1fff8e2c9d1903d0627f5e90e939ffda0a7a5891793772f9310dd0fb1fef4ef",
+      "image": "assets/diagrams/es-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "kalea"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-es-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "es-012",
+      "country_code": "ES",
+      "category": "dil",
+      "observation_tr": "Rúa sözcüğündeki vurgu Galicia lehinedir; Portekizce Rua genellikle vurgusuz yazılır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Galicia",
+      "source_ids": [
+        "src-es"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "NyOz",
+      "source_url": "https://www.plonkit.net/spain",
+      "source_item_sha256": "5eefe0d50d8c217a3db80cb12f3dc2cabbce1028a333319102820cef7bfb2907",
+      "image": "assets/diagrams/es-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "Rúa",
+          "Rua"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-es-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "es-013",
+      "country_code": "ES",
+      "category": "dil",
+      "observation_tr": "A Pena veya O Burgo gibi A/O/As/Os ile başlayan yer adları Galicia lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Galicia",
+      "source_ids": [
+        "src-es"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "7jLe",
+      "source_url": "https://www.plonkit.net/spain",
+      "source_item_sha256": "05227757da31b1be3b89480bf80d47f796f538b19d0dc94fbe23b27344089b83",
+      "image": "assets/diagrams/es-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "A Pena",
+          "O Burgo",
+          "As Cruces"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-es-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "es-014",
+      "country_code": "ES",
+      "category": "peyzaj",
+      "observation_tr": "Çok yeşil çayırlı ve çit bitkili engebeli arazi uzak kuzeyin Atlantik kuşağını destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Uzak kuzey",
+      "source_ids": [
+        "src-es"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "FDKM",
+      "source_url": "https://www.plonkit.net/spain",
+      "source_item_sha256": "7cb9e0f473d8fe6747adfe538c80a06239034a974c42ea0a970be36b893cee3d",
+      "image": "assets/diagrams/es-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "grass",
+        "labels": [
+          "yeşil çayır",
+          "çit bitkisi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-es-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "es-015",
+      "country_code": "ES",
+      "category": "peyzaj",
+      "observation_tr": "Açık gri kayalı yüksek dağlar ve çamlar Fransa sınırındaki Pireneleri destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Pireneler",
+      "source_ids": [
+        "src-es"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "df4l",
+      "source_url": "https://www.plonkit.net/spain",
+      "source_item_sha256": "45d308f033b5098c99cf9d9798cc8a4c9df77ad4767400fc0965d8a5dfc46686",
+      "image": "assets/diagrams/es-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain_forest",
+        "labels": [
+          "gri kaya",
+          "çam"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-es-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "es-016",
+      "country_code": "ES",
+      "category": "peyzaj",
+      "observation_tr": "Tarla ve otlakların arasındaki küçük dağlarda yoğun çam ormanı Bask ülkesi veya Navarra lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Bask ülkesi / Navarra",
+      "source_ids": [
+        "src-es"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "rjCb",
+      "source_url": "https://www.plonkit.net/spain",
+      "source_item_sha256": "a049dc76944d1a10c2433a6ea49af0610f3359df00213a8c65504d45af14ebc1",
+      "image": "assets/diagrams/es-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "conifer",
+        "labels": [
+          "küçük dağ",
+          "yoğun çam"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-es-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "es-017",
+      "country_code": "ES",
+      "category": "peyzaj",
+      "observation_tr": "Çok az yükselti farkı olan tahıl tarlaları merkez Castilla y León lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Castilla y León",
+      "source_ids": [
+        "src-es"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "JhZA",
+      "source_url": "https://www.plonkit.net/spain",
+      "source_item_sha256": "cc628d656a6e84813f0dbd98ef71bbb97ea4bdc45f1aaae7faadc8a6234801b3",
+      "image": "assets/diagrams/es-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "field",
+        "labels": [
+          "düz tahıl ovası"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-es-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "es-018",
+      "country_code": "ES",
+      "category": "levha",
+      "observation_tr": "Kalın siyah çerçeveli iki dilli ek levhalar Bask ülkesi ve Navarra'da görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Bask ülkesi / Navarra",
+      "source_ids": [
+        "src-es"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "lFNR",
+      "source_url": "https://www.plonkit.net/spain",
+      "source_item_sha256": "4d49aecde2fa2833bf92dca5d250c60d11aa630061d87d1c493cc9fe1a08b61e",
+      "image": "assets/diagrams/es-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "sign",
+        "labels": [
+          "iki dil",
+          "kalın siyah çerçeve"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-es-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "es-019",
+      "country_code": "ES",
+      "category": "peyzaj",
+      "observation_tr": "Yüksek rakımlı fakat çoğunlukla düz tarım platosu merkezdeki Meseta lehinedir; çevrede dağlar bulunur.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Meseta Central",
+      "source_ids": [
+        "src-es"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Pgs1",
+      "source_url": "https://www.plonkit.net/spain",
+      "source_item_sha256": "b769bb0d35987ac09077f2644dde4c76baf212127783c7870c940f4d13f3b89b",
+      "image": "assets/diagrams/es-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "flat",
+        "labels": [
+          "yüksek düz plato"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-es-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "es-020",
+      "country_code": "ES",
+      "category": "dil",
+      "observation_tr": "Yerel yazıda yoğun k ve z harfleri, İspanyolca olmayan Baskça biçimleriyle birlikte Bask bölgesini destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Bask ülkesi",
+      "source_ids": [
+        "src-es"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "yAfo",
+      "source_url": "https://www.plonkit.net/spain",
+      "source_item_sha256": "8875c6a43d27195b877367f6d33550fe7ac05626cdc8ffeeb1c2cbe21e628166",
+      "image": "assets/diagrams/es-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "k  z",
+          "Baskça yer adı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-es-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

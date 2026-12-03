@@ -1,0 +1,617 @@
+{
+  "country": {
+    "code": "ID",
+    "name_tr": "Endonezya",
+    "slug": "indonesia",
+    "region_group": "Asya",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "id-001",
+      "id-002",
+      "id-003",
+      "id-004",
+      "id-005",
+      "id-006",
+      "id-007",
+      "id-008",
+      "id-009",
+      "id-010",
+      "id-011",
+      "id-012",
+      "id-013",
+      "id-014",
+      "id-015",
+      "id-016",
+      "id-017",
+      "id-018",
+      "id-019",
+      "id-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "arac",
+      "dil",
+      "direk",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "trafik_yonu",
+      "yol_cizgisi"
+    ],
+    "missing_categories": [
+      "adres",
+      "kamera",
+      "levha",
+      "sokak",
+      "telefon",
+      "yol_numarasi"
+    ]
+  },
+  "observations": [
+    {
+      "id": "id-001",
+      "country_code": "ID",
+      "category": "trafik_yonu",
+      "observation_tr": "Trafik soldan akar.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Malezya ile ortak, Filipinler’den farklıdır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-id"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/id-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "trafik_yonu",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-id-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "id-002",
+      "country_code": "ID",
+      "category": "plaka",
+      "observation_tr": "Eski siyah plakaların beyaz yazıları sıklıkla üç grup gibi görünür.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Yeni kapsamada beyaz plakalar da bulunur; siyah plaka zorunlu değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-id"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/id-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-id-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "id-003",
+      "country_code": "ID",
+      "category": "yol_cizgisi",
+      "observation_tr": "Orta çizgiler beyaz veya sarı, kenar çizgileri çoğunlukla beyaz olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Görüntü tarihi çizgi rengini etkiler; sarı çizgi ülkeyi elemez.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-id"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/id-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-id-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "id-004",
+      "country_code": "ID",
+      "category": "arac",
+      "observation_tr": "Motosikletlerin ön tarafında da plaka bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Plakanın gerçekten motosiklete ait olduğundan emin ol; dünya genelinde benzersiz değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-id"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/id-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "arac",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-id-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "id-005",
+      "country_code": "ID",
+      "category": "direk",
+      "observation_tr": "Yuvarlak metal veya beton direklerde kırmızı-beyaz boyamalar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Boyama ülke bayrağı renkleriyle uyumludur ama tek başına kesin değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-id"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/id-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-id-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "id-006",
+      "country_code": "ID",
+      "category": "dil",
+      "observation_tr": "Fiyatlarda Rp para birimi kısaltması görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "İnternet reklamı veya döviz tablosu yerine yerel fiyat etiketini kontrol et.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-id"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/id-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-id-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "id-007",
+      "country_code": "ID",
+      "category": "direk",
+      "observation_tr": "İki yanda girintili direkler Batı Java, Jakarta ve Banten’de görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Ülke belirlendikten sonra bölgesel destek olarak kullan.",
+      "scope": "region",
+      "region_tr": "Batı Java / Jakarta / Banten",
+      "source_ids": [
+        "src-id-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/id-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-id-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "id-008",
+      "country_code": "ID",
+      "category": "direk",
+      "observation_tr": "Üç çatallı direk başlıkları Orta Java ve Yogyakarta’da daha yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Kalimantan ve Sumatra’nın bazı kesimlerinde de görülebilir.",
+      "scope": "region",
+      "region_tr": "Orta Java / Yogyakarta",
+      "source_ids": [
+        "src-id-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/id-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-id-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "id-009",
+      "country_code": "ID",
+      "category": "direk",
+      "observation_tr": "Direk üzerindeki yatay yazılı koyu mavi boyama Bali lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Açık mavi veya yeşil varyantları vardır; yalnız boya rengine güvenme.",
+      "scope": "region",
+      "region_tr": "Bali",
+      "source_ids": [
+        "src-id-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/id-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-id-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "id-010",
+      "country_code": "ID",
+      "category": "peyzaj",
+      "observation_tr": "Büyük yağ palmiyesi plantasyonları Sumatra ve Kalimantan lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Sulawesi’de de bulunabilir; tek bir yabani palmiyeyi plantasyon sayma.",
+      "scope": "region",
+      "region_tr": "Sumatra / Kalimantan",
+      "source_ids": [
+        "src-id-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/id-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-id-010",
+        "commons-92448691"
+      ],
+      "visual_status": "teaching_diagram_plus_licensed_photo",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "id-011",
+      "country_code": "ID",
+      "category": "peyzaj",
+      "observation_tr": "Nusa adaları daha kuru ve çalılık görünebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Java’nın bazı kesimleri de kuru görünür; direk ve çatıyla birleştir.",
+      "scope": "region",
+      "region_tr": "Nusa adaları",
+      "source_ids": [
+        "src-id-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/id-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-id-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "id-012",
+      "country_code": "ID",
+      "category": "peyzaj",
+      "observation_tr": "Bangka Belitung’da kırmızı toprağın üzerinde beyaz tabaka veya yola taşan beyaz toprak görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Tek bir yol dolgusunu doğal toprak tabakası sanma.",
+      "scope": "region",
+      "region_tr": "Bangka Belitung",
+      "source_ids": [
+        "src-id-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/id-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-id-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "id-013",
+      "country_code": "ID",
+      "category": "mimari",
+      "observation_tr": "Kiremit çatılar Java’da ve yakın bazı bölgelerde daha yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Güney Sumatra, Nusa ve Güney Kalimantan’da da görülebilir.",
+      "scope": "region",
+      "region_tr": "Java ve çevresi",
+      "source_ids": [
+        "src-id-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/id-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-id-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "id-014",
+      "country_code": "ID",
+      "category": "mimari",
+      "observation_tr": "Üçgen çatı alınlığındaki yatay havalandırma yarıkları Güney Sulawesi lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Doğu Kalimantan ve Batı Nusa’da seyrek olarak görülebilir.",
+      "scope": "region",
+      "region_tr": "Güney Sulawesi",
+      "source_ids": [
+        "src-id-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/id-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-id-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "id-015",
+      "country_code": "ID",
+      "category": "direk",
+      "observation_tr": "Direk başlığının altında çok uzun destek kolları Nusa adalarını destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Bir veya iki destek olabilir; tek başına ada seçtirmez.",
+      "scope": "region",
+      "region_tr": "Nusa adaları",
+      "source_ids": [
+        "src-id-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/id-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-id-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "id-016",
+      "country_code": "ID",
+      "category": "direk",
+      "observation_tr": "Simetrik yatay kolda bir yanda bir, diğer yanda iki izolatör bulunması Kuzey Sumatra lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Genel direk simetrisi ile izolatör dağılımını ayrı gözlemle; her direğe genelleme.",
+      "scope": "region",
+      "region_tr": "Kuzey Sumatra",
+      "source_ids": [
+        "src-id-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/id-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-id-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "id-017",
+      "country_code": "ID",
+      "category": "altyapi",
+      "observation_tr": "Altı siyah, ortası beyaz, üstü sarı yol dikmeleri Orta Sulawesi lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Yalnız iki renk değil üçlü sıralama birlikte gözlenmeli.",
+      "scope": "region",
+      "region_tr": "Orta Sulawesi",
+      "source_ids": [
+        "src-id-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/id-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-id-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "id-018",
+      "country_code": "ID",
+      "category": "peyzaj",
+      "observation_tr": "Çok yuvarlak yeşil tepeler ve palmiye/mısır/şeker kamışı kümeleri Gorontalo lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Peyzaj benzerleri olabilir; bölgeye özgü direklerle destekle.",
+      "scope": "region",
+      "region_tr": "Gorontalo",
+      "source_ids": [
+        "src-id-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/id-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-id-018",
+        "commons-60326019"
+      ],
+      "visual_status": "teaching_diagram_plus_licensed_photo",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "id-019",
+      "country_code": "ID",
+      "category": "altyapi",
+      "observation_tr": "Köprü yanlarındaki yeşil boya Güney veya Orta Kalimantan lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Tek yeşil köprü dünya genelinde ayırt edici değildir.",
+      "scope": "region",
+      "region_tr": "Güney / Orta Kalimantan",
+      "source_ids": [
+        "src-id-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/id-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-id-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "id-020",
+      "country_code": "ID",
+      "category": "direk",
+      "observation_tr": "Direkte yatay kolun altında dikdörtgen ek parça Bali lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Nusa tipi destekle birlikte de görülebilir; yazılı direk boyamasıyla kontrol et.",
+      "scope": "region",
+      "region_tr": "Bali",
+      "source_ids": [
+        "src-id-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/id-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-id-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

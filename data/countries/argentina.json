@@ -1,0 +1,769 @@
+{
+  "country": {
+    "code": "AR",
+    "name_tr": "Arjantin",
+    "slug": "argentina",
+    "region_group": "Amerika",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "ar-001",
+      "ar-002",
+      "ar-003",
+      "ar-004",
+      "ar-005",
+      "ar-006",
+      "ar-007",
+      "ar-008",
+      "ar-009",
+      "ar-010",
+      "ar-011",
+      "ar-012",
+      "ar-013",
+      "ar-014",
+      "ar-015",
+      "ar-016",
+      "ar-017",
+      "ar-018",
+      "ar-019",
+      "ar-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "direk",
+      "kamera",
+      "levha",
+      "peyzaj",
+      "plaka",
+      "yol_cizgisi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "dil",
+      "mimari",
+      "sokak",
+      "telefon",
+      "trafik_yonu",
+      "yol_numarasi"
+    ]
+  },
+  "observations": [
+    {
+      "id": "ar-001",
+      "country_code": "AR",
+      "category": "plaka",
+      "observation_tr": "Eski tip plakalarda bulanıklık içinde koyu bir orta leke; yenilerde üstte mavi bant görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Yeni mavi bantlı tasarım Brezilya gibi ülkelerle ortaktır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ar"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ar-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ar-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ar-002",
+      "country_code": "AR",
+      "category": "kamera",
+      "observation_tr": "Üçüncü nesil görüntülerde siyah Street View aracı görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Siyah araç pek çok ülkede vardır; nesil ve diğer ipuçları gerekir. Kamera metası görüntü nesline/tarihine bağlıdır; yeni kapsamada değişebilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ar"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ar-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "kamera",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ar-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ar-003",
+      "country_code": "AR",
+      "category": "direk",
+      "observation_tr": "Yan yana çift beton direkler görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Bolivya’da da zaman zaman görülür.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ar"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ar-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ar-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ar-004",
+      "country_code": "AR",
+      "category": "levha",
+      "observation_tr": "Beyaz-kırmızı viraj yön levhaları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Renk düzeni dünya genelinde benzersiz değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ar"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ar-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ar-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ar-005",
+      "country_code": "AR",
+      "category": "yol_cizgisi",
+      "observation_tr": "Beyaz kesik, çift sarı veya sarı-beyaz orta çizgi düzenleri bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Çizgiler ülke içinde değişir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ar"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ar-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ar-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ar-006",
+      "country_code": "AR",
+      "category": "altyapi",
+      "observation_tr": "Kilometre işaretlerinde RN ulusal, RP eyalet yolu kısaltmaları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Yol numarası ile kilometre değerini ayır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ar"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ar-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ar-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ar-007",
+      "country_code": "AR",
+      "category": "direk",
+      "observation_tr": "Ahşap A biçimli elektrik direkleri Arjantin lehine ayırt edici bir yapı olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ar"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ouvs",
+      "source_url": "https://www.plonkit.net/argentina",
+      "source_item_sha256": "5950fd258ad221450955e5e36ae0dd6cc9847a815d9bebe7bdabaf8ec15a427b",
+      "image": "assets/diagrams/ar-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_triangle",
+        "labels": [
+          "ahşap A direk"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ar-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ar-008",
+      "country_code": "AR",
+      "category": "altyapi",
+      "observation_tr": "Bariyer üzerindeki küçük dikdörtgen sarı veya kırmızı reflektörler Arjantin'de görülür; Uruguay ile destek biçimi karşılaştırılır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ar"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "bekw",
+      "source_url": "https://www.plonkit.net/argentina",
+      "source_item_sha256": "35d7246246eda97dcfa13e1f1c8d392453c8bade95ee9945989d515a4fa2d9a5",
+      "image": "assets/diagrams/ar-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "barrier",
+        "labels": [
+          "sarı / kırmızı reflektör"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ar-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ar-009",
+      "country_code": "AR",
+      "category": "peyzaj",
+      "observation_tr": "İri dağ sıraları ülkenin uzak batısını destekler; doğuda dağ görülmesi daha seyrektir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Batı",
+      "source_ids": [
+        "src-ar"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "VfW1",
+      "source_url": "https://www.plonkit.net/argentina",
+      "source_item_sha256": "9a68b99fbdc8dc203d65a327058787f1b544b76af1774cfed88c92972e835cf1",
+      "image": "assets/diagrams/ar-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "batı dağ kuşağı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ar-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ar-010",
+      "country_code": "AR",
+      "category": "peyzaj",
+      "observation_tr": "Belirgin kırmızı toprak Misiones lehinedir; Brezilya sınır görünümüyle karışabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Misiones",
+      "source_ids": [
+        "src-ar"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "46I8",
+      "source_url": "https://www.plonkit.net/argentina",
+      "source_item_sha256": "4f11fd58b730b65f55f0c2f0e337f15dcfa311f78dec49b18de1b6c5c3efe227",
+      "image": "assets/diagrams/ar-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "soil",
+        "labels": [
+          "kırmızı toprak"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ar-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ar-011",
+      "country_code": "AR",
+      "category": "peyzaj",
+      "observation_tr": "Kumlu toprak ile alçak ağaç ve çalı bolluğu Chaco veya Formosa lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Chaco / Formosa",
+      "source_ids": [
+        "src-ar"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "fy4M",
+      "source_url": "https://www.plonkit.net/argentina",
+      "source_item_sha256": "8380b2a133f6f65e4492759ede3463852ccd0ec60bf9906932866d8a7429dd2f",
+      "image": "assets/diagrams/ar-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "shrub",
+        "labels": [
+          "kumlu zemin",
+          "alçak ağaç"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ar-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ar-012",
+      "country_code": "AR",
+      "category": "peyzaj",
+      "observation_tr": "Yol kenarındaki küçük göller Buenos Aires eyaletinin bazı düz kesimlerinde görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Buenos Aires",
+      "source_ids": [
+        "src-ar"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "KgOC",
+      "source_url": "https://www.plonkit.net/argentina",
+      "source_item_sha256": "9e7bf69532138adc5a285ae7e663c4646312c7c2dd9f161ea67da17b5219d73c",
+      "image": "assets/diagrams/ar-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "lake",
+        "labels": [
+          "küçük yol kenarı gölü"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ar-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ar-013",
+      "country_code": "AR",
+      "category": "altyapi",
+      "observation_tr": "Kızılımsı yol kaplaması ile uzun iğnemsi otlar San Luis lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "San Luis",
+      "source_ids": [
+        "src-ar"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "xvu6",
+      "source_url": "https://www.plonkit.net/argentina",
+      "source_item_sha256": "7e4e3d8e71c557f05dcc49ceb917b610bb8e27b60ead384fa558f4041895dfdb",
+      "image": "assets/diagrams/ar-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "road_red",
+        "labels": [
+          "kızıl kaplama",
+          "uzun ot"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ar-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ar-014",
+      "country_code": "AR",
+      "category": "peyzaj",
+      "observation_tr": "Düz ve neredeyse çıplak kurak arazi orta-güney Patagonya lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Orta güney",
+      "source_ids": [
+        "src-ar"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "BOTl",
+      "source_url": "https://www.plonkit.net/argentina",
+      "source_item_sha256": "8b99404f86237741592e43da9b8cd48c1af1fc84164e54257f4cad6ca37e9b0a",
+      "image": "assets/diagrams/ar-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "flat",
+        "labels": [
+          "çıplak düz bozkır"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ar-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ar-015",
+      "country_code": "AR",
+      "category": "peyzaj",
+      "observation_tr": "Düz otluklar ve az sayıdaki alçak çalı Tierra del Fuego veya güneydoğu Santa Cruz lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Tierra del Fuego / GD Santa Cruz",
+      "source_ids": [
+        "src-ar"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "WFi2",
+      "source_url": "https://www.plonkit.net/argentina",
+      "source_item_sha256": "a2623f0c05e8e3a1cc2c1f8ba702887b7e3a891fca9b2fde230fba0d8e73f023",
+      "image": "assets/diagrams/ar-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "grass",
+        "labels": [
+          "alçak çalılı düz otluk"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ar-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ar-016",
+      "country_code": "AR",
+      "category": "peyzaj",
+      "observation_tr": "Geniş düzenli ağaç plantasyonları Entre Ríos lehine olabilir; Uruguay ve Brezilya'da da benzerleri vardır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Entre Ríos",
+      "source_ids": [
+        "src-ar"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "IrVr",
+      "source_url": "https://www.plonkit.net/argentina",
+      "source_item_sha256": "88f23143bd19f4df2d8bae81b785a283eff52fa375e6714ff03cb7ee0c6d96d7",
+      "image": "assets/diagrams/ar-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "forest",
+        "labels": [
+          "düzenli ağaç sıraları"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ar-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ar-017",
+      "country_code": "AR",
+      "category": "peyzaj",
+      "observation_tr": "Geniş kayın ormanları Tierra del Fuego lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Tierra del Fuego",
+      "source_ids": [
+        "src-ar"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "HSWC",
+      "source_url": "https://www.plonkit.net/argentina",
+      "source_item_sha256": "1e08d94cb6695fc7338212fe6870cad5adf69649ce43bf5e521bfdd95eec734e",
+      "image": "assets/diagrams/ar-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "forest",
+        "labels": [
+          "kayın ormanı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ar-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ar-018",
+      "country_code": "AR",
+      "category": "peyzaj",
+      "observation_tr": "Şamdan biçimli iri cardón kaktüsleri yüksek kuzeybatı eyaletlerini destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzeybatı",
+      "source_ids": [
+        "src-ar"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "2ZIl",
+      "source_url": "https://www.plonkit.net/argentina",
+      "source_item_sha256": "deb2c1ad9f577713d46e095cf586e590f9bcc9f9a31a28a2b53e203b7ac60e53",
+      "image": "assets/diagrams/ar-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "cactus",
+        "labels": [
+          "şamdan biçimli kaktüs"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ar-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ar-019",
+      "country_code": "AR",
+      "category": "peyzaj",
+      "observation_tr": "Uzun kümeli saplar ve beyaz tüylü çiçek başları pampas otunu gösterir; Pampas kuşağını destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Pampas",
+      "source_ids": [
+        "src-ar"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "HidJ",
+      "source_url": "https://www.plonkit.net/argentina",
+      "source_item_sha256": "68b8f884710c1f780900a48f2f0725f1ed12a311849511a0f20d6584ce7358b3",
+      "image": "assets/diagrams/ar-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "grass",
+        "labels": [
+          "beyaz tüylü başak"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ar-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ar-020",
+      "country_code": "AR",
+      "category": "peyzaj",
+      "observation_tr": "Büyük şeker kamışı plantasyonları özellikle Tucumán lehinedir; Salta ve Jujuy'da da bulunur.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Tucumán",
+      "source_ids": [
+        "src-ar"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "uYP9",
+      "source_url": "https://www.plonkit.net/argentina",
+      "source_item_sha256": "1b3e3f924fec5a42e6b8ff4e672328c68bb528a31fd4caee374d71361b9979f4",
+      "image": "assets/diagrams/ar-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "field",
+        "labels": [
+          "şeker kamışı sıraları"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ar-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

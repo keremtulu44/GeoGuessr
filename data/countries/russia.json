@@ -1,0 +1,769 @@
+{
+  "country": {
+    "code": "RU",
+    "name_tr": "Rusya",
+    "slug": "russia",
+    "region_group": "Avrupa-Asya",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "ru-001",
+      "ru-002",
+      "ru-003",
+      "ru-004",
+      "ru-005",
+      "ru-006",
+      "ru-007",
+      "ru-008",
+      "ru-009",
+      "ru-010",
+      "ru-011",
+      "ru-012",
+      "ru-013",
+      "ru-014",
+      "ru-015",
+      "ru-016",
+      "ru-017",
+      "ru-018",
+      "ru-019",
+      "ru-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "dil",
+      "direk",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "yol_cizgisi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "kamera",
+      "sokak",
+      "telefon",
+      "trafik_yonu",
+      "yol_numarasi"
+    ]
+  },
+  "observations": [
+    {
+      "id": "ru-001",
+      "country_code": "RU",
+      "category": "plaka",
+      "observation_tr": "Plakalar çoğunlukla tamamen beyaz zeminlidir; Avrupa tipi mavi şerit yoktur.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Mavi şeritsiz plaka başka ülkelerde de vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ru"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ru-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ru-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ru-002",
+      "country_code": "RU",
+      "category": "dil",
+      "observation_tr": "Kiril metinlerde ы, э, ё ve ъ harfleri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Bazı harfler Moğolca ve Bulgarcada da bulunur; Rusça başka ülkelerde de görülebilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ru"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ru-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ru-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ru-003",
+      "country_code": "RU",
+      "category": "direk",
+      "observation_tr": "Kare beton direkler ve direk tabanında beton destek blokları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Eski Sovyet ülkeleriyle ortaktır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ru"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ru-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ru-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ru-004",
+      "country_code": "RU",
+      "category": "levha",
+      "observation_tr": "Yaya levhalarında üç geçiş şeridi ve parlak sarı dış çerçeve bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Ukrayna ve başka ülkelerde de benzerleri vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ru"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ru-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ru-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ru-005",
+      "country_code": "RU",
+      "category": "yol_cizgisi",
+      "observation_tr": "Yaya geçitlerinde beyaz ve sarı çizgiler dönüşümlü olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Kazakistan’da da aynı düzen görülür.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ru"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ru-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ru-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ru-006",
+      "country_code": "RU",
+      "category": "altyapi",
+      "observation_tr": "Köprü, bariyer ve bordürlerde siyah-beyaz boyamalar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Ukrayna dahil başka ülkelerle ortaktır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ru"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ru-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ru-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ru-007",
+      "country_code": "RU",
+      "category": "dil",
+      "observation_tr": "Sokak sözcüğü улица veya ул. biçimindedir; Ukraynacadaki baştaki в harfi burada bulunmaz.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ru"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "aRud",
+      "source_url": "https://www.plonkit.net/russia",
+      "source_item_sha256": "cbf53ff9739f9f8cf74f47d3c58e955c2d8bcab6a1ab7875e1de44b52dd59638",
+      "image": "assets/diagrams/ru-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "улица",
+          "ул."
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ru-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ru-008",
+      "country_code": "RU",
+      "category": "dil",
+      "observation_tr": "Kent sözcüğü город veya г. kısaltmasıyla adresten ayırt edilebilir; Ukraynacadaki місто ile karşılaştırılır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ru"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "cqfa",
+      "source_url": "https://www.plonkit.net/russia",
+      "source_item_sha256": "d290f925cb0f3c487c5239f4eead8da452ab276398efa3d65d1eb7e0ad0312c9",
+      "image": "assets/diagrams/ru-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "город",
+          "г."
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ru-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ru-009",
+      "country_code": "RU",
+      "category": "altyapi",
+      "observation_tr": "Siyah üst bölüm altında dik kırmızı reflektör taşıyan yol dikmeleri Rusya'daki tiplerden biridir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ru"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "zEsz",
+      "source_url": "https://www.plonkit.net/russia",
+      "source_item_sha256": "7c1d9994dc8e734f9fd2d3e22616a8768df3d0bfa5ac7e833ffda7a34ebb5d06",
+      "image": "assets/diagrams/ru-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "bollard",
+        "labels": [
+          "siyah üst",
+          "dikey kırmızı reflektör"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ru-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ru-010",
+      "country_code": "RU",
+      "category": "levha",
+      "observation_tr": "Levha ayağının altı siyaha boyalı olabilir; Kazakistan'da da yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ru"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "bXD0",
+      "source_url": "https://www.plonkit.net/russia",
+      "source_item_sha256": "1a70d105ae3e40f368bf3016430ad8b68bf811117000e6dce29837747192ece3",
+      "image": "assets/diagrams/ru-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_band",
+        "labels": [
+          "levha ayağı",
+          "siyah alt"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ru-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ru-011",
+      "country_code": "RU",
+      "category": "mimari",
+      "observation_tr": "Büyük dikdörtgen beton apartman blokları kent dokusunda görülebilir; eski Sovyet coğrafyasında ortaktır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ru"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ssZ0",
+      "source_url": "https://www.plonkit.net/russia",
+      "source_item_sha256": "4b705f81e93232fae3d6eca317514eb0fe63d26cccbf21a243bbeba2d547c1ad",
+      "image": "assets/diagrams/ru-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "house_tall",
+        "labels": [
+          "dikdörtgen beton apartman"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ru-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ru-012",
+      "country_code": "RU",
+      "category": "mimari",
+      "observation_tr": "Kırsalda sade ahşap gövdeli ve metal çatılı evler görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ru"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "vyBb",
+      "source_url": "https://www.plonkit.net/russia",
+      "source_item_sha256": "c868a5121ccbd7f4b1117766d1db960c024ec6d9ef7e93a2b2432e8190e4de61",
+      "image": "assets/diagrams/ru-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "house_roof",
+        "labels": [
+          "ahşap duvar",
+          "metal çatı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ru-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ru-013",
+      "country_code": "RU",
+      "category": "mimari",
+      "observation_tr": "Ahşap evlerin oyma süslü pencere çerçeveleri, bazen mavi boyayla birlikte görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ru"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "tnNR",
+      "source_url": "https://www.plonkit.net/russia",
+      "source_item_sha256": "1fcbc4ad9a5bb29815252b056f5979094b6c92a14aa9be4a4307800cea3d2852",
+      "image": "assets/diagrams/ru-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "house_window",
+        "labels": [
+          "oyma pencere çerçevesi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ru-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ru-014",
+      "country_code": "RU",
+      "category": "altyapi",
+      "observation_tr": "Dikey ayaklar üstünde yerden yükselen büyük borular kentlerde görülebilir; Ukrayna ve Gürcistan'da da vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ru"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "OYvI",
+      "source_url": "https://www.plonkit.net/russia",
+      "source_item_sha256": "b898093639c9685dab13d4f6bcdf720a81016dc7a73d112c86658a7daa95d0be",
+      "image": "assets/diagrams/ru-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pipes",
+        "labels": [
+          "yer üstü boru",
+          "dikey destek"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ru-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ru-015",
+      "country_code": "RU",
+      "category": "altyapi",
+      "observation_tr": "Karayolu kenarındaki siyah-beyaz şeritli direk kalkanları özellikle Avrupa Rusyasında görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Avrupa Rusyası",
+      "source_ids": [
+        "src-ru"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "EAAw",
+      "source_url": "https://www.plonkit.net/russia",
+      "source_item_sha256": "ef82586529645d564fab01cdf8788ae2d14118c5c906fbd455465b8ea0cd73e9",
+      "image": "assets/diagrams/ru-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_band",
+        "labels": [
+          "siyah-beyaz kalkan"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ru-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ru-016",
+      "country_code": "RU",
+      "category": "peyzaj",
+      "observation_tr": "Çok sık ve yalnız huşlardan oluşan ormanlar Uralların doğusu, özellikle Çelyabinsk-Novosibirsk kuşağını destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Urallar doğusu",
+      "source_ids": [
+        "src-ru"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "LP1h",
+      "source_url": "https://www.plonkit.net/russia",
+      "source_item_sha256": "aafec2295dea082beff88ff06d39a70e27d4736b1d1577db3383242487b1484d",
+      "image": "assets/diagrams/ru-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "birch",
+        "labels": [
+          "sık beyaz huş gövdeleri"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ru-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ru-017",
+      "country_code": "RU",
+      "category": "peyzaj",
+      "observation_tr": "Çok iri geniş yapraklı giant butterbur özellikle güney Sakhalin lehinedir; benzer akrabalar başka yerlerde de vardır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Sakhalin",
+      "source_ids": [
+        "src-ru"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "8PIl",
+      "source_url": "https://www.plonkit.net/russia",
+      "source_item_sha256": "658b39e2ace2862d998278f0a8ef9fcd1619e0685507245fb0c4d4b11feaf7dd",
+      "image": "assets/diagrams/ru-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "leaves",
+        "labels": [
+          "çok iri geniş yaprak"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ru-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ru-018",
+      "country_code": "RU",
+      "category": "peyzaj",
+      "observation_tr": "Gövdesinde tek beyaz bant bulunan sıralı meşeler Kaliningrad lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kaliningrad",
+      "source_ids": [
+        "src-ru"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "lb3J",
+      "source_url": "https://www.plonkit.net/russia",
+      "source_item_sha256": "35a0ab659f82162f57c313fd7a1f266c122b1a7f668f371c2f68c1bbe7ed107c",
+      "image": "assets/diagrams/ru-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "trees",
+        "labels": [
+          "sıralı meşe",
+          "tek beyaz gövde bandı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ru-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ru-019",
+      "country_code": "RU",
+      "category": "peyzaj",
+      "observation_tr": "Gri çakıllı volkanik zemin ve görünür volkanlar Kamçatka lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kamçatka",
+      "source_ids": [
+        "src-ru"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "K6A7",
+      "source_url": "https://www.plonkit.net/russia",
+      "source_item_sha256": "68a2c8318af24442aca15a8f2a01c091ea11f9944119e3cdfc9f111873373dd1",
+      "image": "assets/diagrams/ru-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "volcano",
+        "labels": [
+          "gri çakıl",
+          "volkan konisi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ru-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ru-020",
+      "country_code": "RU",
+      "category": "peyzaj",
+      "observation_tr": "Dalgalı arazide canlı ve çeşitli ormanlar daha sıcak Vladivostok çevresini destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Vladivostok",
+      "source_ids": [
+        "src-ru"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "4aKj",
+      "source_url": "https://www.plonkit.net/russia",
+      "source_item_sha256": "3e92775dd4e9e8d3ce116456652ee04be6d537ebf694ef0412576462c52d97d6",
+      "image": "assets/diagrams/ru-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "forest",
+        "labels": [
+          "canlı çeşitli orman"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ru-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

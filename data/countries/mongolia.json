@@ -1,0 +1,799 @@
+{
+  "country": {
+    "code": "MN",
+    "name_tr": "Moğolistan",
+    "slug": "mongolia",
+    "region_group": "Asya",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "mn-001",
+      "mn-002",
+      "mn-003",
+      "mn-004",
+      "mn-005",
+      "mn-006",
+      "mn-007",
+      "mn-008",
+      "mn-009",
+      "mn-010",
+      "mn-011",
+      "mn-012",
+      "mn-013",
+      "mn-014",
+      "mn-015",
+      "mn-016",
+      "mn-017",
+      "mn-018",
+      "mn-019",
+      "mn-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "dil",
+      "direk",
+      "kamera",
+      "mimari",
+      "peyzaj",
+      "plaka"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "levha",
+      "sokak",
+      "telefon",
+      "trafik_yonu",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ]
+  },
+  "observations": [
+    {
+      "id": "mn-001",
+      "country_code": "MN",
+      "category": "plaka",
+      "observation_tr": "Beyaz plakaların sol tarafında kırmızı Soyombo simgesi izi görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Bulanıklıkta simge kaybolabilir; yokluğu ülkeyi elemez.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-mn"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/mn-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-mn-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "mn-002",
+      "country_code": "MN",
+      "category": "dil",
+      "observation_tr": "Kiril yazısında Ө ve Ү harfleri ile çift ünlüler görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Bu harfler Kırgızca ve Kazakçada da vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-mn"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/mn-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-mn-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "mn-003",
+      "country_code": "MN",
+      "category": "kamera",
+      "observation_tr": "Görünen pickup araçta portbagaj, çadır veya şnorkel bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Bütün donanımlar her görüntüde görünmez; Kenya da şnorkel kullanır. Kamera metası görüntü nesline/tarihine bağlıdır; yeni kapsamada değişebilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-mn"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/mn-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "kamera",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-mn-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "mn-004",
+      "country_code": "MN",
+      "category": "peyzaj",
+      "observation_tr": "Geniş ağaçsız bozkırlar ve kurak tepeler sık görülür.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Kuzeyde ormanlık alanlar da vardır; bozkır tek başına benzersiz değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-mn"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/mn-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-mn-004",
+        "commons-1150955"
+      ],
+      "visual_status": "teaching_diagram_plus_licensed_photo",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "mn-005",
+      "country_code": "MN",
+      "category": "altyapi",
+      "observation_tr": "Üst bölümünde iki kırmızı halka bulunan beyaz, lobut biçimli yol dikmeleri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Yalnız beyaz-kırmızı renge değil, lobut biçimine de bak.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-mn"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/mn-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-mn-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "mn-006",
+      "country_code": "MN",
+      "category": "mimari",
+      "observation_tr": "Beyaz, yuvarlak geleneksel yurt çadırları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Her sahnede bulunmaz; benzer göçebe yapıları başka ülkelerde de vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-mn"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/mn-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-mn-006",
+        "commons-98964049"
+      ],
+      "visual_status": "teaching_diagram_plus_licensed_photo",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "mn-007",
+      "country_code": "MN",
+      "category": "peyzaj",
+      "observation_tr": "Batıdaki iri kayalık dağlar, doğu ve güneydeki geniş düz alanlardan farklı bir bölge görünümüdür.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Batı / doğu karşılaştırması",
+      "source_ids": [
+        "src-mn"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "RIyc",
+      "source_url": "https://www.plonkit.net/mongolia",
+      "source_item_sha256": "12789c2e60e57c19cccd895d2e913bad0881d5c7d162ab60daada0c2ad6dff54",
+      "image": "assets/diagrams/mn-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "batı dağlık",
+          "doğu-güney düz"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "source_example_location": {
+        "lat": 47.73666,
+        "lon": 115.619004,
+        "meaning_tr": "Yalnız kaynaktaki tek örnek konumu; dağılım haritası veya münhasır bölge sınırı değildir."
+      },
+      "visual_ids": [
+        "diagram-mn-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "mn-008",
+      "country_code": "MN",
+      "category": "peyzaj",
+      "observation_tr": "Çayırlıkların arasındaki karaçam, çam ve huş ormanları kuzey Moğolistan lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzey",
+      "source_ids": [
+        "src-mn"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "NW0E",
+      "source_url": "https://www.plonkit.net/mongolia",
+      "source_item_sha256": "ea6bc05a6591fff7c8c3d6a010a06cf779988188a9b5b3d834f75a56f4d38d75",
+      "image": "assets/diagrams/mn-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "forest",
+        "labels": [
+          "orman ve çayır"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-mn-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "mn-009",
+      "country_code": "MN",
+      "category": "altyapi",
+      "observation_tr": "Çok geniş düz otlaklardaki küçük toprak izleri uzak doğu bölgelerini destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Uzak doğu",
+      "source_ids": [
+        "src-mn"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Lu1H",
+      "source_url": "https://www.plonkit.net/mongolia",
+      "source_item_sha256": "90cedf67326c0c3f90975ea49bcf90de342da8adf09dfcafa11b477ad1b910a0",
+      "image": "assets/diagrams/mn-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "tracks",
+        "labels": [
+          "otlak içi iz"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-mn-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "mn-010",
+      "country_code": "MN",
+      "category": "peyzaj",
+      "observation_tr": "Kaba toprak, seyrek ot ve küçük çalılarla kurak bozkır güneybatı lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güneybatı",
+      "source_ids": [
+        "src-mn"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "l0eQ",
+      "source_url": "https://www.plonkit.net/mongolia",
+      "source_item_sha256": "46a67d6a2cd9c93048f4129261b23485dc4c56e1f57e09c975a66086df8e16d5",
+      "image": "assets/diagrams/mn-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "shrub",
+        "labels": [
+          "seyrek ot",
+          "küçük çalı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-mn-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "mn-011",
+      "country_code": "MN",
+      "category": "peyzaj",
+      "observation_tr": "Düzenli ekili tarlalar Selenge ve Ulan Batur yakınındaki Töv çevresini destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Selenge / Töv",
+      "source_ids": [
+        "src-mn"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "2TeD",
+      "source_url": "https://www.plonkit.net/mongolia",
+      "source_item_sha256": "502d8c19c00e0b7ed1dd932630f8d7846ad209a0c6afda0ca0235998effbca02",
+      "image": "assets/diagrams/mn-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "field",
+        "labels": [
+          "ekili tarla"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-mn-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "mn-012",
+      "country_code": "MN",
+      "category": "altyapi",
+      "observation_tr": "Beton kent yolları ve güneydoğudaki büyük baca birlikte Choibalsan lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Choibalsan",
+      "source_ids": [
+        "src-mn"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "vVxd",
+      "source_url": "https://www.plonkit.net/mongolia",
+      "source_item_sha256": "9683d81ffbb9c3540678e21895852e203b4d92a2644843e2dcbd5f8faa719560",
+      "image": "assets/diagrams/mn-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "chimney",
+        "labels": [
+          "beton yol",
+          "GD baca"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "source_example_location": {
+        "lat": 48.071051,
+        "lon": 114.53028,
+        "meaning_tr": "Yalnız kaynaktaki tek örnek konumu; dağılım haritası veya münhasır bölge sınırı değildir."
+      },
+      "visual_ids": [
+        "diagram-mn-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "mn-013",
+      "country_code": "MN",
+      "category": "peyzaj",
+      "observation_tr": "Düz yeşil arazi ve uzaktaki büyük kılıç anıtı Khalkhgol lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Khalkhgol",
+      "source_ids": [
+        "src-mn"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "4wVe",
+      "source_url": "https://www.plonkit.net/mongolia",
+      "source_item_sha256": "4e26b4067950065570ef420053245d18004099de8aff557e7c6fc8f42c1d6453",
+      "image": "assets/diagrams/mn-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "monument",
+        "labels": [
+          "kılıç anıtı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-mn-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "mn-014",
+      "country_code": "MN",
+      "category": "peyzaj",
+      "observation_tr": "Kent dokusunu bölen kuru sırt Sainshand için ayırt edici bir yer şeklidir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Sainshand",
+      "source_ids": [
+        "src-mn"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "iKWh",
+      "source_url": "https://www.plonkit.net/mongolia",
+      "source_item_sha256": "beb0f72b601d48549ad47c425476154322b5d18362576ac7011871d4dc90123a",
+      "image": "assets/diagrams/mn-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "ridge",
+        "labels": [
+          "kenti bölen kuru sırt"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "source_example_location": {
+        "lat": 44.8922678,
+        "lon": 110.138733,
+        "meaning_tr": "Yalnız kaynaktaki tek örnek konumu; dağılım haritası veya münhasır bölge sınırı değildir."
+      },
+      "visual_ids": [
+        "diagram-mn-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "mn-015",
+      "country_code": "MN",
+      "category": "direk",
+      "observation_tr": "Yelkenli biçimli sokak lambaları ve altın renkli çiçeklikler Zamiin-Uud lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Zamiin-Uud",
+      "source_ids": [
+        "src-mn"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "HXZm",
+      "source_url": "https://www.plonkit.net/mongolia",
+      "source_item_sha256": "ed400af5456996ceb0aced3cbd1fd2ac53bc8142e4c35a08a32db1ac1183aa30",
+      "image": "assets/diagrams/mn-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "streetlight",
+        "labels": [
+          "yelkenli biçimli kol"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "source_example_location": {
+        "lat": 46.356902,
+        "lon": 108.371902,
+        "meaning_tr": "Yalnız kaynaktaki tek örnek konumu; dağılım haritası veya münhasır bölge sınırı değildir."
+      },
+      "visual_ids": [
+        "diagram-mn-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "mn-016",
+      "country_code": "MN",
+      "category": "peyzaj",
+      "observation_tr": "Kuzeydeki ağaçlı, kayalık ve pürüzlü tepeler Tsetserleg lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Tsetserleg",
+      "source_ids": [
+        "src-mn"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "JXlt",
+      "source_url": "https://www.plonkit.net/mongolia",
+      "source_item_sha256": "97ad13800adbd5084e8ff55ad0735f0ef9868de14e43326aa7232c11d7248aaa",
+      "image": "assets/diagrams/mn-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain_forest",
+        "labels": [
+          "kuzeyde kayalık tepe"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-mn-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "mn-017",
+      "country_code": "MN",
+      "category": "peyzaj",
+      "observation_tr": "Kuzeydoğudaki büyük göl ile göl kıyısı yerleşimi Hatgal lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Hatgal",
+      "source_ids": [
+        "src-mn"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "niLB",
+      "source_url": "https://www.plonkit.net/mongolia",
+      "source_item_sha256": "f5b95b5a84fbd8d5babd485ec0bf18e3fe99dc65be807b59e0390b86c5eb6f09",
+      "image": "assets/diagrams/mn-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "lake",
+        "labels": [
+          "KD yönünde göl"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "source_example_location": {
+        "lat": 50.5022757,
+        "lon": 100.1660243,
+        "meaning_tr": "Yalnız kaynaktaki tek örnek konumu; dağılım haritası veya münhasır bölge sınırı değildir."
+      },
+      "visual_ids": [
+        "diagram-mn-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "mn-018",
+      "country_code": "MN",
+      "category": "direk",
+      "observation_tr": "Dalga biçimli sokak lambaları ve kızıl tonlu yollar Tosontsengel lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Tosontsengel",
+      "source_ids": [
+        "src-mn"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "iRdb",
+      "source_url": "https://www.plonkit.net/mongolia",
+      "source_item_sha256": "29f6732d8762419decff8846244449a3c6e007384467eba6f0ae86e5f99fa22a",
+      "image": "assets/diagrams/mn-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "streetlight",
+        "labels": [
+          "dalgalı lamba kolu"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-mn-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "mn-019",
+      "country_code": "MN",
+      "category": "peyzaj",
+      "observation_tr": "Kentin kuzeyindeki kızıl kayalık tepeler Khovd lehine olabilir; yakındaki küçük yerleşimler benzer görünebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Khovd",
+      "source_ids": [
+        "src-mn"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "F9MC",
+      "source_url": "https://www.plonkit.net/mongolia",
+      "source_item_sha256": "440bd90c194aa30606c2c5fb89e53e2b9d3cadf456de366db240cc130a2a3de6",
+      "image": "assets/diagrams/mn-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "kuzeyde kızıl kayalık"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-mn-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "mn-020",
+      "country_code": "MN",
+      "category": "peyzaj",
+      "observation_tr": "Parlak turuncu kum ve kumullar Gobi Gurvan Saikhan Millî Parkı trekker alanlarını destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Gobi Gurvan Saikhan",
+      "source_ids": [
+        "src-mn"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "R6l0",
+      "source_url": "https://www.plonkit.net/mongolia",
+      "source_item_sha256": "7f09977320bbb2cc21cb93b18c3ff862f3f6dca0e268a44ffe0d273c640f0874",
+      "image": "assets/diagrams/mn-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "dunes",
+        "labels": [
+          "turuncu kumullar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-mn-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

@@ -1,0 +1,773 @@
+{
+  "country": {
+    "code": "BO",
+    "name_tr": "Bolivya",
+    "slug": "bolivia",
+    "region_group": "Amerika",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "bo-001",
+      "bo-002",
+      "bo-003",
+      "bo-004",
+      "bo-005",
+      "bo-006",
+      "bo-007",
+      "bo-008",
+      "bo-009",
+      "bo-010",
+      "bo-011",
+      "bo-012",
+      "bo-013",
+      "bo-014",
+      "bo-015",
+      "bo-016",
+      "bo-017",
+      "bo-018",
+      "bo-019",
+      "bo-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "direk",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "plaka"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "dil",
+      "kamera",
+      "sokak",
+      "telefon",
+      "trafik_yonu",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ]
+  },
+  "observations": [
+    {
+      "id": "bo-001",
+      "country_code": "BO",
+      "category": "plaka",
+      "observation_tr": "Kısa beyaz plakalar mavi yazı taşır; bulanıklıkta düz beyaz görünebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Bulanıklıkta yazı rengini zorlamayarak oku.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-bo"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/bo-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-bo-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "bo-002",
+      "country_code": "BO",
+      "category": "mimari",
+      "observation_tr": "İri kırmızı tuğlalı ve tamamlanmamış görünümlü yapılar sık görülür.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "And ülkelerinin başka kesimlerinde de benzerleri vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-bo"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/bo-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-bo-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "bo-003",
+      "country_code": "BO",
+      "category": "altyapi",
+      "observation_tr": "Taş döşeli yollarda düzenli taş sıraları düzensiz alanları bölebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Döşeme deseni tek başına kesin değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-bo"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/bo-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-bo-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "bo-004",
+      "country_code": "BO",
+      "category": "levha",
+      "observation_tr": "Kalın, kare kesitli beyaz levha ayakları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Ülke içinde çeşitlilik vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-bo"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/bo-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-bo-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "bo-005",
+      "country_code": "BO",
+      "category": "direk",
+      "observation_tr": "Bazı ahşap direkler doğal ağaç gövdesi gibi belirgin eğri olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Özellikle doğu kesimlerde yararlıdır; tek hafif eğri direk yetmez.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-bo"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/bo-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-bo-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "bo-006",
+      "country_code": "BO",
+      "category": "altyapi",
+      "observation_tr": "Siyah üst bölümünde Km yazan, beyaz alt bölümünde mesafe bulunan taşlar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Arjantin taşları benzer olabilir; yol numarasının bulunup bulunmadığına bak.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-bo"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/bo-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-bo-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "bo-007",
+      "country_code": "BO",
+      "category": "peyzaj",
+      "observation_tr": "Yüksek ve geniş çayırlık plato batıdaki Altiplano lehinedir; Peru'da da devam eder.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Altiplano",
+      "source_ids": [
+        "src-bo"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "1ybL",
+      "source_url": "https://www.plonkit.net/bolivia",
+      "source_item_sha256": "9bd970bf6a3901109807c625a463c4de56f0054515ef2dab9b06c06f08d46e49",
+      "image": "assets/diagrams/bo-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "grass",
+        "labels": [
+          "yüksek plato"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-bo-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "bo-008",
+      "country_code": "BO",
+      "category": "peyzaj",
+      "observation_tr": "Daha yeşil yüksek otlaklar kuzey Altiplano'da La Paz-El Alto çevresini destekleyebilir; çekim mevsimi kontrol edilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzey Altiplano",
+      "source_ids": [
+        "src-bo"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "KhV3",
+      "source_url": "https://www.plonkit.net/bolivia",
+      "source_item_sha256": "52b787b000ca86dbd67764e2b90d06952e6e53962900fb3dd67aa8565db5fbb9",
+      "image": "assets/diagrams/bo-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "grass",
+        "labels": [
+          "daha yeşil yüksek otlak"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-bo-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "bo-009",
+      "country_code": "BO",
+      "category": "peyzaj",
+      "observation_tr": "Çok kuru Altiplano görünümü Oruro ve Şili yönündeki güneybatı yollarını destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güney Altiplano",
+      "source_ids": [
+        "src-bo"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Z8Ei",
+      "source_url": "https://www.plonkit.net/bolivia",
+      "source_item_sha256": "4bb1b36db4ab2b653c400ad0f9d725fc223d752ffbad6a1097a5a9d49e64e622",
+      "image": "assets/diagrams/bo-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "soil",
+        "labels": [
+          "çok kuru plato"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-bo-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "bo-010",
+      "country_code": "BO",
+      "category": "peyzaj",
+      "observation_tr": "Desaguadero-Guaqui arasındaki Ruta 1 üzerinde Titicaca Gölü yolun kuzeyinde kalır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Ruta 1 / Titicaca",
+      "source_ids": [
+        "src-bo"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "EPdA",
+      "source_url": "https://www.plonkit.net/bolivia",
+      "source_item_sha256": "99f4c69ac89b59b8789e415d706c090caacef185a43d3c89bde627b1b79740e6",
+      "image": "assets/diagrams/bo-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "lake",
+        "labels": [
+          "kuzeyde Titicaca"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-bo-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "bo-011",
+      "country_code": "BO",
+      "category": "peyzaj",
+      "observation_tr": "Düz tropikal tarım arazisi ve pembemsi toprak Andların doğusu, özellikle Santa Cruz lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Santa Cruz",
+      "source_ids": [
+        "src-bo"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "xLWH",
+      "source_url": "https://www.plonkit.net/bolivia",
+      "source_item_sha256": "e9bbc3e5c9ae59bff55bcc74330f28a45434afd1e234d82d640c8780d0db95b1",
+      "image": "assets/diagrams/bo-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "soil",
+        "labels": [
+          "pembemsi zemin",
+          "tropikal düzlük"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-bo-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "bo-012",
+      "country_code": "BO",
+      "category": "altyapi",
+      "observation_tr": "Düzenli taş sıralı döşeme yollar özellikle Cochabamba'nın içi ve güneydoğusunda yoğunlaşır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Cochabamba",
+      "source_ids": [
+        "src-bo"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ZO0c",
+      "source_url": "https://www.plonkit.net/bolivia",
+      "source_item_sha256": "b8dd087e0b470f2cafc4a041aa165b519be7b841848bf997f92294649426442a",
+      "image": "assets/diagrams/bo-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "cobble",
+        "labels": [
+          "taş döşeli yol"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-bo-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "bo-013",
+      "country_code": "BO",
+      "category": "peyzaj",
+      "observation_tr": "Kıvrımlı vadilere yerleşen, sokakları dik ve çevresi yeşil yamaçlı kent La Paz lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "La Paz",
+      "source_ids": [
+        "src-bo"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "WzWu",
+      "source_url": "https://www.plonkit.net/bolivia",
+      "source_item_sha256": "c45b75afdb5dd9fe9b38ec6126eadfac1783e47fa466b1378827e0adaa0a8b83",
+      "image": "assets/diagrams/bo-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "valley",
+        "labels": [
+          "dik kent vadisi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-bo-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "bo-014",
+      "country_code": "BO",
+      "category": "peyzaj",
+      "observation_tr": "Sarı-bej ve sütun gibi aşınmış kumtaşı yamaçları La Paz için ayırt edici olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "La Paz",
+      "source_ids": [
+        "src-bo"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "N4Rl",
+      "source_url": "https://www.plonkit.net/bolivia",
+      "source_item_sha256": "db3d93f6c61a7c9bef0eeeb1e7578966cc87eaddee607b9b4aee4fd48a3137cf",
+      "image": "assets/diagrams/bo-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "ridge",
+        "labels": [
+          "sarı-bej aşınma sütunları"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-bo-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "bo-015",
+      "country_code": "BO",
+      "category": "mimari",
+      "observation_tr": "Düz, tozlu ve ızgara sokaklı yüksek platoda yoğun yarım kalmış kırmızı tuğla yapılar El Alto lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "El Alto",
+      "source_ids": [
+        "src-bo"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "K0y8",
+      "source_url": "https://www.plonkit.net/bolivia",
+      "source_item_sha256": "331909109644ccee5846e27252a07f27c5ae69e465897014e1b6deb4a343bfa2",
+      "image": "assets/diagrams/bo-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "house_brick",
+        "labels": [
+          "düz plato",
+          "yoğun tuğla"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-bo-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "bo-016",
+      "country_code": "BO",
+      "category": "mimari",
+      "observation_tr": "Çok renkli ve gösterişli Neo-Andean cepheler El Alto lehine güçlü bir yerel mimari ayrıntıdır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "El Alto",
+      "source_ids": [
+        "src-bo"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "RTyP",
+      "source_url": "https://www.plonkit.net/bolivia",
+      "source_item_sha256": "d0d761f28b58be7f03bda3bc13eb922be9ae87e3c421d645408dbd393d185dd5",
+      "image": "assets/diagrams/bo-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "house_color",
+        "labels": [
+          "çok renkli geometrik cephe"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-bo-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "bo-017",
+      "country_code": "BO",
+      "category": "peyzaj",
+      "observation_tr": "Geniş düz vadinin kuzeyindeki belirgin dağ duvarı Cochabamba lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Cochabamba",
+      "source_ids": [
+        "src-bo"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Cx1O",
+      "source_url": "https://www.plonkit.net/bolivia",
+      "source_item_sha256": "3f861dcf163d61c5b9cd4092e5d713f92387b5e33dc8bd7217eeb9357848d9fb",
+      "image": "assets/diagrams/bo-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "valley",
+        "labels": [
+          "kuzeyde dağ duvarı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-bo-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "bo-018",
+      "country_code": "BO",
+      "category": "peyzaj",
+      "observation_tr": "Çok kuru düz kent arazisinin batısındaki iri kuru tepe Oruro lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Oruro",
+      "source_ids": [
+        "src-bo"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "EDdZ",
+      "source_url": "https://www.plonkit.net/bolivia",
+      "source_item_sha256": "2aa2e622d267cd47ec6ea41393e17e222256437ed55a277e02530d9088497e03",
+      "image": "assets/diagrams/bo-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "batıda kuru tepe"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-bo-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "bo-019",
+      "country_code": "BO",
+      "category": "mimari",
+      "observation_tr": "Tarihî merkezde beyaz duvarlar ve turuncu kiremit çatılar Sucre lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Sucre",
+      "source_ids": [
+        "src-bo"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "tbQH",
+      "source_url": "https://www.plonkit.net/bolivia",
+      "source_item_sha256": "be07c10e8440d3c069d117d8af7db09961794e69f7cb4713c8e6b04d3ede3115",
+      "image": "assets/diagrams/bo-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "house_roof",
+        "labels": [
+          "beyaz duvar",
+          "turuncu çatı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-bo-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "bo-020",
+      "country_code": "BO",
+      "category": "peyzaj",
+      "observation_tr": "Yüzeyi madencilikle açılmış iri piramit biçimli Cerro Rico dağı Potosí lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Potosí",
+      "source_ids": [
+        "src-bo"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "hZLQ",
+      "source_url": "https://www.plonkit.net/bolivia",
+      "source_item_sha256": "8148f8c91de6cdbba1a1ba346b0d1ff2d1dfc6ad8f305d8b2ead70a7bedf2ecb",
+      "image": "assets/diagrams/bo-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "Cerro Rico",
+          "piramit dağ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-bo-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

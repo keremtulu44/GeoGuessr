@@ -1,0 +1,774 @@
+{
+  "country": {
+    "code": "MY",
+    "name_tr": "Malezya",
+    "slug": "malaysia",
+    "region_group": "Asya",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "my-001",
+      "my-002",
+      "my-003",
+      "my-004",
+      "my-005",
+      "my-006",
+      "my-007",
+      "my-008",
+      "my-009",
+      "my-010",
+      "my-011",
+      "my-012",
+      "my-013",
+      "my-014",
+      "my-015",
+      "my-016",
+      "my-017",
+      "my-018",
+      "my-019",
+      "my-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "dil",
+      "direk",
+      "levha",
+      "peyzaj",
+      "plaka",
+      "sokak",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "adres",
+      "altyapi",
+      "arac",
+      "kamera",
+      "mimari",
+      "telefon",
+      "trafik_yonu"
+    ]
+  },
+  "observations": [
+    {
+      "id": "my-001",
+      "country_code": "MY",
+      "category": "plaka",
+      "observation_tr": "Siyah plakaların beyaz yazıları bulanıklıkta çoğunlukla iki grup gibi görünür.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Endonezya’da eski siyah plakalarda sıklıkla üç grup görünür; bulanıklık yanıltabilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-my"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/my-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-my-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "my-002",
+      "country_code": "MY",
+      "category": "yol_cizgisi",
+      "observation_tr": "İki yönlü yollarda çift beyaz orta çizgiler sık görülür.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Tek başına dünya genelinde ayırt edici değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-my"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/my-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-my-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "my-003",
+      "country_code": "MY",
+      "category": "levha",
+      "observation_tr": "Dur levhasında BERHENTI yazısı görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Yazının gerçekten levhaya ait olduğundan emin ol.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-my"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/my-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-my-003",
+        "my-berhenti"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "my-004",
+      "country_code": "MY",
+      "category": "levha",
+      "observation_tr": "Yol numaraları sarı altıgen kalkanlar içinde gösterilebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Altıgenin rengini ve işlevini birlikte kontrol et.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-my"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/my-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-my-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "my-005",
+      "country_code": "MY",
+      "category": "direk",
+      "observation_tr": "Direklerde siyah veya beyaz küçük tanımlama etiketleri bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Etiket rengi bölgeye ve görüntü nesline bağlıdır; siyah etiket yokluğu ülkeyi elemez.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-my"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/my-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-my-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "my-006",
+      "country_code": "MY",
+      "category": "dil",
+      "observation_tr": "Malayca Latin alfabesiyle yazılır; bazı yerlerde Çince tabelalar da yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Malayca ve Endonezceyi yalnız genel görünüşten ayırmak zordur.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-my"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/my-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-my-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "my-007",
+      "country_code": "MY",
+      "category": "yol_numarasi",
+      "observation_tr": "Eyalet yollarında numaranın başındaki harf eyaleti daraltabilir; Sabah'taki A2 ve A7 istisnası unutulmamalıdır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-my"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "tGn7",
+      "source_url": "https://www.plonkit.net/malaysia",
+      "source_item_sha256": "2d19e18e6d9c4f8ad30012f172cbb15b0d78fbaee0fb3699a3efa25f6995242b",
+      "image": "assets/diagrams/my-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "code",
+        "labels": [
+          "harf + yol numarası",
+          "A2 / A7 istisnası"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-my-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "my-008",
+      "country_code": "MY",
+      "category": "direk",
+      "observation_tr": "Siyah direk etiketindeki TEL TNB yazısı Johor lehine güçlü bir yerel ayrıntıdır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Johor",
+      "source_ids": [
+        "src-my"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "DVpF",
+      "source_url": "https://www.plonkit.net/malaysia",
+      "source_item_sha256": "ca8c2c22f7a07dc485f9bf9f9a5817f267b18ce8d47fde18e239ed523e4eafe3",
+      "image": "assets/diagrams/my-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_label",
+        "labels": [
+          "TEL TNB"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-my-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "my-009",
+      "country_code": "MY",
+      "category": "direk",
+      "observation_tr": "Beyaz elektrik direği etiketleri Borneo üzerindeki Sarawak lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Sarawak",
+      "source_ids": [
+        "src-my"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "FqOz",
+      "source_url": "https://www.plonkit.net/malaysia",
+      "source_item_sha256": "6cbd117668dc377f6c9f0394f5c58ed8226cc0ff14aa6632dc96bc9788097e57",
+      "image": "assets/diagrams/my-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_label",
+        "labels": [
+          "beyaz etiket"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-my-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "my-010",
+      "country_code": "MY",
+      "category": "direk",
+      "observation_tr": "Aydınlatma kolundaki iki küçük halka yarımada Malezyası lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Yarımada",
+      "source_ids": [
+        "src-my"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "c4nQ",
+      "source_url": "https://www.plonkit.net/malaysia",
+      "source_item_sha256": "2e2321310366b6379aa53f8ee7be14a52ea3d76b96e61ae2a142ad1104a36db1",
+      "image": "assets/diagrams/my-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_circles",
+        "labels": [
+          "iki küçük halka"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-my-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "my-011",
+      "country_code": "MY",
+      "category": "direk",
+      "observation_tr": "Aydınlatma kolundaki üçgen metal destek yarımada Malezyasında sık görülen düzenlerden biridir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Yarımada",
+      "source_ids": [
+        "src-my"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "PHYA",
+      "source_url": "https://www.plonkit.net/malaysia",
+      "source_item_sha256": "d603ec10449e16f5993f238fd8d1e872cef204806fc43aa242c642882376cb36",
+      "image": "assets/diagrams/my-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_triangle",
+        "labels": [
+          "üçgen destek"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-my-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "my-012",
+      "country_code": "MY",
+      "category": "direk",
+      "observation_tr": "2+1 izolatör düzeni ve uzun çapraz ahşap destek birlikte Sarawak lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Sarawak",
+      "source_ids": [
+        "src-my"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "4IDp",
+      "source_url": "https://www.plonkit.net/malaysia",
+      "source_item_sha256": "c7622af7d2d832ca0864a334d13a4d83ae99a6ce46ab0f941372a9a3c0d6125e",
+      "image": "assets/diagrams/my-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_insulator",
+        "labels": [
+          "2 + 1",
+          "ahşap çapraz destek"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-my-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "my-013",
+      "country_code": "MY",
+      "category": "direk",
+      "observation_tr": "İki paralel üst traversli ince metal direkler Sabah lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Sabah",
+      "source_ids": [
+        "src-my"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "AlbW",
+      "source_url": "https://www.plonkit.net/malaysia",
+      "source_item_sha256": "d7bbcbb9aead1b839cabfa9244a4ea6a8244ba00f73d20d4453556383bf66cd6",
+      "image": "assets/diagrams/my-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_double",
+        "labels": [
+          "iki paralel travers"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-my-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "my-014",
+      "country_code": "MY",
+      "category": "direk",
+      "observation_tr": "Bumerangı andıran sac taşıyıcılı sokak lambası Sarawak lehine bir ayrıntıdır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Sarawak",
+      "source_ids": [
+        "src-my"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "VXzD",
+      "source_url": "https://www.plonkit.net/malaysia",
+      "source_item_sha256": "07f66e873fb05f8c4a8e03c3e9dd260a7372ba8233916991450c06e1337d68b7",
+      "image": "assets/diagrams/my-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "angle",
+        "labels": [
+          "bumerang biçimli destek"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-my-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "my-015",
+      "country_code": "MY",
+      "category": "sokak",
+      "observation_tr": "Çöp kutusundaki Alam Flora yazısı Pahang, Kuala Lumpur veya Putrajaya adaylarını destekler.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Pahang / KL / Putrajaya",
+      "source_ids": [
+        "src-my"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "SLFX",
+      "source_url": "https://www.plonkit.net/malaysia",
+      "source_item_sha256": "9a3ad944a547b0fa2b5e5b0853dceee0290b30bf6a27f8ac30e60973c763ca28",
+      "image": "assets/diagrams/my-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "box",
+        "labels": [
+          "Alam Flora"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-my-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "my-016",
+      "country_code": "MY",
+      "category": "sokak",
+      "observation_tr": "Siyah dış çizgili sarı ok biçimli sokak levhası Johor lehinedir; komşu güney Negeri Sembilan varyantları vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Johor",
+      "source_ids": [
+        "src-my"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "lopw",
+      "source_url": "https://www.plonkit.net/malaysia",
+      "source_item_sha256": "fdbd76ab01fbe34d2cdf824f056d4663cbbbf537da3ffd5dfabbff058542f936",
+      "image": "assets/diagrams/my-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "street_arrow",
+        "labels": [
+          "sarı",
+          "siyah kenar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-my-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "my-017",
+      "country_code": "MY",
+      "category": "sokak",
+      "observation_tr": "Yeşil ok levhada sarı altıgen içindeki JKR harfleri Sabah lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Sabah",
+      "source_ids": [
+        "src-my"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "m7su",
+      "source_url": "https://www.plonkit.net/malaysia",
+      "source_item_sha256": "cda263b585c7805f9287cb82e1ecb9b1ea32a0c079d14e442eed8141d1d9b163",
+      "image": "assets/diagrams/my-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "street_arrow",
+        "labels": [
+          "yeşil",
+          "JKR"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-my-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "my-018",
+      "country_code": "MY",
+      "category": "peyzaj",
+      "observation_tr": "Borneo içinde dik dağ yolları Sabah'ı, daha düz yollar Sarawak'ı destekleyebilir; kesin sınır değildir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Borneo",
+      "source_ids": [
+        "src-my"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ZWP5",
+      "source_url": "https://www.plonkit.net/malaysia",
+      "source_item_sha256": "af2d08c10fa5028cdde3e22c72bf05bd30e2460dbd9f2aecc6245654b4f2de48",
+      "image": "assets/diagrams/my-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "dağlık Sabah",
+          "daha düz Sarawak"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-my-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "my-019",
+      "country_code": "MY",
+      "category": "peyzaj",
+      "observation_tr": "Düz araziden tek başına yükselen kayalık kütleler Tayland sınırındaki Perlis lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Perlis",
+      "source_ids": [
+        "src-my"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "vYmT",
+      "source_url": "https://www.plonkit.net/malaysia",
+      "source_item_sha256": "ebe3f6322005f8f8884a1456a7e827dac1572f428117aee37af7f4a6400b102e",
+      "image": "assets/diagrams/my-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "izole kaya kütlesi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-my-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "my-020",
+      "country_code": "MY",
+      "category": "sokak",
+      "observation_tr": "Kent içinde çok sayıda mavi silindirik kap görülmesi Labuan için destekleyici bir ayrıntıdır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Labuan",
+      "source_ids": [
+        "src-my"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "4Be2",
+      "source_url": "https://www.plonkit.net/malaysia",
+      "source_item_sha256": "186c86114b95ca15d399751ef25e8d6db39a248e6bb4768d2fff23c0ed2af0e5",
+      "image": "assets/diagrams/my-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "cylinders",
+        "labels": [
+          "mavi silindirler"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-my-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

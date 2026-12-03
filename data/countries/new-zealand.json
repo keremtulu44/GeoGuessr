@@ -1,0 +1,774 @@
+{
+  "country": {
+    "code": "NZ",
+    "name_tr": "Yeni Zelanda",
+    "slug": "new-zealand",
+    "region_group": "Okyanusya",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "nz-001",
+      "nz-002",
+      "nz-003",
+      "nz-004",
+      "nz-005",
+      "nz-006",
+      "nz-007",
+      "nz-008",
+      "nz-009",
+      "nz-010",
+      "nz-011",
+      "nz-012",
+      "nz-013",
+      "nz-014",
+      "nz-015",
+      "nz-016",
+      "nz-017",
+      "nz-018",
+      "nz-019",
+      "nz-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "direk",
+      "levha",
+      "peyzaj",
+      "plaka",
+      "telefon",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "dil",
+      "kamera",
+      "mimari",
+      "sokak",
+      "trafik_yonu"
+    ]
+  },
+  "observations": [
+    {
+      "id": "nz-001",
+      "country_code": "NZ",
+      "category": "altyapi",
+      "observation_tr": "Beyaz yol dikmesinin kırmızı bandı arkasını sarar ve ön yüze kısmen döner.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Avustralya’daki kırmızı reflektörün sınırlarıyla karşılaştır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-nz"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/nz-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-nz-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nz-002",
+      "country_code": "NZ",
+      "category": "plaka",
+      "observation_tr": "Plakalar beyaz zeminli siyah yazılıdır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Pek çok ülkeyle ortak bir tasarımdır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-nz"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/nz-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-nz-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nz-003",
+      "country_code": "NZ",
+      "category": "yol_cizgisi",
+      "observation_tr": "Beyaz dış çizgilerle beyaz kesik veya çift sürekli sarı orta çizgiler görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Sarı çizgi her yolda bulunmaz.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-nz"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/nz-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-nz-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nz-004",
+      "country_code": "NZ",
+      "category": "levha",
+      "observation_tr": "Yeşil yön levhalarında devlet yolu numarası kırmızı kalkan içinde bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Kalkanın gerçekten yol numarası taşıdığından emin ol.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-nz"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/nz-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-nz-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nz-005",
+      "country_code": "NZ",
+      "category": "altyapi",
+      "observation_tr": "Köprü yanındaki beyaz işaretlerde kırmızı yol kalkanı; sarı işaretlerde köprü adı bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Her küçük köprüde okunabilir tabela bekleme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-nz"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/nz-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-nz-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nz-006",
+      "country_code": "NZ",
+      "category": "peyzaj",
+      "observation_tr": "Ormanlık alanlarda eğrelti otları sık görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Başka ılıman ve tropik ülkelerde de vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-nz"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/nz-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-nz-006",
+        "commons-24813523"
+      ],
+      "visual_status": "teaching_diagram_plus_licensed_photo",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nz-007",
+      "country_code": "NZ",
+      "category": "yol_numarasi",
+      "observation_tr": "İki haneli devlet yolu numaraları genel olarak kuzeyden güneye artar; tek haneli uzun koridorlar ayrı değerlendirilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-nz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "2F6z",
+      "source_url": "https://www.plonkit.net/new-zealand",
+      "source_item_sha256": "e491d75744a831ee7bb669afc2397209fad8fb64f71a412101ae9ad8302e5df7",
+      "image": "assets/diagrams/nz-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "kuzey → güney",
+          "iki haneli yol numarası"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nz-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nz-008",
+      "country_code": "NZ",
+      "category": "telefon",
+      "observation_tr": "Sabit hat önündeki iki haneli alan kodu bölgesel olabilir; 02 ile başlayan mobil numaralar bölge vermez.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-nz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "fUk2",
+      "source_url": "https://www.plonkit.net/new-zealand",
+      "source_item_sha256": "3271837e56d6391a7b8dfabebfb7c29567fb5a035cad7b7bf35954d3fd6e900e",
+      "image": "assets/diagrams/nz-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "telefon",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "iki haneli alan kodu",
+          "02 mobil"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nz-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nz-009",
+      "country_code": "NZ",
+      "category": "peyzaj",
+      "observation_tr": "Daha kuru ve dalgalı tepeler Waikato veya Northland lehine olabilir; Kuzey Ada'nın başka yerleri de benzeyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Waikato / Northland",
+      "source_ids": [
+        "src-nz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "9ga3",
+      "source_url": "https://www.plonkit.net/new-zealand",
+      "source_item_sha256": "e95786e8d591341aebd828f75dab22b4d8ed50a42df0f473c06ae387deb59d34",
+      "image": "assets/diagrams/nz-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "grass",
+        "labels": [
+          "kuru dalgalı tepeler"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nz-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nz-010",
+      "country_code": "NZ",
+      "category": "peyzaj",
+      "observation_tr": "Koyu sık ılıman yağmur ormanları ve sarp arazi Güney Ada'nın batı kıyısı veya Tasman'ın bazı kesimlerini destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "West Coast / Tasman",
+      "source_ids": [
+        "src-nz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Nr89",
+      "source_url": "https://www.plonkit.net/new-zealand",
+      "source_item_sha256": "df72780d394b0f21b9566ca53138ffcc5329389c95dc07552228f3390b0efc5c",
+      "image": "assets/diagrams/nz-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "forest",
+        "labels": [
+          "sık yağmur ormanı",
+          "sarp arazi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nz-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nz-011",
+      "country_code": "NZ",
+      "category": "peyzaj",
+      "observation_tr": "Bodur bitkili, serin ve eğimli Alp tepeleri Southland veya Otago'nun daha düz kesimlerine uygundur.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Southland / Otago",
+      "source_ids": [
+        "src-nz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "IXZs",
+      "source_url": "https://www.plonkit.net/new-zealand",
+      "source_item_sha256": "b1e051e80ab5fc044471334d0889b1b898d6d124d26c632a5469c59769764a3b",
+      "image": "assets/diagrams/nz-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "grass",
+        "labels": [
+          "bodur bitki",
+          "Alp eteği"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nz-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nz-012",
+      "country_code": "NZ",
+      "category": "peyzaj",
+      "observation_tr": "Uzun karlı yüksek dağ sırası Güney Ada boyunca uzanan Southern Alps lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Southern Alps",
+      "source_ids": [
+        "src-nz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "C3QC",
+      "source_url": "https://www.plonkit.net/new-zealand",
+      "source_item_sha256": "54b13b6493008bdd221953f8767daa06e74d9e70c87a32ef3238244d85ef7929",
+      "image": "assets/diagrams/nz-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "karlı yüksek dağ sırası"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nz-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nz-013",
+      "country_code": "NZ",
+      "category": "peyzaj",
+      "observation_tr": "Kuru altın renkli ot tepeleri Hawke's Bay lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Hawke's Bay",
+      "source_ids": [
+        "src-nz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "RcrP",
+      "source_url": "https://www.plonkit.net/new-zealand",
+      "source_item_sha256": "5bc6b577d4fb87c19f08348ded4b23f502ba00cf8c15adbfcafbecb0d7c9ffab",
+      "image": "assets/diagrams/nz-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "grass",
+        "labels": [
+          "altın kuru ot tepeleri"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nz-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nz-014",
+      "country_code": "NZ",
+      "category": "peyzaj",
+      "observation_tr": "Açık kum renkli uçurumlar Manawatū-Whanganui merkezini destekler; komşu bölgelerde de örnekler vardır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Manawatū-Whanganui",
+      "source_ids": [
+        "src-nz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "mDBz",
+      "source_url": "https://www.plonkit.net/new-zealand",
+      "source_item_sha256": "3f93a18b4c77506097d15285c63449cb683e3f4bad8edc21d4d4f18d4e7e1ac4",
+      "image": "assets/diagrams/nz-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "ridge",
+        "labels": [
+          "açık kumlu uçurum"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nz-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nz-015",
+      "country_code": "NZ",
+      "category": "peyzaj",
+      "observation_tr": "Berrak turkuaz buzul gölleri Queenstown'un kuzey ve güneyindeki Alp kuşağını destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Queenstown çevresi",
+      "source_ids": [
+        "src-nz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "2qIN",
+      "source_url": "https://www.plonkit.net/new-zealand",
+      "source_item_sha256": "fc6b7c2b85e332b8b4f2322662973870797d83abdb40fb4f7402ccad613c60be",
+      "image": "assets/diagrams/nz-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "lake",
+        "labels": [
+          "turkuaz buzul gölü"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nz-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nz-016",
+      "country_code": "NZ",
+      "category": "peyzaj",
+      "observation_tr": "Düz çevreden tek başına yükselen düzgün konili ve karlı doruk Mount Taranaki lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Taranaki",
+      "source_ids": [
+        "src-nz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ynPy",
+      "source_url": "https://www.plonkit.net/new-zealand",
+      "source_item_sha256": "7024767f688b469101b882a6feeae14e92a01a1d0e72e66cf68b9189663efaa3",
+      "image": "assets/diagrams/nz-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "volcano",
+        "labels": [
+          "tek başına düzgün volkan konisi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nz-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nz-017",
+      "country_code": "NZ",
+      "category": "altyapi",
+      "observation_tr": "Çok düz iri tarlaların çevresindeki yüksek ağaç çitleri Canterbury Ovası lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Canterbury",
+      "source_ids": [
+        "src-nz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "T8cO",
+      "source_url": "https://www.plonkit.net/new-zealand",
+      "source_item_sha256": "c1c51e0453e57eb1f86b8fcd4496d0205b0713eeccbc02f84ea0bc73baab6944",
+      "image": "assets/diagrams/nz-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "hedge",
+        "labels": [
+          "büyük düz tarla",
+          "yüksek çit"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nz-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nz-018",
+      "country_code": "NZ",
+      "category": "altyapi",
+      "observation_tr": "Özellikle çok yüksek çit bitkileri Bay of Plenty, bilhassa Tauranga lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Tauranga",
+      "source_ids": [
+        "src-nz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "PPp1",
+      "source_url": "https://www.plonkit.net/new-zealand",
+      "source_item_sha256": "33597ba3e57523a2165c62a0c2afcd1618923876ce3ab2a1619f206339e0742f",
+      "image": "assets/diagrams/nz-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "hedge",
+        "labels": [
+          "çok yüksek bitki duvarı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nz-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nz-019",
+      "country_code": "NZ",
+      "category": "peyzaj",
+      "observation_tr": "Bağlar özellikle Marlborough veya Hawke's Bay lehinedir; ülke genelinde başka bağlar da vardır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Marlborough / Hawke's Bay",
+      "source_ids": [
+        "src-nz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "dqVU",
+      "source_url": "https://www.plonkit.net/new-zealand",
+      "source_item_sha256": "b5277b13bddb6b93f8ed9759485d4ad838a65cd85ed13af3ce91097a6e971d0e",
+      "image": "assets/diagrams/nz-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "vineyard",
+        "labels": [
+          "üzüm bağı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nz-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nz-020",
+      "country_code": "NZ",
+      "category": "direk",
+      "observation_tr": "Uzun kare kesitli zeytin-kahverengi possum koruyucu kılıfı Marlborough direklerinde görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Marlborough",
+      "source_ids": [
+        "src-nz"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "qFtc",
+      "source_url": "https://www.plonkit.net/new-zealand",
+      "source_item_sha256": "929716aa6ca67872842e6fb95c501466a600b52e5f34acd8ab8df85d503aad77",
+      "image": "assets/diagrams/nz-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_guard",
+        "labels": [
+          "uzun kare kılıf",
+          "zeytin-kahverengi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nz-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

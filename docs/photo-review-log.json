@@ -1,0 +1,439 @@
+{
+  "reviewed_raster_candidates": 90,
+  "approved": 18,
+  "rejected": [
+    {
+      "id": "66566992",
+      "title": "File:Man op motorfiets, Bestanddeelnr 255-1421.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Man_op_motorfiets,_Bestanddeelnr_255-1421.jpg",
+      "license": "CC0"
+    },
+    {
+      "id": "67430986",
+      "title": "File:De kist wordt na de dienst de Anglicaanse kerk uitgedragen, Bestanddeelnr 930-1863.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:De_kist_wordt_na_de_dienst_de_Anglicaanse_kerk_uitgedragen,_Bestanddeelnr_930-1863.jpg",
+      "license": "CC0"
+    },
+    {
+      "id": "148107028",
+      "title": "File:Duisburg, Landschaftspark Duisburg-Nord, Hochofen 5, Ausblick -- 2024 -- 4241.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord,_Hochofen_5,_Ausblick_--_2024_--_4241.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "148112282",
+      "title": "File:Duisburg, Landschaftspark Duisburg-Nord, Hochofen 5, Halle -- 2024 -- 4164 (kreativ 4).jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord,_Hochofen_5,_Halle_--_2024_--_4164_(kreativ_4).jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "39921010",
+      "title": "File:Alto Horno, Puerto de Sagunto, España, 2015-01-04, DD 91.JPG",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Alto_Horno,_Puerto_de_Sagunto,_Espa%C3%B1a,_2015-01-04,_DD_91.JPG",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "199889228",
+      "title": "File:Lanzarote and Fuerteventura turn green after above record precipitation, Spain (P-070261-00-03).jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Lanzarote_and_Fuerteventura_turn_green_after_above_record_precipitation,_Spain_(P-070261-00-03).jpg",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "189550043",
+      "title": "File:The Classic Center theatre and performing arts building in downtown Athens, Georgia 13.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:The_Classic_Center_theatre_and_performing_arts_building_in_downtown_Athens,_Georgia_13.jpg",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "126955781",
+      "title": "File:Neoclassical ruins in Larissis Train Station Athens Greece 3.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Neoclassical_ruins_in_Larissis_Train_Station_Athens_Greece_3.jpg",
+      "license": "CC0"
+    },
+    {
+      "id": "70123104",
+      "title": "File:Kidney Fern New Zealand. (12185571965).jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kidney_Fern_New_Zealand._(12185571965).jpg",
+      "license": "CC0"
+    },
+    {
+      "id": "174154753",
+      "title": "File:Sign-1330564, Wainuiomata, Wellington, New Zealand.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sign-1330564,_Wainuiomata,_Wellington,_New_Zealand.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "170927966",
+      "title": "File:Pohon hijau digunung setelah selesai musim hujan.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Pohon_hijau_digunung_setelah_selesai_musim_hujan.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "79360459",
+      "title": "File:Waiting All Alone.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Waiting_All_Alone.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "75262515",
+      "title": "File:20171129 Kampong Phlouk Cambodia 5927 DxO.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:20171129_Kampong_Phlouk_Cambodia_5927_DxO.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "99693827",
+      "title": "File:Kampong Phlouk (32).jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kampong_Phlouk_(32).jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "24634377",
+      "title": "File:At Lyngen fjord, Spåkenes in 2012 June.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:At_Lyngen_fjord,_Sp%C3%A5kenes_in_2012_June.jpg",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "id": "122420492",
+      "title": "File:Fish farming on Øksfjorden in Loppa, Troms og Finnmark, Norway, 2022 August.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Fish_farming_on_%C3%98ksfjorden_in_Loppa,_Troms_og_Finnmark,_Norway,_2022_August.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "10862270",
+      "title": "File:Kor i bjorkskog.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kor_i_bjorkskog.jpg",
+      "license": "Public domain"
+    },
+    {
+      "id": "92874601",
+      "title": "File:Victor Westerholm - Cows in a Birch Forest.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Victor_Westerholm_-_Cows_in_a_Birch_Forest.png",
+      "license": "Public domain"
+    },
+    {
+      "id": "134647269",
+      "title": "File:Path next to a Birch Forest (50875293433).jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Path_next_to_a_Birch_Forest_(50875293433).jpg",
+      "license": "CC BY 2.0"
+    },
+    {
+      "id": "34393980",
+      "title": "File:Karapınar; Blick nach Osten auf Karacadağ-Berge.JPG",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Karap%C4%B1nar;_Blick_nach_Osten_auf_Karacada%C4%9F-Berge.JPG",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "88451467",
+      "title": "File:Cappadocia Aerial View Landscape.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cappadocia_Aerial_View_Landscape.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "90917462",
+      "title": "File:Lake Nar - Narlıgöl.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Lake_Nar_-_Narl%C4%B1g%C3%B6l.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "90916220",
+      "title": "File:Afrodisias ancient building ruins.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Afrodisias_ancient_building_ruins.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "71326128",
+      "title": "File:Tietgensgade Courtyard Copenhagen (248745999).jpeg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Tietgensgade_Courtyard_Copenhagen_(248745999).jpeg",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "id": "2415210",
+      "title": "File:Ribe Brick House Street.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ribe_Brick_House_Street.jpg",
+      "license": "Public domain"
+    },
+    {
+      "id": "54198681",
+      "title": "File:The Sunflowers - panoramio.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:The_Sunflowers_-_panoramio.jpg",
+      "license": "CC BY 3.0"
+    },
+    {
+      "id": "148857961",
+      "title": "File:Sunflower field in Turkey2.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sunflower_field_in_Turkey2.jpg",
+      "license": "CC BY 2.0"
+    },
+    {
+      "id": "117494260",
+      "title": "File:Sunflower field in Bergama.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sunflower_field_in_Bergama.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "10501583",
+      "title": "File:Riau palm oil 2007.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Riau_palm_oil_2007.jpg",
+      "license": "CC BY 2.0"
+    },
+    {
+      "id": "105573703",
+      "title": "File:Prairie landscape with cactus at Fort Union National Monument (0124fae1c2284523a278bd42165c4280).JPG",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Prairie_landscape_with_cactus_at_Fort_Union_National_Monument_(0124fae1c2284523a278bd42165c4280).JPG",
+      "license": "Public domain"
+    },
+    {
+      "id": "10522567",
+      "title": "File:Tea plantation in Rize.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Tea_plantation_in_Rize.jpg",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "id": "17136661",
+      "title": "File:Tea Rize.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Tea_Rize.jpg",
+      "license": "CC BY 2.0"
+    },
+    {
+      "id": "46886686",
+      "title": "File:Sunset over Forest and Lake; North Sweden; July 2005.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sunset_over_Forest_and_Lake;_North_Sweden;_July_2005.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "62247087",
+      "title": "File:Swedish forest (Unsplash).jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Swedish_forest_(Unsplash).jpg",
+      "license": "CC0"
+    },
+    {
+      "id": "202535678",
+      "title": "File:Malas a Montes Countryside Collection - rural landscape illustration.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Malas_a_Montes_Countryside_Collection_-_rural_landscape_illustration.png",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "37620878",
+      "title": "File:Vila Viçosa September 2013-44a.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Vila_Vi%C3%A7osa_September_2013-44a.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "115303488",
+      "title": "File:Evora - Rua das Alcacarias 1.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Evora_-_Rua_das_Alcacarias_1.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "108221103",
+      "title": "File:Roof of Laundry room.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Roof_of_Laundry_room.jpg",
+      "license": "CC BY 2.0"
+    },
+    {
+      "id": "196390516",
+      "title": "File:Making Roof Shingles and Fountain of Continental Divide - DPLA - 095754141a043df0d912ba27969364bd.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Making_Roof_Shingles_and_Fountain_of_Continental_Divide_-_DPLA_-_095754141a043df0d912ba27969364bd.jpg",
+      "license": "Public domain"
+    },
+    {
+      "id": "104783567",
+      "title": "File:Close-up of a Chinese traditional building in Taiwan.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_Chinese_traditional_building_in_Taiwan.jpg",
+      "license": "CC0"
+    },
+    {
+      "id": "185924495",
+      "title": "File:Tamsui buildings.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Tamsui_buildings.jpg",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "85836361",
+      "title": "File:Pedestal of a Japanese Era building in downtown Hsinchu.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Pedestal_of_a_Japanese_Era_building_in_downtown_Hsinchu.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "23156765",
+      "title": "File:Stamps of Indonesia, 015-05.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Stamps_of_Indonesia,_015-05.jpg",
+      "license": "Public domain"
+    },
+    {
+      "id": "60437436",
+      "title": "File:White Pepper Plantation in Bangka.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:White_Pepper_Plantation_in_Bangka.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "60437629",
+      "title": "File:Kebun Lada di Bangka.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kebun_Lada_di_Bangka.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "143108308",
+      "title": "File:Jeju-olle-trail-ribbons.JPG",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Jeju-olle-trail-ribbons.JPG",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "id": "63999709",
+      "title": "File:Georges Kars, Landscape in Southern France.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Georges_Kars,_Landscape_in_Southern_France.jpg",
+      "license": "Public domain"
+    },
+    {
+      "id": "15457199",
+      "title": "File:20110419 Ani North Walls Turkey Panorama.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:20110419_Ani_North_Walls_Turkey_Panorama.jpg",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "id": "1355012",
+      "title": "File:Kars Province Subdivisions.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kars_Province_Subdivisions.png",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "id": "86543217",
+      "title": "File:JapanHomes071 EAVES OF TILED ROOF.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:JapanHomes071_EAVES_OF_TILED_ROOF.jpg",
+      "license": "Public domain"
+    },
+    {
+      "id": "86543222",
+      "title": "File:JapanHomes072 NAGASAKI TILED ROOF.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:JapanHomes072_NAGASAKI_TILED_ROOF.jpg",
+      "license": "Public domain"
+    },
+    {
+      "id": "200436226",
+      "title": "File:Teenager riding a Tomos moped, face blurred, photographed with consent - Dutch polder landscape near Hoge Hoven, Netherlands.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Teenager_riding_a_Tomos_moped,_face_blurred,_photographed_with_consent_-_Dutch_polder_landscape_near_Hoge_Hoven,_Netherlands.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "178179659",
+      "title": "File:Mongolian yurt (ger) display - Toronto Zoo.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mongolian_yurt_(ger)_display_-_Toronto_Zoo.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "178179776",
+      "title": "File:Mongolian yurt (ger) display interior (2) - Toronto Zoo.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mongolian_yurt_(ger)_display_interior_(2)_-_Toronto_Zoo.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "193020461",
+      "title": "File:Arid Coast of Peru (5346).jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Arid_Coast_of_Peru_(5346).jpg",
+      "license": "Public domain"
+    },
+    {
+      "id": "174057597",
+      "title": "File:Norrbo 1952-06-01 image02.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Norrbo_1952-06-01_image02.jpg",
+      "license": "Public domain"
+    },
+    {
+      "id": "59423616",
+      "title": "File:Some sort of red house, Fjärdlång, Stockholm (Sweden) - panoramio.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Some_sort_of_red_house,_Fj%C3%A4rdl%C3%A5ng,_Stockholm_(Sweden)_-_panoramio.jpg",
+      "license": "CC BY 3.0"
+    },
+    {
+      "id": "131952736",
+      "title": "File:Grafitis feministas en el muro de un edificio en el centro de Puebla 06.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Grafitis_feministas_en_el_muro_de_un_edificio_en_el_centro_de_Puebla_06.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "131952734",
+      "title": "File:Grafitis feministas en el muro de un edificio en el centro de Puebla 05.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Grafitis_feministas_en_el_muro_de_un_edificio_en_el_centro_de_Puebla_05.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "133347615",
+      "title": "File:Fachada del Santuario de Guadalupe de Puebla 04.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Fachada_del_Santuario_de_Guadalupe_de_Puebla_04.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "191406846",
+      "title": "File:Mongolian landscape 01.webp",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mongolian_landscape_01.webp",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "191407014",
+      "title": "File:Mongolian landscape 02.webp",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mongolian_landscape_02.webp",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "62796012",
+      "title": "File:Blue House, Seoul.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Blue_House,_Seoul.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "73857297",
+      "title": "File:Blue House, Seoul (cropped).jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Blue_House,_Seoul_(cropped).jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "82811894",
+      "title": "File:Gwangju software meister high school 20190522 143440.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gwangju_software_meister_high_school_20190522_143440.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "115978641",
+      "title": "File:Landscape with Red House (1536).jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Landscape_with_Red_House_(1536).jpg",
+      "license": "Public domain"
+    },
+    {
+      "id": "115142618",
+      "title": "File:Munch - Hage med Rødt Hus (Garden with Red House), 1882, lot.363.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Munch_-_Hage_med_R%C3%B8dt_Hus_(Garden_with_Red_House),_1882,_lot.363.jpg",
+      "license": "Public domain"
+    },
+    {
+      "id": "115135779",
+      "title": "File:Munch - Red House and Spruces, MM.M.00549.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Munch_-_Red_House_and_Spruces,_MM.M.00549.jpg",
+      "license": "Public domain"
+    },
+    {
+      "id": "158990977",
+      "title": "File:Orlová, Masarykova třída 06.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Orlov%C3%A1,_Masarykova_t%C5%99%C3%ADda_06.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "12163946",
+      "title": "File:Scaffolding at panel building in Třebíč, Třebíč District.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Scaffolding_at_panel_building_in_T%C5%99eb%C3%AD%C4%8D,_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "id": "103825970",
+      "title": "File:Olive groves in Gömeç District.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Olive_groves_in_G%C3%B6me%C3%A7_District.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "103826503",
+      "title": "File:Olive groves in Gömeç, Balıkesir Province.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Olive_groves_in_G%C3%B6me%C3%A7,_Bal%C4%B1kesir_Province.jpg",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "method_tr": "Adaylar tematik ilişki, fotoğrafın gösterdiği somut özellik, dosya konum/açıklaması, yazar ve lisans bakımından gözden geçirildi. Başlıktaki sözcüğün eşleşmesi yeterli sayılmadı. Resim, yanlış ülke, kitap/PDF, ilgisiz nesne ve yetersiz ayrıntı örnekleri elendi."
+}

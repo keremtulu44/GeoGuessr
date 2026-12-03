@@ -1,0 +1,774 @@
+{
+  "country": {
+    "code": "US",
+    "name_tr": "Amerika Birleşik Devletleri",
+    "slug": "united-states",
+    "region_group": "Amerika",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "us-001",
+      "us-002",
+      "us-003",
+      "us-004",
+      "us-005",
+      "us-006",
+      "us-007",
+      "us-008",
+      "us-009",
+      "us-010",
+      "us-011",
+      "us-012",
+      "us-013",
+      "us-014",
+      "us-015",
+      "us-016",
+      "us-017",
+      "us-018",
+      "us-019",
+      "us-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "dil",
+      "levha",
+      "peyzaj",
+      "plaka",
+      "telefon",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "direk",
+      "kamera",
+      "mimari",
+      "sokak",
+      "trafik_yonu"
+    ]
+  },
+  "observations": [
+    {
+      "id": "us-001",
+      "country_code": "US",
+      "category": "levha",
+      "observation_tr": "Hız levhalarında SPEED LIMIT ifadesi bulunur.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Kanada’daki MAXIMUM ifadesiyle karşılaştır; dünya genelinde tek başına benzersiz sayma.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-us"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/us-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-us-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "us-002",
+      "country_code": "US",
+      "category": "dil",
+      "observation_tr": "Mesafe ve hızda mil, yükseklikte feet ve inch birimleri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Birleşik Krallık da mil kullanır; bölgesel bağlam gerekir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-us"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/us-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-us-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "us-003",
+      "country_code": "US",
+      "category": "levha",
+      "observation_tr": "Sarı, yana bakan üçgen levhada NO PASSING ZONE yazabilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Şekil ve yazı birlikte tanımlayıcıdır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-us"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/us-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-us-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "us-004",
+      "country_code": "US",
+      "category": "levha",
+      "observation_tr": "Tek yön levhalarında ONE WAY yazısı ve ok birlikte bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Kanada’da da benzer tasarımlar vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-us"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/us-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-us-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "us-005",
+      "country_code": "US",
+      "category": "yol_cizgisi",
+      "observation_tr": "Sarı orta, beyaz dış çizgiler yaygındır; çift sarı orta çizgi sık görülür.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Kanada ve Latin Amerika ile ortak bir kombinasyondur.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-us"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/us-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-us-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "us-006",
+      "country_code": "US",
+      "category": "altyapi",
+      "observation_tr": "Beyaz-turuncu fiber optik hat işaretleyicileri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Kanada’da seyrek olarak benzerleri vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-us"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/us-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-us-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "us-007",
+      "country_code": "US",
+      "category": "plaka",
+      "observation_tr": "Kısa dikdörtgen plakalar kullanılır; ön plakanın zorunlu olup olmaması eyalete göre değişir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-us"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "kNBA",
+      "source_url": "https://www.plonkit.net/united-states",
+      "source_item_sha256": "becf13f4cea706bbf71deff130eab7d46c3972424e25ea5ca89096077b668a6c",
+      "image": "assets/diagrams/us-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "plate_bands",
+        "labels": [
+          "kısa plaka",
+          "ön plaka değişken"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-us-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "us-008",
+      "country_code": "US",
+      "category": "yol_numarasi",
+      "observation_tr": "İki haneli Interstate numaralarında tekler genel olarak kuzey-güney, çiftler doğu-batı uzanır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-us"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "WgiF",
+      "source_url": "https://www.plonkit.net/united-states",
+      "source_item_sha256": "6ba75454ec03a9ed8ca217a087e93871ec5d9dc928ae0c5c5670a1e4c44c06c3",
+      "image": "assets/diagrams/us-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "axes",
+        "labels": [
+          "tek K–G",
+          "çift D–B"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-us-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "us-009",
+      "country_code": "US",
+      "category": "telefon",
+      "observation_tr": "Telefon numarasının ilk üç hanesi alan kodudur; yalnız ilk rakamdan düzenli bir eyalet sırası çıkarılamaz.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-us"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "WxTi",
+      "source_url": "https://www.plonkit.net/united-states",
+      "source_item_sha256": "2922a79c93fe2a491395998f34b25514d9fe17ded443c79703a982f1a468be77",
+      "image": "assets/diagrams/us-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "telefon",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "3 haneli alan kodu",
+          "ilk rakam tek başına yetmez"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-us-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "us-010",
+      "country_code": "US",
+      "category": "peyzaj",
+      "observation_tr": "Ağaçların azaldığı geniş düz otlak ve tarım arazileri Great Plains kuşağını destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Great Plains",
+      "source_ids": [
+        "src-us"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "XccN",
+      "source_url": "https://www.plonkit.net/united-states",
+      "source_item_sha256": "5405b8d022222f3479d358987156888156bb93f8fa59f76af3ebcfc9129be15b",
+      "image": "assets/diagrams/us-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "grass",
+        "labels": [
+          "açık düz otlak"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-us-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "us-011",
+      "country_code": "US",
+      "category": "peyzaj",
+      "observation_tr": "Alçak ve geniş yapraklı ormanlarla örtülü dağlar doğudaki Appalachian kuşağını destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Appalachians",
+      "source_ids": [
+        "src-us"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "g6RJ",
+      "source_url": "https://www.plonkit.net/united-states",
+      "source_item_sha256": "8465762579dab2ef3587a6161e84584108734643e4e90b8f5b6a324761bdfb6d",
+      "image": "assets/diagrams/us-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain_forest",
+        "labels": [
+          "alçak ormanlı dağ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-us-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "us-012",
+      "country_code": "US",
+      "category": "peyzaj",
+      "observation_tr": "Sivri kayalık doruklar, çamlar ve yükseklerde kalan kar Rocky Mountains lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Rocky Mountains",
+      "source_ids": [
+        "src-us"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "bdkQ",
+      "source_url": "https://www.plonkit.net/united-states",
+      "source_item_sha256": "b116ac7074ad159c2348a916173f81ac076e60e340f21399d1d6539a66dfdcd8",
+      "image": "assets/diagrams/us-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "sivri doruk",
+          "yüksekte kar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-us-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "us-013",
+      "country_code": "US",
+      "category": "peyzaj",
+      "observation_tr": "Kurak çalı düzlüklerinin ardındaki iri dağ sıraları Nevada merkezli Great Basin lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Great Basin",
+      "source_ids": [
+        "src-us"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "a9s6",
+      "source_url": "https://www.plonkit.net/united-states",
+      "source_item_sha256": "145776634c473e78a46e91747d1450a3cc5d5199f2ab03ac6de016733c05c355",
+      "image": "assets/diagrams/us-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "kurak ova",
+          "uzak sıra dağ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-us-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "us-014",
+      "country_code": "US",
+      "category": "peyzaj",
+      "observation_tr": "Sarıdan koyu kırmızıya değişen toprak Deep South'un bazı kesimlerinde görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Deep South",
+      "source_ids": [
+        "src-us"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "NHlY",
+      "source_url": "https://www.plonkit.net/united-states",
+      "source_item_sha256": "22d1a1532f207627462557dd4edfe9efe8436cdc3c1eb6cdbacf00f49de2d7c0",
+      "image": "assets/diagrams/us-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "soil",
+        "labels": [
+          "sarı-kırmızı toprak"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-us-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "us-015",
+      "country_code": "US",
+      "category": "peyzaj",
+      "observation_tr": "Çayırlıkta çok sayıda küçük sığ gölet ve sazlık, kuzeydeki prairie pothole kuşağını destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzey ovaları",
+      "source_ids": [
+        "src-us"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Znxn",
+      "source_url": "https://www.plonkit.net/united-states",
+      "source_item_sha256": "bba3e3309ed3ad80871c85fb6df8b0825fbc0bae2c87b5bcbfb27437c9972ca4",
+      "image": "assets/diagrams/us-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "lake",
+        "labels": [
+          "küçük göletler",
+          "sazlık"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-us-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "us-016",
+      "country_code": "US",
+      "category": "peyzaj",
+      "observation_tr": "Çayırla kaplı dalgalı kum tepeleri kuzey-orta Nebraska'daki Sandhills lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Nebraska Sandhills",
+      "source_ids": [
+        "src-us"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "jQ4N",
+      "source_url": "https://www.plonkit.net/united-states",
+      "source_item_sha256": "6d38b5e1b62c0b93641c2ea5fbdd6c98e86c8f98e0cd4bf4518c60497efafcca",
+      "image": "assets/diagrams/us-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "dunes",
+        "labels": [
+          "otla kaplı alçak tepeler"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-us-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "us-017",
+      "country_code": "US",
+      "category": "peyzaj",
+      "observation_tr": "Kırmızı kayalı düz tepeli masalar Four Corners çevresindeki güneybatı lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Four Corners",
+      "source_ids": [
+        "src-us"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "785L",
+      "source_url": "https://www.plonkit.net/united-states",
+      "source_item_sha256": "8c96dabbb86400609fe47a5138bb996792c1cb831c6d0f5db89dbe15d6cddb58",
+      "image": "assets/diagrams/us-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mesa",
+        "labels": [
+          "kırmızı düz tepeli kaya"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-us-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "us-018",
+      "country_code": "US",
+      "category": "peyzaj",
+      "observation_tr": "İri iğne yapraklılar, geniş yapraklılar ve eğreltilerin birleştiği ılıman yağmur ormanları Pasifik kuzeybatı kıyısını destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Pasifik kuzeybatısı",
+      "source_ids": [
+        "src-us"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "1p2i",
+      "source_url": "https://www.plonkit.net/united-states",
+      "source_item_sha256": "cb68ea9eba80a4342a9d7542986bd79218f2a2f6abf5fce96206cd6615bb5431",
+      "image": "assets/diagrams/us-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "forest",
+        "labels": [
+          "yoğun orman",
+          "eğrelti"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-us-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "us-019",
+      "country_code": "US",
+      "category": "peyzaj",
+      "observation_tr": "Geniş altın renkli tarla alanları doğu Washington lehine olabilir; kuzey-doğu Oregon da benzer görünebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Doğu Washington",
+      "source_ids": [
+        "src-us"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "v4sG",
+      "source_url": "https://www.plonkit.net/united-states",
+      "source_item_sha256": "4e4ffcbac519a4a4de8853da51fb99e832a2f208dec93d3a78bdc6970d95ab04",
+      "image": "assets/diagrams/us-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "field",
+        "labels": [
+          "altın renkli tarla"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-us-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "us-020",
+      "country_code": "US",
+      "category": "peyzaj",
+      "observation_tr": "Akdeniz karakterli tarım, bağlar ve kenarlarda tepeler California Central Valley lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Central Valley",
+      "source_ids": [
+        "src-us"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "EPc4",
+      "source_url": "https://www.plonkit.net/united-states",
+      "source_item_sha256": "83c7ec9a42f94c071616f181113ecf4570aaa06d005639a2614b362d349757ba",
+      "image": "assets/diagrams/us-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "vineyard",
+        "labels": [
+          "bağ",
+          "vadi kenarı tepeler"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-us-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

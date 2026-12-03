@@ -1,0 +1,789 @@
+{
+  "country": {
+    "code": "CA",
+    "name_tr": "Kanada",
+    "slug": "canada",
+    "region_group": "Amerika",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "ca-001",
+      "ca-002",
+      "ca-003",
+      "ca-004",
+      "ca-005",
+      "ca-006",
+      "ca-007",
+      "ca-008",
+      "ca-009",
+      "ca-010",
+      "ca-011",
+      "ca-012",
+      "ca-013",
+      "ca-014",
+      "ca-015",
+      "ca-016",
+      "ca-017",
+      "ca-018",
+      "ca-019",
+      "ca-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "dil",
+      "direk",
+      "levha",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "kamera",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "sokak",
+      "telefon",
+      "trafik_yonu"
+    ]
+  },
+  "observations": [
+    {
+      "id": "ca-001",
+      "country_code": "CA",
+      "category": "levha",
+      "observation_tr": "Hız levhalarında MAXIMUM yazısı bulunur.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "ABD’deki SPEED LIMIT ifadesiyle karşılaştır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ca"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ca-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ca-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ca-002",
+      "country_code": "CA",
+      "category": "levha",
+      "observation_tr": "T-kavşak okları sarı eşkenar dörtgen levhalarda gösterilebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "ABD’nin dikdörtgen kavşak levhalarıyla karşılaştır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ca"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ca-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ca-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ca-003",
+      "country_code": "CA",
+      "category": "yol_cizgisi",
+      "observation_tr": "Tek sarı orta çizgi sık görülür; çift sarı da kullanılabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Çift sarı çizgi Kanada’yı elemez.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ca"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ca-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ca-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ca-004",
+      "country_code": "CA",
+      "category": "altyapi",
+      "observation_tr": "Ontario’da turuncu-siyah şeritli trafik konileri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Ülke belirlendikten sonra Ontario lehine bölgesel ipucudur. Ülke belirlendikten sonra kullan.",
+      "scope": "region",
+      "region_tr": "Ontario",
+      "source_ids": [
+        "src-ca"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ca-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ca-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ca-005",
+      "country_code": "CA",
+      "category": "altyapi",
+      "observation_tr": "Québec’te turuncu-beyaz şeritli trafik konileri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Ontario ile karşılaştır; yalnız ülke içi aday güçlendirir. Ülke belirlendikten sonra kullan.",
+      "scope": "region",
+      "region_tr": "Québec",
+      "source_ids": [
+        "src-ca"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ca-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ca-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ca-006",
+      "country_code": "CA",
+      "category": "levha",
+      "observation_tr": "Québec’te kırmızı-beyaz viraj okları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Kanada’nın geneline yayma; başka ülkelerde de bu renkler vardır. Ülke belirlendikten sonra kullan.",
+      "scope": "region",
+      "region_tr": "Québec",
+      "source_ids": [
+        "src-ca"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ca-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ca-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ca-007",
+      "country_code": "CA",
+      "category": "dil",
+      "observation_tr": "Yoğun yerel Fransızca Québec veya New Brunswick'in bazı kesimlerini destekler; federal çift dilli levhalar ülke genelinde görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Québec / New Brunswick",
+      "source_ids": [
+        "src-ca"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "hHgh",
+      "source_url": "https://www.plonkit.net/canada",
+      "source_item_sha256": "300793c286c8279128b78ba6729b484b5a9abd5049a8657a563f0d897e50d08c",
+      "image": "assets/diagrams/ca-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "Français",
+          "English / Français"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ca-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ca-008",
+      "country_code": "CA",
+      "category": "yol_numarasi",
+      "observation_tr": "Yeşil Trans-Canada kalkanı birçok eyalette ortak kullanılır; tek başına eyalet belirlemez.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ca"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "iAnh",
+      "source_url": "https://www.plonkit.net/canada",
+      "source_item_sha256": "df316ff26c91f386aa3b67fa4124b32b3ea8f6e6517c14c674fff6c67defedf0",
+      "image": "assets/diagrams/ca-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sign",
+        "labels": [
+          "Trans-Canada",
+          "yeşil kalkan"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ca-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ca-009",
+      "country_code": "CA",
+      "category": "altyapi",
+      "observation_tr": "Kilometre işaretinin altındaki beyaz kare Ontario lehine bir ayrıntıdır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Ontario",
+      "source_ids": [
+        "src-ca"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "a1P6",
+      "source_url": "https://www.plonkit.net/canada",
+      "source_item_sha256": "99640df605616dc0774abe0c341321af8488062c7ad68615e6151d68b7436cf5",
+      "image": "assets/diagrams/ca-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "waystone",
+        "labels": [
+          "altta beyaz kare"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ca-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ca-010",
+      "country_code": "CA",
+      "category": "levha",
+      "observation_tr": "Hız levhasının altındaki siyah kutuda beyaz km/h veya begins yazısı Ontario lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Ontario",
+      "source_ids": [
+        "src-ca"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "wU9H",
+      "source_url": "https://www.plonkit.net/canada",
+      "source_item_sha256": "37c1c01a9168345197e203719db2f7aa612e601b557641a9c1e3d56c0b9870cd",
+      "image": "assets/diagrams/ca-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "sign",
+        "labels": [
+          "MAXIMUM",
+          "km/h",
+          "begins"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ca-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ca-011",
+      "country_code": "CA",
+      "category": "altyapi",
+      "observation_tr": "İki siyah bantlı beyaz silindirik yol dikmeleri Alberta'da kavşaklarda görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Alberta",
+      "source_ids": [
+        "src-ca"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "GAxI",
+      "source_url": "https://www.plonkit.net/canada",
+      "source_item_sha256": "b935cf555fc321a0d9c504dd85419742d7e3ad9ba37b26885ebf97cedf0cbbf9",
+      "image": "assets/diagrams/ca-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "bollard",
+        "labels": [
+          "beyaz silindir",
+          "iki siyah bant"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "source_example_location": {
+        "lat": 51.0086521,
+        "lon": -114.1574649,
+        "meaning_tr": "Yalnız kaynaktaki tek örnek konumu; dağılım haritası veya münhasır bölge sınırı değildir."
+      },
+      "visual_ids": [
+        "diagram-ca-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ca-012",
+      "country_code": "CA",
+      "category": "altyapi",
+      "observation_tr": "Siyah-gri boyalı yol dikmesi ve altındaki turuncu çizgi Manitoba lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Manitoba",
+      "source_ids": [
+        "src-ca"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "GjWG",
+      "source_url": "https://www.plonkit.net/canada",
+      "source_item_sha256": "71444046c29f5168dc2835392899c621f321ffe0662bc75ab90a30b7ee88021d",
+      "image": "assets/diagrams/ca-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "bollard",
+        "labels": [
+          "siyah",
+          "gri",
+          "turuncu çizgi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ca-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ca-013",
+      "country_code": "CA",
+      "category": "altyapi",
+      "observation_tr": "İnce, hafif eğri gövde ve aralıklı siyah bantlar British Columbia yol dikmelerini destekler.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "British Columbia",
+      "source_ids": [
+        "src-ca"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "8sEO",
+      "source_url": "https://www.plonkit.net/canada",
+      "source_item_sha256": "bb4a7a7ee1e6dac59a7b8856b5a7850f905707ad539485b0cf1036a22e0b0a39",
+      "image": "assets/diagrams/ca-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "bollard",
+        "labels": [
+          "ince eğri gövde",
+          "siyah bantlar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ca-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ca-014",
+      "country_code": "CA",
+      "category": "altyapi",
+      "observation_tr": "Bariyere bağlı uzun ince beyaz çubuğun tepesindeki kırmızı veya yeşil reflektör Québec lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Québec",
+      "source_ids": [
+        "src-ca"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "X21k",
+      "source_url": "https://www.plonkit.net/canada",
+      "source_item_sha256": "b1786f955aea8e656ee778b8c0b61370a37b7796db31da1cabd9d1ee359dda7e",
+      "image": "assets/diagrams/ca-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "bollard",
+        "labels": [
+          "bariyere bağlı",
+          "kırmızı / yeşil reflektör"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ca-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ca-015",
+      "country_code": "CA",
+      "category": "altyapi",
+      "observation_tr": "Levha direğinin üstündeki sarı yangın musluğu işaretleyicisi Québec lehine olabilir; Edmundston istisnası vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Québec",
+      "source_ids": [
+        "src-ca"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "dCuR",
+      "source_url": "https://www.plonkit.net/canada",
+      "source_item_sha256": "440c862043b1d7d7244208ec25ce2736e98146ff74f24938049b73e4a21b6567",
+      "image": "assets/diagrams/ca-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_label",
+        "labels": [
+          "sarı musluk işaretleyicisi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ca-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ca-016",
+      "country_code": "CA",
+      "category": "direk",
+      "observation_tr": "Trafo kutusunun yola dönük oluşu British Columbia veya New Brunswick'i destekleyebilir; kavşak düzenleri kontrol edilmelidir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "BC / New Brunswick",
+      "source_ids": [
+        "src-ca"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "pK0p",
+      "source_url": "https://www.plonkit.net/canada",
+      "source_item_sha256": "0de72c0af14d8a72a59fa44ea5cc20b652f27d26982a69beb3d5bec6a5cd38b7",
+      "image": "assets/diagrams/ca-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "axes",
+        "labels": [
+          "trafo yüzü → yol"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "source_example_location": {
+        "lat": 45.597191,
+        "lon": -71.9607213,
+        "meaning_tr": "Yalnız kaynaktaki tek örnek konumu; dağılım haritası veya münhasır bölge sınırı değildir."
+      },
+      "visual_ids": [
+        "diagram-ca-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ca-017",
+      "country_code": "CA",
+      "category": "direk",
+      "observation_tr": "Trafoların yola yaklaşık 45 derece açıyla yerleşmesi Prince Edward Island veya Nova Scotia lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "PEI / Nova Scotia",
+      "source_ids": [
+        "src-ca"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "W97X",
+      "source_url": "https://www.plonkit.net/canada",
+      "source_item_sha256": "9cb5bf3775516b8154df43a8b86ae6c669645467403db8933b2f4e9114a638a6",
+      "image": "assets/diagrams/ca-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "angle",
+        "labels": [
+          "45°"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ca-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ca-018",
+      "country_code": "CA",
+      "category": "direk",
+      "observation_tr": "Ardışık direklerde 1+2 ve 2+1 izolatör düzeninin dönüşmesi Saskatchewan lehine olabilir; Manitoba'da da seyrek görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Saskatchewan",
+      "source_ids": [
+        "src-ca"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "L8XW",
+      "source_url": "https://www.plonkit.net/canada",
+      "source_item_sha256": "bd5a38eb436f4668d8543d8360084d92aa67243344e3544d75b1bd65bea8a983",
+      "image": "assets/diagrams/ca-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_insulator",
+        "labels": [
+          "1 + 2",
+          "2 + 1"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ca-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ca-019",
+      "country_code": "CA",
+      "category": "direk",
+      "observation_tr": "İki sarkık izolatörlü direk üstleri Manitoba için destekleyici olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Manitoba",
+      "source_ids": [
+        "src-ca"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "UjZq",
+      "source_url": "https://www.plonkit.net/canada",
+      "source_item_sha256": "8970f9820ee897ae8e0fababebdd42c580ff331ca0b109bc00a70b54eed03e0d",
+      "image": "assets/diagrams/ca-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_insulator",
+        "labels": [
+          "iki sarkık izolatör"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ca-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ca-020",
+      "country_code": "CA",
+      "category": "direk",
+      "observation_tr": "Siyah-sarı dikey etiketteki küçük Q harfi Québec lehine bir ayrıntıdır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Québec",
+      "source_ids": [
+        "src-ca"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "vONr",
+      "source_url": "https://www.plonkit.net/canada",
+      "source_item_sha256": "71c04fb6a136ae1e69108de2579185874abe11227b1f6b4cb2f5dfae3d635e5a",
+      "image": "assets/diagrams/ca-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_label",
+        "labels": [
+          "Q",
+          "siyah-sarı etiket"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ca-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

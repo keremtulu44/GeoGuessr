@@ -1,0 +1,20 @@
+{
+  "countries": 50,
+  "country_observations": 1000,
+  "new_country_observations_this_release": 645,
+  "solar_rules": 14,
+  "country_routes": 50,
+  "countries_at_target": 50,
+  "remaining_to_20_each": 0,
+  "country_observation_diagrams": 1000,
+  "solar_rule_diagrams": 14,
+  "licensed_photographs": 18,
+  "licensed_sign_illustrations": 3,
+  "observations_with_photographs": 18,
+  "photo_coverage_percent": 1.8,
+  "observation_illustration_coverage_percent": 100,
+  "minimum_categories_per_country": 6,
+  "minimum_regional_observations": 3,
+  "independent_source_validation_complete": false,
+  "video_enrichment_complete": false
+}

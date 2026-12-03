@@ -1,0 +1,773 @@
+{
+  "country": {
+    "code": "PE",
+    "name_tr": "Peru",
+    "slug": "peru",
+    "region_group": "Amerika",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "pe-001",
+      "pe-002",
+      "pe-003",
+      "pe-004",
+      "pe-005",
+      "pe-006",
+      "pe-007",
+      "pe-008",
+      "pe-009",
+      "pe-010",
+      "pe-011",
+      "pe-012",
+      "pe-013",
+      "pe-014",
+      "pe-015",
+      "pe-016",
+      "pe-017",
+      "pe-018",
+      "pe-019",
+      "pe-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "dil",
+      "direk",
+      "kamera",
+      "sokak",
+      "telefon",
+      "trafik_yonu"
+    ]
+  },
+  "observations": [
+    {
+      "id": "pe-001",
+      "country_code": "PE",
+      "category": "plaka",
+      "observation_tr": "Beyaz veya sarı plakalar; taksilerde üstü sarı altı beyaz plakalar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Sarı plaka Kolombiya ile karışabilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pe"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/pe-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-pe-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pe-002",
+      "country_code": "PE",
+      "category": "levha",
+      "observation_tr": "Siyah-beyaz şeritli levha ayakları belirgin bir ipucudur.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Bazı bölgelerde siyah-sarı varyantlar da vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pe"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/pe-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-pe-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pe-003",
+      "country_code": "PE",
+      "category": "yol_cizgisi",
+      "observation_tr": "Dağ yollarında beyaz kenar çizgileri olup orta çizgi bulunmayabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Her dağ yolunun aynı çizgi düzeninde olmasını bekleme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pe"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/pe-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-pe-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pe-004",
+      "country_code": "PE",
+      "category": "altyapi",
+      "observation_tr": "Bariyerlerde siyah-sarı çapraz şeritler görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Bolivya’da da vardır; şeritlerin dış kenarı farklı olabilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pe"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/pe-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-pe-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pe-005",
+      "country_code": "PE",
+      "category": "altyapi",
+      "observation_tr": "Köprülerde turuncu boyama görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Boyanın yokluğu ülkeyi elemez.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pe"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/pe-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-pe-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pe-006",
+      "country_code": "PE",
+      "category": "peyzaj",
+      "observation_tr": "Yarı kurak dağ sıraları ve vadiler yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Amazon bölgesi gibi çok farklı peyzajlar da vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pe"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/pe-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-pe-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pe-007",
+      "country_code": "PE",
+      "category": "yol_numarasi",
+      "observation_tr": "Ana yol numaraları genel olarak kuzeyden güneye artar; 1, 3 ve 5 birden çok bölgeden geçen uzun koridorlardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-pe"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ztvL",
+      "source_url": "https://www.plonkit.net/peru",
+      "source_item_sha256": "9c84d14c8a7f484e346200ee87e65f4bdc809e9ed45f95aaecc003fd6b8dd996",
+      "image": "assets/diagrams/pe-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "kuzey → güney",
+          "1 / 3 / 5 uzun koridor"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pe-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pe-008",
+      "country_code": "PE",
+      "category": "peyzaj",
+      "observation_tr": "Kumlu toprakla yeşil veya kurumuş çalılar Tumbes çevresindeki tali yolları destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Tumbes",
+      "source_ids": [
+        "src-pe"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "IidK",
+      "source_url": "https://www.plonkit.net/peru",
+      "source_item_sha256": "c7ae78123e78e4fa9ae24b3a46358af2dfd5be89eedd5e00adb2024fa5128001",
+      "image": "assets/diagrams/pe-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "shrub",
+        "labels": [
+          "kumlu zemin",
+          "çalı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pe-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pe-009",
+      "country_code": "PE",
+      "category": "peyzaj",
+      "observation_tr": "Az çalılı ve çoğunlukla düz kuru arazi güneybatı Piura lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "GB Piura",
+      "source_ids": [
+        "src-pe"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "40vq",
+      "source_url": "https://www.plonkit.net/peru",
+      "source_item_sha256": "d9c0ce0059ae38a57561ae28dc01fd8b86691cab21da824938a1037c81a99048",
+      "image": "assets/diagrams/pe-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "flat",
+        "labels": [
+          "az çalılı kuru düzlük"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pe-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pe-010",
+      "country_code": "PE",
+      "category": "peyzaj",
+      "observation_tr": "Piura kentinin kuzeybatısında benzer kuru çalılıkların arasında belirgin tepeler görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "KB Piura",
+      "source_ids": [
+        "src-pe"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "OFne",
+      "source_url": "https://www.plonkit.net/peru",
+      "source_item_sha256": "3b67f644667989cce884107dbbd8c5c41223541b128087476cc1329c2b89e946",
+      "image": "assets/diagrams/pe-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "shrub",
+        "labels": [
+          "kuru çalı",
+          "daha tepeli"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pe-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pe-011",
+      "country_code": "PE",
+      "category": "peyzaj",
+      "observation_tr": "Kıyı tarım alanlarındaki uzun palmiyeler özellikle Lima'nın kuzeyini destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Lima kuzeyi",
+      "source_ids": [
+        "src-pe"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "CeBf",
+      "source_url": "https://www.plonkit.net/peru",
+      "source_item_sha256": "56892560a3d4ca57699296a0c0aa96725dcd6c863f1adc69ef4d2be6075b45d6",
+      "image": "assets/diagrams/pe-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "palm",
+        "labels": [
+          "kıyı tarımı",
+          "uzun palmiye"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pe-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pe-012",
+      "country_code": "PE",
+      "category": "peyzaj",
+      "observation_tr": "Zeytin plantasyonları uzak güneyde Tacna lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Tacna",
+      "source_ids": [
+        "src-pe"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "j7qH",
+      "source_url": "https://www.plonkit.net/peru",
+      "source_item_sha256": "1435b3ee8e7e26507839baec4d542fa32de9ad3f17781c0f829127d7ccc4f5d4",
+      "image": "assets/diagrams/pe-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "olive",
+        "labels": [
+          "zeytin sıraları"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pe-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pe-013",
+      "country_code": "PE",
+      "category": "peyzaj",
+      "observation_tr": "Geniş şeker kamışı tarlaları kuzey kıyısında Chiclayo-Trujillo kuşağını destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Chiclayo / Trujillo",
+      "source_ids": [
+        "src-pe"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Fr59",
+      "source_url": "https://www.plonkit.net/peru",
+      "source_item_sha256": "40b3074ade9f56ca13deb8fe636af5055c73157cd59fe68d6ebc5f8cd117f807",
+      "image": "assets/diagrams/pe-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "field",
+        "labels": [
+          "şeker kamışı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pe-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pe-014",
+      "country_code": "PE",
+      "category": "peyzaj",
+      "observation_tr": "Düzenli muz tarımı ülkenin kuzey yarısındaki kıyı tarım alanlarını destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzey kıyısı",
+      "source_ids": [
+        "src-pe"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "CeXj",
+      "source_url": "https://www.plonkit.net/peru",
+      "source_item_sha256": "e5d2464966a7f5d4c515089bfe8e2365874b7739bf69fe9ebd157318c9b18035",
+      "image": "assets/diagrams/pe-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "banana",
+        "labels": [
+          "muz sıraları"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pe-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pe-015",
+      "country_code": "PE",
+      "category": "peyzaj",
+      "observation_tr": "Dağlar arasındaki çok düz yüksek otlak Puno veya Chinchaycocha Gölü çevresini destekleyebilir; Bolivya ile karışabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Puno / Chinchaycocha",
+      "source_ids": [
+        "src-pe"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "e8pi",
+      "source_url": "https://www.plonkit.net/peru",
+      "source_item_sha256": "99589a9d87cb8bb7dd1bd4dd2d86fb8e5f17979a23efe77353974bdcb7d62152",
+      "image": "assets/diagrams/pe-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "grass",
+        "labels": [
+          "yüksek düz otlak"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pe-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pe-016",
+      "country_code": "PE",
+      "category": "mimari",
+      "observation_tr": "Alçak ot, köylerde taş duvarlar ve kahverengi kerpiç yapılar Titicaca'nın güney çevresini destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Titicaca güneyi",
+      "source_ids": [
+        "src-pe"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "j9zr",
+      "source_url": "https://www.plonkit.net/peru",
+      "source_item_sha256": "3b08cadfc9f789e098518d7c21ddd5a0323fb7b6f1677d90c9edfd72e2197521",
+      "image": "assets/diagrams/pe-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "house_brick",
+        "labels": [
+          "kerpiç",
+          "taş duvar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pe-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pe-017",
+      "country_code": "PE",
+      "category": "peyzaj",
+      "observation_tr": "Çalı ve küçük ağaçlı dağ yamaçları uzak kuzeye uygundur; kıyıya ve Ekvador sınırına yaklaştıkça kuruyabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Uzak kuzey",
+      "source_ids": [
+        "src-pe"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "mbNm",
+      "source_url": "https://www.plonkit.net/peru",
+      "source_item_sha256": "3e6b3de1f9c483a8032a592edcf4fb5867654d8575413612fbdc9ba3708b37f3",
+      "image": "assets/diagrams/pe-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "çalılı dağ yamacı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pe-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pe-018",
+      "country_code": "PE",
+      "category": "peyzaj",
+      "observation_tr": "Düzenli çam plantasyonları çöl kıyısı veya Amazon yerine yüksek iç bölgeleri destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Yüksek iç bölgeler",
+      "source_ids": [
+        "src-pe"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Bs5J",
+      "source_url": "https://www.plonkit.net/peru",
+      "source_item_sha256": "b695873ab5adb54ba39db8a0c763713f5dbaebf9897dd9257ba87c9236eb2bca",
+      "image": "assets/diagrams/pe-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "conifer",
+        "labels": [
+          "çam plantasyonu"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pe-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pe-019",
+      "country_code": "PE",
+      "category": "peyzaj",
+      "observation_tr": "Tropikal yeşil bitki örtülü orta yükseklikte dağlar Tarapoto çevresini destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Tarapoto",
+      "source_ids": [
+        "src-pe"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Zzyx",
+      "source_url": "https://www.plonkit.net/peru",
+      "source_item_sha256": "a5313757fd2cdcef61b6739a220252a6962fd18a4689cce4bba029a63e793a2e",
+      "image": "assets/diagrams/pe-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain_forest",
+        "labels": [
+          "yeşil orta dağ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pe-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "pe-020",
+      "country_code": "PE",
+      "category": "peyzaj",
+      "observation_tr": "Yamaçtaki çıplak kaya çıkıntıları Junín'den Ayacucho yönüne yüksek iç kuşakta görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Junín / Ayacucho",
+      "source_ids": [
+        "src-pe"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "5e7H",
+      "source_url": "https://www.plonkit.net/peru",
+      "source_item_sha256": "3db1b33ef1cce3f69af9aafdf5475c875b20bc4ae1bf352e1b88d37f8a9bbb1b",
+      "image": "assets/diagrams/pe-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "çıplak kaya çıkıntısı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-pe-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

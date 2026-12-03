@@ -1,0 +1,775 @@
+{
+  "country": {
+    "code": "IN",
+    "name_tr": "Hindistan",
+    "slug": "india",
+    "region_group": "Asya",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "in-001",
+      "in-002",
+      "in-003",
+      "in-004",
+      "in-005",
+      "in-006",
+      "in-007",
+      "in-008",
+      "in-009",
+      "in-010",
+      "in-011",
+      "in-012",
+      "in-013",
+      "in-014",
+      "in-015",
+      "in-016",
+      "in-017",
+      "in-018",
+      "in-019",
+      "in-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "arac",
+      "dil",
+      "direk",
+      "levha",
+      "plaka",
+      "trafik_yonu"
+    ],
+    "missing_categories": [
+      "adres",
+      "altyapi",
+      "kamera",
+      "mimari",
+      "peyzaj",
+      "sokak",
+      "telefon",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ]
+  },
+  "observations": [
+    {
+      "id": "in-001",
+      "country_code": "IN",
+      "category": "trafik_yonu",
+      "observation_tr": "Trafik soldan akar.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Sri Lanka da soldan akar.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-in"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/in-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "trafik_yonu",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-in-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "in-002",
+      "country_code": "IN",
+      "category": "plaka",
+      "observation_tr": "Beyaz özel araç, sarı ticari araç ve yeşil elektrikli araç plakaları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Her aracın aynı renk plaka taşımasını bekleme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-in"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/in-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-in-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "in-003",
+      "country_code": "IN",
+      "category": "dil",
+      "observation_tr": "Tabelalarda birçok farklı yerel yazı sistemi ve İngilizce bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Tek alfabe ile bütün Hindistan’ı tanımlama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-in"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/in-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-in-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "in-004",
+      "country_code": "IN",
+      "category": "dil",
+      "observation_tr": "Devanagari yazısında kelimelerin üstünü birleştiren yatay çizgi dikkat çeker.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Nepal de kullanır; Hindistan’ın tamamında kullanılmaz.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-in"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/in-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-in-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "in-005",
+      "country_code": "IN",
+      "category": "direk",
+      "observation_tr": "Kare beton direkler ve üç çatallı direk üstleri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Bölgelere göre direk tasarımları değişir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-in"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/in-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-in-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "in-006",
+      "country_code": "IN",
+      "category": "levha",
+      "observation_tr": "Levha ayaklarında siyah-beyaz şeritler görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Sri Lanka, Bangladeş ve Malezya gibi ülkelerde de vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-in"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/in-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-in-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "in-007",
+      "country_code": "IN",
+      "category": "dil",
+      "observation_tr": "Marathice yazıdaki ळ karakteri Maharashtra lehine olabilir; tek belirsiz harfle karar verilmez.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Maharashtra",
+      "source_ids": [
+        "src-in"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "EN0e",
+      "source_url": "https://www.plonkit.net/india",
+      "source_item_sha256": "7e0f83656c11834ad131aa53ffe43ff2d506dcf9468ad03636246e875a88de92",
+      "image": "assets/diagrams/in-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "ळ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-in-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "in-008",
+      "country_code": "IN",
+      "category": "dil",
+      "observation_tr": "Gurmukhi yazısındaki ਨ, ਲ ve ਅ biçimleri Punjab lehine ayırt edici örneklerdir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Punjab",
+      "source_ids": [
+        "src-in"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "hONE",
+      "source_url": "https://www.plonkit.net/india",
+      "source_item_sha256": "2c55f4057ecf7bdb52a5ec5aab9e6c89656068032da36650e11c5311cc27474e",
+      "image": "assets/diagrams/in-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "ਨ  ਲ  ਅ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-in-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "in-009",
+      "country_code": "IN",
+      "category": "dil",
+      "observation_tr": "Gujarati yazısında Devanagari'deki kesintisiz üst çizgi bulunmaz; Gujarat adayını destekler.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Gujarat",
+      "source_ids": [
+        "src-in"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "DSvA",
+      "source_url": "https://www.plonkit.net/india",
+      "source_item_sha256": "2d3f31aef2f094ceb4550c872caaf40c1925e9edbb61101879b476d3ea11b8e6",
+      "image": "assets/diagrams/in-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "ગુજરાતી"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-in-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "in-010",
+      "country_code": "IN",
+      "category": "dil",
+      "observation_tr": "Bengalce yazıdaki sola bakan üçgensi biçimler kuzeydoğuyu destekleyebilir; Bangladeş ile de karşılaştırılmalıdır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzeydoğu",
+      "source_ids": [
+        "src-in"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ex3H",
+      "source_url": "https://www.plonkit.net/india",
+      "source_item_sha256": "e8ac65c6bdfe7fbd8acce0546bb79958ccdf04e45bbeb6ea0fe063cf78e16e1c",
+      "image": "assets/diagrams/in-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "বাংলা"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-in-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "in-011",
+      "country_code": "IN",
+      "category": "dil",
+      "observation_tr": "ৰ ve ৱ karakterleri Bengalceye benzeyen yazıda Assam lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Assam",
+      "source_ids": [
+        "src-in"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "F2x8",
+      "source_url": "https://www.plonkit.net/india",
+      "source_item_sha256": "cc305cc1a21c3e47950e0b8cbcfc9fc099c9dd740f464306340f38efcd4b3aea",
+      "image": "assets/diagrams/in-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "ৰ  ৱ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-in-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "in-012",
+      "country_code": "IN",
+      "category": "dil",
+      "observation_tr": "Yuvarlak Kannada harfleri ve kıvrımlı üst-sağ uzantılar Karnataka lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Karnataka",
+      "source_ids": [
+        "src-in"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ljSa",
+      "source_url": "https://www.plonkit.net/india",
+      "source_item_sha256": "486ac53596b3d60dd483f7bf37dbb2cf343d332d3df6381e5ff7266385ffca79",
+      "image": "assets/diagrams/in-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "ಕನ್ನಡ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-in-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "in-013",
+      "country_code": "IN",
+      "category": "dil",
+      "observation_tr": "Telugu yazısında harf üstündeki onay işaretini andıran ekler Telangana veya Andhra Pradesh'i destekler.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Telangana / Andhra Pradesh",
+      "source_ids": [
+        "src-in"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "0bOF",
+      "source_url": "https://www.plonkit.net/india",
+      "source_item_sha256": "3849aea7812a46385bab6c87413f20e974efb80657fbf219e35c6b4db21e791c",
+      "image": "assets/diagrams/in-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "తెలుగు"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-in-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "in-014",
+      "country_code": "IN",
+      "category": "dil",
+      "observation_tr": "Tamil yazısındaki eğrilerle dik açıların birleşimi Tamil Nadu lehinedir; Sri Lanka'da da Tamilce bulunur.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Tamil Nadu",
+      "source_ids": [
+        "src-in"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "b5Ry",
+      "source_url": "https://www.plonkit.net/india",
+      "source_item_sha256": "432d17ce897ac62181b827d406185db0e397f2cf2d54845a9f8deff4d097d908",
+      "image": "assets/diagrams/in-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "தமிழ்"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-in-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "in-015",
+      "country_code": "IN",
+      "category": "dil",
+      "observation_tr": "Odia yazısındaki geniş yuvarlak üst biçimler Odisha lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Odisha",
+      "source_ids": [
+        "src-in"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "3DgL",
+      "source_url": "https://www.plonkit.net/india",
+      "source_item_sha256": "7fefafe77720cc978c6a2633b1d2b63083353dcbbe34677ea5e739e56528ab0d",
+      "image": "assets/diagrams/in-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "ଓଡ଼ିଆ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-in-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "in-016",
+      "country_code": "IN",
+      "category": "dil",
+      "observation_tr": "Malayalam yazısındaki yoğun yuvarlaklar ve ters U benzeri biçimler Kerala lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kerala",
+      "source_ids": [
+        "src-in"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "WJAr",
+      "source_url": "https://www.plonkit.net/india",
+      "source_item_sha256": "1de593c2b816537467d7a27bb173bd8bcb592d669003523b45dd662fdefef7fd",
+      "image": "assets/diagrams/in-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "മലയാളം"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-in-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "in-017",
+      "country_code": "IN",
+      "category": "dil",
+      "observation_tr": "Meitei yazısındaki dik çizgi ve köşeler Manipur için destekleyici olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Manipur",
+      "source_ids": [
+        "src-in"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "TTvA",
+      "source_url": "https://www.plonkit.net/india",
+      "source_item_sha256": "9f09e8cd1d6aefb9916e20eaaa1b6cbb7ee55ace4464e1c5c1741445510f3d91",
+      "image": "assets/diagrams/in-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "ꯃꯤꯇꯩ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-in-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "in-018",
+      "country_code": "IN",
+      "category": "dil",
+      "observation_tr": "Latin harfli yerel Mizo yazısı Mizoram lehine olabilir; İngilizce metinle karıştırılmamalıdır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Mizoram",
+      "source_ids": [
+        "src-in"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "J22J",
+      "source_url": "https://www.plonkit.net/india",
+      "source_item_sha256": "65fc21853f54f9983708e8e778857c20a81583641cda97c7df8ed3e955a07461",
+      "image": "assets/diagrams/in-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "Mizo"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-in-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "in-019",
+      "country_code": "IN",
+      "category": "arac",
+      "observation_tr": "Sarı gövdeli, siyah tavanlı tuk-tuklar Telangana, Andhra Pradesh ve Tamil Nadu lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güney eyaletler",
+      "source_ids": [
+        "src-in"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "nEx6",
+      "source_url": "https://www.plonkit.net/india",
+      "source_item_sha256": "46824a433ddd554d81cc7804b782e141984b56e1b79c3549850136ebca5208a1",
+      "image": "assets/diagrams/in-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "arac",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "vehicle",
+        "labels": [
+          "sarı gövde",
+          "siyah tavan"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "source_example_location": {
+        "lat": 26.0016426,
+        "lon": 92.846562,
+        "meaning_tr": "Yalnız kaynaktaki tek örnek konumu; dağılım haritası veya münhasır bölge sınırı değildir."
+      },
+      "visual_ids": [
+        "diagram-in-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "in-020",
+      "country_code": "IN",
+      "category": "direk",
+      "observation_tr": "Büyük delikli beton direkler Gujarat ve komşu birlik toprakları lehine olabilir; küçük delikli direkler aynı ipucu değildir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Gujarat ve komşuları",
+      "source_ids": [
+        "src-in"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "71TX",
+      "source_url": "https://www.plonkit.net/india",
+      "source_item_sha256": "7410dd8b211dee6877d2e70e91ab295666921f1b13d858a4957aaf0d1727c807",
+      "image": "assets/diagrams/in-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_holes",
+        "labels": [
+          "büyük gövde delikleri"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-in-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

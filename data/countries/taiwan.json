@@ -1,0 +1,750 @@
+{
+  "country": {
+    "code": "TW",
+    "name_tr": "Tayvan",
+    "slug": "taiwan",
+    "region_group": "Asya",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "tw-001",
+      "tw-002",
+      "tw-003",
+      "tw-004",
+      "tw-005",
+      "tw-006",
+      "tw-007",
+      "tw-008",
+      "tw-009",
+      "tw-010",
+      "tw-011",
+      "tw-012",
+      "tw-013",
+      "tw-014",
+      "tw-015",
+      "tw-016",
+      "tw-017",
+      "tw-018",
+      "tw-019",
+      "tw-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "adres",
+      "altyapi",
+      "dil",
+      "direk",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "telefon",
+      "trafik_yonu",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "arac",
+      "kamera",
+      "plaka",
+      "sokak"
+    ]
+  },
+  "observations": [
+    {
+      "id": "tw-001",
+      "country_code": "TW",
+      "category": "dil",
+      "observation_tr": "Geleneksel Çince karakterler tabelalarda yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Hong Kong da kullanır; Japonca kanji de benzer görünebilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tw"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/tw-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-tw-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tw-002",
+      "country_code": "TW",
+      "category": "direk",
+      "observation_tr": "Sarı-siyah çapraz şeritli direk kaplamaları genellikle zemine kadar uzanır.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Kore’deki kısa kaplamalarla karşılaştır; tek bir direğe dayanma.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tw"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/tw-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-tw-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tw-003",
+      "country_code": "TW",
+      "category": "trafik_yonu",
+      "observation_tr": "Trafik sağdan akar.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Japonya ve Hong Kong ile ayrımda yararlıdır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tw"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/tw-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "trafik_yonu",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-tw-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tw-004",
+      "country_code": "TW",
+      "category": "yol_cizgisi",
+      "observation_tr": "Çift sarı orta çizgi ile beyaz kenar çizgileri yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Dar yollarda farklı düzenler bulunabilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tw"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/tw-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-tw-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tw-005",
+      "country_code": "TW",
+      "category": "yol_cizgisi",
+      "observation_tr": "Özellikle şehirlerde park yasağını belirten kırmızı kenar çizgileri görülür.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Diğer altyapı ve yazı ipuçlarıyla birlikte değerlendir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tw"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/tw-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-tw-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tw-006",
+      "country_code": "TW",
+      "category": "altyapi",
+      "observation_tr": "Yol kenarlarında beton drenaj kanalları sık görülür.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Başka ülkelerde de yaygındır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tw"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/tw-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-tw-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tw-007",
+      "country_code": "TW",
+      "category": "altyapi",
+      "observation_tr": "Kavşaklarda ve virajlarda turuncu siperlikli aynalar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Japonya gibi başka yerlerde benzerleri vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tw"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/tw-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-tw-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tw-008",
+      "country_code": "TW",
+      "category": "mimari",
+      "observation_tr": "Kutu biçimli, dışı açık renk fayans kaplı binalar ve sac eklentiler görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Mimari tek başına ülke seçtirmez.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tw"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/tw-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-tw-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tw-009",
+      "country_code": "TW",
+      "category": "levha",
+      "observation_tr": "Viraj oklarında sarı zemin ve siyah ok kullanılabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tw"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "m9ZV",
+      "source_url": "https://www.plonkit.net/taiwan",
+      "source_item_sha256": "956b86e6a2f83a42e348477f98a89f640753634fc570917d77cb2d795cabdd19",
+      "image": "assets/diagrams/tw-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "chevron",
+        "labels": [
+          "sarı",
+          "siyah"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-tw-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tw-010",
+      "country_code": "TW",
+      "category": "altyapi",
+      "observation_tr": "Kentlerde kutu biçimli, koyu yeşil veya gri dağıtım trafoları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tw"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "l3o2",
+      "source_url": "https://www.plonkit.net/taiwan",
+      "source_item_sha256": "e7de606aac3237af8e37399f2c7acd63127237431e4d543454cf6a87244d67a2",
+      "image": "assets/diagrams/tw-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "box",
+        "labels": [
+          "koyu yeşil",
+          "gri"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-tw-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tw-011",
+      "country_code": "TW",
+      "category": "telefon",
+      "observation_tr": "Sabit telefon alan kodları genel olarak kuzeyde 02'den güneyde 08'e ilerler; 09 mobil numaraları bölgesel değildir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tw"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "LVli",
+      "source_url": "https://www.plonkit.net/taiwan",
+      "source_item_sha256": "d235f48f3ad5e465b008a2ed784d063bf909db3d36dfee416bd3ae2f783c9538",
+      "image": "assets/diagrams/tw-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "telefon",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "kuzey 02",
+          "güney 08",
+          "09 mobil"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-tw-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tw-012",
+      "country_code": "TW",
+      "category": "yol_numarasi",
+      "observation_tr": "Ulusal otoyollarda tek numaralar genellikle kuzey-güney, çift numaralar doğu-batı doğrultuludur.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tw"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "WWc3",
+      "source_url": "https://www.plonkit.net/taiwan",
+      "source_item_sha256": "0a028aa72332be07bcea3fae2d61f7f4421a29e4e5bdd55edd959ac03ecca262",
+      "image": "assets/diagrams/tw-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "axes",
+        "labels": [
+          "tek: K–G",
+          "çift: D–B"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-tw-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tw-013",
+      "country_code": "TW",
+      "category": "adres",
+      "observation_tr": "Direkteki mavi koordinat plakasında harf ve rakam grupları bulunabilir; bunlar sıradan ev numarası değildir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tw"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "mvZD",
+      "source_url": "https://www.plonkit.net/taiwan",
+      "source_item_sha256": "5ab9b4077e856f91120c8e654ef83732e99c185c235b3f449afda9009ca6c517",
+      "image": "assets/diagrams/tw-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "adres",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "blue_plaque",
+        "labels": [
+          "E3264",
+          "BE08"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-tw-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tw-014",
+      "country_code": "TW",
+      "category": "peyzaj",
+      "observation_tr": "Orta batıdaki alçak ve hafif dalgalı ova, tarım alanlarıyla birlikte görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Orta batı",
+      "source_ids": [
+        "src-tw"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "s6am",
+      "source_url": "https://www.plonkit.net/taiwan",
+      "source_item_sha256": "f5c52f5cfb11366a915ce334f3d1701984b2a9350927868a107ccbc0667444bb",
+      "image": "assets/diagrams/tw-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "flat",
+        "labels": [
+          "tarım ovası"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-tw-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tw-015",
+      "country_code": "TW",
+      "category": "peyzaj",
+      "observation_tr": "Orta-doğudaki yüksek ormanlı dağlarda bitki örtüsü kıyılara göre daha az tropikal görünebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Orta doğu",
+      "source_ids": [
+        "src-tw"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "hIN3",
+      "source_url": "https://www.plonkit.net/taiwan",
+      "source_item_sha256": "6904e5875e0468b9f0ac35a6b88b140461a09a055632044b86be29bda15b770a",
+      "image": "assets/diagrams/tw-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain_forest",
+        "labels": [
+          "ormanlı yüksek dağ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-tw-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tw-016",
+      "country_code": "TW",
+      "category": "peyzaj",
+      "observation_tr": "İki yandan ormanlı dağlarla çevrili uzun düz vadi Hualien-Taitung koridorunu destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Hualien-Taitung",
+      "source_ids": [
+        "src-tw"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "tuU2",
+      "source_url": "https://www.plonkit.net/taiwan",
+      "source_item_sha256": "36a04569724a97d3f403479fc3287236af68542626a3b9954a76b31fed2863c1",
+      "image": "assets/diagrams/tw-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "valley",
+        "labels": [
+          "iki yanda dağ",
+          "düz vadi tabanı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-tw-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tw-017",
+      "country_code": "TW",
+      "category": "peyzaj",
+      "observation_tr": "Çeltik tarlaları ile kuzey, batı ve güneydeki dağlar birlikte Yilan Ovası lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Yilan",
+      "source_ids": [
+        "src-tw"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "mxtA",
+      "source_url": "https://www.plonkit.net/taiwan",
+      "source_item_sha256": "5cb4fbc48bcc8c2c412d06a38a610f04f6c691a27ba7a6e920543cd1f8e433bd",
+      "image": "assets/diagrams/tw-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "valley",
+        "labels": [
+          "çeltik ovası",
+          "üç yönde dağ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-tw-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tw-018",
+      "country_code": "TW",
+      "category": "peyzaj",
+      "observation_tr": "İnce gövdeli areka palmiyesi kümeleri özellikle orta ve güney bölgelerde görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Orta / güney",
+      "source_ids": [
+        "src-tw"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "AitK",
+      "source_url": "https://www.plonkit.net/taiwan",
+      "source_item_sha256": "2cc93bdeb6a6ccd202bce472789681156c66169e51ac3ccccd2d3bf1ca2c86ba",
+      "image": "assets/diagrams/tw-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "palm",
+        "labels": [
+          "areka kümeleri"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-tw-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tw-019",
+      "country_code": "TW",
+      "category": "peyzaj",
+      "observation_tr": "Hindistan cevizi palmiyeleri özellikle adanın güney yarısındaki kıyıları destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güney kıyıları",
+      "source_ids": [
+        "src-tw"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Z5mI",
+      "source_url": "https://www.plonkit.net/taiwan",
+      "source_item_sha256": "4ccb81862ef68714337f3a9e54f9d2b2ad9d52f71735cf7f3b616c9ffe0e8560",
+      "image": "assets/diagrams/tw-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "palm",
+        "labels": [
+          "kıyı palmiyesi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-tw-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tw-020",
+      "country_code": "TW",
+      "category": "peyzaj",
+      "observation_tr": "Yol boyunca sık sıralanmış sütun biçimli Cook çamları Penghu lehine olabilir; ana adada da bulunurlar.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Penghu",
+      "source_ids": [
+        "src-tw"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "syWO",
+      "source_url": "https://www.plonkit.net/taiwan",
+      "source_item_sha256": "eaf481586538ddc4b506883b65034f23982b8621348c0ef11ffb14d3dca52d44",
+      "image": "assets/diagrams/tw-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "conifer",
+        "labels": [
+          "sık sıralı dar ağaçlar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-tw-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

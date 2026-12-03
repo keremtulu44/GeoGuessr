@@ -1,0 +1,618 @@
+{
+  "country": {
+    "code": "TR",
+    "name_tr": "Türkiye",
+    "slug": "turkey",
+    "region_group": "Avrupa-Asya",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "tr-001",
+      "tr-002",
+      "tr-003",
+      "tr-004",
+      "tr-005",
+      "tr-006",
+      "tr-007",
+      "tr-008",
+      "tr-009",
+      "tr-010",
+      "tr-011",
+      "tr-012",
+      "tr-013",
+      "tr-014",
+      "tr-015",
+      "tr-016",
+      "tr-017",
+      "tr-018",
+      "tr-019",
+      "tr-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "dil",
+      "direk",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "telefon",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "kamera",
+      "sokak",
+      "trafik_yonu"
+    ]
+  },
+  "observations": [
+    {
+      "id": "tr-001",
+      "country_code": "TR",
+      "category": "dil",
+      "observation_tr": "ı, İ, ğ, ş, ç, ö, ü harfleri bir arada Türkçe lehine ipucudur.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Tek bir harf başka dillerde de bulunabilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tr"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/tr-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-tr-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tr-002",
+      "country_code": "TR",
+      "category": "levha",
+      "observation_tr": "Sekizgen dur levhasında DUR yazısı görülür.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Genel yol ve dil bağlamıyla doğrula.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tr"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/tr-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-tr-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tr-003",
+      "country_code": "TR",
+      "category": "plaka",
+      "observation_tr": "Uzun beyaz plakalarda solda mavi şerit görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Avrupa’daki birçok ülkeyle ortaktır; AB üyeliği göstergesi değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tr"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/tr-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-tr-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tr-004",
+      "country_code": "TR",
+      "category": "direk",
+      "observation_tr": "Merdiven veya kafes biçimli metal elektrik direkleri yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Benzer direkler başka ülkelerde de vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tr"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/tr-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-tr-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tr-005",
+      "country_code": "TR",
+      "category": "altyapi",
+      "observation_tr": "Yandan ince görünen beyaz dikdörtgen yol dikmelerinde kırmızı reflektör bulunur.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Romanya ile benzerlik olabilir; tek başına yeterli değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tr"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/tr-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-tr-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tr-006",
+      "country_code": "TR",
+      "category": "levha",
+      "observation_tr": "Viraj yön levhalarında beyaz zemin üzerinde kırmızı oklar yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Ülkeye özgü değildir ve yerel varyantlar vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tr"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/tr-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-tr-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tr-007",
+      "country_code": "TR",
+      "category": "yol_cizgisi",
+      "observation_tr": "Beyaz çizgiler yaygındır; sarı ve karışık renkli çizgiler de görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Sarı çizgi görerek Türkiye’yi eleme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tr"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/tr-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-tr-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tr-008",
+      "country_code": "TR",
+      "category": "peyzaj",
+      "observation_tr": "Yarı kurak tarım arazileri sık görülür; kuzey daha yeşil, güneybatı Akdeniz karakterli olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Ülke çok çeşitlidir; manzara kesin bölge sınırı çizmez.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tr"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/tr-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-tr-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tr-009",
+      "country_code": "TR",
+      "category": "telefon",
+      "observation_tr": "Sabit telefon alan kodlarının ilk hanesi genel olarak batıda 2’den doğuda 4’e doğru ilerler.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "5 ile başlayan mobil numaralar bölgesel değildir; tek koddan tam konum çıkarma.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tr-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/tr-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "telefon",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-tr-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tr-010",
+      "country_code": "TR",
+      "category": "yol_numarasi",
+      "observation_tr": "Otoyol kilometre işaretlerinde O- ile başlayan yol numarası görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "O harfini sıfırla karıştırma; otoyol sınıfı bağlamı gereklidir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tr-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/tr-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-tr-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tr-011",
+      "country_code": "TR",
+      "category": "yol_numarasi",
+      "observation_tr": "Devlet yollarının kilometre işaretinde D harfi yazılmadan üç haneli yol numarası gösterilebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Üç haneli her sayı yol numarası değildir; kesim ve kilometre alanlarını ayır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tr-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/tr-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-tr-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tr-012",
+      "country_code": "TR",
+      "category": "yol_numarasi",
+      "observation_tr": "İl yolu kilometre levhasında ilk iki hane il kodunu belirtebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Plaka koduyla ilişkili bu bilgiyi doğru il yolu levhasında kullan; her yol sınıfına genelleme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-tr-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/tr-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-tr-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tr-013",
+      "country_code": "TR",
+      "category": "peyzaj",
+      "observation_tr": "Rize çevresinde çay bahçeleri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Çay tarımı başka ülkelerde de bulunur; Türkiye belirlendikten sonra kullan.",
+      "scope": "region",
+      "region_tr": "Rize",
+      "source_ids": [
+        "src-tr-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/tr-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-tr-013",
+        "commons-450715"
+      ],
+      "visual_status": "teaching_diagram_plus_licensed_photo",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tr-014",
+      "country_code": "TR",
+      "category": "peyzaj",
+      "observation_tr": "Kuzeydoğudaki yuvarlak tepelerde geniş ağaçsız çayırlar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Görüntü nesli ve mevsim rengi ciddi biçimde değiştirebilir.",
+      "scope": "region",
+      "region_tr": "Kuzeydoğu Anadolu",
+      "source_ids": [
+        "src-tr-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/tr-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-tr-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tr-015",
+      "country_code": "TR",
+      "category": "mimari",
+      "observation_tr": "Sac çatılar doğuda; alçak piramit biçimli sac çatılar Van Gölü çevresinde görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Tek çatı yerine çevredeki yapıların çoğunluğuna bak.",
+      "scope": "region",
+      "region_tr": "Doğu Anadolu / Van çevresi",
+      "source_ids": [
+        "src-tr-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/tr-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-tr-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tr-016",
+      "country_code": "TR",
+      "category": "mimari",
+      "observation_tr": "Düz çatılar güneydoğuda ve bazı güney kıyılarında daha yaygın olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Her düz çatılı evi aynı bölgeye yerleştirme.",
+      "scope": "region",
+      "region_tr": "Güneydoğu Anadolu / güney kıyıları",
+      "source_ids": [
+        "src-tr-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/tr-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-tr-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tr-017",
+      "country_code": "TR",
+      "category": "peyzaj",
+      "observation_tr": "Şanlıurfa ve Diyarbakır arasındaki bazı alanlarda koyu volkanik taşlar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Koyu taş dünya genelinde yaygındır; ülke içi destek olarak kullan.",
+      "scope": "region",
+      "region_tr": "Şanlıurfa–Diyarbakır çevresi",
+      "source_ids": [
+        "src-tr-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/tr-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-tr-017",
+        "commons-120925734"
+      ],
+      "visual_status": "teaching_diagram_plus_licensed_photo",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tr-018",
+      "country_code": "TR",
+      "category": "peyzaj",
+      "observation_tr": "Zeytin ağaçları Akdeniz iklimli kıyı kesimlerini destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "İspanya, Yunanistan ve başka Akdeniz ülkelerinde de vardır; ülke belirlemeden bölge seçme.",
+      "scope": "region",
+      "region_tr": "Türkiye’nin batı/güney kıyıları",
+      "source_ids": [
+        "src-tr-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/tr-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-tr-018",
+        "commons-103825672"
+      ],
+      "visual_status": "teaching_diagram_plus_licensed_photo",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tr-019",
+      "country_code": "TR",
+      "category": "peyzaj",
+      "observation_tr": "Geniş ayçiçeği tarlaları kuzeybatı Türkiye lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Başka bölgelerde ve ülkelerde de ayçiçeği vardır; yalnız tarla türüyle il belirleme.",
+      "scope": "region",
+      "region_tr": "Kuzeybatı Türkiye",
+      "source_ids": [
+        "src-tr-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/tr-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-tr-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "tr-020",
+      "country_code": "TR",
+      "category": "peyzaj",
+      "observation_tr": "Bağlar İzmir’in doğusundaki bazı alanlarda yoğunlaşabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Başka bölgelerde de bağlar vardır; tabela ve altyapıyla birlikte kullan.",
+      "scope": "region",
+      "region_tr": "İzmir’in doğusu",
+      "source_ids": [
+        "src-tr-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/tr-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Ülkeyi önce bağımsız bir ipucuyla destekle."
+      ],
+      "visual_ids": [
+        "diagram-tr-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

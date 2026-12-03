@@ -1,0 +1,87 @@
+{
+  "nodes": [
+    {
+      "id": "measurement",
+      "title_tr": "Ölçüm güveni: ufuk / pusula / gölge"
+    },
+    {
+      "id": "solar",
+      "title_tr": "Koşullu enlem bandı; veri yoksa atla"
+    },
+    {
+      "id": "context",
+      "title_tr": "Yazı + trafik + yol bağlamı"
+    },
+    {
+      "id": "cluster",
+      "title_tr": "Birden fazla kıta/grup adayını açık tut"
+    },
+    {
+      "id": "anchor",
+      "title_tr": "Ayırt edici yerel gözlem"
+    },
+    {
+      "id": "crosscheck",
+      "title_tr": "Farklı tür gözlemle kontrol"
+    },
+    {
+      "id": "comparison",
+      "title_tr": "Benzer ülkelere karşı ayırıcı test"
+    },
+    {
+      "id": "region",
+      "title_tr": "Ülke desteklendikten sonra bölgesel işaret"
+    },
+    {
+      "id": "uncertainty",
+      "title_tr": "Çelişki / bilinmiyor / set dışı olasılık"
+    }
+  ],
+  "edges": [
+    [
+      "measurement",
+      "solar"
+    ],
+    [
+      "measurement",
+      "context"
+    ],
+    [
+      "solar",
+      "context"
+    ],
+    [
+      "context",
+      "cluster"
+    ],
+    [
+      "cluster",
+      "anchor"
+    ],
+    [
+      "anchor",
+      "crosscheck"
+    ],
+    [
+      "crosscheck",
+      "comparison"
+    ],
+    [
+      "comparison",
+      "region"
+    ],
+    [
+      "measurement",
+      "uncertainty"
+    ],
+    [
+      "context",
+      "uncertainty"
+    ],
+    [
+      "comparison",
+      "uncertainty"
+    ]
+  ],
+  "hard_elimination": false
+}

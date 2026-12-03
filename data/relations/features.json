@@ -1,0 +1,254 @@
+[
+  {
+    "id": "left-traffic",
+    "label_tr": "Soldan trafik",
+    "category": "trafik_yonu",
+    "caveat_tr": "MY LK KE ZA NZ gibi soldan akan başka set ülkeleri de vardır; bu bağlantı listesi yalnız doğrudan trafik kaydı olanları içerir.",
+    "membership_complete": false,
+    "country_codes": [
+      "JP",
+      "TH",
+      "ID",
+      "IN",
+      "GB",
+      "IE",
+      "AU"
+    ]
+  },
+  {
+    "id": "right-traffic",
+    "label_tr": "Sağdan trafik",
+    "category": "trafik_yonu",
+    "caveat_tr": "Dünya genelinde birçok başka ülke de sağdan akar; bu liste eksiksiz değildir.",
+    "membership_complete": false,
+    "country_codes": [
+      "KR",
+      "TW",
+      "KH",
+      "PH"
+    ]
+  },
+  {
+    "id": "pole-diagonal",
+    "label_tr": "Sarı-siyah çapraz direk şeridi",
+    "category": "direk",
+    "caveat_tr": "Tayvan’da çoğunlukla zemine iner; Kore’de kısa biter; Japonya’da da çapraz şerit olabilir.",
+    "membership_complete": false,
+    "country_codes": [
+      "JP",
+      "KR",
+      "TW"
+    ]
+  },
+  {
+    "id": "yellow-centre",
+    "label_tr": "Sarı orta çizgi",
+    "category": "yol_cizgisi",
+    "caveat_tr": "Çok yaygın bir özellik; tek başına ülke tanımlamaz. Çift/tek ve kesik/sürekli ayrıntıları için kayıtları aç.",
+    "membership_complete": false,
+    "country_codes": [
+      "JP",
+      "KR",
+      "TW",
+      "TH",
+      "KH",
+      "ID",
+      "PH",
+      "US",
+      "CA",
+      "MX",
+      "GT",
+      "BR",
+      "AR",
+      "KE",
+      "NZ"
+    ]
+  },
+  {
+    "id": "double-white",
+    "label_tr": "Çift beyaz orta çizgi",
+    "category": "yol_cizgisi",
+    "caveat_tr": "Bu liste yalnız mevcut kayıtları içerir; diğer ülkelerde yok demek değildir.",
+    "membership_complete": false,
+    "country_codes": [
+      "MY",
+      "DK",
+      "PL",
+      "GR"
+    ]
+  },
+  {
+    "id": "concrete-road",
+    "label_tr": "Beton panelli yol",
+    "category": "altyapi",
+    "caveat_tr": "Vietnam gibi set dışındaki ülkelerde de yaygındır.",
+    "membership_complete": false,
+    "country_codes": [
+      "TH",
+      "PH"
+    ]
+  },
+  {
+    "id": "black-plate",
+    "label_tr": "Siyah plaka",
+    "category": "plaka",
+    "caveat_tr": "Yeni Endonezya plakaları beyaz olabilir. Singapur gibi set dışı ülkelerde de siyah plaka vardır.",
+    "membership_complete": false,
+    "country_codes": [
+      "MY",
+      "ID"
+    ]
+  },
+  {
+    "id": "alto",
+    "label_tr": "ALTO dur levhası",
+    "category": "levha",
+    "caveat_tr": "Panama ve Kosta Rika gibi set dışı ülkeler de kullanır.",
+    "membership_complete": false,
+    "country_codes": [
+      "MX",
+      "GT"
+    ]
+  },
+  {
+    "id": "white-yellow-plate",
+    "label_tr": "Beyaz ön / sarı arka plaka",
+    "category": "plaka",
+    "caveat_tr": "Araç sınıfı, yabancı araç ve görüntü kalitesi istisnalarını kontrol et.",
+    "membership_complete": false,
+    "country_codes": [
+      "GB",
+      "LK",
+      "KE"
+    ]
+  },
+  {
+    "id": "blue-white-chevron",
+    "label_tr": "Mavi zemin / beyaz viraj oku",
+    "category": "levha",
+    "caveat_tr": "Ok sayısı ve levha düzeni ek ayrım sağlayabilir.",
+    "membership_complete": false,
+    "country_codes": [
+      "FR",
+      "ES"
+    ]
+  },
+  {
+    "id": "black-yellow-chevron",
+    "label_tr": "Siyah zemin / sarı viraj oku",
+    "category": "levha",
+    "caveat_tr": "Kıta veya dil bağlamı olmadan ülke seçtirmez.",
+    "membership_complete": false,
+    "country_codes": [
+      "KH",
+      "BR",
+      "IE",
+      "PT"
+    ]
+  },
+  {
+    "id": "white-black-chevron",
+    "label_tr": "Siyah zemin / beyaz viraj oku",
+    "category": "levha",
+    "caveat_tr": "İtalya ve başka ülkelerde de görülür; bu setin kayıtları eksiksiz değildir.",
+    "membership_complete": false,
+    "country_codes": [
+      "GB",
+      "ES",
+      "GR"
+    ]
+  },
+  {
+    "id": "yellow-warning",
+    "label_tr": "Sarı zeminli uyarı levhası",
+    "category": "levha",
+    "caveat_tr": "Levha şekli ve dış çerçevesi kontrol edilmelidir; bu renk birçok ülkede vardır.",
+    "membership_complete": false,
+    "country_codes": [
+      "KR",
+      "SE",
+      "FI",
+      "GR"
+    ]
+  },
+  {
+    "id": "low-camera",
+    "label_tr": "Alçak kamera bakış açısı",
+    "category": "kamera",
+    "caveat_tr": "Sri Lanka’da dördüncü nesil için geçerli; Lihtenştayn gibi set dışı örnekler vardır.",
+    "membership_complete": false,
+    "country_codes": [
+      "JP",
+      "CH",
+      "LK"
+    ]
+  },
+  {
+    "id": "snorkel",
+    "label_tr": "Şnorkelli görüntü aracı",
+    "category": "kamera",
+    "caveat_tr": "Her görüntüde görünmeyebilir; çevre ve diğer araç parçalarıyla birleştir.",
+    "membership_complete": false,
+    "country_codes": [
+      "MN",
+      "KE"
+    ]
+  },
+  {
+    "id": "cyrillic",
+    "label_tr": "Kiril yazısı",
+    "category": "dil",
+    "caveat_tr": "Ukrayna, Bulgaristan gibi başka ülkeler de Kiril kullanır; grafiğin kapsamı eksik olabilir.",
+    "membership_complete": false,
+    "country_codes": [
+      "MN",
+      "RU"
+    ]
+  },
+  {
+    "id": "german-language",
+    "label_tr": "Almanca / tek yön yazıları",
+    "category": "levha",
+    "caveat_tr": "Einbahnstraße ile EINBAHN ayrımına bak; İsviçre de Almanca kullanır.",
+    "membership_complete": false,
+    "country_codes": [
+      "DE",
+      "AT"
+    ]
+  },
+  {
+    "id": "red-wooden-house",
+    "label_tr": "Kırmızı ahşap evler",
+    "category": "mimari",
+    "caveat_tr": "Finlandiya’da da yaygındır; mevcut mimari kayıtları tamamlanmış değildir.",
+    "membership_complete": false,
+    "country_codes": [
+      "NO",
+      "SE"
+    ]
+  },
+  {
+    "id": "black-white-signpost",
+    "label_tr": "Siyah-beyaz levha ayağı",
+    "category": "levha",
+    "caveat_tr": "Malezya ve başka ülkelerde de vardır; yalnız mevcut kayıtlar bağlıdır.",
+    "membership_complete": false,
+    "country_codes": [
+      "IN",
+      "LK",
+      "PE"
+    ]
+  },
+  {
+    "id": "all-white-lines",
+    "label_tr": "Ağırlıklı beyaz yol çizgileri",
+    "category": "yol_cizgisi",
+    "caveat_tr": "Sarı çizgi istisnaları ve görüntü tarihi önemlidir; birçok başka ülke de beyaz çizgi kullanır.",
+    "membership_complete": false,
+    "country_codes": [
+      "AU",
+      "CL",
+      "NL"
+    ]
+  }
+]

@@ -1,0 +1,769 @@
+{
+  "country": {
+    "code": "BE",
+    "name_tr": "Belçika",
+    "slug": "belgium",
+    "region_group": "Avrupa",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "be-001",
+      "be-002",
+      "be-003",
+      "be-004",
+      "be-005",
+      "be-006",
+      "be-007",
+      "be-008",
+      "be-009",
+      "be-010",
+      "be-011",
+      "be-012",
+      "be-013",
+      "be-014",
+      "be-015",
+      "be-016",
+      "be-017",
+      "be-018",
+      "be-019",
+      "be-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "dil",
+      "direk",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "sokak",
+      "yol_cizgisi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "kamera",
+      "telefon",
+      "trafik_yonu",
+      "yol_numarasi"
+    ]
+  },
+  "observations": [
+    {
+      "id": "be-001",
+      "country_code": "BE",
+      "category": "plaka",
+      "observation_tr": "Beyaz plakaların kırmızı yazısı bulanıklıkta pembe-kırmızı iz verebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Işık ve bulanıklık nedeniyle renk görünmeyebilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-be"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/be-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-be-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "be-002",
+      "country_code": "BE",
+      "category": "altyapi",
+      "observation_tr": "Beyaz yol dikmelerinde sarı dikdörtgen ön reflektör görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Koyu renkli başka dikme tasarımları da vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-be"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/be-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-be-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "be-003",
+      "country_code": "BE",
+      "category": "direk",
+      "observation_tr": "Kare beton direklerde küçük delikler ve metal sargılar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Fransa’da da metal sargılı direkler vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-be"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/be-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-be-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "be-004",
+      "country_code": "BE",
+      "category": "levha",
+      "observation_tr": "Bazı levha ayakları ve arka yüzler turuncuya boyanmış olabilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Bu özellik her levhada bulunmaz.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-be"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/be-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-be-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "be-005",
+      "country_code": "BE",
+      "category": "levha",
+      "observation_tr": "Yaya geçidi işaretinde iki yatay noktalı çizgi ve kare başlı insan figürü görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Figür ve çizgiler birlikte değerlendirilmelidir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-be"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/be-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-be-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "be-006",
+      "country_code": "BE",
+      "category": "levha",
+      "observation_tr": "Yol levhalarının altındaki küçük ek levhalar mavi olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Tek bir ek levhadan kesin sonuç çıkarma.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-be"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/be-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-be-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "be-007",
+      "country_code": "BE",
+      "category": "altyapi",
+      "observation_tr": "Metal bariyerlerde sarı reflektörler görülür; İspanya ve Andorra da benzerini kullanır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-be"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "aGFv",
+      "source_url": "https://www.plonkit.net/belgium",
+      "source_item_sha256": "c0b5c4f0dd527310237b40765aaa9e350c156c382b97fa4d3fc433f9454a0fd1",
+      "image": "assets/diagrams/be-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "barrier",
+        "labels": [
+          "sarı reflektör"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-be-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "be-008",
+      "country_code": "BE",
+      "category": "levha",
+      "observation_tr": "Yön levhaları çoğunlukla mavi veya beyaz olabilir; tek başına Belçika ayrımı yapmaz.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-be"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "rJDM",
+      "source_url": "https://www.plonkit.net/belgium",
+      "source_item_sha256": "eddb28548e9efba09014faf457a9dc1bfd82fa275313e8c5c563285d209517d0",
+      "image": "assets/diagrams/be-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sign",
+        "labels": [
+          "mavi",
+          "beyaz"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-be-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "be-009",
+      "country_code": "BE",
+      "category": "altyapi",
+      "observation_tr": "Kırsalda beton panel yollar görülebilir; Hollanda'da da bulunduğundan diğer ipuçları aranır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-be"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ecIc",
+      "source_url": "https://www.plonkit.net/belgium",
+      "source_item_sha256": "c9ab9ce4cc518935fb4c049060f5dcb4964681c28b01b51068062d4d72c946ae",
+      "image": "assets/diagrams/be-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "road_bump",
+        "labels": [
+          "beton yol panelleri"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-be-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "be-010",
+      "country_code": "BE",
+      "category": "yol_cizgisi",
+      "observation_tr": "Beyaz yol çizgilerine yolun iki yanında bisiklet şeritleri eşlik edebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-be"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "nGOp",
+      "source_url": "https://www.plonkit.net/belgium",
+      "source_item_sha256": "6ec2ed8d7a0a3c8dbd55ce14ced6ebcdb946e5e24b6be2de61fe611e61f7c773",
+      "image": "assets/diagrams/be-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "road_white",
+        "labels": [
+          "beyaz çizgi",
+          "yan bisiklet şeridi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-be-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "be-011",
+      "country_code": "BE",
+      "category": "mimari",
+      "observation_tr": "Kırmızı tuğla yapılar kuzey ve batıda daha sık olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzey / batı",
+      "source_ids": [
+        "src-be"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "xzJZ",
+      "source_url": "https://www.plonkit.net/belgium",
+      "source_item_sha256": "bc486afa57ef91dc2c17c86dcf7f23514c65113f8433e144b45b780cf065e862",
+      "image": "assets/diagrams/be-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "house_brick",
+        "labels": [
+          "kırmızı tuğla"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-be-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "be-012",
+      "country_code": "BE",
+      "category": "mimari",
+      "observation_tr": "Gri taşlı ve Fransız mimarisini andıran yapılar güney lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güney",
+      "source_ids": [
+        "src-be"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Qz6K",
+      "source_url": "https://www.plonkit.net/belgium",
+      "source_item_sha256": "978318095b536949b84ce61c1085859f87df755953ad2918629704e7007a7c96",
+      "image": "assets/diagrams/be-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "house_brick",
+        "labels": [
+          "gri taş cephe"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-be-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "be-013",
+      "country_code": "BE",
+      "category": "sokak",
+      "observation_tr": "Sarı durak direkleri ve bazı duraklardaki sarı çatı Belçika'da görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-be"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "9KhQ",
+      "source_url": "https://www.plonkit.net/belgium",
+      "source_item_sha256": "84baed4b017b8b94c8cbe92ed67001d9f7a66e8004a8b4851ac91aaabc52e6d5",
+      "image": "assets/diagrams/be-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "bus_stop",
+        "labels": [
+          "sarı direk",
+          "sarı durak çatısı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-be-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "be-014",
+      "country_code": "BE",
+      "category": "altyapi",
+      "observation_tr": "Küçük yollarda dahi iki yandaki belirgin su olukları Belçika lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-be"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "6eFr",
+      "source_url": "https://www.plonkit.net/belgium",
+      "source_item_sha256": "1460c36d6233a74c683660ec1df9aef97f355c39a1e47983add41c3be02049c1",
+      "image": "assets/diagrams/be-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "canals",
+        "labels": [
+          "yolun iki yanında oluk"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-be-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "be-015",
+      "country_code": "BE",
+      "category": "yol_cizgisi",
+      "observation_tr": "Bisiklet yolunun dışındaki çok kısa beyaz kesikler görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-be"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "by58",
+      "source_url": "https://www.plonkit.net/belgium",
+      "source_item_sha256": "6197010e4d4779ef67aa398761e6b1c1286446cf1d142c20c624142acbddf693",
+      "image": "assets/diagrams/be-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "road_reflectors",
+        "labels": [
+          "kısa kesikli bisiklet kenarı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-be-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "be-016",
+      "country_code": "BE",
+      "category": "dil",
+      "observation_tr": "Yerel Hollandaca kuzey Flandre'yi, Fransızca güney Valonya'yı destekler; doğuda Almanca alan da vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Dil bölgeleri",
+      "source_ids": [
+        "src-be"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "U0Ti",
+      "source_url": "https://www.plonkit.net/belgium",
+      "source_item_sha256": "5029077c78a34daf23f8c446e8e813c304b92c4d3b7dbd3f9f08661e233bf9d4",
+      "image": "assets/diagrams/be-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "Nederlands",
+          "Français",
+          "Deutsch"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-be-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "be-017",
+      "country_code": "BE",
+      "category": "dil",
+      "observation_tr": "Aynı levhadaki Fransızca-Hollandaca çift adlar Brüksel lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Brüksel",
+      "source_ids": [
+        "src-be"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Wopz",
+      "source_url": "https://www.plonkit.net/belgium",
+      "source_item_sha256": "3efd4dbc8ac93d7d07a128e7258ea728a26f569d94c1066e6178b980da17fec1",
+      "image": "assets/diagrams/be-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "Rue / Straat"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-be-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "be-018",
+      "country_code": "BE",
+      "category": "sokak",
+      "observation_tr": "Durak levhasının üstü Flandre-Brüksel'de beyaz, Valonya'da sarı olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Flandre / Valonya",
+      "source_ids": [
+        "src-be"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "t75X",
+      "source_url": "https://www.plonkit.net/belgium",
+      "source_item_sha256": "f2cdb558e0ae9bff1c9349b24cbed416ec4d30d30c84189e980eb6d2a5fc9167",
+      "image": "assets/diagrams/be-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "bus_stop",
+        "labels": [
+          "beyaz üst",
+          "sarı üst"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-be-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "be-019",
+      "country_code": "BE",
+      "category": "altyapi",
+      "observation_tr": "Sarı-siyah trafik ışığı direkleri Flandre'yi; kırmızı-beyazlar Valonya veya Brüksel'i destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Flandre / Valonya",
+      "source_ids": [
+        "src-be"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "rJaC",
+      "source_url": "https://www.plonkit.net/belgium",
+      "source_item_sha256": "90f2cf3fd57448042c5a5c47404056ffaa1eb445fe3ee862c0c4b946cd7b05b0",
+      "image": "assets/diagrams/be-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_band",
+        "labels": [
+          "sarı-siyah",
+          "kırmızı-beyaz"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-be-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "be-020",
+      "country_code": "BE",
+      "category": "peyzaj",
+      "observation_tr": "Dik tepeler, sık orman ve vadiler güneydoğudaki Ardenler lehinedir; komşu ülkelere de uzanır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Ardenler",
+      "source_ids": [
+        "src-be"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Iq0Z",
+      "source_url": "https://www.plonkit.net/belgium",
+      "source_item_sha256": "2077c28a2cda53b0cb64abf4ad961366f6083e92adeb3354ebbe53c970d738ad",
+      "image": "assets/diagrams/be-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "valley",
+        "labels": [
+          "sık ormanlı dik vadi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-be-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

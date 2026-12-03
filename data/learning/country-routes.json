@@ -1,0 +1,4113 @@
+[
+  {
+    "country_code": "JP",
+    "cluster_ids": [
+      "east-asia"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "jp-002"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Kanji ile birlikte daha sade hiragana ve katakana işaretleri görülür. → Japonya adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "jp-001"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Trafik soldan akar.",
+        "evidence_family": "trafik_yonu"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "KR",
+          "TW",
+          "CH"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "jp-013",
+          "jp-014",
+          "jp-015",
+          "jp-016",
+          "jp-017",
+          "jp-018",
+          "jp-019",
+          "jp-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "jp-001",
+      "jp-002",
+      "jp-003",
+      "jp-004",
+      "jp-005",
+      "jp-006",
+      "jp-007",
+      "jp-008",
+      "jp-009",
+      "jp-010",
+      "jp-011",
+      "jp-012",
+      "jp-013",
+      "jp-014",
+      "jp-015",
+      "jp-016",
+      "jp-017",
+      "jp-018",
+      "jp-019",
+      "jp-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "KR",
+    "cluster_ids": [
+      "east-asia"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "kr-001"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Hangul, hece bloklarına yerleşmiş çizgi ve daire biçimleriyle tanınabilir: 한글. → Güney Kore adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "kr-002"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Trafik sağdan akar.",
+        "evidence_family": "trafik_yonu"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "JP",
+          "TW"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "kr-009",
+          "kr-018",
+          "kr-019",
+          "kr-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "kr-001",
+      "kr-002",
+      "kr-003",
+      "kr-004",
+      "kr-005",
+      "kr-006",
+      "kr-007",
+      "kr-008",
+      "kr-009",
+      "kr-010",
+      "kr-011",
+      "kr-012",
+      "kr-013",
+      "kr-014",
+      "kr-015",
+      "kr-016",
+      "kr-017",
+      "kr-018",
+      "kr-019",
+      "kr-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "TW",
+    "cluster_ids": [
+      "east-asia"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "tw-002"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Sarı-siyah çapraz şeritli direk kaplamaları genellikle zemine kadar uzanır. → Tayvan adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "tw-001"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Geleneksel Çince karakterler tabelalarda yaygındır.",
+        "evidence_family": "dil"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "KR",
+          "JP",
+          "MY"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "tw-014",
+          "tw-015",
+          "tw-016",
+          "tw-017",
+          "tw-018",
+          "tw-019",
+          "tw-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "tw-001",
+      "tw-002",
+      "tw-003",
+      "tw-004",
+      "tw-005",
+      "tw-006",
+      "tw-007",
+      "tw-008",
+      "tw-009",
+      "tw-010",
+      "tw-011",
+      "tw-012",
+      "tw-013",
+      "tw-014",
+      "tw-015",
+      "tw-016",
+      "tw-017",
+      "tw-018",
+      "tw-019",
+      "tw-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "TR",
+    "cluster_ids": [
+      "mediterranean"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "tr-001"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: ı, İ, ğ, ş, ç, ö, ü harfleri bir arada Türkçe lehine ipucudur. → Türkiye adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "tr-010"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Otoyol kilometre işaretlerinde O- ile başlayan yol numarası görülebilir.",
+        "evidence_family": "yol_numarasi"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "GR",
+          "RO",
+          "IT"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "tr-013",
+          "tr-014",
+          "tr-015",
+          "tr-016",
+          "tr-017",
+          "tr-018",
+          "tr-019",
+          "tr-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "tr-001",
+      "tr-002",
+      "tr-003",
+      "tr-004",
+      "tr-005",
+      "tr-006",
+      "tr-007",
+      "tr-008",
+      "tr-009",
+      "tr-010",
+      "tr-011",
+      "tr-012",
+      "tr-013",
+      "tr-014",
+      "tr-015",
+      "tr-016",
+      "tr-017",
+      "tr-018",
+      "tr-019",
+      "tr-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "TH",
+    "cluster_ids": [
+      "se-asia"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "th-002"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Tay yazısı sıkışık görünür ve birçok harfte küçük halka biçimleri vardır. → Tayland adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "th-001"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Trafik soldan akar.",
+        "evidence_family": "trafik_yonu"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "KH",
+          "LK",
+          "MY"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "th-007",
+          "th-011",
+          "th-012",
+          "th-013",
+          "th-014",
+          "th-015",
+          "th-016",
+          "th-017",
+          "th-018",
+          "th-019",
+          "th-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "th-001",
+      "th-002",
+      "th-003",
+      "th-004",
+      "th-005",
+      "th-006",
+      "th-007",
+      "th-008",
+      "th-009",
+      "th-010",
+      "th-011",
+      "th-012",
+      "th-013",
+      "th-014",
+      "th-015",
+      "th-016",
+      "th-017",
+      "th-018",
+      "th-019",
+      "th-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "KH",
+    "cluster_ids": [
+      "se-asia"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "kh-002"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Kmerce yazıda karmaşık kıvrımlar ve harflerin altına uzanan işaretler görülebilir. → Kamboçya adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "kh-001"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Trafik sağdan akar.",
+        "evidence_family": "trafik_yonu"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "TH",
+          "PH"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "kh-007",
+          "kh-008",
+          "kh-009",
+          "kh-010",
+          "kh-011",
+          "kh-012",
+          "kh-013",
+          "kh-014",
+          "kh-015",
+          "kh-016",
+          "kh-017",
+          "kh-018",
+          "kh-019",
+          "kh-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "kh-001",
+      "kh-002",
+      "kh-003",
+      "kh-004",
+      "kh-005",
+      "kh-006",
+      "kh-007",
+      "kh-008",
+      "kh-009",
+      "kh-010",
+      "kh-011",
+      "kh-012",
+      "kh-013",
+      "kh-014",
+      "kh-015",
+      "kh-016",
+      "kh-017",
+      "kh-018",
+      "kh-019",
+      "kh-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "MY",
+    "cluster_ids": [
+      "se-asia"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "my-003"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Dur levhasında BERHENTI yazısı görülebilir. → Malezya adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "my-006"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Malayca Latin alfabesiyle yazılır; bazı yerlerde Çince tabelalar da yaygındır.",
+        "evidence_family": "dil"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "ID",
+          "TH"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "my-008",
+          "my-009",
+          "my-010",
+          "my-011",
+          "my-012",
+          "my-013",
+          "my-014",
+          "my-015",
+          "my-016",
+          "my-017",
+          "my-018",
+          "my-019",
+          "my-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "my-001",
+      "my-002",
+      "my-003",
+      "my-004",
+      "my-005",
+      "my-006",
+      "my-007",
+      "my-008",
+      "my-009",
+      "my-010",
+      "my-011",
+      "my-012",
+      "my-013",
+      "my-014",
+      "my-015",
+      "my-016",
+      "my-017",
+      "my-018",
+      "my-019",
+      "my-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "ID",
+    "cluster_ids": [
+      "se-asia"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "id-006"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Fiyatlarda Rp para birimi kısaltması görülebilir. → Endonezya adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "id-004"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Motosikletlerin ön tarafında da plaka bulunabilir.",
+        "evidence_family": "arac"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "MY",
+          "PH",
+          "LK"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "id-007",
+          "id-008",
+          "id-009",
+          "id-010",
+          "id-011",
+          "id-012",
+          "id-013",
+          "id-014",
+          "id-015",
+          "id-016",
+          "id-017",
+          "id-018",
+          "id-019",
+          "id-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "id-001",
+      "id-002",
+      "id-003",
+      "id-004",
+      "id-005",
+      "id-006",
+      "id-007",
+      "id-008",
+      "id-009",
+      "id-010",
+      "id-011",
+      "id-012",
+      "id-013",
+      "id-014",
+      "id-015",
+      "id-016",
+      "id-017",
+      "id-018",
+      "id-019",
+      "id-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "PH",
+    "cluster_ids": [
+      "se-asia"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "ph-006"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Uzun, kare kesitli sarı kilometre taşları görülebilir. → Filipinler adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "ph-004"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Yol ve işletme tabelalarında İngilizce sık görülür.",
+        "evidence_family": "dil"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "ID",
+          "TH",
+          "KH"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "ph-010",
+          "ph-011",
+          "ph-012",
+          "ph-013",
+          "ph-014",
+          "ph-015",
+          "ph-016",
+          "ph-017",
+          "ph-018",
+          "ph-019",
+          "ph-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "ph-001",
+      "ph-002",
+      "ph-003",
+      "ph-004",
+      "ph-005",
+      "ph-006",
+      "ph-007",
+      "ph-008",
+      "ph-009",
+      "ph-010",
+      "ph-011",
+      "ph-012",
+      "ph-013",
+      "ph-014",
+      "ph-015",
+      "ph-016",
+      "ph-017",
+      "ph-018",
+      "ph-019",
+      "ph-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "IN",
+    "cluster_ids": [
+      "south-asia"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "in-003"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Tabelalarda birçok farklı yerel yazı sistemi ve İngilizce bulunabilir. → Hindistan adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "in-001"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Trafik soldan akar.",
+        "evidence_family": "trafik_yonu"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "LK",
+          "TH"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "in-007",
+          "in-008",
+          "in-009",
+          "in-010",
+          "in-011",
+          "in-012",
+          "in-013",
+          "in-014",
+          "in-015",
+          "in-016",
+          "in-017",
+          "in-018",
+          "in-019",
+          "in-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "in-001",
+      "in-002",
+      "in-003",
+      "in-004",
+      "in-005",
+      "in-006",
+      "in-007",
+      "in-008",
+      "in-009",
+      "in-010",
+      "in-011",
+      "in-012",
+      "in-013",
+      "in-014",
+      "in-015",
+      "in-016",
+      "in-017",
+      "in-018",
+      "in-019",
+      "in-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "LK",
+    "cluster_ids": [
+      "south-asia"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "lk-002"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Sinhala yazısında belirgin yuvarlak ve kıvrımlı harfler bulunur. → Sri Lanka adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "lk-003"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Bazı beton direklerin alt yarısında içinden görülebilen büyük delikler vardır.",
+        "evidence_family": "direk"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "IN",
+          "TH",
+          "KE"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "lk-016",
+          "lk-017",
+          "lk-018",
+          "lk-019",
+          "lk-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "lk-001",
+      "lk-002",
+      "lk-003",
+      "lk-004",
+      "lk-005",
+      "lk-006",
+      "lk-007",
+      "lk-008",
+      "lk-009",
+      "lk-010",
+      "lk-011",
+      "lk-012",
+      "lk-013",
+      "lk-014",
+      "lk-015",
+      "lk-016",
+      "lk-017",
+      "lk-018",
+      "lk-019",
+      "lk-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "MN",
+    "cluster_ids": [
+      "cyrillic"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "mn-005"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Üst bölümünde iki kırmızı halka bulunan beyaz, lobut biçimli yol dikmeleri görülebilir. → Moğolistan adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "mn-003"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Görünen pickup araçta portbagaj, çadır veya şnorkel bulunabilir.",
+        "evidence_family": "kamera"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "RU",
+          "KE"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "mn-007",
+          "mn-008",
+          "mn-009",
+          "mn-010",
+          "mn-011",
+          "mn-012",
+          "mn-013",
+          "mn-014",
+          "mn-015",
+          "mn-016",
+          "mn-017",
+          "mn-018",
+          "mn-019",
+          "mn-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "mn-001",
+      "mn-002",
+      "mn-003",
+      "mn-004",
+      "mn-005",
+      "mn-006",
+      "mn-007",
+      "mn-008",
+      "mn-009",
+      "mn-010",
+      "mn-011",
+      "mn-012",
+      "mn-013",
+      "mn-014",
+      "mn-015",
+      "mn-016",
+      "mn-017",
+      "mn-018",
+      "mn-019",
+      "mn-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "US",
+    "cluster_ids": [
+      "north-america"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "us-001"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Hız levhalarında SPEED LIMIT ifadesi bulunur. → Amerika Birleşik Devletleri adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "us-002"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Mesafe ve hızda mil, yükseklikte feet ve inch birimleri görülebilir.",
+        "evidence_family": "dil"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "CA",
+          "MX"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "us-010",
+          "us-011",
+          "us-012",
+          "us-013",
+          "us-014",
+          "us-015",
+          "us-016",
+          "us-017",
+          "us-018",
+          "us-019",
+          "us-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "us-001",
+      "us-002",
+      "us-003",
+      "us-004",
+      "us-005",
+      "us-006",
+      "us-007",
+      "us-008",
+      "us-009",
+      "us-010",
+      "us-011",
+      "us-012",
+      "us-013",
+      "us-014",
+      "us-015",
+      "us-016",
+      "us-017",
+      "us-018",
+      "us-019",
+      "us-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "CA",
+    "cluster_ids": [
+      "north-america"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "ca-001"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Hız levhalarında MAXIMUM yazısı bulunur. → Kanada adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "ca-003"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Tek sarı orta çizgi sık görülür; çift sarı da kullanılabilir.",
+        "evidence_family": "yol_cizgisi"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "US"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "ca-004",
+          "ca-005",
+          "ca-006",
+          "ca-007",
+          "ca-009",
+          "ca-010",
+          "ca-011",
+          "ca-012",
+          "ca-013",
+          "ca-014",
+          "ca-015",
+          "ca-016",
+          "ca-017",
+          "ca-018",
+          "ca-019",
+          "ca-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "ca-001",
+      "ca-002",
+      "ca-003",
+      "ca-004",
+      "ca-005",
+      "ca-006",
+      "ca-007",
+      "ca-008",
+      "ca-009",
+      "ca-010",
+      "ca-011",
+      "ca-012",
+      "ca-013",
+      "ca-014",
+      "ca-015",
+      "ca-016",
+      "ca-017",
+      "ca-018",
+      "ca-019",
+      "ca-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "MX",
+    "cluster_ids": [
+      "central-america"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "mx-005"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Ulusal yol kalkanının üst kısmında MEXICO yazısı görülebilir. → Meksika adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "mx-001"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Sekizgen beton elektrik direkleri sık görülür.",
+        "evidence_family": "direk"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "GT",
+          "CO"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "mx-009",
+          "mx-010",
+          "mx-011",
+          "mx-012",
+          "mx-013",
+          "mx-014",
+          "mx-015",
+          "mx-016",
+          "mx-017",
+          "mx-018",
+          "mx-019",
+          "mx-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "mx-001",
+      "mx-002",
+      "mx-003",
+      "mx-004",
+      "mx-005",
+      "mx-006",
+      "mx-007",
+      "mx-008",
+      "mx-009",
+      "mx-010",
+      "mx-011",
+      "mx-012",
+      "mx-013",
+      "mx-014",
+      "mx-015",
+      "mx-016",
+      "mx-017",
+      "mx-018",
+      "mx-019",
+      "mx-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "GT",
+    "cluster_ids": [
+      "central-america"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "gt-001"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Gri Street View aracında portbagaj ve yan aynalar belirgin olabilir. → Guatemala adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "gt-006"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Kısa plakalarda mavimsi veya sol yanda yeşilimsi iz görülebilir.",
+        "evidence_family": "plaka"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "MX",
+          "CO"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "gt-007",
+          "gt-008",
+          "gt-009",
+          "gt-010",
+          "gt-011",
+          "gt-013",
+          "gt-014",
+          "gt-015",
+          "gt-016",
+          "gt-017",
+          "gt-018",
+          "gt-019",
+          "gt-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "gt-001",
+      "gt-002",
+      "gt-003",
+      "gt-004",
+      "gt-005",
+      "gt-006",
+      "gt-007",
+      "gt-008",
+      "gt-009",
+      "gt-010",
+      "gt-011",
+      "gt-012",
+      "gt-013",
+      "gt-014",
+      "gt-015",
+      "gt-016",
+      "gt-017",
+      "gt-018",
+      "gt-019",
+      "gt-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "BR",
+    "cluster_ids": [
+      "brazil"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "br-006"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Çatılarda mavi Fortlev su depoları görülebilir. → Brezilya adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "br-003"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Yol levhalarının arka yüzleri sıklıkla siyahtır.",
+        "evidence_family": "levha"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "CO",
+          "AR",
+          "EC"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "br-010",
+          "br-011",
+          "br-012",
+          "br-013",
+          "br-014",
+          "br-015",
+          "br-016",
+          "br-017",
+          "br-018",
+          "br-019",
+          "br-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "br-001",
+      "br-002",
+      "br-003",
+      "br-004",
+      "br-005",
+      "br-006",
+      "br-007",
+      "br-008",
+      "br-009",
+      "br-010",
+      "br-011",
+      "br-012",
+      "br-013",
+      "br-014",
+      "br-015",
+      "br-016",
+      "br-017",
+      "br-018",
+      "br-019",
+      "br-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "AR",
+    "cluster_ids": [
+      "southern-cone"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "ar-006"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Kilometre işaretlerinde RN ulusal, RP eyalet yolu kısaltmaları görülebilir. → Arjantin adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "ar-001"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Eski tip plakalarda bulanıklık içinde koyu bir orta leke; yenilerde üstte mavi bant görülebilir.",
+        "evidence_family": "plaka"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "UY",
+          "CL",
+          "BO"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "ar-009",
+          "ar-010",
+          "ar-011",
+          "ar-012",
+          "ar-013",
+          "ar-014",
+          "ar-015",
+          "ar-016",
+          "ar-017",
+          "ar-018",
+          "ar-019",
+          "ar-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "ar-001",
+      "ar-002",
+      "ar-003",
+      "ar-004",
+      "ar-005",
+      "ar-006",
+      "ar-007",
+      "ar-008",
+      "ar-009",
+      "ar-010",
+      "ar-011",
+      "ar-012",
+      "ar-013",
+      "ar-014",
+      "ar-015",
+      "ar-016",
+      "ar-017",
+      "ar-018",
+      "ar-019",
+      "ar-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "CL",
+    "cluster_ids": [
+      "andean",
+      "southern-cone"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "cl-003"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Özel araçlarda beyaz, ticari araç ve taksilerde turuncu plakalar görülebilir. → Şili adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "cl-004"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Levha ayaklarının üst ucunda uzun yarıklar görülebilir.",
+        "evidence_family": "levha"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "AR",
+          "PE",
+          "EC"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "cl-008",
+          "cl-009",
+          "cl-010",
+          "cl-011",
+          "cl-012",
+          "cl-013",
+          "cl-014",
+          "cl-015",
+          "cl-016",
+          "cl-017",
+          "cl-018",
+          "cl-019",
+          "cl-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "cl-001",
+      "cl-002",
+      "cl-003",
+      "cl-004",
+      "cl-005",
+      "cl-006",
+      "cl-007",
+      "cl-008",
+      "cl-009",
+      "cl-010",
+      "cl-011",
+      "cl-012",
+      "cl-013",
+      "cl-014",
+      "cl-015",
+      "cl-016",
+      "cl-017",
+      "cl-018",
+      "cl-019",
+      "cl-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "PE",
+    "cluster_ids": [
+      "andean"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "pe-002"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Siyah-beyaz şeritli levha ayakları belirgin bir ipucudur. → Peru adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "pe-001"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Beyaz veya sarı plakalar; taksilerde üstü sarı altı beyaz plakalar görülebilir.",
+        "evidence_family": "plaka"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "BO",
+          "CO",
+          "CL"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "pe-008",
+          "pe-009",
+          "pe-010",
+          "pe-011",
+          "pe-012",
+          "pe-013",
+          "pe-014",
+          "pe-015",
+          "pe-016",
+          "pe-017",
+          "pe-018",
+          "pe-019",
+          "pe-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "pe-001",
+      "pe-002",
+      "pe-003",
+      "pe-004",
+      "pe-005",
+      "pe-006",
+      "pe-007",
+      "pe-008",
+      "pe-009",
+      "pe-010",
+      "pe-011",
+      "pe-012",
+      "pe-013",
+      "pe-014",
+      "pe-015",
+      "pe-016",
+      "pe-017",
+      "pe-018",
+      "pe-019",
+      "pe-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "BO",
+    "cluster_ids": [
+      "andean"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "bo-001"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Kısa beyaz plakalar mavi yazı taşır; bulanıklıkta düz beyaz görünebilir. → Bolivya adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "bo-004"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Kalın, kare kesitli beyaz levha ayakları görülebilir.",
+        "evidence_family": "levha"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "PE",
+          "AR"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "bo-007",
+          "bo-008",
+          "bo-009",
+          "bo-010",
+          "bo-011",
+          "bo-012",
+          "bo-013",
+          "bo-014",
+          "bo-015",
+          "bo-016",
+          "bo-017",
+          "bo-018",
+          "bo-019",
+          "bo-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "bo-001",
+      "bo-002",
+      "bo-003",
+      "bo-004",
+      "bo-005",
+      "bo-006",
+      "bo-007",
+      "bo-008",
+      "bo-009",
+      "bo-010",
+      "bo-011",
+      "bo-012",
+      "bo-013",
+      "bo-014",
+      "bo-015",
+      "bo-016",
+      "bo-017",
+      "bo-018",
+      "bo-019",
+      "bo-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "CO",
+    "cluster_ids": [
+      "andean"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "co-007"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Carrera yolu adreslerde Cra., Cr veya Kr gibi kısaltmalarla gösterilebilir. → Kolombiya adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "co-001"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Özel araçlarda sarı plakalar yaygındır.",
+        "evidence_family": "plaka"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "EC",
+          "PE",
+          "MX"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "co-011",
+          "co-012",
+          "co-013",
+          "co-014",
+          "co-015",
+          "co-016",
+          "co-017",
+          "co-018",
+          "co-019",
+          "co-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "co-001",
+      "co-002",
+      "co-003",
+      "co-004",
+      "co-005",
+      "co-006",
+      "co-007",
+      "co-008",
+      "co-009",
+      "co-010",
+      "co-011",
+      "co-012",
+      "co-013",
+      "co-014",
+      "co-015",
+      "co-016",
+      "co-017",
+      "co-018",
+      "co-019",
+      "co-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "EC",
+    "cluster_ids": [
+      "andean"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "ec-006"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Bazı levhaların arka yüzü turkuaz-mavi boyalıdır. → Ekvador adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "ec-001"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Kısa ve uzun beyaz plakalar bir arada görülebilir.",
+        "evidence_family": "plaka"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "CO",
+          "PE",
+          "CL"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "ec-012",
+          "ec-013",
+          "ec-014",
+          "ec-015",
+          "ec-016",
+          "ec-017",
+          "ec-018",
+          "ec-019",
+          "ec-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "ec-001",
+      "ec-002",
+      "ec-003",
+      "ec-004",
+      "ec-005",
+      "ec-006",
+      "ec-007",
+      "ec-008",
+      "ec-009",
+      "ec-010",
+      "ec-011",
+      "ec-012",
+      "ec-013",
+      "ec-014",
+      "ec-015",
+      "ec-016",
+      "ec-017",
+      "ec-018",
+      "ec-019",
+      "ec-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "UY",
+    "cluster_ids": [
+      "southern-cone"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "uy-005"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Yeşile boyanmış taş kilometre işaretleri görülebilir. → Uruguay adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "uy-003"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Üste doğru duran üç izolatörlü çatal direk başlıkları yaygındır.",
+        "evidence_family": "direk"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "AR",
+          "BR"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "uy-013",
+          "uy-014",
+          "uy-015",
+          "uy-016",
+          "uy-017",
+          "uy-018",
+          "uy-019",
+          "uy-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "uy-001",
+      "uy-002",
+      "uy-003",
+      "uy-004",
+      "uy-005",
+      "uy-006",
+      "uy-007",
+      "uy-008",
+      "uy-009",
+      "uy-010",
+      "uy-011",
+      "uy-012",
+      "uy-013",
+      "uy-014",
+      "uy-015",
+      "uy-016",
+      "uy-017",
+      "uy-018",
+      "uy-019",
+      "uy-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "GB",
+    "cluster_ids": [
+      "islands-english"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "gb-002"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Ön plakalar beyaz, arka plakalar sarıdır. → Birleşik Krallık adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "gb-001"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Trafik soldan akar.",
+        "evidence_family": "trafik_yonu"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "IE",
+          "AU"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "gb-014",
+          "gb-018",
+          "gb-019"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "gb-001",
+      "gb-002",
+      "gb-003",
+      "gb-004",
+      "gb-005",
+      "gb-006",
+      "gb-007",
+      "gb-008",
+      "gb-009",
+      "gb-010",
+      "gb-011",
+      "gb-012",
+      "gb-013",
+      "gb-014",
+      "gb-015",
+      "gb-016",
+      "gb-017",
+      "gb-018",
+      "gb-019",
+      "gb-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "IE",
+    "cluster_ids": [
+      "islands-english"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "ie-005"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Uyarı levhaları sarı eşkenar dörtgen biçiminde olabilir. → İrlanda adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "ie-003"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Yol kenarında kesik sarı çizgiler sık görülür.",
+        "evidence_family": "yol_cizgisi"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "GB"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "ie-017",
+          "ie-018",
+          "ie-019",
+          "ie-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "ie-001",
+      "ie-002",
+      "ie-003",
+      "ie-004",
+      "ie-005",
+      "ie-006",
+      "ie-007",
+      "ie-008",
+      "ie-009",
+      "ie-010",
+      "ie-011",
+      "ie-012",
+      "ie-013",
+      "ie-014",
+      "ie-015",
+      "ie-016",
+      "ie-017",
+      "ie-018",
+      "ie-019",
+      "ie-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "FR",
+    "cluster_ids": [
+      "western-europe"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "fr-002"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Elektrik direklerinde küçük mavi dikdörtgen metal etiketler görülebilir. → Fransa adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "fr-003"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Beyaz yön levhalarında siyah sınır çizgisi ok ucunda kalınlaşır.",
+        "evidence_family": "levha"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "BE",
+          "ES"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "fr-008",
+          "fr-009",
+          "fr-010",
+          "fr-011",
+          "fr-012",
+          "fr-013",
+          "fr-014",
+          "fr-015",
+          "fr-016",
+          "fr-017",
+          "fr-018",
+          "fr-019"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "fr-001",
+      "fr-002",
+      "fr-003",
+      "fr-004",
+      "fr-005",
+      "fr-006",
+      "fr-007",
+      "fr-008",
+      "fr-009",
+      "fr-010",
+      "fr-011",
+      "fr-012",
+      "fr-013",
+      "fr-014",
+      "fr-015",
+      "fr-016",
+      "fr-017",
+      "fr-018",
+      "fr-019",
+      "fr-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "ES",
+    "cluster_ids": [
+      "mediterranean"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "es-003"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Siyah veya mavi zemin üzerinde beyaz viraj okları görülebilir. → İspanya adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "es-002"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Beyaz yol dikmelerinde önde sarı-turuncu reflektör, arkada iki beyaz nokta görülebilir.",
+        "evidence_family": "altyapi"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "PT",
+          "FR",
+          "IT"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "es-007",
+          "es-009",
+          "es-010",
+          "es-011",
+          "es-012",
+          "es-013",
+          "es-014",
+          "es-015",
+          "es-016",
+          "es-017",
+          "es-018",
+          "es-019",
+          "es-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "es-001",
+      "es-002",
+      "es-003",
+      "es-004",
+      "es-005",
+      "es-006",
+      "es-007",
+      "es-008",
+      "es-009",
+      "es-010",
+      "es-011",
+      "es-012",
+      "es-013",
+      "es-014",
+      "es-015",
+      "es-016",
+      "es-017",
+      "es-018",
+      "es-019",
+      "es-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "PT",
+    "cluster_ids": [
+      "mediterranean"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "pt-001"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Eski plakalarda solda mavi, sağda sarı şerit görülebilir. → Portekiz adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "pt-002"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Siyah zemin üzerinde sarı viraj okları kullanılır.",
+        "evidence_family": "levha"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "ES",
+          "BR"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "pt-016",
+          "pt-017",
+          "pt-018",
+          "pt-019",
+          "pt-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "pt-001",
+      "pt-002",
+      "pt-003",
+      "pt-004",
+      "pt-005",
+      "pt-006",
+      "pt-007",
+      "pt-008",
+      "pt-009",
+      "pt-010",
+      "pt-011",
+      "pt-012",
+      "pt-013",
+      "pt-014",
+      "pt-015",
+      "pt-016",
+      "pt-017",
+      "pt-018",
+      "pt-019",
+      "pt-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "IT",
+    "cluster_ids": [
+      "mediterranean"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "it-001"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: İki yanında mavi şerit bulunan plakaların ön taraftaki sürümü belirgin kısadır. → İtalya adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "it-005"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Yol numaralarında SS, SR veya SP önekleri bulunabilir.",
+        "evidence_family": "levha"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "ES",
+          "GR",
+          "AT"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "it-016",
+          "it-017",
+          "it-018",
+          "it-019",
+          "it-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "it-001",
+      "it-002",
+      "it-003",
+      "it-004",
+      "it-005",
+      "it-006",
+      "it-007",
+      "it-008",
+      "it-009",
+      "it-010",
+      "it-011",
+      "it-012",
+      "it-013",
+      "it-014",
+      "it-015",
+      "it-016",
+      "it-017",
+      "it-018",
+      "it-019",
+      "it-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "DE",
+    "cluster_ids": [
+      "german-alpine"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "de-005"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Tek yön levhasında Einbahnstraße yazısı görülebilir. → Almanya adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "de-001"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Almanca metinlerde ä, ö, ü ve ß harfleri görülebilir.",
+        "evidence_family": "dil"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "AT",
+          "CH"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "de-007",
+          "de-010",
+          "de-011",
+          "de-012",
+          "de-013",
+          "de-014"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "de-001",
+      "de-002",
+      "de-003",
+      "de-004",
+      "de-005",
+      "de-006",
+      "de-007",
+      "de-008",
+      "de-009",
+      "de-010",
+      "de-011",
+      "de-012",
+      "de-013",
+      "de-014",
+      "de-015",
+      "de-016",
+      "de-017",
+      "de-018",
+      "de-019",
+      "de-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "NL",
+    "cluster_ids": [
+      "western-europe"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "nl-006"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Levhaların ön kenarı arkaya kıvrılarak arka yüzde çerçeve oluşturabilir. → Hollanda adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "nl-003"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Kırmızımsı veya pembe bisiklet yolları çok yaygındır.",
+        "evidence_family": "altyapi"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "BE",
+          "DE"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "nl-009",
+          "nl-010",
+          "nl-011",
+          "nl-012",
+          "nl-013",
+          "nl-014",
+          "nl-015",
+          "nl-016",
+          "nl-017",
+          "nl-018",
+          "nl-019",
+          "nl-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "nl-001",
+      "nl-002",
+      "nl-003",
+      "nl-004",
+      "nl-005",
+      "nl-006",
+      "nl-007",
+      "nl-008",
+      "nl-009",
+      "nl-010",
+      "nl-011",
+      "nl-012",
+      "nl-013",
+      "nl-014",
+      "nl-015",
+      "nl-016",
+      "nl-017",
+      "nl-018",
+      "nl-019",
+      "nl-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "BE",
+    "cluster_ids": [
+      "western-europe"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "be-001"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Beyaz plakaların kırmızı yazısı bulanıklıkta pembe-kırmızı iz verebilir. → Belçika adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "be-004"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Bazı levha ayakları ve arka yüzler turuncuya boyanmış olabilir.",
+        "evidence_family": "levha"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "NL",
+          "FR"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "be-011",
+          "be-012",
+          "be-016",
+          "be-017",
+          "be-018",
+          "be-019",
+          "be-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "be-001",
+      "be-002",
+      "be-003",
+      "be-004",
+      "be-005",
+      "be-006",
+      "be-007",
+      "be-008",
+      "be-009",
+      "be-010",
+      "be-011",
+      "be-012",
+      "be-013",
+      "be-014",
+      "be-015",
+      "be-016",
+      "be-017",
+      "be-018",
+      "be-019",
+      "be-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "CH",
+    "cluster_ids": [
+      "german-alpine"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "ch-002"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Ön plaka çok kısadır ve Avrupa tipi mavi şerit bulunmaz. → İsviçre adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "ch-004"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Mavi, uzun dikdörtgen yaya levhasında yedi şerit görülebilir.",
+        "evidence_family": "levha"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "AT",
+          "DE",
+          "JP"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "ch-013",
+          "ch-014",
+          "ch-016",
+          "ch-017",
+          "ch-018",
+          "ch-019",
+          "ch-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "ch-001",
+      "ch-002",
+      "ch-003",
+      "ch-004",
+      "ch-005",
+      "ch-006",
+      "ch-007",
+      "ch-008",
+      "ch-009",
+      "ch-010",
+      "ch-011",
+      "ch-012",
+      "ch-013",
+      "ch-014",
+      "ch-015",
+      "ch-016",
+      "ch-017",
+      "ch-018",
+      "ch-019",
+      "ch-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "AT",
+    "cluster_ids": [
+      "german-alpine"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "at-003"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Tek yön levhasında EINBAHN yazısı görülebilir. → Avusturya adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "at-002"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Üstü siyah beyaz yol dikmelerinde koyu kırmızı veya koyu gri reflektör bulunabilir.",
+        "evidence_family": "altyapi"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "DE",
+          "CH",
+          "IT"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "at-008",
+          "at-009",
+          "at-013",
+          "at-014",
+          "at-015",
+          "at-016",
+          "at-017",
+          "at-018",
+          "at-019",
+          "at-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "at-001",
+      "at-002",
+      "at-003",
+      "at-004",
+      "at-005",
+      "at-006",
+      "at-007",
+      "at-008",
+      "at-009",
+      "at-010",
+      "at-011",
+      "at-012",
+      "at-013",
+      "at-014",
+      "at-015",
+      "at-016",
+      "at-017",
+      "at-018",
+      "at-019",
+      "at-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "DK",
+    "cluster_ids": [
+      "nordics"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "dk-003"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Boru çerçeveli, alçak yön levhaları kırmızı-beyaz veya mavi-beyaz olabilir. → Danimarka adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "dk-002"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Dış kenar çizgileri küçük beyaz kare parçalarından oluşabilir.",
+        "evidence_family": "yol_cizgisi"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "SE",
+          "NO",
+          "PL"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "dk-018",
+          "dk-019",
+          "dk-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "dk-001",
+      "dk-002",
+      "dk-003",
+      "dk-004",
+      "dk-005",
+      "dk-006",
+      "dk-007",
+      "dk-008",
+      "dk-009",
+      "dk-010",
+      "dk-011",
+      "dk-012",
+      "dk-013",
+      "dk-014",
+      "dk-015",
+      "dk-016",
+      "dk-017",
+      "dk-018",
+      "dk-019",
+      "dk-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "NO",
+    "cluster_ids": [
+      "nordics"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "no-008"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Büyük yollarda turuncuya çalan sarı orta çizgiler; küçük yollarda uzun kesik beyaz kenar çizgileri bulunabilir. → Norveç adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "no-006"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Sokak adlarında vei, veien, gate veya gata sonları görülebilir.",
+        "evidence_family": "dil"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "SE",
+          "FI",
+          "DK"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "no-015",
+          "no-016",
+          "no-017",
+          "no-018",
+          "no-019",
+          "no-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "no-001",
+      "no-002",
+      "no-003",
+      "no-004",
+      "no-005",
+      "no-006",
+      "no-007",
+      "no-008",
+      "no-009",
+      "no-010",
+      "no-011",
+      "no-012",
+      "no-013",
+      "no-014",
+      "no-015",
+      "no-016",
+      "no-017",
+      "no-018",
+      "no-019",
+      "no-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "SE",
+    "cluster_ids": [
+      "nordics"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "se-004"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Mavi zemin üzerinde sarı viraj okları bulunabilir. → İsveç adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "se-002"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Siyah-beyaz yol dikmelerinde çoğunlukla gri reflektörler görülebilir.",
+        "evidence_family": "altyapi"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "NO",
+          "FI",
+          "DK"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "se-015",
+          "se-016",
+          "se-017",
+          "se-018",
+          "se-019",
+          "se-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "se-001",
+      "se-002",
+      "se-003",
+      "se-004",
+      "se-005",
+      "se-006",
+      "se-007",
+      "se-008",
+      "se-009",
+      "se-010",
+      "se-011",
+      "se-012",
+      "se-013",
+      "se-014",
+      "se-015",
+      "se-016",
+      "se-017",
+      "se-018",
+      "se-019",
+      "se-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "FI",
+    "cluster_ids": [
+      "nordics"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "fi-001"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Sokak adları tie veya katu ile bitebilir. → Finlandiya adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "fi-002"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Kırmızı çerçeveli sarı uyarı levhasının en dışında ince sarı hat bulunabilir.",
+        "evidence_family": "levha"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "SE",
+          "NO"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "fi-016",
+          "fi-017",
+          "fi-018",
+          "fi-019",
+          "fi-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "fi-001",
+      "fi-002",
+      "fi-003",
+      "fi-004",
+      "fi-005",
+      "fi-006",
+      "fi-007",
+      "fi-008",
+      "fi-009",
+      "fi-010",
+      "fi-011",
+      "fi-012",
+      "fi-013",
+      "fi-014",
+      "fi-015",
+      "fi-016",
+      "fi-017",
+      "fi-018",
+      "fi-019",
+      "fi-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "PL",
+    "cluster_ids": [
+      "central-east"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "pl-004"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Yaya geçidi levhasında zebra yerine tek yatay çizgi görülebilir. → Polonya adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "pl-002"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Beyaz yol dikmesinin çevresini kırmızı bant sarar.",
+        "evidence_family": "altyapi"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "CZ",
+          "HU",
+          "RO"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "pl-013",
+          "pl-019",
+          "pl-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "pl-001",
+      "pl-002",
+      "pl-003",
+      "pl-004",
+      "pl-005",
+      "pl-006",
+      "pl-007",
+      "pl-008",
+      "pl-009",
+      "pl-010",
+      "pl-011",
+      "pl-012",
+      "pl-013",
+      "pl-014",
+      "pl-015",
+      "pl-016",
+      "pl-017",
+      "pl-018",
+      "pl-019",
+      "pl-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "CZ",
+    "cluster_ids": [
+      "central-east"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "cz-005"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Çekçe metinlerde ř, ě ve ů harfleri görülebilir. → Çekya adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "cz-001"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Yol dikmelerinde önde çift turuncu, arkada tek beyaz reflektör görülebilir.",
+        "evidence_family": "altyapi"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "PL",
+          "HU"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "cz-007",
+          "cz-010",
+          "cz-012"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "cz-001",
+      "cz-002",
+      "cz-003",
+      "cz-004",
+      "cz-005",
+      "cz-006",
+      "cz-007",
+      "cz-008",
+      "cz-009",
+      "cz-010",
+      "cz-011",
+      "cz-012",
+      "cz-013",
+      "cz-014",
+      "cz-015",
+      "cz-016",
+      "cz-017",
+      "cz-018",
+      "cz-019",
+      "cz-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "RO",
+    "cluster_ids": [
+      "central-east"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "ro-002"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Rumencede ă, ș ve ț harfleri görülebilir. → Romanya adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "ro-004"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Mavi ok biçimli yön levhalarında kırmızı veya mavi yol numarası kutuları bulunabilir.",
+        "evidence_family": "levha"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "HU",
+          "TR"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "ro-018",
+          "ro-019",
+          "ro-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "ro-001",
+      "ro-002",
+      "ro-003",
+      "ro-004",
+      "ro-005",
+      "ro-006",
+      "ro-007",
+      "ro-008",
+      "ro-009",
+      "ro-010",
+      "ro-011",
+      "ro-012",
+      "ro-013",
+      "ro-014",
+      "ro-015",
+      "ro-016",
+      "ro-017",
+      "ro-018",
+      "ro-019",
+      "ro-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "HU",
+    "cluster_ids": [
+      "central-east"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "hu-001"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Macarca metinlerde çift akut aksanlı ő ve ű harfleri görülebilir. → Macaristan adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "hu-003"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Beyaz özel araç, sarı taksi ve bazı yeşil elektrikli araç plakaları görülebilir.",
+        "evidence_family": "plaka"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "RO",
+          "CZ"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "hu-015",
+          "hu-016",
+          "hu-017",
+          "hu-018",
+          "hu-019",
+          "hu-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "hu-001",
+      "hu-002",
+      "hu-003",
+      "hu-004",
+      "hu-005",
+      "hu-006",
+      "hu-007",
+      "hu-008",
+      "hu-009",
+      "hu-010",
+      "hu-011",
+      "hu-012",
+      "hu-013",
+      "hu-014",
+      "hu-015",
+      "hu-016",
+      "hu-017",
+      "hu-018",
+      "hu-019",
+      "hu-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "GR",
+    "cluster_ids": [
+      "mediterranean"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "gr-001"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Yön levhalarında Yunanca yer adları sarı, Latin harfli karşılıkları beyaz yazılabilir. → Yunanistan adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "gr-005"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Yol kenarında küçük kaide üzerinde minyatür kilise biçimli anıtlar görülebilir.",
+        "evidence_family": "sokak"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "TR",
+          "IT"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "gr-011",
+          "gr-019",
+          "gr-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "gr-001",
+      "gr-002",
+      "gr-003",
+      "gr-004",
+      "gr-005",
+      "gr-006",
+      "gr-007",
+      "gr-008",
+      "gr-009",
+      "gr-010",
+      "gr-011",
+      "gr-012",
+      "gr-013",
+      "gr-014",
+      "gr-015",
+      "gr-016",
+      "gr-017",
+      "gr-018",
+      "gr-019",
+      "gr-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "ZA",
+    "cluster_ids": [
+      "africa"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "za-004"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Afrikaans yer adlarında fontein, dorp, kop veya berg sonları görülebilir. → Güney Afrika adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "za-005"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Kırmızı-beyaz viraj levhaları ve dar tek oklu küçük çeşitler görülebilir.",
+        "evidence_family": "levha"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "AU",
+          "KE"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "za-012",
+          "za-014",
+          "za-015",
+          "za-016",
+          "za-017",
+          "za-018",
+          "za-019",
+          "za-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "za-001",
+      "za-002",
+      "za-003",
+      "za-004",
+      "za-005",
+      "za-006",
+      "za-007",
+      "za-008",
+      "za-009",
+      "za-010",
+      "za-011",
+      "za-012",
+      "za-013",
+      "za-014",
+      "za-015",
+      "za-016",
+      "za-017",
+      "za-018",
+      "za-019",
+      "za-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "KE",
+    "cluster_ids": [
+      "africa"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "ke-003"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Safaricom markalı yerel dükkân veya reklamlar görülebilir. → Kenya adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "ke-001"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Street View aracında şnorkel veya pickup parçaları görülebilir.",
+        "evidence_family": "kamera"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "ZA",
+          "LK",
+          "MN"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "ke-013",
+          "ke-014",
+          "ke-015",
+          "ke-016",
+          "ke-017",
+          "ke-018",
+          "ke-019",
+          "ke-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "ke-001",
+      "ke-002",
+      "ke-003",
+      "ke-004",
+      "ke-005",
+      "ke-006",
+      "ke-007",
+      "ke-008",
+      "ke-009",
+      "ke-010",
+      "ke-011",
+      "ke-012",
+      "ke-013",
+      "ke-014",
+      "ke-015",
+      "ke-016",
+      "ke-017",
+      "ke-018",
+      "ke-019",
+      "ke-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "AU",
+    "cluster_ids": [
+      "oceania"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "au-001"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Trafik soldan akar. → Avustralya adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "au-003"
+        ],
+        "instruction_tr": "Farklı tür kontrol: GIVE WAY levhalarında siyah yazı ve beyaz dış sınır bulunabilir.",
+        "evidence_family": "levha"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "NZ",
+          "ZA",
+          "GB"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "au-008",
+          "au-009",
+          "au-010",
+          "au-011",
+          "au-012",
+          "au-013",
+          "au-014",
+          "au-015",
+          "au-016",
+          "au-017",
+          "au-018",
+          "au-019",
+          "au-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "au-001",
+      "au-002",
+      "au-003",
+      "au-004",
+      "au-005",
+      "au-006",
+      "au-007",
+      "au-008",
+      "au-009",
+      "au-010",
+      "au-011",
+      "au-012",
+      "au-013",
+      "au-014",
+      "au-015",
+      "au-016",
+      "au-017",
+      "au-018",
+      "au-019",
+      "au-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "NZ",
+    "cluster_ids": [
+      "oceania"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "nz-004"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Yeşil yön levhalarında devlet yolu numarası kırmızı kalkan içinde bulunabilir. → Yeni Zelanda adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "nz-001"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Beyaz yol dikmesinin kırmızı bandı arkasını sarar ve ön yüze kısmen döner.",
+        "evidence_family": "altyapi"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "AU"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "nz-009",
+          "nz-010",
+          "nz-011",
+          "nz-012",
+          "nz-013",
+          "nz-014",
+          "nz-015",
+          "nz-016",
+          "nz-017",
+          "nz-018",
+          "nz-019",
+          "nz-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "nz-001",
+      "nz-002",
+      "nz-003",
+      "nz-004",
+      "nz-005",
+      "nz-006",
+      "nz-007",
+      "nz-008",
+      "nz-009",
+      "nz-010",
+      "nz-011",
+      "nz-012",
+      "nz-013",
+      "nz-014",
+      "nz-015",
+      "nz-016",
+      "nz-017",
+      "nz-018",
+      "nz-019",
+      "nz-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "RU",
+    "cluster_ids": [
+      "cyrillic"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "ru-002"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Kiril metinlerde ы, э, ё ve ъ harfleri görülebilir. → Rusya adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "ru-001"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Plakalar çoğunlukla tamamen beyaz zeminlidir; Avrupa tipi mavi şerit yoktur.",
+        "evidence_family": "plaka"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "UA",
+          "MN"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "ru-015",
+          "ru-016",
+          "ru-017",
+          "ru-018",
+          "ru-019",
+          "ru-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "ru-001",
+      "ru-002",
+      "ru-003",
+      "ru-004",
+      "ru-005",
+      "ru-006",
+      "ru-007",
+      "ru-008",
+      "ru-009",
+      "ru-010",
+      "ru-011",
+      "ru-012",
+      "ru-013",
+      "ru-014",
+      "ru-015",
+      "ru-016",
+      "ru-017",
+      "ru-018",
+      "ru-019",
+      "ru-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  },
+  {
+    "country_code": "UA",
+    "cluster_ids": [
+      "cyrillic"
+    ],
+    "steps": [
+      {
+        "stage": "global",
+        "module_id": "solar",
+        "instruction_tr": "Güneş ölçümü güvenilir değilse atla. Hesaplanan enlem bandı varsa yalnız coğrafi tutarlılık kontrolü yap; kıtayı doğrudan seçme."
+      },
+      {
+        "stage": "anchor",
+        "clue_ids": [
+          "ua-001"
+        ],
+        "instruction_tr": "İlk belirgin gözlem: Uzun beyaz plakalarda solda mavi-sarı bant görülebilir. → Ukrayna adayını güçlendir; henüz kesinleştirme."
+      },
+      {
+        "stage": "independent_check",
+        "clue_ids": [
+          "ua-004"
+        ],
+        "instruction_tr": "Farklı tür kontrol: Kırmızı zemin üzerinde beyaz viraj okları görülebilir.",
+        "evidence_family": "levha"
+      },
+      {
+        "stage": "compare",
+        "country_codes": [
+          "RU",
+          "PL"
+        ],
+        "instruction_tr": "Bu öğrenme komşularının aynı kategorideki karşı işaretlerini aç. Listedeki ülkeler tek alternatif değildir."
+      },
+      {
+        "stage": "regional",
+        "clue_ids": [
+          "ua-015",
+          "ua-016",
+          "ua-017",
+          "ua-018",
+          "ua-019",
+          "ua-020"
+        ],
+        "instruction_tr": "Önce ülkeyi farklı ipucu aileleriyle destekle, sonra aşağıdaki yerel karşılaştırmaları aç. Bunlar kesin sınır veya dağılım haritası değildir."
+      },
+      {
+        "stage": "contradiction",
+        "instruction_tr": "Çelişkili veri varsa kesin eleme yapma: yabancı araç, tek tabela, görüntü tarihi, tropik güneş ve set dışı ülkeleri yeniden kontrol et."
+      }
+    ],
+    "all_clue_ids": [
+      "ua-001",
+      "ua-002",
+      "ua-003",
+      "ua-004",
+      "ua-005",
+      "ua-006",
+      "ua-007",
+      "ua-008",
+      "ua-009",
+      "ua-010",
+      "ua-011",
+      "ua-012",
+      "ua-013",
+      "ua-014",
+      "ua-015",
+      "ua-016",
+      "ua-017",
+      "ua-018",
+      "ua-019",
+      "ua-020"
+    ],
+    "research_target_country_observations": 20,
+    "current_country_observations": 20,
+    "target_met": true,
+    "missing_to_target": 0,
+    "evidence_note": "Farklı kategoriler otomatik istatistiksel bağımsızlık garantisi değildir; iki gözlem de aynı yayıncıdan gelebilir."
+  }
+]

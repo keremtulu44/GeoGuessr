@@ -1,0 +1,345 @@
+[
+  {
+    "id": "cmp-001",
+    "countries": [
+      "JP",
+      "KR"
+    ],
+    "category": "trafik_yonu",
+    "distinction_tr": "Soldan trafik ile sağdan trafik; kana içeren Japonca ile Hangul.",
+    "clue_ids": [
+      "jp-001",
+      "kr-002"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-002",
+    "countries": [
+      "KR",
+      "TW"
+    ],
+    "category": "direk",
+    "distinction_tr": "Kore’de kısa biten, Tayvan’da çoğunlukla yere inen çapraz direk şeritleri.",
+    "clue_ids": [
+      "kr-003",
+      "tw-002"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-003",
+    "countries": [
+      "JP",
+      "TW"
+    ],
+    "category": "direk",
+    "distinction_tr": "Japonya’da da çapraz şerit vardır; şeridin yönü tek başına eleme değildir.",
+    "clue_ids": [
+      "jp-004",
+      "jp-007",
+      "tw-002"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-004",
+    "countries": [
+      "MY",
+      "ID"
+    ],
+    "category": "plaka",
+    "distinction_tr": "Eski siyah plakalarda iki/üç beyaz grup yardımcıdır; yeni Endonezya plakaları beyaz olabilir.",
+    "clue_ids": [
+      "my-001",
+      "id-002"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-005",
+    "countries": [
+      "TH",
+      "KH"
+    ],
+    "category": "trafik_yonu",
+    "distinction_tr": "Soldan/sağdan trafik ayrımı, benzer yazıları ayırmayı kolaylaştırır.",
+    "clue_ids": [
+      "th-001",
+      "kh-001"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-006",
+    "countries": [
+      "IN",
+      "LK"
+    ],
+    "category": "dil",
+    "distinction_tr": "Hindistan’ın çok sayıdaki yazısı ile Sri Lanka’daki Sinhala/Tamil karışımını karşılaştır.",
+    "clue_ids": [
+      "in-003",
+      "in-004",
+      "lk-002"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-007",
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "category": "levha",
+    "distinction_tr": "SPEED LIMIT ile MAXIMUM hız levhası yazıları.",
+    "clue_ids": [
+      "us-001",
+      "us-003",
+      "us-004",
+      "ca-001",
+      "ca-002",
+      "ca-006"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-008",
+    "countries": [
+      "MX",
+      "GT"
+    ],
+    "category": "levha",
+    "distinction_tr": "İkisi de ALTO kullanır; yalnız bu sözcükle ayrılamaz.",
+    "clue_ids": [
+      "mx-002",
+      "mx-005",
+      "gt-002"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-009",
+    "countries": [
+      "AR",
+      "UY"
+    ],
+    "category": "direk",
+    "distinction_tr": "Kırsal manzaralar benzeyebilir; çift beton direk ile üç izolatörlü başlık ek ipucu sağlar.",
+    "clue_ids": [
+      "ar-003",
+      "uy-003"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-010",
+    "countries": [
+      "CL",
+      "AR"
+    ],
+    "category": "yol_cizgisi",
+    "distinction_tr": "Şili’de beyaz veya tümü sarı çizgiler; Arjantin’de sarı-beyaz birleşimler de yaygındır.",
+    "clue_ids": [
+      "ar-005",
+      "cl-001"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-011",
+    "countries": [
+      "CO",
+      "PE"
+    ],
+    "category": "plaka",
+    "distinction_tr": "İkisinde de sarı plaka görülebilir; Kolombiya’da özel araçlarda daha yaygındır.",
+    "clue_ids": [
+      "pe-001",
+      "co-001"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-012",
+    "countries": [
+      "EC",
+      "CL"
+    ],
+    "category": "plaka",
+    "distinction_tr": "İkisinde de turuncu ticari plaka bulunabilir; tek başına ayırmaz.",
+    "clue_ids": [
+      "cl-003",
+      "ec-001",
+      "ec-002"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-013",
+    "countries": [
+      "GB",
+      "IE"
+    ],
+    "category": "plaka",
+    "distinction_tr": "Birleşik Krallık’ta sarı, İrlanda’da beyaz arka plaka yaygındır.",
+    "clue_ids": [
+      "gb-002",
+      "ie-002"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-014",
+    "countries": [
+      "FR",
+      "ES"
+    ],
+    "category": "levha",
+    "distinction_tr": "İkisi de mavi-beyaz viraj levhası kullanabilir; diğer levha biçimlerine de bak.",
+    "clue_ids": [
+      "fr-003",
+      "fr-004",
+      "es-003",
+      "es-004"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-015",
+    "countries": [
+      "ES",
+      "PT"
+    ],
+    "category": "plaka",
+    "distinction_tr": "Portekiz’in eski sağ sarı plaka bandı yararlıdır; yeni plakalarda olmayabilir.",
+    "clue_ids": [
+      "es-001",
+      "pt-001"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-016",
+    "countries": [
+      "DE",
+      "AT"
+    ],
+    "category": "levha",
+    "distinction_tr": "Einbahnstraße ile EINBAHN yazısı.",
+    "clue_ids": [
+      "de-002",
+      "de-004",
+      "de-005",
+      "de-006",
+      "at-003",
+      "at-004",
+      "at-005"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-017",
+    "countries": [
+      "SE",
+      "FI"
+    ],
+    "category": "levha",
+    "distinction_tr": "Finlandiya’da kırmızı çerçevenin dışındaki ince sarı hat ek ayrımdır.",
+    "clue_ids": [
+      "se-003",
+      "se-004",
+      "fi-002",
+      "fi-003",
+      "fi-005"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-018",
+    "countries": [
+      "NO",
+      "SE"
+    ],
+    "category": "levha",
+    "distinction_tr": "Sarı yön levhaları ile mavi üstüne sarı viraj oklarını birbirinden ayır.",
+    "clue_ids": [
+      "no-003",
+      "no-004",
+      "no-005",
+      "se-003",
+      "se-004"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-019",
+    "countries": [
+      "RU",
+      "UA"
+    ],
+    "category": "plaka",
+    "distinction_tr": "Ukrayna’da mavi-sarı sol plaka bandı; Rusya’da yaygın düz beyaz görünüm.",
+    "clue_ids": [
+      "ru-001",
+      "ua-001"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-020",
+    "countries": [
+      "KE",
+      "MN"
+    ],
+    "category": "kamera",
+    "distinction_tr": "İkisinde de şnorkel olabilir; tek başına Kenya demek değildir.",
+    "clue_ids": [
+      "mn-003",
+      "ke-001"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-021",
+    "countries": [
+      "AU",
+      "NZ"
+    ],
+    "category": "yol_cizgisi",
+    "distinction_tr": "Avustralya’da çoğunlukla beyaz, Yeni Zelanda’da sarı orta çizgiler de görülebilir.",
+    "clue_ids": [
+      "au-002",
+      "nz-003"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-022",
+    "countries": [
+      "CH",
+      "JP"
+    ],
+    "category": "kamera",
+    "distinction_tr": "İkisinde de alçak kamera vardır; tek başına ülke seçtirmez.",
+    "clue_ids": [
+      "jp-005",
+      "ch-001"
+    ],
+    "review_status": "single_source_synthesis"
+  },
+  {
+    "id": "cmp-023",
+    "countries": [
+      "TR",
+      "RO"
+    ],
+    "category": "dil",
+    "distinction_tr": "Türkçe ı/ğ/ş ile Rumence ă/ș/ț ayrımına dikkat et.",
+    "clue_ids": [
+      "tr-001",
+      "ro-002"
+    ],
+    "review_status": "single_source_synthesis"
+  }
+]

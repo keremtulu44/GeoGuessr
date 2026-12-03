@@ -1,0 +1,776 @@
+{
+  "country": {
+    "code": "NL",
+    "name_tr": "Hollanda",
+    "slug": "netherlands",
+    "region_group": "Avrupa",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "nl-001",
+      "nl-002",
+      "nl-003",
+      "nl-004",
+      "nl-005",
+      "nl-006",
+      "nl-007",
+      "nl-008",
+      "nl-009",
+      "nl-010",
+      "nl-011",
+      "nl-012",
+      "nl-013",
+      "nl-014",
+      "nl-015",
+      "nl-016",
+      "nl-017",
+      "nl-018",
+      "nl-019",
+      "nl-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "dil",
+      "direk",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "sokak",
+      "telefon",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "kamera",
+      "plaka",
+      "trafik_yonu"
+    ]
+  },
+  "observations": [
+    {
+      "id": "nl-001",
+      "country_code": "NL",
+      "category": "peyzaj",
+      "observation_tr": "Çok düz arazi yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Güney Limburg ve Veluwe gibi yerlerde yükselti vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-nl"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/nl-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-nl-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nl-002",
+      "country_code": "NL",
+      "category": "yol_cizgisi",
+      "observation_tr": "Beyaz yol çizgileri ve yer yer kesik dış çizgiler görülür.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Başka Avrupa ülkeleriyle ortaktır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-nl"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/nl-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-nl-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nl-003",
+      "country_code": "NL",
+      "category": "altyapi",
+      "observation_tr": "Kırmızımsı veya pembe bisiklet yolları çok yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Belçika gibi yerlerde de bulunabilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-nl"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/nl-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-nl-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nl-004",
+      "country_code": "NL",
+      "category": "altyapi",
+      "observation_tr": "Kasislerde uzun ve kısa beyaz uyarı şeritleri dönüşümlü sıralanabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Şeritlerin yalnız rengine değil, desenine bak.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-nl"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/nl-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-nl-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nl-005",
+      "country_code": "NL",
+      "category": "levha",
+      "observation_tr": "Sokak adı levhaları çoğunlukla beyaz yazılı mavidir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Renk düzeni başka ülkelerde de yaygındır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-nl"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/nl-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-nl-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nl-006",
+      "country_code": "NL",
+      "category": "levha",
+      "observation_tr": "Levhaların ön kenarı arkaya kıvrılarak arka yüzde çerçeve oluşturabilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Kıvrılmış kenarı gölgeyle karıştırma.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-nl"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/nl-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-nl-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nl-007",
+      "country_code": "NL",
+      "category": "telefon",
+      "observation_tr": "Sabit hat alan kodu üç veya dört hanelidir; 06 mobil numaraları konum vermez.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-nl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "hcMa",
+      "source_url": "https://www.plonkit.net/netherlands",
+      "source_item_sha256": "c9766fa9048b75f52b7fab141bdaf31bcd31ef265e42bcd102ae6cfd5057e7c1",
+      "image": "assets/diagrams/nl-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "telefon",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "3–4 haneli alan kodu",
+          "06 mobil"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nl-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nl-008",
+      "country_code": "NL",
+      "category": "yol_numarasi",
+      "observation_tr": "N yolu numarası kilometre işaretinde sarı kutu içinde bulunabilir; bazı işaretlerde il tasarımı da vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-nl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "PKNI",
+      "source_url": "https://www.plonkit.net/netherlands",
+      "source_item_sha256": "796b7bb66d99239cd01500fd7bc138d6caccbd180f6fa37585133180cf058c73",
+      "image": "assets/diagrams/nl-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "code",
+        "labels": [
+          "sarı kutuda N numarası"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nl-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nl-009",
+      "country_code": "NL",
+      "category": "dil",
+      "observation_tr": "Frizce çift yer adları ve -wei/-leane gibi sokak sonları Friesland lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Friesland",
+      "source_ids": [
+        "src-nl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Jaik",
+      "source_url": "https://www.plonkit.net/netherlands",
+      "source_item_sha256": "1b6f791f70152579990931d007f8de72419852a464ed5927c574aef7d3050b72",
+      "image": "assets/diagrams/nl-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "-wei",
+          "-leane"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nl-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nl-010",
+      "country_code": "NL",
+      "category": "direk",
+      "observation_tr": "Lambadaki dikey beyaz ve üç-dört rakamlı uzun etiket Limburg lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Limburg",
+      "source_ids": [
+        "src-nl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "r0hh",
+      "source_url": "https://www.plonkit.net/netherlands",
+      "source_item_sha256": "685569da76b05e74ccec5830080780510f00d3371ec14de3264550a75c553531",
+      "image": "assets/diagrams/nl-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_label",
+        "labels": [
+          "dikey",
+          "1234"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nl-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nl-011",
+      "country_code": "NL",
+      "category": "direk",
+      "observation_tr": "Lambadaki yatay beyaz ve bir-iki rakamlı etiket Noord-Brabant lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Noord-Brabant",
+      "source_ids": [
+        "src-nl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "15kd",
+      "source_url": "https://www.plonkit.net/netherlands",
+      "source_item_sha256": "698d2b95e6506dde7162a43b2ecc9023508bd41a88a73063c8c18849c34977d6",
+      "image": "assets/diagrams/nl-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_label",
+        "labels": [
+          "yatay",
+          "12"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nl-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nl-012",
+      "country_code": "NL",
+      "category": "peyzaj",
+      "observation_tr": "Bataklık görünümlü tarlalar ve çok sayıda küçük su kanalı kuzey-batıdaki polderleri destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzey / batı",
+      "source_ids": [
+        "src-nl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "5Rdh",
+      "source_url": "https://www.plonkit.net/netherlands",
+      "source_item_sha256": "93ecfc1d181fc3c6b83c2ba1dca2124abf4c2d2d3b02ee8e9677a6f5e049942c",
+      "image": "assets/diagrams/nl-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "canals",
+        "labels": [
+          "tarla arası çok kanal"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nl-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nl-013",
+      "country_code": "NL",
+      "category": "peyzaj",
+      "observation_tr": "Daha az bataklık görünümlü düz tarım alanları güney ve doğuyu destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güney / doğu",
+      "source_ids": [
+        "src-nl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "keUQ",
+      "source_url": "https://www.plonkit.net/netherlands",
+      "source_item_sha256": "555d5fe73c406b008831a5ec75f90993845c42c72fb378f823e111763b4742b8",
+      "image": "assets/diagrams/nl-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "field",
+        "labels": [
+          "düz ama daha kuru tarla"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nl-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nl-014",
+      "country_code": "NL",
+      "category": "peyzaj",
+      "observation_tr": "Ülkenin olağan düzlüğünden ayrılan alçak tepeler güney Limburg lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güney Limburg",
+      "source_ids": [
+        "src-nl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "KAD1",
+      "source_url": "https://www.plonkit.net/netherlands",
+      "source_item_sha256": "b975b94333f60212804d287b4d4928f843f03d1167e57859f8279d8669b47e92",
+      "image": "assets/diagrams/nl-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "grass",
+        "labels": [
+          "alçak tepeler"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nl-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nl-015",
+      "country_code": "NL",
+      "category": "peyzaj",
+      "observation_tr": "Yoğun orman, fundalık ve yer yer kumlu zemin Veluwe lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Veluwe",
+      "source_ids": [
+        "src-nl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "FPtB",
+      "source_url": "https://www.plonkit.net/netherlands",
+      "source_item_sha256": "0874b370c91ec56c31dd149032651b87f56fde14ec4049f1b7c6211468e083e9",
+      "image": "assets/diagrams/nl-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "forest",
+        "labels": [
+          "orman",
+          "fundalık",
+          "kum"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nl-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nl-016",
+      "country_code": "NL",
+      "category": "altyapi",
+      "observation_tr": "Çok uzun düz yollar ve büyük geometrik tarlalar denizden kazanılmış Flevoland arazisine uygundur.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Flevoland",
+      "source_ids": [
+        "src-nl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "TXoh",
+      "source_url": "https://www.plonkit.net/netherlands",
+      "source_item_sha256": "10e556205c151ff51b9d6b94ef8e28f70e6a6438d93a450465bceaee0484473a",
+      "image": "assets/diagrams/nl-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "field",
+        "labels": [
+          "çok düz yol",
+          "iri geometrik tarla"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nl-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nl-017",
+      "country_code": "NL",
+      "category": "peyzaj",
+      "observation_tr": "Kıyıdaki otlu kumullar Kuzey Denizi kıyı kuşağını destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzey Denizi kıyısı",
+      "source_ids": [
+        "src-nl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "OL78",
+      "source_url": "https://www.plonkit.net/netherlands",
+      "source_item_sha256": "b5308302400ea463ece3206b2b4b60e782c3486ca47d713c7dd3a12fc231a133",
+      "image": "assets/diagrams/nl-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "dunes",
+        "labels": [
+          "otlu kıyı kumulu"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nl-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nl-018",
+      "country_code": "NL",
+      "category": "mimari",
+      "observation_tr": "Çok büyük çatı yüzeyli çiftlik yapıları kuzey Hollanda lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzey",
+      "source_ids": [
+        "src-nl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ZZh6",
+      "source_url": "https://www.plonkit.net/netherlands",
+      "source_item_sha256": "25dde5273d2cb19d9e51192d4bb862494e13e16955a018b0da9d76fe25206a00",
+      "image": "assets/diagrams/nl-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "house_roof",
+        "labels": [
+          "çok büyük çatı yüzeyi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nl-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nl-019",
+      "country_code": "NL",
+      "category": "sokak",
+      "observation_tr": "Sokak adının altında küçük yazıyla kent mahallesi bulunması Amsterdam levhası lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Amsterdam",
+      "source_ids": [
+        "src-nl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ABWw",
+      "source_url": "https://www.plonkit.net/netherlands",
+      "source_item_sha256": "b76935bb6b809dff874722db6711fa9114a89cfa158fb5592e82952a7e4b116c",
+      "image": "assets/diagrams/nl-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "street_arrow",
+        "labels": [
+          "sokak adı",
+          "altta mahalle"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nl-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "nl-020",
+      "country_code": "NL",
+      "category": "mimari",
+      "observation_tr": "Yeşil-siyah ahşap cephe ve beyaz kenarlar Amsterdam kuzeyindeki Zaanstreek lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Zaanstreek",
+      "source_ids": [
+        "src-nl"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "kG3k",
+      "source_url": "https://www.plonkit.net/netherlands",
+      "source_item_sha256": "4614b3491871466e3853992a559dadbbcaf0e95af782688999362ef19162e874",
+      "image": "assets/diagrams/nl-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "house_frame",
+        "labels": [
+          "yeşil ahşap",
+          "beyaz kenar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-nl-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

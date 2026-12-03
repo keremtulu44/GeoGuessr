@@ -1,0 +1,198 @@
+[
+  {
+    "id": "solar-01",
+    "title_tr": "Önce ölçümün güvenilirliği",
+    "explanation_tr": "Ekranda güneşin üstte olması doğrudan 90° yükseklik demek değildir. Panorama yönelimi, görüş alanı ve gerçek ufuk belirlenmelidir.",
+    "kind": "measurement",
+    "source_ids": [
+      "src-noaa-eq",
+      "src-noaa-details"
+    ],
+    "provenance": "NOAA denklemleri + açık geometri çıkarımı; kaynaktan birebir alıntı değildir.",
+    "visual_ids": [
+      "diagram-solar-01"
+    ]
+  },
+  {
+    "id": "solar-02",
+    "title_tr": "Azimut ile yükselti farklıdır",
+    "explanation_tr": "Azimut pusula yönüdür; yükselti gerçek yatay ufuktan yukarı açıdır. Birini bilmek diğerini bilmek değildir.",
+    "kind": "measurement",
+    "source_ids": [
+      "src-noaa-eq",
+      "src-noaa-details"
+    ],
+    "provenance": "NOAA denklemleri + açık geometri çıkarımı; kaynaktan birebir alıntı değildir.",
+    "visual_ids": [
+      "diagram-solar-02"
+    ]
+  },
+  {
+    "id": "solar-03",
+    "title_tr": "Gölge yönü",
+    "explanation_tr": "Dikey bir cismin gölgesi, yatay düzlemde güneşin yatay yönünün tersine uzanır. Eğimli zemin ve eğik cisim hata üretir.",
+    "kind": "measurement",
+    "source_ids": [
+      "src-noaa-eq",
+      "src-noaa-details"
+    ],
+    "provenance": "NOAA denklemleri + açık geometri çıkarımı; kaynaktan birebir alıntı değildir.",
+    "visual_ids": [
+      "diagram-solar-03"
+    ]
+  },
+  {
+    "id": "solar-04",
+    "title_tr": "Gölge uzunluğu",
+    "explanation_tr": "Dikey cisim yüksekliği H ve yatay zemin gölge uzunluğu L biliniyorsa h=atan(H/L). Perspektifteki piksel uzunlukları doğrudan fiziksel uzunluk değildir.",
+    "kind": "measurement",
+    "source_ids": [
+      "src-noaa-eq",
+      "src-noaa-details"
+    ],
+    "provenance": "NOAA denklemleri + açık geometri çıkarımı; kaynaktan birebir alıntı değildir.",
+    "visual_ids": [
+      "diagram-solar-04"
+    ]
+  },
+  {
+    "id": "solar-05",
+    "title_tr": "Gerçek tepe güneşi",
+    "explanation_tr": "Güneş gerçekten zenitteyse enlem yaklaşık güneş deklinasyonuna eşittir. Yıl içinde bu yalnız yaklaşık 23,44°G–23,44°K arasında gerçekleşebilir.",
+    "kind": "derived",
+    "source_ids": [
+      "src-noaa-eq",
+      "src-noaa-details"
+    ],
+    "provenance": "NOAA denklemleri + açık geometri çıkarımı; kaynaktan birebir alıntı değildir.",
+    "visual_ids": [
+      "diagram-solar-05"
+    ]
+  },
+  {
+    "id": "solar-06",
+    "title_tr": "Tarih bilinmiyorsa yüksek güneş",
+    "explanation_tr": "Günün saati bilinmese bile h yükseltisi |enlem| ≤ 113,44° − h gerekli koşulunu verir. Bu bir dış sınırdır, tahmin merkezi veya olasılık değildir.",
+    "kind": "derived",
+    "source_ids": [
+      "src-noaa-eq",
+      "src-noaa-details"
+    ],
+    "provenance": "NOAA denklemleri + açık geometri çıkarımı; kaynaktan birebir alıntı değildir.",
+    "visual_ids": [
+      "diagram-solar-06"
+    ]
+  },
+  {
+    "id": "solar-07",
+    "title_tr": "Yerel güneş öğlesi",
+    "explanation_tr": "Saatin 12 olması yerel güneş öğlesi demek değildir. Öğle meridyen geçişini dışarıdan bilmeden öğle formülünü etkinleştirme.",
+    "kind": "assumption",
+    "source_ids": [
+      "src-noaa-eq",
+      "src-noaa-details"
+    ],
+    "provenance": "NOAA denklemleri + açık geometri çıkarımı; kaynaktan birebir alıntı değildir.",
+    "visual_ids": [
+      "diagram-solar-07"
+    ]
+  },
+  {
+    "id": "solar-08",
+    "title_tr": "Öğle ve kuzeyde güneş",
+    "explanation_tr": "Yalnız yerel güneş öğlesi biliniyorsa kuzeydeki güneş için enlem = deklinasyon − (90° − h). Tropiklerde bu enlem pozitif de olabilir.",
+    "kind": "derived",
+    "source_ids": [
+      "src-noaa-eq",
+      "src-noaa-details"
+    ],
+    "provenance": "NOAA denklemleri + açık geometri çıkarımı; kaynaktan birebir alıntı değildir.",
+    "visual_ids": [
+      "diagram-solar-08"
+    ]
+  },
+  {
+    "id": "solar-09",
+    "title_tr": "Öğle ve güneyde güneş",
+    "explanation_tr": "Yalnız yerel güneş öğlesi biliniyorsa güneydeki güneş için enlem = deklinasyon + (90° − h). Tropiklerde sonuç negatif de olabilir.",
+    "kind": "derived",
+    "source_ids": [
+      "src-noaa-eq",
+      "src-noaa-details"
+    ],
+    "provenance": "NOAA denklemleri + açık geometri çıkarımı; kaynaktan birebir alıntı değildir.",
+    "visual_ids": [
+      "diagram-solar-09"
+    ]
+  },
+  {
+    "id": "solar-10",
+    "title_tr": "Kuzeyde güneş tek başına yarımküre değildir",
+    "explanation_tr": "Saat ve tarih bilinmiyorsa kuzeyde güneşten otomatik Güney Yarımküre sonucu çıkarma. Kuzeyde yaz sabahı/akşamı kuzey ufku tarafında güneş görülebilir.",
+    "kind": "limitation",
+    "source_ids": [
+      "src-noaa-eq",
+      "src-noaa-details"
+    ],
+    "provenance": "NOAA denklemleri + açık geometri çıkarımı; kaynaktan birebir alıntı değildir.",
+    "visual_ids": [
+      "diagram-solar-10"
+    ]
+  },
+  {
+    "id": "solar-11",
+    "title_tr": "Alçak güneş zayıf sinyaldir",
+    "explanation_tr": "Alçak güneş yüksek enlemden veya yalnız günün erken/geç saatinden kaynaklanabilir. Tek başına yüksek enlem kanıtı değildir.",
+    "kind": "limitation",
+    "source_ids": [
+      "src-noaa-eq",
+      "src-noaa-details"
+    ],
+    "provenance": "NOAA denklemleri + açık geometri çıkarımı; kaynaktan birebir alıntı değildir.",
+    "visual_ids": [
+      "diagram-solar-11"
+    ]
+  },
+  {
+    "id": "solar-12",
+    "title_tr": "Enlem boylam değildir",
+    "explanation_tr": "Bir güneş yükseltisi ve kaba yön, boylamı veya kıtayı belirlemez. Aynı enlem kuşağında birden çok kıta ve ülke bulunur.",
+    "kind": "limitation",
+    "source_ids": [
+      "src-noaa-eq",
+      "src-noaa-details"
+    ],
+    "provenance": "NOAA denklemleri + açık geometri çıkarımı; kaynaktan birebir alıntı değildir.",
+    "visual_ids": [
+      "diagram-solar-12"
+    ]
+  },
+  {
+    "id": "solar-13",
+    "title_tr": "Görüntü tarihi",
+    "explanation_tr": "Bugünün tarihi görüntünün tarihi değildir. Yalnız ay biliniyorsa tek günlük deklinasyonla dar bant üretme; bu araçta tarihi bilinmiyor bırak.",
+    "kind": "limitation",
+    "source_ids": [
+      "src-noaa-eq",
+      "src-noaa-details"
+    ],
+    "provenance": "NOAA denklemleri + açık geometri çıkarımı; kaynaktan birebir alıntı değildir.",
+    "visual_ids": [
+      "diagram-solar-13"
+    ]
+  },
+  {
+    "id": "solar-14",
+    "title_tr": "Hata payını açık tut",
+    "explanation_tr": "Yükselti hatası ve tarih belirsizliği bantları genişletir. Ufka yakın atmosfer kırılması ve dağlık ufuk ek hata üretir.",
+    "kind": "limitation",
+    "source_ids": [
+      "src-noaa-eq",
+      "src-noaa-details"
+    ],
+    "provenance": "NOAA denklemleri + açık geometri çıkarımı; kaynaktan birebir alıntı değildir.",
+    "visual_ids": [
+      "diagram-solar-14"
+    ]
+  }
+]

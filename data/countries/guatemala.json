@@ -1,0 +1,779 @@
+{
+  "country": {
+    "code": "GT",
+    "name_tr": "Guatemala",
+    "slug": "guatemala",
+    "region_group": "Amerika",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "gt-001",
+      "gt-002",
+      "gt-003",
+      "gt-004",
+      "gt-005",
+      "gt-006",
+      "gt-007",
+      "gt-008",
+      "gt-009",
+      "gt-010",
+      "gt-011",
+      "gt-012",
+      "gt-013",
+      "gt-014",
+      "gt-015",
+      "gt-016",
+      "gt-017",
+      "gt-018",
+      "gt-019",
+      "gt-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "adres",
+      "altyapi",
+      "direk",
+      "kamera",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "sokak",
+      "telefon",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "arac",
+      "dil",
+      "trafik_yonu"
+    ]
+  },
+  "observations": [
+    {
+      "id": "gt-001",
+      "country_code": "GT",
+      "category": "kamera",
+      "observation_tr": "Gri Street View aracında portbagaj ve yan aynalar belirgin olabilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Dominik Cumhuriyeti ve Laos araçlarının benzerliklerini dikkate al. Kamera metası görüntü nesline/tarihine bağlıdır; yeni kapsamada değişebilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gt"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/gt-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "kamera",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-gt-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gt-002",
+      "country_code": "GT",
+      "category": "levha",
+      "observation_tr": "Dur levhasında ALTO yazısı görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Meksika da kullanır; tek başına ayırmaz.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gt"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/gt-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-gt-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gt-003",
+      "country_code": "GT",
+      "category": "yol_cizgisi",
+      "observation_tr": "Beyaz dış çizgilerle tek sarı orta çizgi yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Meksika ile benzerlik gösterir; çizgiler çoğunlukla daha incedir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gt"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/gt-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-gt-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gt-004",
+      "country_code": "GT",
+      "category": "direk",
+      "observation_tr": "Direklerin altları pembe, yeşil veya iki renk birlikte boyanmış olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Her direkte bulunmasını bekleme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gt"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/gt-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-gt-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gt-005",
+      "country_code": "GT",
+      "category": "mimari",
+      "observation_tr": "Pastel boyalı evler, paslı sac çatılar ve açık renk çıplak duvar blokları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Mimariyi tek başına kesin kural olarak kullanma.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gt"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/gt-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-gt-005",
+        "commons-47138187"
+      ],
+      "visual_status": "teaching_diagram_plus_licensed_photo",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gt-006",
+      "country_code": "GT",
+      "category": "plaka",
+      "observation_tr": "Kısa plakalarda mavimsi veya sol yanda yeşilimsi iz görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Bulanıklık ve ışık renk algısını değiştirebilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gt"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/gt-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-gt-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gt-007",
+      "country_code": "GT",
+      "category": "peyzaj",
+      "observation_tr": "Çok düz ve yoğun tarımlı arazi Guatemala'nın güney kıyı ovasını destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güney",
+      "source_ids": [
+        "src-gt"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "HmBj",
+      "source_url": "https://www.plonkit.net/guatemala",
+      "source_item_sha256": "9ab3c1929290b22ccb65197677c7e393b2d4a78b73a1a2a0953a0b56525ebc7e",
+      "image": "assets/diagrams/gt-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "flat",
+        "labels": [
+          "yoğun tarımlı düz ova"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "source_example_location": {
+        "lat": 16.6546485,
+        "lon": -90.1707062,
+        "meaning_tr": "Yalnız kaynaktaki tek örnek konumu; dağılım haritası veya münhasır bölge sınırı değildir."
+      },
+      "visual_ids": [
+        "diagram-gt-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gt-008",
+      "country_code": "GT",
+      "category": "peyzaj",
+      "observation_tr": "Belirgin dağlık arazi ülkenin orta kuşağını destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Merkez",
+      "source_ids": [
+        "src-gt"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "rIJc",
+      "source_url": "https://www.plonkit.net/guatemala",
+      "source_item_sha256": "4d551883f1b8b644cc249653cfe8399cd988f2124412337537fcc0ce40687a95",
+      "image": "assets/diagrams/gt-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "orta kuşak dağları"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gt-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gt-009",
+      "country_code": "GT",
+      "category": "peyzaj",
+      "observation_tr": "Düzlüğün içinde hafif tepeler görülmesi, güneyin çok düz ovalarına karşı kuzeyi destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzey",
+      "source_ids": [
+        "src-gt"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "gNVA",
+      "source_url": "https://www.plonkit.net/guatemala",
+      "source_item_sha256": "9743fc8a5d568774cc428dc32053ae8b410ef98912576693b54331ba6e6cd674",
+      "image": "assets/diagrams/gt-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "grass",
+        "labels": [
+          "hafif dalgalı ova"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gt-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gt-010",
+      "country_code": "GT",
+      "category": "peyzaj",
+      "observation_tr": "Yağ palmiyesi plantasyonları güneybatı veya merkez dağlarının kuzeyini destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güneybatı / merkez kuzeyi",
+      "source_ids": [
+        "src-gt"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "urVz",
+      "source_url": "https://www.plonkit.net/guatemala",
+      "source_item_sha256": "ab995d6c210d7e9671750743da5e54ea008d439580b20ed44c63a4f21b62853a",
+      "image": "assets/diagrams/gt-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "palm",
+        "labels": [
+          "yağ palmiyesi sıraları"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gt-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gt-011",
+      "country_code": "GT",
+      "category": "direk",
+      "observation_tr": "Bütünüyle yeşil boyalı elektrik direkleri çoğunlukla güneydoğuda görülür; doğu ve kuzeydoğuda istisnalar vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güneydoğu",
+      "source_ids": [
+        "src-gt"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "wuun",
+      "source_url": "https://www.plonkit.net/guatemala",
+      "source_item_sha256": "84b74ce090ffe192ed7c6a60cc8894497e258fe02ca4ff6afffc4c51b4b2db4c",
+      "image": "assets/diagrams/gt-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pole_band",
+        "labels": [
+          "yeşil gövde"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gt-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gt-012",
+      "country_code": "GT",
+      "category": "adres",
+      "observation_tr": "Yeşil direkteki beyaz plakanın ilk iki karakteri yerel yol koduna bağlanabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gt"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "7t14",
+      "source_url": "https://www.plonkit.net/guatemala",
+      "source_item_sha256": "5aa85efe0b0fac47e65cfebaefafdefec2fa17b328f5af6a9e8438c096058de7",
+      "image": "assets/diagrams/gt-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "adres",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_label",
+        "labels": [
+          "ilk iki karakter",
+          "yol kodu"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gt-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gt-013",
+      "country_code": "GT",
+      "category": "telefon",
+      "observation_tr": "2 ile başlayan yerel telefon numaraları Guatemala City lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "region",
+      "region_tr": "Guatemala City",
+      "source_ids": [
+        "src-gt"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "VLvK",
+      "source_url": "https://www.plonkit.net/guatemala",
+      "source_item_sha256": "7f7643747dedddc7e97fe3bbd94acd63afce818a946aadf3c3632e1548b94f96",
+      "image": "assets/diagrams/gt-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "telefon",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "2…",
+          "Guatemala City"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gt-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gt-014",
+      "country_code": "GT",
+      "category": "telefon",
+      "observation_tr": "6 ile başlayan yerel telefon numaraları Guatemala ili lehinedir; 3, 4 ve 5 mobil grupları aynı bölgesel çıkarımı vermez.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "region",
+      "region_tr": "Guatemala ili",
+      "source_ids": [
+        "src-gt"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "acEC",
+      "source_url": "https://www.plonkit.net/guatemala",
+      "source_item_sha256": "9889a792b4db71ffe5bf828b276393704696feb1de75085088d2a31a0fec5624",
+      "image": "assets/diagrams/gt-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "telefon",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "6…",
+          "3 / 4 / 5 bölgesel değil"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gt-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gt-015",
+      "country_code": "GT",
+      "category": "peyzaj",
+      "observation_tr": "Dağlar ve volkanlarla çevrili iri göl Lago de Atitlán lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Atitlán",
+      "source_ids": [
+        "src-gt"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "hIlm",
+      "source_url": "https://www.plonkit.net/guatemala",
+      "source_item_sha256": "ea2cc59574b933e3f9c7395939f2efbb38f340bc2e120140b73d26a2b33a3f96",
+      "image": "assets/diagrams/gt-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "lake",
+        "labels": [
+          "dağlarla çevrili göl"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gt-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gt-016",
+      "country_code": "GT",
+      "category": "altyapi",
+      "observation_tr": "İki siyah çizgili küçük beyaz yol dikmeleri Quetzaltenango'nun kuzeydoğusundaki Yol 1 lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Yol 1 / Quetzaltenango",
+      "source_ids": [
+        "src-gt"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "QYdU",
+      "source_url": "https://www.plonkit.net/guatemala",
+      "source_item_sha256": "6b29d90572042c077438235a027cc4c231f93d92be2a2fd0f3ee1364df6f2e0d",
+      "image": "assets/diagrams/gt-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "bollard",
+        "labels": [
+          "beyaz",
+          "iki siyah çizgi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gt-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gt-017",
+      "country_code": "GT",
+      "category": "yol_numarasi",
+      "observation_tr": "Hafif dalgalı arazide tam kuzey-güney doğrultusu PET-11'in Las Pozas güneyini destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "PET-11",
+      "source_ids": [
+        "src-gt"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "eusx",
+      "source_url": "https://www.plonkit.net/guatemala",
+      "source_item_sha256": "49fcbd6b49c67dd58aacbe801eb371d79a06fae8ed2f8fba2cc30847ec3498de",
+      "image": "assets/diagrams/gt-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "axes",
+        "labels": [
+          "K–G doğrultusu",
+          "PET-11"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gt-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gt-018",
+      "country_code": "GT",
+      "category": "altyapi",
+      "observation_tr": "Beton kaplamalı bölünmüş yol Escuintla ile kıyı arasındaki CA9 lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "CA9",
+      "source_ids": [
+        "src-gt"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "lw5V",
+      "source_url": "https://www.plonkit.net/guatemala",
+      "source_item_sha256": "60d9fb8dde7532e8879b4105ba594a39b8720236e1be5c8949aeb593224d6804",
+      "image": "assets/diagrams/gt-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "road_bump",
+        "labels": [
+          "bölünmüş beton yol"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gt-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gt-019",
+      "country_code": "GT",
+      "category": "mimari",
+      "observation_tr": "Birden çok büyük Maya tapınağının bulunduğu trekker alanı Tikal lehinedir; başka arkeolojik alanlar da vardır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Tikal",
+      "source_ids": [
+        "src-gt"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "xmWF",
+      "source_url": "https://www.plonkit.net/guatemala",
+      "source_item_sha256": "97d3a0e65ea8078c63af38c9fe2bbdbab30427cac4a59fc8417517c63a7f7983",
+      "image": "assets/diagrams/gt-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "temple",
+        "labels": [
+          "basamaklı taş tapınaklar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gt-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gt-020",
+      "country_code": "GT",
+      "category": "sokak",
+      "observation_tr": "Beyaz dikdörtgen etiketteki electricista yazısı Guatemala City için yerel bir ayrıntı olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Guatemala City",
+      "source_ids": [
+        "src-gt"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Wu24",
+      "source_url": "https://www.plonkit.net/guatemala",
+      "source_item_sha256": "374238e9625d6545914a30078f2ce5dd51e6e9ee1fb6cf78547a345eaae70029",
+      "image": "assets/diagrams/gt-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "electricista"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gt-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

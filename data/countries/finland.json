@@ -1,0 +1,685 @@
+{
+  "country": {
+    "code": "FI",
+    "name_tr": "Finlandiya",
+    "slug": "finland",
+    "region_group": "Avrupa",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "fi-001",
+      "fi-002",
+      "fi-003",
+      "fi-004",
+      "fi-005",
+      "fi-006",
+      "fi-007",
+      "fi-008",
+      "fi-009",
+      "fi-010",
+      "fi-011",
+      "fi-012",
+      "fi-013",
+      "fi-014",
+      "fi-015",
+      "fi-016",
+      "fi-017",
+      "fi-018",
+      "fi-019",
+      "fi-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "dil",
+      "direk",
+      "kamera",
+      "levha",
+      "peyzaj",
+      "plaka",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "mimari",
+      "sokak",
+      "telefon",
+      "trafik_yonu"
+    ]
+  },
+  "observations": [
+    {
+      "id": "fi-001",
+      "country_code": "FI",
+      "category": "dil",
+      "observation_tr": "Sokak adları tie veya katu ile bitebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "İsveççe isimler de bulunabilir; tek bir özel ada aşırı güvenme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fi"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/fi-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-fi-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fi-002",
+      "country_code": "FI",
+      "category": "levha",
+      "observation_tr": "Kırmızı çerçeveli sarı uyarı levhasının en dışında ince sarı hat bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "İsveç ile ayrımda yararlıdır; görüntü çözünürlüğü yetersizse kullanma.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fi"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/fi-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-fi-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fi-003",
+      "country_code": "FI",
+      "category": "levha",
+      "observation_tr": "Yön levhaları mavi zemin, beyaz yazı ve beyaz ok taşır.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Başka ülkelerde de mavi yön levhaları vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fi"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/fi-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-fi-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fi-004",
+      "country_code": "FI",
+      "category": "altyapi",
+      "observation_tr": "Uzun siyah-beyaz yol dikmelerinde önde dikdörtgen, arkada iki nokta reflektör görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Şekil ve reflektör yerleşimini birlikte kontrol et.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fi"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/fi-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-fi-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fi-005",
+      "country_code": "FI",
+      "category": "levha",
+      "observation_tr": "Yaya levhalarında beş geçiş şeridi bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Norveç’te nadiren beş şerit görülebilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fi"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/fi-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-fi-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fi-006",
+      "country_code": "FI",
+      "category": "yol_cizgisi",
+      "observation_tr": "Eski görüntülerde sarı orta çizgiler; yenilerde daha çok beyaz çizgiler görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Görüntü yılı önemlidir; sarı çizgi zorunlu değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fi"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/fi-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-fi-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fi-007",
+      "country_code": "FI",
+      "category": "plaka",
+      "observation_tr": "Beyaz ön/arka plakalar Avrupa’daki birçok örnekten kısa olabilir; solda mavi şerit bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Åland’da tamamen beyaz, mavi yazılı farklı plakalar bulunabilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fi-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/fi-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-fi-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fi-008",
+      "country_code": "FI",
+      "category": "yol_cizgisi",
+      "observation_tr": "Anakarada kenar çizgileri varsa çoğunlukla sürekli beyazdır.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Åland’da kesik kenar çizgileri görülebilir; görüntü ve bakım istisnaları hesaba katılmalı.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fi-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/fi-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-fi-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fi-009",
+      "country_code": "FI",
+      "category": "altyapi",
+      "observation_tr": "Turuncu kar direğinin tepesine yakın dar beyaz reflektör bandı bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Norveç ve İsveç’teki benzer direklerle bant yüksekliğini karşılaştır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fi-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/fi-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-fi-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fi-010",
+      "country_code": "FI",
+      "category": "dil",
+      "observation_tr": "Fince kelimelerde çift ünlüler ve ä/ö harfleri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Estonca da benzerdir; Estoncadaki õ ve ü ek ayrım sağlayabilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fi-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/fi-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-fi-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fi-011",
+      "country_code": "FI",
+      "category": "direk",
+      "observation_tr": "Ahşap direklerde lamba kolu tepeye yakın iki bağlantıyla sabitlenmiş olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "İsveç’te de çift bağlantı vardır; kolun yüksekliği ve biçimi farklı olabilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fi-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/fi-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-fi-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fi-012",
+      "country_code": "FI",
+      "category": "levha",
+      "observation_tr": "Levha direklerinde mavi-beyaz işaretleme bantları bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "İsveç ve Estonya’da benzer renkler vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fi-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/fi-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-fi-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fi-013",
+      "country_code": "FI",
+      "category": "peyzaj",
+      "observation_tr": "Beyaz gövdeli huşlar ve çamların bulunduğu boreal ormanlar sık görülür.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "İskandinavya ve başka kuzey bölgelerinde ortaktır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fi-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/fi-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-fi-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fi-014",
+      "country_code": "FI",
+      "category": "kamera",
+      "observation_tr": "Bazı üçüncü nesil görüntülerde belirgin sonbahar renkleri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Bu mevsim ipucu ikinci ve dördüncü nesle taşınamaz; tek başına ülke belirlemez.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fi-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/fi-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "kamera",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-fi-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fi-015",
+      "country_code": "FI",
+      "category": "yol_numarasi",
+      "observation_tr": "Üç-dört haneli bölgesel yol numarasının ilk hanesi genellikle güneyde 1'den kuzeyde 9'a ilerler.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-fi"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "lvu5",
+      "source_url": "https://www.plonkit.net/finland",
+      "source_item_sha256": "3e9405a7382989300704caa5343184bfef9253e8d18c58f5b5c906165ef9b7bf",
+      "image": "assets/diagrams/fi-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "güney 1 → kuzey 9"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-fi-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fi-016",
+      "country_code": "FI",
+      "category": "altyapi",
+      "observation_tr": "İki uzun reflektörlü kar direkleri Lapland ana yollarında 2023 ve sonrası çekimlerde görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Lapland",
+      "source_ids": [
+        "src-fi"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Aq7N",
+      "source_url": "https://www.plonkit.net/finland",
+      "source_item_sha256": "bd2b9ca4ff06dcd44c77e8de435d352d3b71193ce73b6cc14701a2a678ff3677",
+      "image": "assets/diagrams/fi-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "bollard",
+        "labels": [
+          "iki uzun reflektör",
+          "2023+"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-fi-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fi-017",
+      "country_code": "FI",
+      "category": "peyzaj",
+      "observation_tr": "Tarım alanları batı ve güney kıyılarına yakın kuşakta daha yoğundur.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Batı / güney kıyısı",
+      "source_ids": [
+        "src-fi"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "myrR",
+      "source_url": "https://www.plonkit.net/finland",
+      "source_item_sha256": "9fc85690cdc8d65abc0f718a9fe5289424be4d3434b4566fa065ae8a260e6b47",
+      "image": "assets/diagrams/fi-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "field",
+        "labels": [
+          "kıyı yakınında tarla"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-fi-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fi-018",
+      "country_code": "FI",
+      "category": "dil",
+      "observation_tr": "Fince-İsveççe çift dilli yer adları güney veya batı kıyısını destekler; iç bölgeye doğrudan taşınmaz.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güney / batı kıyısı",
+      "source_ids": [
+        "src-fi"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "zivD",
+      "source_url": "https://www.plonkit.net/finland",
+      "source_item_sha256": "6967f1419a0855a3ab73d50c8caab95ddbd3039cf4cd6475740a811d9b758c04",
+      "image": "assets/diagrams/fi-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "Suomi",
+          "Svenska"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-fi-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fi-019",
+      "country_code": "FI",
+      "category": "altyapi",
+      "observation_tr": "Kızıl asfalt ve kesikli dış çizgiler birlikte Åland yollarını destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Åland",
+      "source_ids": [
+        "src-fi"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "EIZt",
+      "source_url": "https://www.plonkit.net/finland",
+      "source_item_sha256": "234aeb2df92a523fbb979bab7a047486a01d2e4bf7f9f227d2f60516ae2dced5",
+      "image": "assets/diagrams/fi-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "road_red",
+        "labels": [
+          "kızıl asfalt",
+          "kesikli kenar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-fi-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "fi-020",
+      "country_code": "FI",
+      "category": "plaka",
+      "observation_tr": "Kısa, mavi yazılı beyaz ve sol AB bandı olmayan plakalar Åland lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "region",
+      "region_tr": "Åland",
+      "source_ids": [
+        "src-fi"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "RwDU",
+      "source_url": "https://www.plonkit.net/finland",
+      "source_item_sha256": "82b3f5c11e466c4a2ce02d560b411d84c0eec4601a83b5438cc3be52374ea143",
+      "image": "assets/diagrams/fi-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "plate_bands",
+        "labels": [
+          "kısa beyaz",
+          "mavi yazı",
+          "AB bandı yok"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-fi-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

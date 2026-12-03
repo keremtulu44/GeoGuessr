@@ -1,0 +1,422 @@
+[
+  {
+    "country_code": "JP",
+    "compare_with": [
+      "KR",
+      "TW",
+      "CH"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "KR",
+    "compare_with": [
+      "JP",
+      "TW"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "TW",
+    "compare_with": [
+      "KR",
+      "JP",
+      "MY"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "TR",
+    "compare_with": [
+      "GR",
+      "RO",
+      "IT"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "TH",
+    "compare_with": [
+      "KH",
+      "LK",
+      "MY"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "KH",
+    "compare_with": [
+      "TH",
+      "PH"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "MY",
+    "compare_with": [
+      "ID",
+      "TH"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "ID",
+    "compare_with": [
+      "MY",
+      "PH",
+      "LK"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "PH",
+    "compare_with": [
+      "ID",
+      "TH",
+      "KH"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "IN",
+    "compare_with": [
+      "LK",
+      "TH"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "LK",
+    "compare_with": [
+      "IN",
+      "TH",
+      "KE"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "MN",
+    "compare_with": [
+      "RU",
+      "KE"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "US",
+    "compare_with": [
+      "CA",
+      "MX"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "CA",
+    "compare_with": [
+      "US"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "MX",
+    "compare_with": [
+      "GT",
+      "CO"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "GT",
+    "compare_with": [
+      "MX",
+      "CO"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "BR",
+    "compare_with": [
+      "CO",
+      "AR",
+      "EC"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "AR",
+    "compare_with": [
+      "UY",
+      "CL",
+      "BO"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "CL",
+    "compare_with": [
+      "AR",
+      "PE",
+      "EC"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "PE",
+    "compare_with": [
+      "BO",
+      "CO",
+      "CL"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "BO",
+    "compare_with": [
+      "PE",
+      "AR"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "CO",
+    "compare_with": [
+      "EC",
+      "PE",
+      "MX"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "EC",
+    "compare_with": [
+      "CO",
+      "PE",
+      "CL"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "UY",
+    "compare_with": [
+      "AR",
+      "BR"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "GB",
+    "compare_with": [
+      "IE",
+      "AU"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "IE",
+    "compare_with": [
+      "GB"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "FR",
+    "compare_with": [
+      "BE",
+      "ES"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "ES",
+    "compare_with": [
+      "PT",
+      "FR",
+      "IT"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "PT",
+    "compare_with": [
+      "ES",
+      "BR"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "IT",
+    "compare_with": [
+      "ES",
+      "GR",
+      "AT"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "DE",
+    "compare_with": [
+      "AT",
+      "CH"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "NL",
+    "compare_with": [
+      "BE",
+      "DE"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "BE",
+    "compare_with": [
+      "NL",
+      "FR"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "CH",
+    "compare_with": [
+      "AT",
+      "DE",
+      "JP"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "AT",
+    "compare_with": [
+      "DE",
+      "CH",
+      "IT"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "DK",
+    "compare_with": [
+      "SE",
+      "NO",
+      "PL"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "NO",
+    "compare_with": [
+      "SE",
+      "FI",
+      "DK"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "SE",
+    "compare_with": [
+      "NO",
+      "FI",
+      "DK"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "FI",
+    "compare_with": [
+      "SE",
+      "NO"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "PL",
+    "compare_with": [
+      "CZ",
+      "HU",
+      "RO"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "CZ",
+    "compare_with": [
+      "PL",
+      "HU"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "RO",
+    "compare_with": [
+      "HU",
+      "TR"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "HU",
+    "compare_with": [
+      "RO",
+      "CZ"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "GR",
+    "compare_with": [
+      "TR",
+      "IT"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "ZA",
+    "compare_with": [
+      "AU",
+      "KE"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "KE",
+    "compare_with": [
+      "ZA",
+      "LK",
+      "MN"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "AU",
+    "compare_with": [
+      "NZ",
+      "ZA",
+      "GB"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "NZ",
+    "compare_with": [
+      "AU"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "RU",
+    "compare_with": [
+      "UA",
+      "MN"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  },
+  {
+    "country_code": "UA",
+    "compare_with": [
+      "RU",
+      "PL"
+    ],
+    "relation": "learning_comparison_not_geographic_adjacency"
+  }
+]

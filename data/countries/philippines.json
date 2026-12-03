@@ -1,0 +1,771 @@
+{
+  "country": {
+    "code": "PH",
+    "name_tr": "Filipinler",
+    "slug": "philippines",
+    "region_group": "Asya",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "ph-001",
+      "ph-002",
+      "ph-003",
+      "ph-004",
+      "ph-005",
+      "ph-006",
+      "ph-007",
+      "ph-008",
+      "ph-009",
+      "ph-010",
+      "ph-011",
+      "ph-012",
+      "ph-013",
+      "ph-014",
+      "ph-015",
+      "ph-016",
+      "ph-017",
+      "ph-018",
+      "ph-019",
+      "ph-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "adres",
+      "altyapi",
+      "dil",
+      "direk",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "telefon",
+      "trafik_yonu",
+      "yol_cizgisi"
+    ],
+    "missing_categories": [
+      "arac",
+      "kamera",
+      "levha",
+      "sokak",
+      "yol_numarasi"
+    ]
+  },
+  "observations": [
+    {
+      "id": "ph-001",
+      "country_code": "PH",
+      "category": "trafik_yonu",
+      "observation_tr": "Trafik sağdan akar.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Endonezya ve Malezya ile ayrımda yardımcıdır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ph"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ph-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "trafik_yonu",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ph-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ph-002",
+      "country_code": "PH",
+      "category": "altyapi",
+      "observation_tr": "Beton panelli yollar çok yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Tayland ve Vietnam’da da benzer yollar vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ph"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ph-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ph-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ph-003",
+      "country_code": "PH",
+      "category": "direk",
+      "observation_tr": "Sekizgen metal elektrik direkleri görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Bangladeş ve Malezya’nın bazı kesimlerinde de bulunur.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ph"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ph-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ph-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ph-004",
+      "country_code": "PH",
+      "category": "dil",
+      "observation_tr": "Yol ve işletme tabelalarında İngilizce sık görülür.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "İngilizce tek başına ülkeye özgü değildir; yerel adlarla birleştir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ph"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ph-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ph-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ph-005",
+      "country_code": "PH",
+      "category": "yol_cizgisi",
+      "observation_tr": "Sarı ve beyaz orta çizgiler aynı yol üzerinde birlikte görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Tek bir çizgi parçasından kesin ülke ayrımı yapma.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ph"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ph-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ph-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ph-006",
+      "country_code": "PH",
+      "category": "altyapi",
+      "observation_tr": "Uzun, kare kesitli sarı kilometre taşları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Endonezya’daki yola açılı taşlarla karıştırma; taşın biçimini de incele.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ph"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/ph-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-ph-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ph-007",
+      "country_code": "PH",
+      "category": "adres",
+      "observation_tr": "Direkteki siyah veya beyaz kutuda bulunan üç harf yerel belediye adını kısaltabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ph"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "QPqh",
+      "source_url": "https://www.plonkit.net/philippines",
+      "source_item_sha256": "286a9f8bb2b01d73c66395899bef38ae160dd4d35bd352072372920587ac1269",
+      "image": "assets/diagrams/ph-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "adres",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_label",
+        "labels": [
+          "üç harfli belediye kodu"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ph-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ph-008",
+      "country_code": "PH",
+      "category": "telefon",
+      "observation_tr": "Sabit hatlarda baştaki 0'ı alan kodu izler; 09 ile başlayan mobil numara bölge belirlemez.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ph"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "f897",
+      "source_url": "https://www.plonkit.net/philippines",
+      "source_item_sha256": "8a187f215bb8d047eef7534c2521d64979751cb52aff4bdf219e462d5f04a50e",
+      "image": "assets/diagrams/ph-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "telefon",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "0 + alan kodu",
+          "09 mobil"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ph-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ph-009",
+      "country_code": "PH",
+      "category": "plaka",
+      "observation_tr": "Motosiklet plakasındaki renkli bandın üstte veya altta oluşu kuzey-güney ayrımında yardımcı olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-ph"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "3TK5",
+      "source_url": "https://www.plonkit.net/philippines",
+      "source_item_sha256": "cde884bdb658a036026458ac969c7a178d10d97850be2795f2a0598ea0d3e080",
+      "image": "assets/diagrams/ph-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "plate_bands",
+        "labels": [
+          "kuzey: üst bant",
+          "güney: alt bant"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ph-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ph-010",
+      "country_code": "PH",
+      "category": "peyzaj",
+      "observation_tr": "Çamlı ve nispeten kuru dağ yamaçları Kuzey Luzon lehinedir; Mindanao'nun yüksek kesimleri benzer görünebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzey Luzon",
+      "source_ids": [
+        "src-ph"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "40U4",
+      "source_url": "https://www.plonkit.net/philippines",
+      "source_item_sha256": "fbb16b6d0670114c91b2a90bd3c4ee05e765c16c9302b2341afb61265c76ace7",
+      "image": "assets/diagrams/ph-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain_forest",
+        "labels": [
+          "çamlı dağ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ph-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ph-011",
+      "country_code": "PH",
+      "category": "peyzaj",
+      "observation_tr": "Mısır tarlaları özellikle Kuzey Luzon ve Mindanao'yu destekleyebilir; ülkenin başka yerlerinde de yetişir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Luzon / Mindanao",
+      "source_ids": [
+        "src-ph"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "9hUv",
+      "source_url": "https://www.plonkit.net/philippines",
+      "source_item_sha256": "36708bc4413a56428803d89b5089135eda0b1ff752253ab08719c0dc2d634649",
+      "image": "assets/diagrams/ph-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "field",
+        "labels": [
+          "mısır sıraları"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ph-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ph-012",
+      "country_code": "PH",
+      "category": "peyzaj",
+      "observation_tr": "Yağ palmiyesi plantasyonları Filipinler içinde Mindanao lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Mindanao",
+      "source_ids": [
+        "src-ph"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "2ctB",
+      "source_url": "https://www.plonkit.net/philippines",
+      "source_item_sha256": "ab3265f8487d0378ce65457aaac490aa9bb8f86ad3df481f8179b82d56a4c838",
+      "image": "assets/diagrams/ph-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "palm",
+        "labels": [
+          "yağ palmiyesi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ph-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ph-013",
+      "country_code": "PH",
+      "category": "peyzaj",
+      "observation_tr": "Geniş şeker kamışı alanları Negros ve Panay adalarını destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Negros / Panay",
+      "source_ids": [
+        "src-ph"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "GaHP",
+      "source_url": "https://www.plonkit.net/philippines",
+      "source_item_sha256": "c90eeabb510fb39d5e85b5c923ee00b347d65972209407d1268f94786e07b567",
+      "image": "assets/diagrams/ph-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "field",
+        "labels": [
+          "şeker kamışı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ph-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ph-014",
+      "country_code": "PH",
+      "category": "peyzaj",
+      "observation_tr": "Ananas plantasyonları özellikle Mindanao lehine bir tarımsal ipucudur.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Mindanao",
+      "source_ids": [
+        "src-ph"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "lS7l",
+      "source_url": "https://www.plonkit.net/philippines",
+      "source_item_sha256": "664fe36567182f31710d0c2ed8af76acfe1561d026dd5a88e236a27b3d6f1576",
+      "image": "assets/diagrams/ph-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "pineapple",
+        "labels": [
+          "ananas sıraları"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ph-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ph-015",
+      "country_code": "PH",
+      "category": "peyzaj",
+      "observation_tr": "Büyük muz plantasyonları orta ve güney Mindanao lehinedir; tek tük yabani muz ağacı bu çıkarıma yetmez.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Orta / güney Mindanao",
+      "source_ids": [
+        "src-ph"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "2cMP",
+      "source_url": "https://www.plonkit.net/philippines",
+      "source_item_sha256": "4f6f478d54e4a8bcf658ca51ded314b731f82390c094a0bd1d4199a5bd77dab0",
+      "image": "assets/diagrams/ph-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "banana",
+        "labels": [
+          "plantasyon ≠ tek bitki"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ph-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ph-016",
+      "country_code": "PH",
+      "category": "peyzaj",
+      "observation_tr": "Açık gövdeli ve tepe kısmında parçalı yapraklı albizia ağaçları özellikle orta-doğu Mindanao'da görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Mindanao",
+      "source_ids": [
+        "src-ph"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "YkcX",
+      "source_url": "https://www.plonkit.net/philippines",
+      "source_item_sha256": "33cc0c16de42e2f64517dcfe01f14a1691610155ddd8a6f80fb6b56f15e0bc3d",
+      "image": "assets/diagrams/ph-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "trees",
+        "labels": [
+          "açık gövde",
+          "yüksek taç"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ph-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ph-017",
+      "country_code": "PH",
+      "category": "mimari",
+      "observation_tr": "Elmas desenli örme bambu duvarlar ülkenin güney yarısını destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güney yarı",
+      "source_ids": [
+        "src-ph"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ZiXa",
+      "source_url": "https://www.plonkit.net/philippines",
+      "source_item_sha256": "2fbbf0668e8d54e01af0b4ca65015726095193b55f477c9cf9fda65d9c8123da",
+      "image": "assets/diagrams/ph-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "woven",
+        "labels": [
+          "elmas örgü"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ph-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ph-018",
+      "country_code": "PH",
+      "category": "mimari",
+      "observation_tr": "Çapraz örgülü sawali duvarları Palawan ve kuzey yarı lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Palawan / kuzey",
+      "source_ids": [
+        "src-ph"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "XOvY",
+      "source_url": "https://www.plonkit.net/philippines",
+      "source_item_sha256": "b1edcb6ccd643c9a05998086b3724e7e50f781d55e353be995bebe48498d5f59",
+      "image": "assets/diagrams/ph-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "woven",
+        "labels": [
+          "çapraz örgü"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ph-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ph-019",
+      "country_code": "PH",
+      "category": "altyapi",
+      "observation_tr": "Sarı-siyah şeritli beton bariyerler Cordillera bölgesini destekler.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Cordillera",
+      "source_ids": [
+        "src-ph"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "qoLR",
+      "source_url": "https://www.plonkit.net/philippines",
+      "source_item_sha256": "8ce09112cadbafc5954e11648a48a5534d85448b42c17a5510544b4aa07e339c",
+      "image": "assets/diagrams/ph-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "barrier",
+        "labels": [
+          "sarı",
+          "siyah"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ph-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "ph-020",
+      "country_code": "PH",
+      "category": "altyapi",
+      "observation_tr": "Tekrarlanan üç siyah çizgili beyaz bariyerler Luzon'un güneyindeki Bicol lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Bicol",
+      "source_ids": [
+        "src-ph"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "yYbQ",
+      "source_url": "https://www.plonkit.net/philippines",
+      "source_item_sha256": "a4b9e5bc54770afa25f9331237c2f210727cdf2f5ba335b10c529ec0503347a7",
+      "image": "assets/diagrams/ph-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "barrier",
+        "labels": [
+          "beyaz",
+          "üç siyah çizgi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-ph-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

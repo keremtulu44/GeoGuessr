@@ -1,0 +1,1013 @@
+[
+  {
+    "id": "src-jp",
+    "title": "Plonk It — japan",
+    "url": "https://www.plonkit.net/japan",
+    "type": "text_guide",
+    "access_method": "page_chunk_0",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-05-12T00:00:00.000Z",
+      "sha256": "15dbd4294c3e55eb6cc92196bc8598766f6da034425973ba9064ef562bc68616",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-kr",
+    "title": "Plonk It — south-korea",
+    "url": "https://www.plonkit.net/south-korea",
+    "type": "text_guide",
+    "access_method": "page_chunk_0",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-10-30T00:00:00.000Z",
+      "sha256": "17bebd358b30770a5bb6ecc5957864e9a15f643214c769881f34fe6d77bde5cd",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-tw",
+    "title": "Plonk It — taiwan",
+    "url": "https://www.plonkit.net/taiwan",
+    "type": "text_guide",
+    "access_method": "page_chunk_0",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-11-16T00:00:00.000Z",
+      "sha256": "ad260e62318974723a30243d3a3c5ba14a2c3ba35c5fca61673ff8a793cc3f74",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-tr",
+    "title": "Plonk It — turkey",
+    "url": "https://www.plonkit.net/turkey",
+    "type": "text_guide",
+    "access_method": "page_chunk_0",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-09-15T00:00:00.000Z",
+      "sha256": "ea8312f449bcb24613a72552f46015a058f8ed087f47a100c2a672f501212814",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-th",
+    "title": "Plonk It — thailand",
+    "url": "https://www.plonkit.net/thailand",
+    "type": "text_guide",
+    "access_method": "page_chunk_0",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-08-15T00:00:00.000Z",
+      "sha256": "14d5d22f5c88de18867072fa1f68fb12d45be39188afdc44783829f56c782370",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-kh",
+    "title": "Plonk It — cambodia",
+    "url": "https://www.plonkit.net/cambodia",
+    "type": "text_guide",
+    "access_method": "page_chunk_0",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-07-04T00:00:00.000Z",
+      "sha256": "8df914ce8dc464644810fe718b4e39bf634786beaeaac563bbef427a563c73ff",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-my",
+    "title": "Plonk It — malaysia",
+    "url": "https://www.plonkit.net/malaysia",
+    "type": "text_guide",
+    "access_method": "page_chunk_0",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-08-27T00:00:00.000Z",
+      "sha256": "799b9b31748f7ab9b7873a1a44473da95c2a0558e9e35d40a0c127f0f7feec2e",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-id",
+    "title": "Plonk It — indonesia",
+    "url": "https://www.plonkit.net/indonesia",
+    "type": "text_guide",
+    "access_method": "page_chunk_0",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-08-15T00:00:00.000Z",
+      "sha256": "56d025d120394591e68b4e2d2f6a0634cabbba4a837432cb396d5396e27720d7",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-ph",
+    "title": "Plonk It — philippines",
+    "url": "https://www.plonkit.net/philippines",
+    "type": "text_guide",
+    "access_method": "page_chunk_0",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-03-27T00:00:00.000Z",
+      "sha256": "47d33652f18eec6bba1961e7beb685dd0c11adeecd71a10a2eb08d0a18ef61a7",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-in",
+    "title": "Plonk It — india",
+    "url": "https://www.plonkit.net/india",
+    "type": "text_guide",
+    "access_method": "page_chunk_0",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-11-18T00:00:00.000Z",
+      "sha256": "5b84555cbcd87659f5e40284be5e4399d9935f4de1513c8276e6c5ba25c2e7d7",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-lk",
+    "title": "Plonk It — sri-lanka",
+    "url": "https://www.plonkit.net/sri-lanka",
+    "type": "text_guide",
+    "access_method": "page_chunk_0",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-03-02T00:00:00.000Z",
+      "sha256": "2d1d028f2772449182a0da714a2514ab2e65aed7157a01cadbd357de82dcf160",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-mn",
+    "title": "Plonk It — mongolia",
+    "url": "https://www.plonkit.net/mongolia",
+    "type": "text_guide",
+    "access_method": "page_chunk_0",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-03-02T00:00:00.000Z",
+      "sha256": "f7f011ec3e8345819fa30ce76587ec29d72306e06549bd5628ed424cf5da6072",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-us",
+    "title": "Plonk It — united-states",
+    "url": "https://www.plonkit.net/united-states",
+    "type": "text_guide",
+    "access_method": "page_chunk_0",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-07-28T00:00:00.000Z",
+      "sha256": "8396d9c7cf19f2a5270aef36677ce000241d5bb20d11821dcc0702c3d85e5bb9",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-ca",
+    "title": "Plonk It — canada",
+    "url": "https://www.plonkit.net/canada",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-11-22T00:00:00.000Z",
+      "sha256": "6178ce96ef3a15409354d6ef66d1fb48ea9bd098aadaf7c2f41ba956c76fa9f8",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-mx",
+    "title": "Plonk It — mexico",
+    "url": "https://www.plonkit.net/mexico",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-10-25T00:00:00.000Z",
+      "sha256": "50c807c9983676895cae32979f83b08b55bca4b4bf007ca265154aa18eba00ca",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-gt",
+    "title": "Plonk It — guatemala",
+    "url": "https://www.plonkit.net/guatemala",
+    "type": "text_guide",
+    "access_method": "page_chunk_0",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-05-02T00:00:00.000Z",
+      "sha256": "895fa428be539c20dfa56c666db171ec5f29a148fd8a2f999836dd1c4b93e098",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-br",
+    "title": "Plonk It — brazil",
+    "url": "https://www.plonkit.net/brazil",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-11-30T00:00:00.000Z",
+      "sha256": "a6fa33211bfc40399f8c1be636fbe2c9f6e0cd6f8546782ad249f55a5d2fddef",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-ar",
+    "title": "Plonk It — argentina",
+    "url": "https://www.plonkit.net/argentina",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-08-08T00:00:00.000Z",
+      "sha256": "5452149aeebc0b9a11801179ea71ce5af5f712fad2bdc496c6b72949e1e682c2",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-cl",
+    "title": "Plonk It — chile",
+    "url": "https://www.plonkit.net/chile",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-06-03T00:00:00.000Z",
+      "sha256": "6c153dedffaa99f1367bfc4a19f9dde4e046d09281f5b43d65c143eb17c48a8c",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-pe",
+    "title": "Plonk It — peru",
+    "url": "https://www.plonkit.net/peru",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-06-23T00:00:00.000Z",
+      "sha256": "9ce2b652ff63e68b1e6ddc96bbfb4539d5f54b53a2801a48cdf71625fe4a11df",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-bo",
+    "title": "Plonk It — bolivia",
+    "url": "https://www.plonkit.net/bolivia",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2025-12-02T00:00:00.000Z",
+      "sha256": "fa46c2469a0eae790571cc0bb59676259e97868dd5bb36b1ecdc74786d58cf21",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-co",
+    "title": "Plonk It — colombia",
+    "url": "https://www.plonkit.net/colombia",
+    "type": "text_guide",
+    "access_method": "page_chunk_0",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-08-15T00:00:00.000Z",
+      "sha256": "2e789777d5d36060e772ce1972ff6def337a194dd1fde8896e7cb17458daa7bb",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-ec",
+    "title": "Plonk It — ecuador",
+    "url": "https://www.plonkit.net/ecuador",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-03-27T00:00:00.000Z",
+      "sha256": "b6c94f875464169b8ed87d56d862e61a7d7c0be4941b9ae3ce242d83eca69331",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-uy",
+    "title": "Plonk It — uruguay",
+    "url": "https://www.plonkit.net/uruguay",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-10-29T00:00:00.000Z",
+      "sha256": "66ec5ac7a442f9ec9a1e79b9a7df31578ed5415ea5990c14c2b5ecbae8a727e8",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-gb",
+    "title": "Plonk It — united-kingdom",
+    "url": "https://www.plonkit.net/united-kingdom",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-05-02T00:00:00.000Z",
+      "sha256": "c87aaa78fa70783cc2be523ccb679d6f1bc5788ee7b653d96beed4d4a25f67df",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-ie",
+    "title": "Plonk It — ireland",
+    "url": "https://www.plonkit.net/ireland",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-07-04T00:00:00.000Z",
+      "sha256": "5697858bf2a30c7c945fbec1ee68e4236c9f5e4653625388263c28ebbcacbc08",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-fr",
+    "title": "Plonk It — france",
+    "url": "https://www.plonkit.net/france",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-08-25T00:00:00.000Z",
+      "sha256": "3c147bb9e22e1e7d1dc0ab029f37ea6a31c47e5bf727cf97bc58ae4a7ae5c211",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-es",
+    "title": "Plonk It — spain",
+    "url": "https://www.plonkit.net/spain",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-05-03T00:00:00.000Z",
+      "sha256": "76d170fc459fb2c6cce4399d6334cbce44f3906171131457733a045e57ce5f3a",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-pt",
+    "title": "Plonk It — portugal",
+    "url": "https://www.plonkit.net/portugal",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-06-20T00:00:00.000Z",
+      "sha256": "2ad6b52758ff064600e900bac7a8f574fcac2b042c0beeca3330eaf64ef5d5cb",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-it",
+    "title": "Plonk It — italy",
+    "url": "https://www.plonkit.net/italy",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-08-29T00:00:00.000Z",
+      "sha256": "75362d115f91f0d317694be32318ea18603c7352cffbe33f512a4c9bc4840ce3",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-de",
+    "title": "Plonk It — germany",
+    "url": "https://www.plonkit.net/germany",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-08-17T00:00:00.000Z",
+      "sha256": "5241347cfeded8a46da603f9c54b213bcb6e35128ccfaae7afafd292415ae061",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-nl",
+    "title": "Plonk It — netherlands",
+    "url": "https://www.plonkit.net/netherlands",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2025-12-14T00:00:00.000Z",
+      "sha256": "aa97951e27efa0b920340d8027b89a5a23ee3c8186a5241be788f29387c442ed",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-be",
+    "title": "Plonk It — belgium",
+    "url": "https://www.plonkit.net/belgium",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2025-11-19T00:00:00.000Z",
+      "sha256": "5ed24586814f7b4a5ac133841c7ed57e19cd7e94070fc81088b6ff810f8fa23f",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-ch",
+    "title": "Plonk It — switzerland",
+    "url": "https://www.plonkit.net/switzerland",
+    "type": "text_guide",
+    "access_method": "page_chunk_0",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2025-11-08T00:00:00.000Z",
+      "sha256": "b57f5d38a0d2bc812e22d4d7501d71f03919d7388c6baac6cd65e6262032573c",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-at",
+    "title": "Plonk It — austria",
+    "url": "https://www.plonkit.net/austria",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-07-10T00:00:00.000Z",
+      "sha256": "ac48f5943457026986903ba857b4ee62cb9d9132bb52fd008d5c9681a31b8ea6",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-dk",
+    "title": "Plonk It — denmark",
+    "url": "https://www.plonkit.net/denmark",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-03-02T00:00:00.000Z",
+      "sha256": "5341181c19da1d0a6e6751e4206b4cd37b1b7dd501a04dc47d8567e9c99acb27",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-no",
+    "title": "Plonk It — norway",
+    "url": "https://www.plonkit.net/norway",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-06-18T00:00:00.000Z",
+      "sha256": "3e8374bffccb10da5b6f348118348ebbe1c782cd0e04c9bad3a3e0d98a7b7788",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-se",
+    "title": "Plonk It — sweden",
+    "url": "https://www.plonkit.net/sweden",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-06-01T00:00:00.000Z",
+      "sha256": "5e091b2c6408cd4835da62509c58a5590e638bb9b687c458872fbb761700e89d",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-fi",
+    "title": "Plonk It — finland",
+    "url": "https://www.plonkit.net/finland",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-08-08T00:00:00.000Z",
+      "sha256": "0eea6f52e4f57b3209e76b605089ea0bfee199ca53eb29d3723a2eb70cac6770",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-pl",
+    "title": "Plonk It — poland",
+    "url": "https://www.plonkit.net/poland",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-08-15T00:00:00.000Z",
+      "sha256": "858a87590db0182d850a9f5ef0aaa8d0d350754a44a81617aae7d982f4b4565d",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-cz",
+    "title": "Plonk It — czechia",
+    "url": "https://www.plonkit.net/czechia",
+    "type": "text_guide",
+    "access_method": "page_chunk_0",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-11-05T00:00:00.000Z",
+      "sha256": "e6fab79239d6064a6c30e1e7e1c56cce438a934de0382a8ced5afd6ad2980b75",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-ro",
+    "title": "Plonk It — romania",
+    "url": "https://www.plonkit.net/romania",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-07-16T00:00:00.000Z",
+      "sha256": "7b6f8d074e685745951cb0d71d550991a681b434d0e476450195487a94e73b2b",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-hu",
+    "title": "Plonk It — hungary",
+    "url": "https://www.plonkit.net/hungary",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2025-12-27T00:00:00.000Z",
+      "sha256": "61da7d90a64c8803b3190e5ded49cd0c13d6dd1a56bbb67df7b0da33d3c4bffe",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-gr",
+    "title": "Plonk It — greece",
+    "url": "https://www.plonkit.net/greece",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2025-12-31T00:00:00.000Z",
+      "sha256": "ccae6a45415528bf1b6af23a1e662667c9c512e3a913ff69379829a8ba55330d",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-za",
+    "title": "Plonk It — south-africa",
+    "url": "https://www.plonkit.net/south-africa",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-10-25T00:00:00.000Z",
+      "sha256": "08dbc8de892e18a1f81cc9d8395288bec26c41643bd975d66b5025ceb8ce0777",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-ke",
+    "title": "Plonk It — kenya",
+    "url": "https://www.plonkit.net/kenya",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-11-05T00:00:00.000Z",
+      "sha256": "f4988bf3c32d475ae605981132c1d98243cf3eb84f48ffc0362a2ab96083f172",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-au",
+    "title": "Plonk It — australia",
+    "url": "https://www.plonkit.net/australia",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-08-09T00:00:00.000Z",
+      "sha256": "50ef4610547b2440afefb448763313f03aa8680b0b1b767e375bf9c4650a4e7a",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-nz",
+    "title": "Plonk It — new-zealand",
+    "url": "https://www.plonkit.net/new-zealand",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-08-02T00:00:00.000Z",
+      "sha256": "4a30d60049157a0a1053e75f8a68c368b9dbcf34e0b5ab1e1bc2e14265f1296a",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-ru",
+    "title": "Plonk It — russia",
+    "url": "https://www.plonkit.net/russia",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-10-25T00:00:00.000Z",
+      "sha256": "a74ce0b11edcb3ead70bfd801d1d98db57c30fbcc8340484a7f082191393e589",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-ua",
+    "title": "Plonk It — ukraine",
+    "url": "https://www.plonkit.net/ukraine",
+    "type": "text_guide",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Yalnız okunan ülke tanıma bölümleri ve belirtilen kısa bölgesel notlar; rehberin tamamı taranmadı.",
+    "independent_source_group": "plonkit",
+    "reuse_note": "Kısa olgular Türkçe yeniden yazıldı; kaynak görselleri ve rehber metni kopyalanmadı.",
+    "current_text_fetch": {
+      "date": "2026-12-02",
+      "method": "Public country page embedded JSON; no screenshots downloaded",
+      "guide_updated_at": "2026-10-25T00:00:00.000Z",
+      "sha256": "86df41d9f3bee77cb0ef6132d6076521d8ebc361141fdb17b290e71d29ee713b",
+      "note_tr": "Yeni maddeler ilgili kaynak düğümlerinden yeniden yazıldı. Eski kayıtların tamamına bağımsız ikinci kaynak doğrulaması yapılmış sayılmaz."
+    }
+  },
+  {
+    "id": "src-co-address",
+    "title": "Kolombiya adres türleri ve kısaltmaları",
+    "url": "https://www.sistemamatriculas.gov.co/ayuda/direccciones.pdf",
+    "type": "text_reference",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "independent_source_group": "colombia-government",
+    "coverage_note": "Yalnız ilgili kısa gözlemleri destekler; bütün profil doğrulanmış değildir."
+  },
+  {
+    "id": "src-co-medellin",
+    "title": "Medellín Eje de Nomenclatura",
+    "url": "https://www.medellin.gov.co/giscatalogacion/srv/api/records/abd4de65-ded9-428d-b903-ff5f87465880",
+    "type": "text_reference",
+    "access_method": "page_and_search_excerpt",
+    "accessed_on": "2026-12-02",
+    "independent_source_group": "medellin-government",
+    "coverage_note": "Yalnız ilgili kısa gözlemleri destekler; bütün profil doğrulanmış değildir."
+  },
+  {
+    "id": "src-no-deep",
+    "title": "Norveç temel tanıma bölümü",
+    "url": "https://www.plonkit.net/norway",
+    "type": "text_reference",
+    "access_method": "page_chunk_0",
+    "accessed_on": "2026-12-02",
+    "independent_source_group": "plonkit",
+    "coverage_note": "Yalnız ilgili kısa gözlemleri destekler; bütün profil doğrulanmış değildir."
+  },
+  {
+    "id": "src-fi-deep",
+    "title": "Finlandiya temel tanıma bölümü",
+    "url": "https://www.plonkit.net/finland",
+    "type": "text_reference",
+    "access_method": "page_chunk_0",
+    "accessed_on": "2026-12-02",
+    "independent_source_group": "plonkit",
+    "coverage_note": "Yalnız ilgili kısa gözlemleri destekler; bütün profil doğrulanmış değildir."
+  },
+  {
+    "id": "src-id-deep",
+    "title": "Endonezya bölgesel ipuçları",
+    "url": "https://www.plonkit.net/indonesia",
+    "type": "text_reference",
+    "access_method": "page_chunk_1",
+    "accessed_on": "2026-12-02",
+    "independent_source_group": "plonkit",
+    "coverage_note": "Yalnız ilgili kısa gözlemleri destekler; bütün profil doğrulanmış değildir."
+  },
+  {
+    "id": "src-tr-deep",
+    "title": "Türkiye bölgesel ipuçları",
+    "url": "https://www.plonkit.net/turkey",
+    "type": "text_reference",
+    "access_method": "page_chunk_1",
+    "accessed_on": "2026-12-02",
+    "independent_source_group": "plonkit",
+    "coverage_note": "Yalnız ilgili kısa gözlemleri destekler; bütün profil doğrulanmış değildir."
+  },
+  {
+    "id": "src-co-nomenclature",
+    "title": "Nomenclatura urbana — Kolombiya bölümü",
+    "url": "https://es.wikipedia.org/wiki/Nomenclatura_urbana",
+    "type": "text_reference",
+    "access_method": "search_excerpt",
+    "accessed_on": "2026-12-02",
+    "independent_source_group": "wikipedia",
+    "coverage_note": "Yalnız ilgili kısa gözlemleri destekler; bütün profil doğrulanmış değildir."
+  },
+  {
+    "id": "src-noaa-eq",
+    "title": "NOAA — General Solar Position Calculations",
+    "url": "https://gml.noaa.gov/grad/solcalc/solareqns.PDF",
+    "type": "technical_reference",
+    "access_method": "page",
+    "independent_source_group": "noaa",
+    "accessed_on": "2026-12-02"
+  },
+  {
+    "id": "src-noaa-details",
+    "title": "NOAA — Solar Calculation Details",
+    "url": "https://gml.noaa.gov/grad/solcalc/calcdetails.html",
+    "type": "technical_reference",
+    "access_method": "page",
+    "independent_source_group": "noaa",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "NOAA hesaplayıcısı artık aktif bakım almıyor; model yaklaşık ve atmosferik etkiler değişken."
+  },
+  {
+    "id": "src-natural-earth",
+    "title": "Natural Earth 1:110m Admin 0 countries",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson",
+    "type": "geographic_geometry",
+    "access_method": "downloaded_file",
+    "independent_source_group": "natural-earth",
+    "accessed_on": "2026-12-02",
+    "sha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+    "license_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "license": "Public domain"
+  },
+  {
+    "id": "src-co-bogota",
+    "title": "Archivo de Bogotá — Nomenclatura de las calles",
+    "url": "https://archivobogota.secretariageneral.gov.co/noticias/nomenclatura-las-calles-0",
+    "type": "official_reference",
+    "access_method": "search_excerpt",
+    "independent_source_group": "bogota-government",
+    "accessed_on": "2026-12-02",
+    "coverage_note": "Bogotá örneği; Carrera kısaltmaları Cra/K/Kra açıkça anlatılır. Ülke genelinde münhasırlık göstermez."
+  }
+]

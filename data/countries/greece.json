@@ -1,0 +1,764 @@
+{
+  "country": {
+    "code": "GR",
+    "name_tr": "Yunanistan",
+    "slug": "greece",
+    "region_group": "Avrupa",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "gr-001",
+      "gr-002",
+      "gr-003",
+      "gr-004",
+      "gr-005",
+      "gr-006",
+      "gr-007",
+      "gr-008",
+      "gr-009",
+      "gr-010",
+      "gr-011",
+      "gr-012",
+      "gr-013",
+      "gr-014",
+      "gr-015",
+      "gr-016",
+      "gr-017",
+      "gr-018",
+      "gr-019",
+      "gr-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "arac",
+      "dil",
+      "direk",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "sokak",
+      "telefon",
+      "yol_cizgisi"
+    ],
+    "missing_categories": [
+      "adres",
+      "kamera",
+      "trafik_yonu",
+      "yol_numarasi"
+    ]
+  },
+  "observations": [
+    {
+      "id": "gr-001",
+      "country_code": "GR",
+      "category": "dil",
+      "observation_tr": "Yön levhalarında Yunanca yer adları sarı, Latin harfli karşılıkları beyaz yazılabilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Her yerel levha iki dilli olmayabilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gr"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/gr-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-gr-001"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gr-002",
+      "country_code": "GR",
+      "category": "yol_cizgisi",
+      "observation_tr": "Solmuş beyaz çift sürekli orta çizgi yaygın bir görüntüdür.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Başka ülkelerde de çift beyaz çizgi vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gr"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/gr-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-gr-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gr-003",
+      "country_code": "GR",
+      "category": "levha",
+      "observation_tr": "Uyarı levhalarında kırmızı kenar ve sarı zemin bulunur.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Kuzey Avrupa’da da benzer renkler vardır; dil ve çevreyle birleştir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gr"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/gr-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-gr-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gr-004",
+      "country_code": "GR",
+      "category": "levha",
+      "observation_tr": "Siyah zemin üzerinde beyaz viraj okları bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "İtalya, Arnavutluk ve başka ülkelerle ortaktır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gr"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/gr-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-gr-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gr-005",
+      "country_code": "GR",
+      "category": "sokak",
+      "observation_tr": "Yol kenarında küçük kaide üzerinde minyatür kilise biçimli anıtlar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "Anıtın biçimini netleştir; her sahnede bulunmaz.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gr"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/gr-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "sokak",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-gr-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gr-006",
+      "country_code": "GR",
+      "category": "mimari",
+      "observation_tr": "Açık renk çok katlı binalarda cephe boyunca birleşik balkonlar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Beyaz-mavi ada mimarisi ülkenin tamamına genellenmez.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gr"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/gr-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-gr-006",
+        "commons-79001325"
+      ],
+      "visual_status": "teaching_diagram_plus_licensed_photo",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gr-007",
+      "country_code": "GR",
+      "category": "plaka",
+      "observation_tr": "Beyaz plaka yaygındır; taksiler sarı plaka taşıyabilir ve sol AB bandı her eski plakada bulunmayabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "rFeU",
+      "source_url": "https://www.plonkit.net/greece",
+      "source_item_sha256": "5e1beac9b86c5af344b56344eaaee2aefddf634682cae8372aeabc8472c460df",
+      "image": "assets/diagrams/gr-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "plate_bands",
+        "labels": [
+          "özel beyaz",
+          "taksi sarı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gr-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gr-008",
+      "country_code": "GR",
+      "category": "direk",
+      "observation_tr": "Uzun ve koyu kahverengi ahşap elektrik direkleri sık görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "iK1n",
+      "source_url": "https://www.plonkit.net/greece",
+      "source_item_sha256": "f015ed97ff9bcb932dca0c2b855b7a06782a015b45b6ae78acc265c0c8d821b5",
+      "image": "assets/diagrams/gr-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_wood",
+        "labels": [
+          "uzun koyu ahşap"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gr-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gr-009",
+      "country_code": "GR",
+      "category": "direk",
+      "observation_tr": "Arpı andıran metal direk üstü taşıyıcısı Yunanistan-Kıbrıs karşılaştırmasında yararlıdır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "stIX",
+      "source_url": "https://www.plonkit.net/greece",
+      "source_item_sha256": "51f13ce847a446befc12462d9b0cf92f8db2ddde05902b937d4a6d50ae8fc49f",
+      "image": "assets/diagrams/gr-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_harp",
+        "labels": [
+          "arp biçimli metal üst"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gr-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gr-010",
+      "country_code": "GR",
+      "category": "direk",
+      "observation_tr": "Yan yana beş dikey izolatör direğe veya metal taşıyıcıya takılı olabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "9EGM",
+      "source_url": "https://www.plonkit.net/greece",
+      "source_item_sha256": "c5f8da6bd7a0fc1b58e3138762f6df8d9bfc1e1c09ccf66d0ea54a0f568fc967",
+      "image": "assets/diagrams/gr-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "direk",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pole_insulator",
+        "labels": [
+          "beş dikey izolatör"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gr-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gr-011",
+      "country_code": "GR",
+      "category": "arac",
+      "observation_tr": "Sarı gövdeli taksiler Atina lehinedir; Yunanistan genelindeki sarı plakayla karıştırılmaz.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Atina",
+      "source_ids": [
+        "src-gr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "EurJ",
+      "source_url": "https://www.plonkit.net/greece",
+      "source_item_sha256": "2a2c67aeaa07183e32d3cde4aa2b7e3ee913f70950ca8945e715ee66a6a6add1",
+      "image": "assets/diagrams/gr-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "arac",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "vehicle",
+        "labels": [
+          "sarı taksi gövdesi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gr-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gr-012",
+      "country_code": "GR",
+      "category": "yol_cizgisi",
+      "observation_tr": "Sarı yol çizgileri de görülebilir; tüm yol çizgilerinin beyaz olması zorunlu değildir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "W9N2",
+      "source_url": "https://www.plonkit.net/greece",
+      "source_item_sha256": "e4a7e833287cce2704048b387de9ba4cad5c2adf2ca39056f10f42931fe64eef",
+      "image": "assets/diagrams/gr-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "road_yellow_dashes",
+        "labels": [
+          "sarı çizgi varyantı"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gr-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gr-013",
+      "country_code": "GR",
+      "category": "altyapi",
+      "observation_tr": "Kama biçimli yol dikmesinde kareye yakın kırmızı ön ve beyaz arka reflektör görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "P33J",
+      "source_url": "https://www.plonkit.net/greece",
+      "source_item_sha256": "9abf6292739c1d4ac9881d65419ec1e4b26046005f8e549a7db095f07333ef10",
+      "image": "assets/diagrams/gr-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "bollard",
+        "labels": [
+          "kareye yakın",
+          "kırmızı ön"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gr-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gr-014",
+      "country_code": "GR",
+      "category": "dil",
+      "observation_tr": "Yunan alfabesindeki α, θ, ξ ve ψ biçimleri Latin veya Kiril yazısından ayrılabilir; tek belirsiz karakterle karar verilmez.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Pz7M",
+      "source_url": "https://www.plonkit.net/greece",
+      "source_item_sha256": "9d7284a14e40bcae0acdca70a682e7820157bb542f1e1a19143cd824d31b9ce7",
+      "image": "assets/diagrams/gr-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "α  θ  ξ  ψ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gr-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gr-015",
+      "country_code": "GR",
+      "category": "levha",
+      "observation_tr": "Yerleşim levhasının üstünde ve altında kalın yatay mavi şerit bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "ui2d",
+      "source_url": "https://www.plonkit.net/greece",
+      "source_item_sha256": "e603c888b5dabf286d1f6c70c6915d29bd1699c3ea35c9a670e413f4a4f049fe",
+      "image": "assets/diagrams/gr-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sign",
+        "labels": [
+          "beyaz",
+          "üst-alt mavi şerit"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gr-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gr-016",
+      "country_code": "GR",
+      "category": "altyapi",
+      "observation_tr": "Mavi kilometre işaretinde km hem Latin hem Yunan harfleriyle yazılabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "2vBM",
+      "source_url": "https://www.plonkit.net/greece",
+      "source_item_sha256": "08fc87716531002dc18067f112893984ef758309cad020927254ac0e10fc3f18",
+      "image": "assets/diagrams/gr-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "waystone",
+        "labels": [
+          "km",
+          "χλμ"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gr-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gr-017",
+      "country_code": "GR",
+      "category": "levha",
+      "observation_tr": "Yaya levhasında zebra çizgileri yerine iki yatay noktalı çizgi bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "9dRJ",
+      "source_url": "https://www.plonkit.net/greece",
+      "source_item_sha256": "e53f751fd2e7da2b73a5b414faad42312734d305bc32706b7bf9af8e0bd4f53b",
+      "image": "assets/diagrams/gr-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "pedestrian",
+        "labels": [
+          "iki noktalı yatay çizgi"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gr-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gr-018",
+      "country_code": "GR",
+      "category": "telefon",
+      "observation_tr": "Coğrafi sabit hat kodları 2 ile başlar; devamındaki bir-üç rakam yerel alanı daraltabilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama. Numara taşınması, kayıt yeri, eski-yeni düzen ve çekim tarihi yanıltabilir; okunamayan kodu tahmin etme.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-gr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "4veg",
+      "source_url": "https://www.plonkit.net/greece",
+      "source_item_sha256": "abe4cf8cf0674924a93a4039aed7c6f65a2195d18b57ce34ef54e39eabbf195b",
+      "image": "assets/diagrams/gr-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "telefon",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "sequence",
+        "labels": [
+          "2 + bölgesel rakamlar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gr-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gr-019",
+      "country_code": "GR",
+      "category": "mimari",
+      "observation_tr": "Tümüyle beyaz duvarlar ve mavi kapı-kepenkler özellikle merkez Kiklad adalarını destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kikladlar",
+      "source_ids": [
+        "src-gr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "gZjk",
+      "source_url": "https://www.plonkit.net/greece",
+      "source_item_sha256": "9f85fc879adb5f8791998ba381e601da20421de40cf2ea6315a1e8fbbde78b92",
+      "image": "assets/diagrams/gr-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "house_roof",
+        "labels": [
+          "beyaz duvar",
+          "mavi kepenk"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gr-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "gr-020",
+      "country_code": "GR",
+      "category": "peyzaj",
+      "observation_tr": "Zeytin plantasyonları özellikle Girit ve güney Peloponez kıyı bölgelerini destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Girit / güney Peloponez",
+      "source_ids": [
+        "src-gr"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "czh8",
+      "source_url": "https://www.plonkit.net/greece",
+      "source_item_sha256": "1aa6403175ebde66c4ac1af4273f211643cd752eeea5b0e47cd363aff57b64b5",
+      "image": "assets/diagrams/gr-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "olive",
+        "labels": [
+          "zeytin sıraları"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-gr-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

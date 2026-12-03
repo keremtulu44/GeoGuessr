@@ -1,0 +1,706 @@
+{
+  "country": {
+    "code": "NO",
+    "name_tr": "Norveç",
+    "slug": "norway",
+    "region_group": "Avrupa",
+    "selection_rank": null,
+    "selection_basis": "Dengeli öğrenme seti; ölçülmüş çıkma sıklığı sıralaması değildir.",
+    "clue_ids": [
+      "no-001",
+      "no-002",
+      "no-003",
+      "no-004",
+      "no-005",
+      "no-006",
+      "no-007",
+      "no-008",
+      "no-009",
+      "no-010",
+      "no-011",
+      "no-012",
+      "no-013",
+      "no-014",
+      "no-015",
+      "no-016",
+      "no-017",
+      "no-018",
+      "no-019",
+      "no-020"
+    ],
+    "video_enrichment_status": "pending",
+    "independent_crosscheck_status": "pending",
+    "available_categories": [
+      "altyapi",
+      "dil",
+      "levha",
+      "mimari",
+      "peyzaj",
+      "plaka",
+      "yol_cizgisi",
+      "yol_numarasi"
+    ],
+    "missing_categories": [
+      "adres",
+      "arac",
+      "direk",
+      "kamera",
+      "sokak",
+      "telefon",
+      "trafik_yonu"
+    ]
+  },
+  "observations": [
+    {
+      "id": "no-001",
+      "country_code": "NO",
+      "category": "peyzaj",
+      "observation_tr": "Dağlar ve kıyıda fiyortlar yaygındır.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Ülkenin tamamı dağlık değildir; benzer sahneler başka ülkelerde de vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-no"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/no-001.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-no-001",
+        "commons-44276581"
+      ],
+      "visual_status": "teaching_diagram_plus_licensed_photo",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "no-002",
+      "country_code": "NO",
+      "category": "mimari",
+      "observation_tr": "Ahşap kırmızı veya siyah evler sık görülür.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "İsveç ve Finlandiya’da da kırmızı ahşap evler vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-no"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/no-002.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "mimari",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-no-002"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "no-003",
+      "country_code": "NO",
+      "category": "levha",
+      "observation_tr": "Yön levhaları sarı zemin ve siyah çerçeve taşıyabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Yol numarası kutularının rengi yol sınıfına göre değişir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-no"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/no-003.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-no-003"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "no-004",
+      "country_code": "NO",
+      "category": "levha",
+      "observation_tr": "Dar yollarda mavi zemin üzerinde büyük beyaz M levhaları bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "İsveç’te de vardır; yazı biçimi farklı olabilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-no"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/no-004.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-no-004"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "no-005",
+      "country_code": "NO",
+      "category": "levha",
+      "observation_tr": "Şehir içindeki bazı beyaz levhalarda Sone yazısı bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Yalnız tek bir sözcüğe dayalı kesin eleme yapma.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-no"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/no-005.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-no-005"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "no-006",
+      "country_code": "NO",
+      "category": "dil",
+      "observation_tr": "Sokak adlarında vei, veien, gate veya gata sonları görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "İsveççe benzer sonlar kullanır; birden fazla adı kontrol et.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-no"
+      ],
+      "review_status": "single_source",
+      "image": "assets/diagrams/no-006.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Gözlemin net ve yerel olduğundan emin ol."
+      ],
+      "source_check": "inherited_baseline_not_rechecked",
+      "visual_ids": [
+        "diagram-no-006"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "no-007",
+      "country_code": "NO",
+      "category": "plaka",
+      "observation_tr": "Ticari araç ve kamyonetlerde yeşil plakalar görülebilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Başka ülkelerde elektrikli araçlar da yeşil plaka taşır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-no-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/no-007.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "plaka",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-no-007"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "no-008",
+      "country_code": "NO",
+      "category": "yol_cizgisi",
+      "observation_tr": "Büyük yollarda turuncuya çalan sarı orta çizgiler; küçük yollarda uzun kesik beyaz kenar çizgileri bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "guclu",
+      "caveat_tr": "İsveç ve Finlandiya ile ayrımda yararlı; her yolda iki özellik bir arada bulunmaz.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-no-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/no-008.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_cizgisi",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-no-008"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "no-009",
+      "country_code": "NO",
+      "category": "dil",
+      "observation_tr": "Norveççede Æ, Ø ve Å harfleri kullanılır.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Danca da aynı üç harfi kullanır; tek harfle ülke ayırma.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-no-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/no-009.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-no-009"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "no-010",
+      "country_code": "NO",
+      "category": "altyapi",
+      "observation_tr": "İnce kıvrık yol dikmesinin reflektörü siyah paralelkenar alan içinde olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Dikmenin tüm gövde ve reflektör biçimini karşılaştır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-no-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/no-010.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-no-010"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "no-011",
+      "country_code": "NO",
+      "category": "altyapi",
+      "observation_tr": "Turuncu kar direğinde dar beyaz reflektör çoğunlukla orta bölümde bulunabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Finlandiya’da üstte ince bant; İsveç’te daha yukarıda daha geniş bant görülebilir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-no-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/no-011.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-no-011"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "no-012",
+      "country_code": "NO",
+      "category": "altyapi",
+      "observation_tr": "Metal bariyerleri taşıyan destekler ahşap olabilir.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Bu özellik İsveç ve Finlandiya’da daha az yaygın; yokluğu eleme değildir.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-no-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/no-012.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "altyapi",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-no-012"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "no-013",
+      "country_code": "NO",
+      "category": "levha",
+      "observation_tr": "Yaya levhasındaki insan genellikle sade çizilir ve dört geçiş şeridi bulunur.",
+      "effect": "supports_candidate",
+      "strength": "destekleyici",
+      "caveat_tr": "Beş şeritli veya daha ayrıntılı figürlü varyantlar da vardır.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-no-deep"
+      ],
+      "review_status": "single_source",
+      "source_check": "read_this_iteration",
+      "image": "assets/diagrams/no-013.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "levha",
+      "prerequisites_tr": [
+        "Yazıyı veya biçimi net gör; yerel sabit işaret olduğundan emin ol."
+      ],
+      "visual_ids": [
+        "diagram-no-013"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "no-014",
+      "country_code": "NO",
+      "category": "yol_numarasi",
+      "observation_tr": "Yol numarasının ilk hanesi bölgesel olabilir; tek ve iki haneli uzun yolların istisnaları vardır.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "country",
+      "region_tr": null,
+      "source_ids": [
+        "src-no"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "HrQE",
+      "source_url": "https://www.plonkit.net/norway",
+      "source_item_sha256": "19ade562aba9912e08e2acfaab5955d5bacd60c48d4784657894b78788e33084",
+      "image": "assets/diagrams/no-014.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "yol_numarasi",
+      "prerequisites_tr": [
+        "Özelliği net gör; en az bir farklı aileden kontrolle destekle."
+      ],
+      "visual_recipe": {
+        "kind": "code",
+        "labels": [
+          "ilk hane bölgesel",
+          "uzun yol istisnası"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "source_example_location": {
+        "lat": 59.1490125,
+        "lon": 7.5378803,
+        "meaning_tr": "Yalnız kaynaktaki tek örnek konumu; dağılım haritası veya münhasır bölge sınırı değildir."
+      },
+      "visual_ids": [
+        "diagram-no-014"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "no-015",
+      "country_code": "NO",
+      "category": "dil",
+      "observation_tr": "Sámi çift dilli yer adları, Á ve Đ harfleriyle birlikte kuzey bölgeleri destekleyebilir.",
+      "effect": "supports_candidate",
+      "strength": "orta",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Kuzey",
+      "source_ids": [
+        "src-no"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "4foM",
+      "source_url": "https://www.plonkit.net/norway",
+      "source_item_sha256": "0961b36f3aed2dfef3df03edbe805866ab13dcea0c16c06613ad7c366985c833",
+      "image": "assets/diagrams/no-015.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "dil",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "glyph",
+        "labels": [
+          "Á  Đ",
+          "Sámi çift ad"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-no-015"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "no-016",
+      "country_code": "NO",
+      "category": "peyzaj",
+      "observation_tr": "Uzun gövdeden çıkan geniş parçalı yapraklı kartal eğreltisi özellikle güney lehinedir; diğer eğreltiler kuzeyde de vardır.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Güney",
+      "source_ids": [
+        "src-no"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "HfAL",
+      "source_url": "https://www.plonkit.net/norway",
+      "source_item_sha256": "22977e50bbfc54844cace1490dee59b0119fb1d1b96501a6a76091bbf93a4d8a",
+      "image": "assets/diagrams/no-016.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "fern",
+        "labels": [
+          "parçalı geniş yaprak"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "source_example_location": {
+        "lat": 69.9525234,
+        "lon": 19.5216485,
+        "meaning_tr": "Yalnız kaynaktaki tek örnek konumu; dağılım haritası veya münhasır bölge sınırı değildir."
+      },
+      "visual_ids": [
+        "diagram-no-016"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "no-017",
+      "country_code": "NO",
+      "category": "peyzaj",
+      "observation_tr": "Geniş düz-dalgalı tarım alanı ve uzaktaki yuvarlak ormanlı tepeler Oslo çevresi lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Oslo çevresi",
+      "source_ids": [
+        "src-no"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "7dqj",
+      "source_url": "https://www.plonkit.net/norway",
+      "source_item_sha256": "735e5d0583b6606652827e1d37a37a6851be06f95bd73aef7726f460ce0d51be",
+      "image": "assets/diagrams/no-017.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "field",
+        "labels": [
+          "geniş tarla",
+          "yuvarlak ormanlı tepe"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-no-017"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "no-018",
+      "country_code": "NO",
+      "category": "peyzaj",
+      "observation_tr": "Tarlaların dik ve düzensiz tepeler üzerine yayılması Trondheim çevresi lehinedir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Trondheim",
+      "source_ids": [
+        "src-no"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Leu7",
+      "source_url": "https://www.plonkit.net/norway",
+      "source_item_sha256": "19312010c64035aa09869bc2ee731a8296cc14c96dfc48eefbc96b83017941d5",
+      "image": "assets/diagrams/no-018.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "field",
+        "labels": [
+          "dik yamaçta tarlalar"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-no-018"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "no-019",
+      "country_code": "NO",
+      "category": "peyzaj",
+      "observation_tr": "Açık otlak ve iri yuvarlak taşlardan duvarlar Stavanger'ın güneyini destekler.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Stavanger güneyi",
+      "source_ids": [
+        "src-no"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "0DaH",
+      "source_url": "https://www.plonkit.net/norway",
+      "source_item_sha256": "e55ee0378eb59f139d12cf80cddc38316805e837acbaa6ad13027ce499fe3712",
+      "image": "assets/diagrams/no-019.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "wall",
+        "labels": [
+          "iri yuvarlak taş",
+          "açık otlak"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-no-019"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    },
+    {
+      "id": "no-020",
+      "country_code": "NO",
+      "category": "peyzaj",
+      "observation_tr": "Ağaçların az olduğu sivri ve kayalık dağlar Lofoten adaları lehine olabilir.",
+      "effect": "supports_candidate",
+      "strength": "zayif",
+      "caveat_tr": "Destekleyici örüntüdür; başka ülkelerde veya başka bölgelerde benzeri bulunabilir. Birbirine bağlı ayrıntıları bağımsız kanıt gibi toplama.",
+      "scope": "region",
+      "region_tr": "Lofoten",
+      "source_ids": [
+        "src-no"
+      ],
+      "review_status": "single_source",
+      "source_check": "source_item_text_checked_this_iteration",
+      "source_item_id": "Iw1G",
+      "source_url": "https://www.plonkit.net/norway",
+      "source_item_sha256": "c9aa9ca45228446f9f5eee5e73c889eb6929a7c22463e40e70aa83151e927375",
+      "image": "assets/diagrams/no-020.svg",
+      "video_timestamp": null,
+      "updated_on": "2026-12-02",
+      "evidence_family": "peyzaj",
+      "prerequisites_tr": [
+        "Özelliği net gör; yerel tabela ve çevre bağlamını doğrula.",
+        "Ülke doğrulanmadan yerel bölge ipucunu ülke eleme kuralı yapma."
+      ],
+      "visual_recipe": {
+        "kind": "mountain",
+        "labels": [
+          "sivri çıplak kayalık"
+        ]
+      },
+      "collection_batch": "balanced-645",
+      "visual_ids": [
+        "diagram-no-020"
+      ],
+      "visual_status": "teaching_diagram",
+      "visual_evidence_note_tr": "Açıklayıcı şema vardır. Şema fotoğraf veya coğrafi sıklık kanıtı değildir. Varsa lisanslı örnek fotoğraf ayrıca etiketlenir."
+    }
+  ]
+}

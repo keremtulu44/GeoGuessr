@@ -1,0 +1,402 @@
+[
+  {
+    "country_code": "JP",
+    "url": "https://www.plonkit.net/japan",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-05-12T00:00:00.000Z",
+    "sha256": "15dbd4294c3e55eb6cc92196bc8598766f6da034425973ba9064ef562bc68616",
+    "new_observations": 12
+  },
+  {
+    "country_code": "KR",
+    "url": "https://www.plonkit.net/south-korea",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-10-30T00:00:00.000Z",
+    "sha256": "17bebd358b30770a5bb6ecc5957864e9a15f643214c769881f34fe6d77bde5cd",
+    "new_observations": 11
+  },
+  {
+    "country_code": "TW",
+    "url": "https://www.plonkit.net/taiwan",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-11-16T00:00:00.000Z",
+    "sha256": "ad260e62318974723a30243d3a3c5ba14a2c3ba35c5fca61673ff8a793cc3f74",
+    "new_observations": 12
+  },
+  {
+    "country_code": "TR",
+    "url": "https://www.plonkit.net/turkey",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-09-15T00:00:00.000Z",
+    "sha256": "ea8312f449bcb24613a72552f46015a058f8ed087f47a100c2a672f501212814",
+    "new_observations": 0
+  },
+  {
+    "country_code": "TH",
+    "url": "https://www.plonkit.net/thailand",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-08-15T00:00:00.000Z",
+    "sha256": "14d5d22f5c88de18867072fa1f68fb12d45be39188afdc44783829f56c782370",
+    "new_observations": 14
+  },
+  {
+    "country_code": "KH",
+    "url": "https://www.plonkit.net/cambodia",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-07-04T00:00:00.000Z",
+    "sha256": "8df914ce8dc464644810fe718b4e39bf634786beaeaac563bbef427a563c73ff",
+    "new_observations": 14
+  },
+  {
+    "country_code": "MY",
+    "url": "https://www.plonkit.net/malaysia",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-08-27T00:00:00.000Z",
+    "sha256": "799b9b31748f7ab9b7873a1a44473da95c2a0558e9e35d40a0c127f0f7feec2e",
+    "new_observations": 14
+  },
+  {
+    "country_code": "ID",
+    "url": "https://www.plonkit.net/indonesia",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-08-15T00:00:00.000Z",
+    "sha256": "56d025d120394591e68b4e2d2f6a0634cabbba4a837432cb396d5396e27720d7",
+    "new_observations": 0
+  },
+  {
+    "country_code": "PH",
+    "url": "https://www.plonkit.net/philippines",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-03-27T00:00:00.000Z",
+    "sha256": "47d33652f18eec6bba1961e7beb685dd0c11adeecd71a10a2eb08d0a18ef61a7",
+    "new_observations": 14
+  },
+  {
+    "country_code": "IN",
+    "url": "https://www.plonkit.net/india",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-11-18T00:00:00.000Z",
+    "sha256": "5b84555cbcd87659f5e40284be5e4399d9935f4de1513c8276e6c5ba25c2e7d7",
+    "new_observations": 14
+  },
+  {
+    "country_code": "LK",
+    "url": "https://www.plonkit.net/sri-lanka",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-03-02T00:00:00.000Z",
+    "sha256": "2d1d028f2772449182a0da714a2514ab2e65aed7157a01cadbd357de82dcf160",
+    "new_observations": 14
+  },
+  {
+    "country_code": "MN",
+    "url": "https://www.plonkit.net/mongolia",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-03-02T00:00:00.000Z",
+    "sha256": "f7f011ec3e8345819fa30ce76587ec29d72306e06549bd5628ed424cf5da6072",
+    "new_observations": 14
+  },
+  {
+    "country_code": "US",
+    "url": "https://www.plonkit.net/united-states",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-07-28T00:00:00.000Z",
+    "sha256": "8396d9c7cf19f2a5270aef36677ce000241d5bb20d11821dcc0702c3d85e5bb9",
+    "new_observations": 14
+  },
+  {
+    "country_code": "CA",
+    "url": "https://www.plonkit.net/canada",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-11-22T00:00:00.000Z",
+    "sha256": "6178ce96ef3a15409354d6ef66d1fb48ea9bd098aadaf7c2f41ba956c76fa9f8",
+    "new_observations": 14
+  },
+  {
+    "country_code": "MX",
+    "url": "https://www.plonkit.net/mexico",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-10-25T00:00:00.000Z",
+    "sha256": "50c807c9983676895cae32979f83b08b55bca4b4bf007ca265154aa18eba00ca",
+    "new_observations": 14
+  },
+  {
+    "country_code": "GT",
+    "url": "https://www.plonkit.net/guatemala",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-05-02T00:00:00.000Z",
+    "sha256": "895fa428be539c20dfa56c666db171ec5f29a148fd8a2f999836dd1c4b93e098",
+    "new_observations": 14
+  },
+  {
+    "country_code": "BR",
+    "url": "https://www.plonkit.net/brazil",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-11-30T00:00:00.000Z",
+    "sha256": "a6fa33211bfc40399f8c1be636fbe2c9f6e0cd6f8546782ad249f55a5d2fddef",
+    "new_observations": 14
+  },
+  {
+    "country_code": "AR",
+    "url": "https://www.plonkit.net/argentina",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-08-08T00:00:00.000Z",
+    "sha256": "5452149aeebc0b9a11801179ea71ce5af5f712fad2bdc496c6b72949e1e682c2",
+    "new_observations": 14
+  },
+  {
+    "country_code": "CL",
+    "url": "https://www.plonkit.net/chile",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-06-03T00:00:00.000Z",
+    "sha256": "6c153dedffaa99f1367bfc4a19f9dde4e046d09281f5b43d65c143eb17c48a8c",
+    "new_observations": 14
+  },
+  {
+    "country_code": "PE",
+    "url": "https://www.plonkit.net/peru",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-06-23T00:00:00.000Z",
+    "sha256": "9ce2b652ff63e68b1e6ddc96bbfb4539d5f54b53a2801a48cdf71625fe4a11df",
+    "new_observations": 14
+  },
+  {
+    "country_code": "BO",
+    "url": "https://www.plonkit.net/bolivia",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2025-12-02T00:00:00.000Z",
+    "sha256": "fa46c2469a0eae790571cc0bb59676259e97868dd5bb36b1ecdc74786d58cf21",
+    "new_observations": 14
+  },
+  {
+    "country_code": "CO",
+    "url": "https://www.plonkit.net/colombia",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-08-15T00:00:00.000Z",
+    "sha256": "2e789777d5d36060e772ce1972ff6def337a194dd1fde8896e7cb17458daa7bb",
+    "new_observations": 9
+  },
+  {
+    "country_code": "EC",
+    "url": "https://www.plonkit.net/ecuador",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-03-27T00:00:00.000Z",
+    "sha256": "b6c94f875464169b8ed87d56d862e61a7d7c0be4941b9ae3ce242d83eca69331",
+    "new_observations": 14
+  },
+  {
+    "country_code": "UY",
+    "url": "https://www.plonkit.net/uruguay",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-10-29T00:00:00.000Z",
+    "sha256": "66ec5ac7a442f9ec9a1e79b9a7df31578ed5415ea5990c14c2b5ecbae8a727e8",
+    "new_observations": 14
+  },
+  {
+    "country_code": "GB",
+    "url": "https://www.plonkit.net/united-kingdom",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-05-02T00:00:00.000Z",
+    "sha256": "c87aaa78fa70783cc2be523ccb679d6f1bc5788ee7b653d96beed4d4a25f67df",
+    "new_observations": 14
+  },
+  {
+    "country_code": "IE",
+    "url": "https://www.plonkit.net/ireland",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-07-04T00:00:00.000Z",
+    "sha256": "5697858bf2a30c7c945fbec1ee68e4236c9f5e4653625388263c28ebbcacbc08",
+    "new_observations": 14
+  },
+  {
+    "country_code": "FR",
+    "url": "https://www.plonkit.net/france",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-08-25T00:00:00.000Z",
+    "sha256": "3c147bb9e22e1e7d1dc0ab029f37ea6a31c47e5bf727cf97bc58ae4a7ae5c211",
+    "new_observations": 14
+  },
+  {
+    "country_code": "ES",
+    "url": "https://www.plonkit.net/spain",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-05-03T00:00:00.000Z",
+    "sha256": "76d170fc459fb2c6cce4399d6334cbce44f3906171131457733a045e57ce5f3a",
+    "new_observations": 14
+  },
+  {
+    "country_code": "PT",
+    "url": "https://www.plonkit.net/portugal",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-06-20T00:00:00.000Z",
+    "sha256": "2ad6b52758ff064600e900bac7a8f574fcac2b042c0beeca3330eaf64ef5d5cb",
+    "new_observations": 14
+  },
+  {
+    "country_code": "IT",
+    "url": "https://www.plonkit.net/italy",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-08-29T00:00:00.000Z",
+    "sha256": "75362d115f91f0d317694be32318ea18603c7352cffbe33f512a4c9bc4840ce3",
+    "new_observations": 14
+  },
+  {
+    "country_code": "DE",
+    "url": "https://www.plonkit.net/germany",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-08-17T00:00:00.000Z",
+    "sha256": "5241347cfeded8a46da603f9c54b213bcb6e35128ccfaae7afafd292415ae061",
+    "new_observations": 14
+  },
+  {
+    "country_code": "NL",
+    "url": "https://www.plonkit.net/netherlands",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2025-12-14T00:00:00.000Z",
+    "sha256": "aa97951e27efa0b920340d8027b89a5a23ee3c8186a5241be788f29387c442ed",
+    "new_observations": 14
+  },
+  {
+    "country_code": "BE",
+    "url": "https://www.plonkit.net/belgium",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2025-11-19T00:00:00.000Z",
+    "sha256": "5ed24586814f7b4a5ac133841c7ed57e19cd7e94070fc81088b6ff810f8fa23f",
+    "new_observations": 14
+  },
+  {
+    "country_code": "CH",
+    "url": "https://www.plonkit.net/switzerland",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2025-11-08T00:00:00.000Z",
+    "sha256": "b57f5d38a0d2bc812e22d4d7501d71f03919d7388c6baac6cd65e6262032573c",
+    "new_observations": 14
+  },
+  {
+    "country_code": "AT",
+    "url": "https://www.plonkit.net/austria",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-07-10T00:00:00.000Z",
+    "sha256": "ac48f5943457026986903ba857b4ee62cb9d9132bb52fd008d5c9681a31b8ea6",
+    "new_observations": 14
+  },
+  {
+    "country_code": "DK",
+    "url": "https://www.plonkit.net/denmark",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-03-02T00:00:00.000Z",
+    "sha256": "5341181c19da1d0a6e6751e4206b4cd37b1b7dd501a04dc47d8567e9c99acb27",
+    "new_observations": 14
+  },
+  {
+    "country_code": "NO",
+    "url": "https://www.plonkit.net/norway",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-06-18T00:00:00.000Z",
+    "sha256": "3e8374bffccb10da5b6f348118348ebbe1c782cd0e04c9bad3a3e0d98a7b7788",
+    "new_observations": 7
+  },
+  {
+    "country_code": "SE",
+    "url": "https://www.plonkit.net/sweden",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-06-01T00:00:00.000Z",
+    "sha256": "5e091b2c6408cd4835da62509c58a5590e638bb9b687c458872fbb761700e89d",
+    "new_observations": 14
+  },
+  {
+    "country_code": "FI",
+    "url": "https://www.plonkit.net/finland",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-08-08T00:00:00.000Z",
+    "sha256": "0eea6f52e4f57b3209e76b605089ea0bfee199ca53eb29d3723a2eb70cac6770",
+    "new_observations": 6
+  },
+  {
+    "country_code": "PL",
+    "url": "https://www.plonkit.net/poland",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-08-15T00:00:00.000Z",
+    "sha256": "858a87590db0182d850a9f5ef0aaa8d0d350754a44a81617aae7d982f4b4565d",
+    "new_observations": 14
+  },
+  {
+    "country_code": "CZ",
+    "url": "https://www.plonkit.net/czechia",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-11-05T00:00:00.000Z",
+    "sha256": "e6fab79239d6064a6c30e1e7e1c56cce438a934de0382a8ced5afd6ad2980b75",
+    "new_observations": 14
+  },
+  {
+    "country_code": "RO",
+    "url": "https://www.plonkit.net/romania",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-07-16T00:00:00.000Z",
+    "sha256": "7b6f8d074e685745951cb0d71d550991a681b434d0e476450195487a94e73b2b",
+    "new_observations": 14
+  },
+  {
+    "country_code": "HU",
+    "url": "https://www.plonkit.net/hungary",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2025-12-27T00:00:00.000Z",
+    "sha256": "61da7d90a64c8803b3190e5ded49cd0c13d6dd1a56bbb67df7b0da33d3c4bffe",
+    "new_observations": 14
+  },
+  {
+    "country_code": "GR",
+    "url": "https://www.plonkit.net/greece",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2025-12-31T00:00:00.000Z",
+    "sha256": "ccae6a45415528bf1b6af23a1e662667c9c512e3a913ff69379829a8ba55330d",
+    "new_observations": 14
+  },
+  {
+    "country_code": "ZA",
+    "url": "https://www.plonkit.net/south-africa",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-10-25T00:00:00.000Z",
+    "sha256": "08dbc8de892e18a1f81cc9d8395288bec26c41643bd975d66b5025ceb8ce0777",
+    "new_observations": 14
+  },
+  {
+    "country_code": "KE",
+    "url": "https://www.plonkit.net/kenya",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-11-05T00:00:00.000Z",
+    "sha256": "f4988bf3c32d475ae605981132c1d98243cf3eb84f48ffc0362a2ab96083f172",
+    "new_observations": 14
+  },
+  {
+    "country_code": "AU",
+    "url": "https://www.plonkit.net/australia",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-08-09T00:00:00.000Z",
+    "sha256": "50ef4610547b2440afefb448763313f03aa8680b0b1b767e375bf9c4650a4e7a",
+    "new_observations": 14
+  },
+  {
+    "country_code": "NZ",
+    "url": "https://www.plonkit.net/new-zealand",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-08-02T00:00:00.000Z",
+    "sha256": "4a30d60049157a0a1053e75f8a68c368b9dbcf34e0b5ab1e1bc2e14265f1296a",
+    "new_observations": 14
+  },
+  {
+    "country_code": "RU",
+    "url": "https://www.plonkit.net/russia",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-10-25T00:00:00.000Z",
+    "sha256": "a74ce0b11edcb3ead70bfd801d1d98db57c30fbcc8340484a7f082191393e589",
+    "new_observations": 14
+  },
+  {
+    "country_code": "UA",
+    "url": "https://www.plonkit.net/ukraine",
+    "fetched_on": "2026-12-02",
+    "guide_updated_at": "2026-10-25T00:00:00.000Z",
+    "sha256": "86df41d9f3bee77cb0ef6132d6076521d8ebc361141fdb17b290e71d29ee713b",
+    "new_observations": 14
+  }
+]
