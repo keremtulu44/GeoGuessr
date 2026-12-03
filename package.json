@@ -1,0 +1,18 @@
+{
+  "name": "geoguessr-plaka",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Plaka ipuçları: eleme masası ve drill (tek dosyalık çevrimdışı çıktı).",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build_app.mjs",
+    "test": "node scripts/test_app.mjs && node scripts/test_ui.mjs",
+    "test:logic": "node scripts/test_app.mjs",
+    "test:ui": "node scripts/test_ui.mjs",
+    "lookalikes": "node scripts/derive_lookalikes.mjs --write"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "jsdom": "^25.0.1"
+  }
+}

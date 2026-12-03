@@ -1,0 +1,399 @@
+{
+ "schema_version": 1,
+ "family": "plaka",
+ "title_tr": "Plaka ipuçları",
+ "updated_on": "2026-12-03",
+ "about_tr": "Plaka ailesi için ipucu sözlüğü. Her ipucu (trait) bir gözlem sorusudur; her ülke için her değerin durumu (status) ve güveni (certainty) data/plates/profiles.json dosyasından türetilir.",
+ "statuses": {
+  "always": {
+   "label_tr": "her zaman",
+   "rank": 5
+  },
+  "usually": {
+   "label_tr": "genellikle",
+   "rank": 4
+  },
+  "sometimes": {
+   "label_tr": "bazen",
+   "rank": 3
+  },
+  "rare": {
+   "label_tr": "nadiren",
+   "rank": 2
+  },
+  "never": {
+   "label_tr": "asla",
+   "rank": 1
+  },
+  "unknown": {
+   "label_tr": "bilinmiyor",
+   "rank": 0
+  }
+ },
+ "certainty": {
+  "yüksek": {
+   "label_tr": "yüksek güven",
+   "rank": 3
+  },
+  "orta": {
+   "label_tr": "orta güven",
+   "rank": 2
+  },
+  "düşük": {
+   "label_tr": "düşük güven",
+   "rank": 1
+  }
+ },
+ "policy": {
+  "eliminate_tr": "Yalnızca 'asla' + yüksek güven hücreleri ülkeyi eler.",
+  "flag_tr": "'Asla' + orta güven hücreleri ülkeyi elemez; 'doğrulanmalı' olarak işaretler.",
+  "unknown_tr": "'Bilinmiyor' hücreleri hiçbir zaman elemez.",
+  "context_tr": "Özel araçta 'asla' olan ama ticari, taksi, eski plaka gibi başka bağlamda görülen değerler ülkeyi elemez; çelişki olarak gösterilir."
+ },
+ "colours": {
+  "beyaz": "#f6f6f2",
+  "sarı": "#f3c81f",
+  "siyah": "#16181b",
+  "mavi": "#1f4fa3",
+  "yeşil": "#1f8a4c",
+  "kırmızı": "#c62828",
+  "turuncu": "#ef7d1a",
+  "gri": "#8d949c",
+  "gümüş": "#c3c7cc",
+  "altın": "#c9a227",
+  "açık mavi": "#8fc7ee",
+  "bordo": "#7a1f2b",
+  "okre": "#c98a2b",
+  "renkli": "#6b5bd6",
+  "mor": "#6a3fa0"
+ },
+ "classes": {
+  "ticari": "ticari araç",
+  "taksi": "taksi",
+  "taksi_otobus": "taksi ve otobüs",
+  "elektrikli": "elektrikli araç",
+  "resmi": "resmi araç",
+  "diplomatik": "diplomatik araç",
+  "konsolosluk": "konsolosluk aracı",
+  "askeri": "askeri araç",
+  "polis": "polis aracı",
+  "kei": "kei aracı",
+  "kei_ticari": "ticari kei aracı",
+  "minibus": "minibüs / kamyonet",
+  "kamyon_otobus": "kamyon ve otobüs",
+  "kiralik": "kiralık araç",
+  "tarihi": "tarihi araç",
+  "gecici": "geçici plaka",
+  "ngo": "STK / uluslararası kuruluş",
+  "serbest_bolge": "serbest bölge aracı",
+  "ozel_siyah": "siyah özel plaka",
+  "alternatif_yakit": "alternatif yakıtlı araç",
+  "luks": "lüks araç",
+  "tarim": "tarım ve belediye aracı",
+  "ozel": "özel tür plaka",
+  "sinir_otesi": "sınır ötesi plaka",
+  "yurt_disi": "yurt dışı seyahat plakası"
+ },
+ "traits": [
+  {
+   "id": "arka_zemin",
+   "label_tr": "Arka plaka zemini",
+   "question_tr": "Arka plakanın zemin rengi ne?",
+   "group": "renk",
+   "side": "arka",
+   "priority": 1,
+   "values": [
+    "beyaz",
+    "sarı",
+    "siyah",
+    "mavi",
+    "yeşil",
+    "turuncu",
+    "gri",
+    "kırmızı",
+    "renkli",
+    "mor"
+   ],
+   "guide_tr": "Sokak görüntüsünde çoğu zaman arka plakayı görürsün; zemin rengi en hızlı elemeyi sağlar. Sarı arka zemin Birleşik Krallık, Hong Kong, Sri Lanka, Kenya, Tanzanya, Botsvana ve Cezayir'de özel araç için tipiktir; Hollanda, Lüksemburg ve İsrail'de hem ön hem arka sarıdır. Kolombiya'da zemin sarı, yazı siyahtır."
+  },
+  {
+   "id": "arka_yazi",
+   "label_tr": "Arka plaka yazısı",
+   "question_tr": "Arka plakanın yazı rengi ne?",
+   "group": "renk",
+   "side": "arka",
+   "priority": 2,
+   "values": [
+    "siyah",
+    "beyaz",
+    "kırmızı",
+    "mavi",
+    "yeşil",
+    "renkli"
+   ],
+   "guide_tr": "Zemin beyaz olduğunda yazı rengi ülkeyi daraltır: Belçika'da kırmızı, Bolivya, Kamboçya, İzlanda ve Nijerya'da mavi, Japonya'da yeşil yazı görülür. Beyaz yazı çoğunlukla siyah veya koyu zeminle birlikte gelir."
+  },
+  {
+   "id": "on_zemin",
+   "label_tr": "Ön plaka zemini",
+   "question_tr": "Ön plakanın zemin rengi ne?",
+   "group": "renk",
+   "side": "on",
+   "priority": 3,
+   "values": [
+    "beyaz",
+    "sarı",
+    "siyah",
+    "mavi",
+    "yeşil",
+    "turuncu",
+    "gri",
+    "kırmızı",
+    "renkli",
+    "mor"
+   ],
+   "guide_tr": "Ön plakayı karşıdan gelen araçlarda görürsün. Ön ve arka zeminin farklı olması (beyaz-sarı) Birleşik Krallık, Hong Kong, Sri Lanka ve Kenya'yı; ön plakanın siyah olması Malezya, Endonezya'nın eski plakaları ve Myanmar'ı öne çıkarır."
+  },
+  {
+   "id": "on_yazi",
+   "label_tr": "Ön plaka yazısı",
+   "question_tr": "Ön plakanın yazı rengi ne?",
+   "group": "renk",
+   "side": "on",
+   "priority": 4,
+   "values": [
+    "siyah",
+    "beyaz",
+    "kırmızı",
+    "mavi",
+    "yeşil",
+    "renkli"
+   ],
+   "guide_tr": "Ön plaka yazısı arka plakayla aynı renkte olduğunda tek başına ayırt etmez; ön ve arka birlikte değerlendirilmelidir."
+  },
+  {
+   "id": "on_arka_farkli",
+   "label_tr": "Ön ve arka plaka farklı mı?",
+   "question_tr": "Ön ve arka plaka renk bakımından farklı mı?",
+   "group": "renk",
+   "priority": 5,
+   "values": [
+    "evet",
+    "hayır"
+   ],
+   "guide_tr": "Ön beyaz, arka sarı düzeni Birleşik Krallık, Hong Kong, Sri Lanka, Kenya, Tanzanya, Botsvana ve Cezayir'de görülür. Hollanda, Lüksemburg ve İsrail'de iki uç da sarıdır; bu yüzden 'arka sarı' ipucu tek başına bu ülkeleri elemez."
+  },
+  {
+   "id": "serit",
+   "label_tr": "Sol şerit",
+   "question_tr": "Plakanın sol kenarında şerit var mı?",
+   "group": "düzen",
+   "priority": 6,
+   "values": [
+    "yok",
+    "ab",
+    "ulke_kodu"
+   ],
+   "value_labels_tr": {
+    "yok": "şerit yok",
+    "ab": "AB bayrağı + ülke kodu",
+    "ulke_kodu": "ülke kodu ve/veya bayrak (AB yıldızı yok)"
+   },
+   "guide_tr": "AB şeridi mavi zeminde yıldız çemberi ve ülke kodunu taşır. AB dışındaki Norveç, Ukrayna ve Türkiye'de mavi şeritte bayrak ve kod bulunur ama yıldız yoktur. Sırbistan, Karadağ, Kuzey Makedonya, Bosna-Hersek, Arnavutluk ve Moldova'da da mavi şerit vardır. İzlanda ve Belarus'ta bayrak ve kod soldadır ama mavi şerit yoktur. Şeritsiz plakalar Asya, Afrika, Kuzey Amerika ve Okyanusya'da yaygındır."
+  },
+  {
+   "id": "kod",
+   "label_tr": "Ülke kodu",
+   "question_tr": "Plakada hangi ülke kodu yazıyor?",
+   "group": "düzen",
+   "priority": 7,
+   "values": [
+    "yok",
+    "A",
+    "AL",
+    "B",
+    "BG",
+    "BIH",
+    "BY",
+    "CY",
+    "CZ",
+    "D",
+    "DK",
+    "E",
+    "EST",
+    "F",
+    "FIN",
+    "GR",
+    "H",
+    "HR",
+    "I",
+    "IL",
+    "IND",
+    "IRL",
+    "IS",
+    "KOR",
+    "L",
+    "LT",
+    "LV",
+    "M",
+    "MD",
+    "MNE",
+    "MNG",
+    "N",
+    "NL",
+    "NMK",
+    "P",
+    "PL",
+    "RO",
+    "S",
+    "SK",
+    "SLO",
+    "SRB",
+    "TL",
+    "TLS",
+    "TR",
+    "UA"
+   ],
+   "value_labels_tr": {
+    "yok": "kod yok"
+   },
+   "guide_tr": "Şeritteki kod ülkeyi doğrudan söyler: D Almanya, F Fransa, I İtalya, E İspanya, NL Hollanda, B Belçika, A Avusturya, PL Polonya, CZ Çekya, H Macaristan, RO Romanya, GR Yunanistan, P Portekiz, S İsveç, FIN Finlandiya, DK Danimarka, IRL İrlanda, L Lüksemburg, M Malta, CY Kıbrıs, SK Slovakya, SLO Slovenya, HR Hırvatistan, BG Bulgaristan, EST Estonya, LV Letonya, LT Litvanya. AB dışında N Norveç, UA Ukrayna, TR Türkiye, IL İsrail, MD Moldova, AL Arnavutluk, SRB Sırbistan, BIH Bosna-Hersek, MNE Karadağ, NMK Kuzey Makedonya, IS İzlanda, BY Belarus ve KOR Güney Kore kodları görülür. Mercosur plakalarında kod yerine ülke adı yazar."
+  },
+  {
+   "id": "ust_bant",
+   "label_tr": "Üst bant",
+   "question_tr": "Plakanın üst kenarında mavi bant var mı?",
+   "group": "düzen",
+   "priority": 8,
+   "values": [
+    "yok",
+    "mercosur"
+   ],
+   "value_labels_tr": {
+    "yok": "üst bant yok",
+    "mercosur": "Mercosur bandı (ülke adı + bayrak)"
+   },
+   "guide_tr": "Mercosur bandı Arjantin, Brezilya ve Uruguay'da plakanın üst kenarında ülke adını ve bayrağı taşır. Avrupa'daki mavi şerit soldadır; ikisi karıştırılmamalıdır."
+  },
+  {
+   "id": "ulke_adi",
+   "label_tr": "Ülke adı",
+   "question_tr": "Plakada ülke adı yazıyor mu?",
+   "group": "düzen",
+   "priority": 9,
+   "values": [
+    "var",
+    "yok"
+   ],
+   "guide_tr": "Ülke adı Mercosur bandında, Ekvador, Bolivya ve Peru'da üstte, Guatemala'da 'Centro América' sloganıyla, Nijerya'da altta ve İsrail'de şeritte İbranice ve Arapça görülür. Avrupa plakalarında ülke adı yerine kod bulunur."
+  },
+  {
+   "id": "bolge_adi",
+   "label_tr": "Bölge adı",
+   "question_tr": "Plakada il, eyalet veya bölge adı yazıyor mu?",
+   "group": "düzen",
+   "priority": 10,
+   "values": [
+    "var",
+    "yok"
+   ],
+   "guide_tr": "Tayland, Kamboçya, Kolombiya, Ekvador, Bolivya ve Laos plakalarında il adı açıkça yazılır. Avrupa'da bölge çoğu zaman yalnızca harf koduyla gösterilir; bu ipucu 'bölge kodu' ile aynı değildir."
+  },
+  {
+   "id": "arma",
+   "label_tr": "Arma, bayrak veya simge",
+   "question_tr": "Plakada arma, bayrak veya ulusal simge var mı?",
+   "group": "düzen",
+   "priority": 11,
+   "values": [
+    "var",
+    "yok"
+   ],
+   "guide_tr": "İsviçre ve Avusturya armaları, Macaristan arması, Sri Lanka ve Moğolistan simgeleri, Norveç ve Ukrayna bayrakları plakada görülür. Avustralya ve Güney Afrika plakalarında eyalet grafikleri bulunabilir."
+  },
+  {
+   "id": "arka_sekil",
+   "label_tr": "Arka plaka biçimi",
+   "question_tr": "Arka plaka nasıl bir biçimde?",
+   "group": "biçim",
+   "side": "arka",
+   "priority": 12,
+   "values": [
+    "uzun",
+    "orta",
+    "kısa"
+   ],
+   "value_labels_tr": {
+    "uzun": "uzun (≥ 480 mm)",
+    "orta": "orta (350–479 mm)",
+    "kısa": "kısa (< 350 mm)"
+   },
+   "guide_tr": "Avrupa plakaları uzundur. Kuzey Amerika standardı 305×152 mm kısa plakalardır. Orta boy plakalar Güney Amerika, Avustralya, Yeni Zelanda ve Filipinler'de görülür."
+  },
+  {
+   "id": "on_sekil",
+   "label_tr": "Ön plaka biçimi",
+   "question_tr": "Ön plaka nasıl bir biçimde?",
+   "group": "biçim",
+   "side": "on",
+   "priority": 13,
+   "values": [
+    "uzun",
+    "orta",
+    "kısa"
+   ],
+   "value_labels_tr": {
+    "uzun": "uzun (≥ 480 mm)",
+    "orta": "orta (350–479 mm)",
+    "kısa": "kısa (< 350 mm)"
+   },
+   "guide_tr": "İsviçre ve İtalya'da ön plaka arkadan belirgin biçimde kısadır. Kısa ön plaka Japonya, Tayvan, Tayland ve Kuzey Amerika'da görülür."
+  },
+  {
+   "id": "on_plaka_yok",
+   "label_tr": "Ön plaka görünmüyor",
+   "question_tr": "Araçta ön plaka görünüyor mu?",
+   "group": "biçim",
+   "priority": 14,
+   "values": [
+    "evet"
+   ],
+   "value_labels_tr": {
+    "evet": "ön plaka yok"
+   },
+   "guide_tr": "Kanada'nın çoğu eyaletinde ve ABD'nin bazı eyaletlerinde ön plaka zorunlu değildir. Plaka çalınmış ya da hasarlı olabileceği için bu ipucu tek başına kullanılmamalıdır."
+  },
+  {
+   "id": "yazi",
+   "label_tr": "Plakadaki harfler",
+   "question_tr": "Plakadaki harfler hangi yazıda?",
+   "group": "yazı",
+   "priority": 15,
+   "values": [
+    "latin",
+    "kanji",
+    "hiragana",
+    "hangul",
+    "hanzi",
+    "khmer",
+    "tay",
+    "kiril",
+    "ibrani",
+    "arap"
+   ],
+   "value_labels_tr": {
+    "latin": "Latin",
+    "kanji": "Kanji",
+    "hiragana": "Hiragana",
+    "hangul": "Hangul",
+    "hanzi": "Hanzi (Çince)",
+    "khmer": "Khmer",
+    "tay": "Tay",
+    "kiril": "Kiril",
+    "ibrani": "İbranice",
+    "arap": "Arapça"
+   },
+   "guide_tr": "Rakamlar her yerde Arap rakamıdır; bu ipucu yalnızca harfler içindir. Rusya ve Ukrayna'da Latin harfine benzeyen Kiril harfleri kullanılır; plaka Latin gibi okunabilir. Japonya'da üst satır kanji, alt satır hiragana içerir. İsrail'de şeritte ülke adı İbranice ve Arapça yazılır."
+  }
+ ]
+}

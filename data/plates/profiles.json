@@ -1,0 +1,7413 @@
+{
+ "schema_version": 1,
+ "updated_on": "2026-12-03",
+ "profiles": {
+  "JP": {
+   "name_tr": "Japonya",
+   "name_en": "Japan",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "yeşil",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "yeşil",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "note_tr": "660 cc üstü özel binek araç: beyaz zemin, yeşil yazı.",
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "region_label": {
+    "where": "ust",
+    "status": "always",
+    "note_tr": "Üst satırda ruhsat bürosunun adı kanji ile yazılır (ör. 足立).",
+    "certainty": "yüksek",
+    "text": "足立"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "shape": {
+    "front": "kısa",
+    "rear": "kısa",
+    "note_tr": "Orta boy 33×16,5 cm; büyük araçlarda 44×22 cm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "kanji",
+    "hiragana"
+   ],
+   "special": [
+    {
+     "class": "kei",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "usually",
+     "note_tr": "660 cc altı özel kei araç.",
+     "evidence": [
+      "jp-003"
+     ]
+    },
+    {
+     "class": "ticari",
+     "bg": "yeşil",
+     "fg": "beyaz",
+     "status": "sometimes",
+     "note_tr": "Ticari araç."
+    },
+    {
+     "class": "kei_ticari",
+     "bg": "siyah",
+     "fg": "sarı",
+     "status": "rare",
+     "note_tr": "660 cc altı ticari kei araç."
+    }
+   ],
+   "legacy": [],
+   "notes_tr": "Üst satırda ruhsat bürosunun adı kanji ile, alt satırda hiragana karakteri ve dört haneli sayı bulunur (ör. 足立 500 さ 21-41). Latin harfi kullanılmaz.",
+   "sources": [
+    "wp-jp"
+   ],
+   "certainty": "yüksek",
+   "region_code": "etiket",
+   "evidence": [
+    "jp-003"
+   ]
+  },
+  "KR": {
+   "name_tr": "Güney Kore",
+   "name_en": "South Korea",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "note_tr": "2019 sonrası güncel standart: beyaz zemin, siyah yazı.",
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ulke_kodu",
+    "status": "sometimes",
+    "color": "mavi",
+    "note_tr": "1 Temmuz 2020'den sonra verilen plakalarda sol kenarda mavi hologram şerit ve KOR kodu bulunur; daha eski plakalarda yoktur. AB şeridine benzer ama yıldız yoktur.",
+    "certainty": "orta",
+    "code": "KOR",
+    "variants": [
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "1 Temmuz 2020’den önce verilen plakalarda şerit yoktur."
+     }
+    ]
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "region_label": {
+    "where": "ust",
+    "status": "sometimes",
+    "certainty": "yüksek",
+    "note_tr": "Yalnız ticari plakalarda il/şehir adı Hangul ile üst satırda yazılır."
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm; ticari araçların iki satırlı arka plakaları 355×155 mm olabilir.",
+    "certainty": "yüksek",
+    "alt": {
+     "rear": [
+      "kısa"
+     ]
+    }
+   },
+   "scripts": [
+    "hangul"
+   ],
+   "special": [
+    {
+     "class": "ticari",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "Ticari araç plakalarının sarı zeminde olduğu gözlem kaydında (kr-006) görülür; Wikipedia sayfası güncel rengi metinde belirtmiyor.",
+     "evidence": [
+      "kr-006"
+     ]
+    },
+    {
+     "class": "luks",
+     "bg": "yeşil",
+     "fg": "siyah",
+     "status": "rare",
+     "note_tr": "Ocak 2024'ten itibaren 58.000 ABD doları ve üzeri değerindeki şirket araçlarında neon yeşil plaka."
+    }
+   ],
+   "legacy": [
+    {
+     "what_tr": "1973–2003 dönemi özel araç plakaları",
+     "bg": "yeşil",
+     "fg": "beyaz",
+     "status": "sometimes",
+     "evidence": [
+      "kr-006"
+     ]
+    },
+    {
+     "what_tr": "Eski taksi/kiralık araç plakaları",
+     "bg": "sarı",
+     "fg": "mavi",
+     "status": "rare"
+    }
+   ],
+   "notes_tr": "Özel plakada iki/üç rakam, bir Hangul hecesi ve dört rakam bulunur (ör. 123가 4567). Latin harfi kullanılmaz. Eylül 2019'dan beri özel araç sınıf numarası üç rakamdır. Ticari plakalar iki satırlıdır: üstte il/şehir adı Hangul olarak (ör. 서울, 경기), altta seri. Ticari plakalarda üst satırda il/şehir adı ve iki haneli sınıf numarası, alt satırda bir harf ve dört rakam bulunur: taksi 11–69, minibüs ve otobüs 70–79, kamyon 80–97, özel 98–99; kullanılan harfler 바 사 아 자 ve 배.",
+   "sources": [
+    "wp-kr"
+   ],
+   "certainty": "yüksek",
+   "region_code": "yok",
+   "evidence": [
+    "kr-006"
+   ]
+  },
+  "TW": {
+   "name_tr": "Tayvan",
+   "name_en": "Taiwan",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "note_tr": "Küçük araç plakaları beyaz zemin, siyah yazıdır.",
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "shape": {
+    "front": "kısa",
+    "rear": "kısa",
+    "note_tr": "320×150 mm; Kuzey Amerika tipi ölçü ve biçim.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "elektrikli",
+     "status": "rare",
+     "note_tr": "Elektrikli araç plakalarında üst ve alt kenarda yeşil şerit ve 電動車 yazısı bulunur; zemin beyaz kalır.",
+     "kind": "serit"
+    },
+    {
+     "class": "diplomatik",
+     "bg": "beyaz",
+     "fg": "siyah",
+     "status": "rare",
+     "note_tr": "使 / 外 karakterli diplomatik plakalar."
+    }
+   ],
+   "legacy": [
+    {
+     "what_tr": "2007 öncesi plakalarda düzenleyen kurum adı (ör. 台灣省) yazılıdır",
+     "bg": "beyaz",
+     "fg": "siyah",
+     "status": "rare"
+    }
+   ],
+   "notes_tr": "Güncel plakalar yalnız Latin harfi ve rakam taşır; Çince karakter yalnız özel türlerde görülür.",
+   "sources": [
+    "wp-tw"
+   ],
+   "certainty": "yüksek",
+   "region_code": "yok"
+  },
+  "CN": {
+   "name_tr": "Çin",
+   "name_en": "China",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "mavi",
+      "fg": "beyaz",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "mavi",
+      "fg": "beyaz",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "note_tr": "Küçük/binek araçlar: mavi zemin, beyaz yazı.",
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "note_tr": "İl kısaltması plakanın ilk karakteri olarak Hanzi ile yazılır (ör. 沪A·12345).",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "shape": {
+    "front": "orta",
+    "rear": "orta",
+    "note_tr": "440×140 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "hanzi",
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "elektrikli",
+     "bg": "yeşil",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "Yeni enerji araçları: yeşil gradyan zemin, siyah yazı."
+    },
+    {
+     "class": "kamyon_otobus",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "6 m'den uzun veya 20+ yolcu taşıyan araçlar."
+    },
+    {
+     "class": "tarim",
+     "bg": "yeşil",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Tarımsal ve belediye araçları."
+    }
+   ],
+   "legacy": [
+    {
+     "what_tr": "2007 öncesi yabancı/diplomatik araç plakaları",
+     "bg": "siyah",
+     "fg": "beyaz",
+     "status": "rare"
+    }
+   ],
+   "notes_tr": "Biçim: il kısaltması (Hanzi) + harf + beş karakter. Ön ve arka plaka zorunludur.",
+   "sources": [
+    "wp-cn"
+   ],
+   "certainty": "yüksek",
+   "region_code": "seride"
+  },
+  "HK": {
+   "name_tr": "Hong Kong",
+   "name_en": "Hong Kong",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "note_tr": "Ön beyaz, arka sarı; siyah yazı.",
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "BS AU 145a standardına uyar; karakter yüksekliği 8–11 cm'dir. Kaynakta plaka ölçüsü verilmemiştir.",
+    "certainty": "orta"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "sinir_otesi",
+     "bg": "siyah",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Guangdong'a geçiş için kullanılan çapraz sınır plakaları (粤Z·####港) anakara standardında üretilir ama beyaz zemin üzerine siyah yazıdır (white-on-black)."
+    },
+    {
+     "class": "konsolosluk",
+     "kind": "serit",
+     "status": "sometimes",
+     "note_tr": "Konsolosluk ve uluslararası kuruluş araçları, normal plakanın yanında beyaz zemin üzerine kırmızı \"CC\" rozeti taşır; rozet ovaldir ve plakadan çok daha küçüktür."
+    },
+    {
+     "class": "askeri",
+     "status": "rare",
+     "note_tr": "Hong Kong Garnizonu (PLA) araçları ZG ön ekini kullanır; önde beyaz, arkada sarı zemin üzerinde siyah karakterler ve anakara yazı tipi."
+    }
+   ],
+   "legacy": [],
+   "notes_tr": "Plakalar devlet tarafından verilmez; garajlar tarafından siparişe göre üretilir. Standart biçim iki harf + üç-dört rakamdır (XX ###).",
+   "sources": [
+    "wp-hk"
+   ],
+   "certainty": "orta",
+   "region_code": "yok"
+  },
+  "SG": {
+   "name_tr": "Singapur",
+   "name_en": "Singapore",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "siyah",
+      "fg": "beyaz",
+      "status": "usually",
+      "note_tr": "Infobox: ön plakada beyaz zemin üzerine siyah yazı (standart)."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "sometimes",
+      "note_tr": "Infobox: ön plakada siyah yazı, beyaz zemin."
+     }
+    ],
+    "rear": [
+     {
+      "bg": "siyah",
+      "fg": "beyaz",
+      "status": "usually",
+      "note_tr": "Infobox: arka plakada beyaz zemin üzerine siyah yazı (standart)."
+     },
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "sometimes",
+      "note_tr": "Infobox: arka plakada siyah yazı, sarı zemin."
+     }
+    ],
+    "exhaustive": true,
+    "note_tr": "Kaynak infobox'ı: ön ve arka plakada beyaz zemin üzerine siyah yazı \"standart\"; ayrıca önde siyah yazı beyaz zemin, arkada siyah yazı sarı zemin. Bayi ve taksi/kiralık araçlarda plaka çerçevesi şirket adı taşıyabilir.",
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm tek satır veya 325×160 mm iki satır (kare).",
+    "certainty": "yüksek",
+    "alt": {
+     "front": [
+      "kısa"
+     ],
+     "rear": [
+      "kısa"
+     ]
+    }
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "notes_tr": "Plaka yazı tipi standart değildir; Charles Wright tabanlıdır. Özel ve bazı hafif ticari araçlarda plaka çerçevesi bayiden gelir; araç paylaşımı ve taksi işletmelerinde çerçevede şirket adı bulunabilir.",
+   "sources": [
+    "wp-sg"
+   ],
+   "certainty": "yüksek",
+   "region_code": "yok"
+  },
+  "DE": {
+   "name_tr": "Almanya",
+   "name_en": "Germany",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "ulke_kodu",
+      "status": "sometimes",
+      "note_tr": "AB bayrağı isteğe bağlıdır; mavi şeritte yalnız ülke kodu bulunabilir."
+     },
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "Eski plakalarda mavi şerit bulunmayabilir."
+     }
+    ],
+    "code": "D"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "certainty": "yüksek",
+    "note_tr": "520×110 mm."
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-de"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "Plaka sonundaki E harfi elektrikli aracı gösterir; zemin rengi değişmez. Alan kodu plakanın başındadır."
+  },
+  "FR": {
+   "name_tr": "Fransa",
+   "name_en": "France",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "ulke_kodu",
+      "status": "sometimes",
+      "note_tr": "AB bayrağı isteğe bağlıdır; mavi şeritte yalnız ülke kodu bulunabilir."
+     },
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "Mavi şerit 1998'de getirildi; daha eski plakalarda bulunmaz."
+     }
+    ],
+    "code": "F"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "ust",
+    "status": "usually",
+    "note_tr": "2009'dan beri sağ üstte bölge logosu ve departman numarası.",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "sembol",
+    "status": "usually",
+    "note_tr": "Bölge logosu.",
+    "certainty": "yüksek"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [
+    {
+     "what_tr": "1993–2007 arası üretilen plakalarda ön beyaz, arka sarı zeminliydi",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "rare",
+     "side": "arka"
+    },
+    {
+     "what_tr": "1998 öncesi mavi şeritsiz plakalar",
+     "status": "rare"
+    },
+    {
+     "what_tr": "Klasik araçlarda siyah zemin, gümüş/beyaz yazı, mavi şeritsiz",
+     "bg": "siyah",
+     "fg": "beyaz",
+     "status": "rare"
+    }
+   ],
+   "sources": [
+    "wp-fr"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "2009'dan beri AA-123-AA biçimi; eski plakalarda departman kodu son gruptadır. Mavi şerit 1998'de getirildi, 2004'te yeni plakalarda zorunlu oldu."
+  },
+  "IT": {
+   "name_tr": "İtalya",
+   "name_en": "Italy",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "ulke_kodu",
+      "status": "sometimes",
+      "note_tr": "AB bayrağı isteğe bağlıdır; mavi şeritte yalnız ülke kodu bulunabilir."
+     },
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "Eski plakalarda mavi şerit bulunmayabilir."
+     }
+    ],
+    "code": "I"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "etiket",
+   "shape": {
+    "front": "orta",
+    "rear": "uzun",
+    "certainty": "yüksek",
+    "note_tr": "Ön 360×110 mm; arka 520×110 mm veya iki satırlı 360×220 mm.",
+    "alt": {
+     "rear": [
+      "orta"
+     ]
+    }
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-it"
+   ],
+   "certainty": "yüksek",
+   "band_right": {
+    "kind": "il_kodu",
+    "color": "mavi",
+    "status": "usually",
+    "note_tr": "Sağdaki mavi şeritte isteğe bağlı il kodu ve ilk tescil yılı."
+   },
+   "evidence": [
+    "it-001"
+   ],
+   "notes_tr": "Sol mavi AB şeridi ve sağ mavi şerit birlikte görülür."
+  },
+  "ES": {
+   "name_tr": "İspanya",
+   "name_en": "Spain",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "ulke_kodu",
+      "status": "sometimes",
+      "note_tr": "AB bayrağı isteğe bağlıdır; mavi şeritte yalnız ülke kodu bulunabilir."
+     },
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "Eski plakalarda mavi şerit bulunmayabilir."
+     }
+    ],
+    "code": "E"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "500×110 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-es"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "2000'den beri 1234 ABC biçimi; coğrafi bağlantı yoktur.",
+   "evidence": [
+    "es-001"
+   ]
+  },
+  "NL": {
+   "name_tr": "Hollanda",
+   "name_en": "Netherlands",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "ulke_kodu",
+      "status": "sometimes",
+      "note_tr": "AB bayrağı isteğe bağlıdır; mavi şeritte yalnız ülke kodu bulunabilir."
+     },
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "Eski plakalarda mavi şerit bulunmayabilir."
+     }
+    ],
+    "code": "NL"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "taksi",
+     "bg": "açık mavi",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "Taksi plakaları açık mavidir."
+    },
+    {
+     "class": "ticari",
+     "bg": "yeşil",
+     "fg": "siyah",
+     "status": "rare",
+     "note_tr": "Galeri/test için geçici ticaret plakaları."
+    }
+   ],
+   "legacy": [
+    {
+     "what_tr": "1978 öncesi koyu mavi plakalar",
+     "bg": "mavi",
+     "fg": "beyaz",
+     "status": "rare"
+    }
+   ],
+   "sources": [
+    "wp-nl"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "Ön ve arka plaka sarıdır; AB'de bu ayrımı yapan ülkelerden biridir."
+  },
+  "BE": {
+   "name_tr": "Belçika",
+   "name_en": "Belgium",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "kırmızı",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "kırmızı",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "ulke_kodu",
+      "status": "sometimes",
+      "note_tr": "AB bayrağı isteğe bağlıdır; mavi şeritte yalnız ülke kodu bulunabilir."
+     },
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "Eski plakalarda mavi şerit bulunmayabilir."
+     }
+    ],
+    "code": "B"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [
+    {
+     "what_tr": "2010 öncesi farklı ölçülerde plakalar",
+     "status": "rare"
+    }
+   ],
+   "sources": [
+    "wp-be"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "Kırmızı yazı AB içinde benzersizdir. Arka plaka devlet, ön plaka araç sahibi tarafından üretilir.",
+   "evidence": [
+    "be-001"
+   ]
+  },
+  "AT": {
+   "name_tr": "Avusturya",
+   "name_en": "Austria",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "ulke_kodu",
+      "status": "sometimes",
+      "note_tr": "AB bayrağı isteğe bağlıdır; mavi şeritte yalnız ülke kodu bulunabilir."
+     },
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "1990–2002 arası plakalarda AB sembolü yoktu."
+     }
+    ],
+    "code": "A"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "arma",
+    "status": "usually",
+    "note_tr": "Üst ortada eyalet arması.",
+    "certainty": "yüksek"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×120 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [
+    {
+     "what_tr": "2002 öncesi AB sembolsüz plakalar",
+     "status": "rare"
+    }
+   ],
+   "sources": [
+    "wp-at"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "İlk harf eyaleti gösterir (ör. S Salzburg); plakanın üstünde eyalet arması bulunur.",
+   "evidence": [
+    "at-001"
+   ]
+  },
+  "CH": {
+   "name_tr": "İsviçre",
+   "name_en": "Switzerland",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "note_tr": "Kaynak sayfaların metninde renk belirtilmemiştir; plaka görselleriyle uyumlu olduğu için beyaz zemin, siyah yazı kabul edildi.",
+    "certainty": "düşük"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "arma",
+    "status": "always",
+    "note_tr": "Arka plakada İsviçre ve kanton armaları.",
+    "certainty": "yüksek"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "kısa",
+    "rear": "uzun",
+    "note_tr": "Ön 300×80 mm; arka 500×110 mm veya 300×160 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-ch",
+    "wp-de-ch"
+   ],
+   "certainty": "orta",
+   "notes_tr": "İki harfli kanton kodu plakanın başındadır; AB şeridi yoktur. Arka plaka İsviçre ve kanton armalarını taşır; uzun veya yüksek biçimde olabilir. Numara araca değil sahibine verilir.",
+   "evidence": [
+    "ch-002"
+   ]
+  },
+  "PL": {
+   "name_tr": "Polonya",
+   "name_en": "Poland",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "ulke_kodu",
+      "status": "sometimes",
+      "note_tr": "AB bayrağı isteğe bağlıdır; mavi şeritte yalnız ülke kodu bulunabilir."
+     },
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "Eski plakalarda mavi şerit bulunmayabilir."
+     }
+    ],
+    "code": "PL"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "certainty": "yüksek",
+    "note_tr": "520×110 mm."
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "elektrikli",
+     "bg": "yeşil",
+     "fg": "siyah",
+     "status": "rare",
+     "note_tr": "Elektrikli araçlarda yeşil zemin."
+    },
+    {
+     "class": "tarihi",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "rare",
+     "note_tr": "Tarihi araç plakaları sarıdır."
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-pl"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "Bölge kodu plakanın başındadır.",
+   "evidence": [
+    "pl-001"
+   ]
+  },
+  "CZ": {
+   "name_tr": "Çekya",
+   "name_en": "Czech Republic",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "ulke_kodu",
+      "status": "sometimes",
+      "note_tr": "AB bayrağı isteğe bağlıdır; mavi şeritte yalnız ülke kodu bulunabilir."
+     },
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "Eski plakalarda mavi şerit bulunmayabilir."
+     }
+    ],
+    "code": "CZ"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "certainty": "yüksek",
+    "note_tr": "520×110 mm."
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-cz"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "EL ile başlayan plakalar elektrikli araçlara aittir; renk değişmez."
+  },
+  "HU": {
+   "name_tr": "Macaristan",
+   "name_en": "Hungary",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "ulke_kodu",
+      "status": "sometimes",
+      "note_tr": "AB bayrağı isteğe bağlıdır; mavi şeritte yalnız ülke kodu bulunabilir."
+     },
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "Eski plakalarda mavi şerit bulunmayabilir."
+     }
+    ],
+    "code": "H"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "arma",
+    "status": "usually",
+    "note_tr": "2022'den beri harfler ile sayılar arasında Macaristan arması.",
+    "certainty": "yüksek"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "ticari",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "Ticari araç ve taksi plakaları sarıdır.",
+     "evidence": [
+      "hu-003"
+     ]
+    },
+    {
+     "class": "elektrikli",
+     "bg": "yeşil",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "Elektrikli/hibrit araçlarda yeşil zemin."
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-hu"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "2022'den beri dört harf + arma + üç sayı; coğrafi bağlantı yoktur.",
+   "evidence": [
+    "hu-003"
+   ]
+  },
+  "RO": {
+   "name_tr": "Romanya",
+   "name_en": "Romania",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "ulke_kodu",
+      "status": "sometimes",
+      "note_tr": "AB bayrağı isteğe bağlıdır; mavi şeritte yalnız ülke kodu bulunabilir."
+     },
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "Eski plakalarda mavi şerit bulunmayabilir."
+     }
+    ],
+    "code": "RO"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "elektrikli",
+     "bg": "beyaz",
+     "fg": "yeşil",
+     "status": "rare",
+     "note_tr": "Elektrikli araçlarda yeşil yazı."
+    }
+   ],
+   "legacy": [
+    {
+     "what_tr": "1992–2007 arası şeritte yıldız yerine Romanya bayrağı",
+     "status": "sometimes"
+    }
+   ],
+   "sources": [
+    "wp-ro"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "İl kodu plakanın başındadır.",
+   "evidence": [
+    "ro-001"
+   ]
+  },
+  "GR": {
+   "name_tr": "Yunanistan",
+   "name_en": "Greece",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "ulke_kodu",
+      "status": "sometimes",
+      "note_tr": "AB bayrağı isteğe bağlıdır; mavi şeritte yalnız ülke kodu bulunabilir."
+     },
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "Eski plakalarda mavi şerit bulunmayabilir."
+     }
+    ],
+    "code": "GR"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "certainty": "yüksek",
+    "note_tr": "520×110 mm."
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "taksi",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "Taksi plakaları sarıdır.",
+     "evidence": [
+      "gr-007"
+     ]
+    }
+   ],
+   "legacy": [
+    {
+     "what_tr": "2003 öncesi taksi plakaları kırmızı harfliydi",
+     "bg": "beyaz",
+     "fg": "kırmızı",
+     "status": "rare"
+    }
+   ],
+   "sources": [
+    "wp-gr"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "Harfler Yunanca gibi görünür ama Latin alfabesindendir (Α Β Ε Ζ Η Ι Κ Μ Ν Ο Ρ Τ Υ Χ). AB şeridi 2004'ten beri kullanılır; 2003 öncesi taksi plakalarında harfler kırmızıydı.",
+   "evidence": [
+    "gr-007"
+   ]
+  },
+  "PT": {
+   "name_tr": "Portekiz",
+   "name_en": "Portugal",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "ulke_kodu",
+      "status": "sometimes",
+      "note_tr": "AB bayrağı isteğe bağlıdır; mavi şeritte yalnız ülke kodu bulunabilir."
+     },
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "Eski plakalarda mavi şerit bulunmayabilir."
+     }
+    ],
+    "code": "P"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [
+    {
+     "what_tr": "1992 öncesi siyah zeminli plakalar",
+     "bg": "siyah",
+     "fg": "beyaz",
+     "status": "rare"
+    },
+    {
+     "what_tr": "1992–1997 arası mavi/sarı şeritli plakalar",
+     "status": "rare"
+    }
+   ],
+   "sources": [
+    "wp-pt"
+   ],
+   "certainty": "yüksek",
+   "band_right": {
+    "kind": "tarih",
+    "color": "sarı",
+    "status": "sometimes",
+    "note_tr": "2005–2020 arası plakalarda sağda ilk tescil tarihini gösteren sarı şerit."
+   },
+   "notes_tr": "Coğrafi bağlantı yoktur; 2020'den beri AA-00-AA biçimi.",
+   "evidence": [
+    "pt-001"
+   ]
+  },
+  "SE": {
+   "name_tr": "İsveç",
+   "name_en": "Sweden",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "ulke_kodu",
+      "status": "sometimes",
+      "note_tr": "AB bayrağı isteğe bağlıdır; mavi şeritte yalnız ülke kodu bulunabilir."
+     },
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "Eski plakalarda mavi şerit bulunmayabilir."
+     }
+    ],
+    "code": "S"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "taksi",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "Taksi plakaları siyah yazılı sarı zemindedir; araç taksi olarak onaylandıktan sonra sarı plaka verilir.",
+     "evidence": [
+      "se-007"
+     ]
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-se"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "Son rakam vergi ayını gösterir. Kuzey Amerika tipi kısa plakalar da görülebilir.",
+   "evidence": [
+    "se-007"
+   ]
+  },
+  "FI": {
+   "name_tr": "Finlandiya",
+   "name_en": "Finland",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "ulke_kodu",
+      "status": "sometimes",
+      "note_tr": "AB bayrağı isteğe bağlıdır; mavi şeritte yalnız ülke kodu bulunabilir."
+     },
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "Eski plakalarda mavi şerit bulunmayabilir."
+     }
+    ],
+    "code": "FIN"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "Kaynak sayfada ölçü verilmemiştir; AB standart ölçüsü varsayılmıştır.",
+    "certainty": "orta"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "aland",
+     "bg": "beyaz",
+     "fg": "mavi",
+     "status": "rare",
+     "note_tr": "Åland plakaları mavi yazılıdır ve AB şeridi yoktur.",
+     "evidence": [
+      "fi-020"
+     ]
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-fi"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "1989'dan beri coğrafi bağlantı yoktur; Åland kendi plaka tipini kullanır.",
+   "evidence": [
+    "fi-007"
+   ]
+  },
+  "DK": {
+   "name_tr": "Danimarka",
+   "name_en": "Denmark",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "sometimes",
+    "certainty": "yüksek",
+    "note_tr": "2009'dan beri AB şeridi isteğe bağlıdır; plaka alınırken seçilir.",
+    "variants": [
+     {
+      "kind": "ulke_kodu",
+      "status": "sometimes",
+      "note_tr": "AB bayrağı isteğe bağlıdır; mavi şeritte yalnız ülke kodu bulunabilir."
+     },
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "Şeritsiz plaka da verilmektedir."
+     }
+    ],
+    "code": "DK"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "ticari",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "Ticari araç plakaları sarıdır.",
+     "evidence": [
+      "dk-007"
+     ]
+    },
+    {
+     "class": "ticari",
+     "kind": "serit",
+     "status": "sometimes",
+     "note_tr": "Sol yarısı sarı 'parrot' plakalar; zemin beyaz kalır.",
+     "evidence": [
+      "dk-007"
+     ]
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-dk"
+   ],
+   "certainty": "orta",
+   "notes_tr": "Coğrafi bağlantı yoktur. Kaynak sayfada kırmızı çerçeve bilgisi doğrulanamadı.",
+   "evidence": [
+    "dk-007"
+   ]
+  },
+  "IE": {
+   "name_tr": "İrlanda",
+   "name_en": "Ireland",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "ulke_kodu",
+      "status": "sometimes",
+      "note_tr": "AB bayrağı isteğe bağlıdır; mavi şeritte yalnız ülke kodu bulunabilir."
+     },
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "Eski plakalarda mavi şerit bulunmayabilir."
+     }
+    ],
+    "code": "IRL"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "elektrikli",
+     "status": "rare",
+     "note_tr": "Sıfır emisyonlu araçlarda plakanın sağında yeşil şerit.",
+     "kind": "serit"
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-ie"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "İl/şehir kodu plakanın ortasındaki harf grubudur (ör. 123-WD-12345).",
+   "evidence": [
+    "ie-002"
+   ]
+  },
+  "NO": {
+   "name_tr": "Norveç",
+   "name_en": "Norway",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ulke_kodu",
+    "status": "usually",
+    "color": "mavi",
+    "note_tr": "2006'dan beri solda mavi şerit içinde Norveç bayrağı ve N kodu; AB yıldızları yoktur.",
+    "certainty": "yüksek",
+    "variants": [
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "2006 öncesi plakalarda mavi şerit yoktur."
+     }
+    ],
+    "code": "N"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "bayrak",
+    "status": "usually",
+    "note_tr": "Şeritte Norveç bayrağı.",
+    "certainty": "yüksek"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "ticari",
+     "bg": "yeşil",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "Yalnız ön koltuğu olan yük araçlarında yeşil plaka.",
+     "evidence": [
+      "no-007"
+     ]
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-no"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "Elektrikli araçlar EL, EK, EV gibi harflerle başlar; renk değişmez.",
+   "evidence": [
+    "no-007"
+   ]
+  },
+  "RU": {
+   "name_tr": "Rusya",
+   "name_en": "Russia",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "bayrak",
+    "status": "sometimes",
+    "note_tr": "Bölge kutusunun içinde Rusya bayrağı; 2013'ten beri isteğe bağlı.",
+    "certainty": "yüksek"
+   },
+   "region_code": "etiket",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×112 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "kiril"
+   ],
+   "special": [
+    {
+     "class": "taksi_otobus",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "Toplu taşıma ve taksilerde sarı zemin."
+    },
+    {
+     "class": "polis",
+     "bg": "mavi",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Polis plakaları mavidir."
+    },
+    {
+     "class": "diplomatik",
+     "bg": "kırmızı",
+     "fg": "beyaz",
+     "status": "rare"
+    },
+    {
+     "class": "askeri",
+     "bg": "siyah",
+     "fg": "beyaz",
+     "status": "rare"
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-ru"
+   ],
+   "certainty": "yüksek",
+   "band_right": {
+    "kind": "bolge_kodu",
+    "color": "beyaz",
+    "status": "always",
+    "note_tr": "Sağdaki kutuda bölge numarası, RUS kodu ve isteğe bağlı bayrak."
+   },
+   "notes_tr": "Yalnız Latin harfine benzeyen 12 Kiril harfi kullanılır (А В Е К М Н О Р С Т У Х); plaka Latin gibi görünür.",
+   "evidence": [
+    "ru-001"
+   ],
+   "latin_like_scripts": true
+  },
+  "UA": {
+   "name_tr": "Ukrayna",
+   "name_en": "Ukraine",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ulke_kodu",
+    "status": "usually",
+    "color": "mavi",
+    "note_tr": "1993'ten beri solda mavi şerit içinde Ukrayna bayrağı ve UA kodu; AB yıldızları yoktur.",
+    "certainty": "yüksek",
+    "variants": [
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "1993 öncesi plakalarda şerit yoktur."
+     }
+    ],
+    "code": "UA"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "bayrak",
+    "status": "usually",
+    "note_tr": "Şeritte Ukrayna bayrağı.",
+    "certainty": "yüksek"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "kiril"
+   ],
+   "special": [
+    {
+     "class": "ozel",
+     "bg": "siyah",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Bazı özel türlerde siyah zeminli plakalar."
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-ua"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "Yalnız Latin harfine benzeyen Kiril harfleri kullanılır (А В Е І К М Н О Р С Т Х).",
+   "evidence": [
+    "ua-001"
+   ],
+   "latin_like_scripts": true
+  },
+  "TR": {
+   "name_tr": "Türkiye",
+   "name_en": "Turkey",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ulke_kodu",
+    "status": "usually",
+    "color": "mavi",
+    "note_tr": "1996'dan beri solda mavi şerit içinde TR kodu; AB yıldızları yoktur.",
+    "certainty": "yüksek",
+    "variants": [
+     {
+      "kind": "yok",
+      "status": "rare",
+      "note_tr": "1996 öncesi plakalarda mavi şerit yoktur."
+     }
+    ],
+    "code": "TR"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm; arazi araçları, minibüs, kamyon ve otobüslerde arka 320×210 mm olabilir.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "resmi",
+     "bg": "siyah",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Resmi araçlarda siyah zemin, beyaz yazı."
+    }
+   ],
+   "legacy": [
+    {
+     "what_tr": "1996 öncesi mavi şeritsiz plakalar",
+     "status": "rare"
+    }
+   ],
+   "sources": [
+    "wp-tr"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "İlk iki rakam ili gösterir (ör. 34 İstanbul). Plakalar yetkili özel atölyelerde üretilir; standart yazı tipi yoktur.",
+   "evidence": [
+    "tr-003"
+   ]
+  },
+  "GB": {
+   "name_tr": "Birleşik Krallık",
+   "name_en": "United Kingdom",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Güncel plakalarda AB şeridi yoktur; Brexit sonrası AB yıldızlı plaka verilmez.",
+    "variants": [
+     {
+      "kind": "ab",
+      "status": "rare",
+      "note_tr": "1998–2021 arası isteğe bağlı AB şeridi (GB)."
+     }
+    ]
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "bayrak",
+    "status": "sometimes",
+    "note_tr": "Sol şeritte isteğe bağlı UK kodu ve bayrak.",
+    "certainty": "yüksek"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "Ön 520×111 mm; arka aynı boyut veya iki satırlı 285×203 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "elektrikli",
+     "status": "rare",
+     "note_tr": "Sıfır emisyonlu araçlarda isteğe bağlı yeşil şerit.",
+     "kind": "serit"
+    }
+   ],
+   "legacy": [
+    {
+     "what_tr": "1998–2021 arası isteğe bağlı AB şeridi (GB)",
+     "status": "rare"
+    },
+    {
+     "what_tr": "1980 öncesi araçlarda siyah zemin, beyaz/gümüş yazı",
+     "bg": "siyah",
+     "fg": "beyaz",
+     "status": "rare"
+    }
+   ],
+   "notes_tr": "Bölge kodu plakanın başındadır. Brexit sonrası AB yıldızlı plaka verilmez.",
+   "sources": [
+    "wp-gb",
+    "wp-eu"
+   ],
+   "certainty": "yüksek",
+   "evidence": [
+    "gb-002"
+   ]
+  },
+  "AR": {
+   "name_tr": "Arjantin",
+   "name_en": "Argentina",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "mercosur",
+    "status": "usually",
+    "color": "mavi",
+    "note_tr": "2016'dan beri üstte mavi bant: ülke adı, bayrak ve Mercosur simgesi.",
+    "certainty": "yüksek",
+    "variants": [
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "2016 öncesi ulusal standart plakalarda bant yoktur."
+     }
+    ]
+   },
+   "country_label": {
+    "where": "ust",
+    "status": "usually",
+    "certainty": "yüksek",
+    "text": "ARGENTINA"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "orta",
+    "rear": "orta",
+    "note_tr": "400×130 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [
+    {
+     "what_tr": "1995–2016 ulusal standart plakaları",
+     "status": "sometimes",
+     "evidence": [
+      "ar-001"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-ar"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "2016'dan beri AB 123 CD biçimi.",
+   "evidence": [
+    "ar-001"
+   ]
+  },
+  "BR": {
+   "name_tr": "Brezilya",
+   "name_en": "Brazil",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "mercosur",
+    "status": "usually",
+    "color": "mavi",
+    "note_tr": "2018–2020 arasında eyaletlere göre geçiş yapıldı.",
+    "certainty": "yüksek",
+    "variants": [
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "2018 öncesi plakalarda Mercosur bandı yoktur."
+     }
+    ]
+   },
+   "country_label": {
+    "where": "ust",
+    "status": "usually",
+    "certainty": "yüksek",
+    "text": "BRASIL"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "orta",
+    "rear": "orta",
+    "note_tr": "400×130 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "ticari",
+     "bg": "beyaz",
+     "fg": "kırmızı",
+     "status": "sometimes",
+     "note_tr": "Ücretli taşıma (otobüs, taksi, kamyon) ve sürücü kursları: beyaz zemin, kırmızı yazı."
+    },
+    {
+     "class": "resmi",
+     "bg": "beyaz",
+     "fg": "mavi",
+     "status": "rare",
+     "note_tr": "Kamu araçları: beyaz zemin, mavi yazı."
+    },
+    {
+     "class": "diplomatik",
+     "bg": "beyaz",
+     "fg": "altın",
+     "status": "rare"
+    }
+   ],
+   "legacy": [
+    {
+     "what_tr": "1990–2018 özel araç plakaları gri zemin, siyah yazı",
+     "bg": "gri",
+     "fg": "siyah",
+     "status": "sometimes"
+    },
+    {
+     "what_tr": "1990–2018 ticari plakalar kırmızı zemin, beyaz yazı",
+     "bg": "kırmızı",
+     "fg": "beyaz",
+     "status": "rare"
+    }
+   ],
+   "sources": [
+    "wp-br"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "Plakalar eyaletlerce verilir ama ülke çapında standarttır. ABC1234 biçimi."
+  },
+  "CL": {
+   "name_tr": "Şili",
+   "name_en": "Chile",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "orta",
+    "rear": "orta",
+    "certainty": "yüksek",
+    "note_tr": "360×130 mm."
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "taksi",
+     "bg": "turuncu",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "Temel taksi plakaları koyu turuncu zemin, siyah yazı.",
+     "evidence": [
+      "cl-003"
+     ]
+    },
+    {
+     "class": "taksi",
+     "bg": "turuncu",
+     "fg": "beyaz",
+     "status": "sometimes",
+     "note_tr": "Turizm/radyo taksi plakaları açık turuncu zemin, beyaz yazı."
+    },
+    {
+     "class": "taksi",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "Paylaşımlı taksilerde sarı zemin, siyah yazı."
+    },
+    {
+     "class": "kamyon_otobus",
+     "bg": "beyaz",
+     "fg": "yeşil",
+     "status": "sometimes",
+     "note_tr": "Transantiago otobüslerinde beyaz zemin, yeşil yazı."
+    },
+    {
+     "class": "diplomatik",
+     "bg": "mavi",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Diplomatik plakalarda mavi zemin, beyaz yazı."
+    },
+    {
+     "class": "polis",
+     "bg": "siyah",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Carabineros (polis) plakalarında siyah zemin, beyaz yazı."
+    },
+    {
+     "class": "elektrikli",
+     "bg": "yeşil",
+     "fg": "siyah",
+     "status": "rare",
+     "note_tr": "2026'dan itibaren elektrikli araçlarda yeşil zemin, siyah yazı."
+    },
+    {
+     "class": "gecici",
+     "bg": "turuncu",
+     "fg": "siyah",
+     "status": "rare",
+     "note_tr": "Geçici plakalarda turuncu zemin, siyah yazı."
+    },
+    {
+     "class": "serbest_bolge",
+     "bg": "kırmızı",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Iquique serbest bölgesi (ZOFRI) araçlarında kırmızı zemin, beyaz yazı."
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-cl"
+   ],
+   "certainty": "orta",
+   "notes_tr": "2007'den beri dört harf + iki rakam (BB·BB·10). Renkler araç sınıfına göre değişir; özel araçta beyaz zemin, siyah yazı.",
+   "evidence": [
+    "cl-003"
+   ]
+  },
+  "CO": {
+   "name_tr": "Kolombiya",
+   "name_en": "Colombia",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "alt",
+    "status": "always",
+    "note_tr": "Plakanın altında tescil edildiği şehir veya departman.",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "bilinmiyor",
+    "rear": "bilinmiyor",
+    "certainty": "orta"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "ticari",
+     "status": "sometimes",
+     "note_tr": "Ticari ve toplu taşıma araçları plakayı yanlarda da beyaz zeminli olarak taşır.",
+     "kind": "serit"
+    }
+   ],
+   "legacy": [
+    {
+     "what_tr": "1972–1990 dönemi plakaları",
+     "status": "rare"
+    }
+   ],
+   "sources": [
+    "wp-co"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "ABC-123 biçimi; ön ve arka plaka zorunludur.",
+   "evidence": [
+    "co-001"
+   ]
+  },
+  "EC": {
+   "name_tr": "Ekvador",
+   "name_en": "Ecuador",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "country_label": {
+    "where": "ust",
+    "status": "always",
+    "note_tr": "Üstte büyük harflerle ECUADOR.",
+    "certainty": "yüksek",
+    "text": "ECUADOR"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "orta",
+    "rear": "orta",
+    "certainty": "yüksek",
+    "note_tr": "404×154 mm.",
+    "alt": {
+     "front": [
+      "kısa",
+      "uzun"
+     ],
+     "rear": [
+      "kısa",
+      "uzun"
+     ]
+    },
+    "alt_note_tr": "Gözlem kaydı ec-001 kısa ve uzun plakaların bir arada görüldüğünü bildiriyor."
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [
+    {
+     "what_tr": "2012 öncesi ticari araç plakaları tamamen turuncu",
+     "bg": "turuncu",
+     "fg": "siyah",
+     "status": "sometimes",
+     "evidence": [
+      "ec-002"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-ec"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "İlk harf ili, ikinci harf plaka türünü gösterir. ABC-123 / ABC-1234 biçimi.",
+   "evidence": [
+    "ec-001",
+    "ec-002"
+   ]
+  },
+  "PE": {
+   "name_tr": "Peru",
+   "name_en": "Peru",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "orta"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "country_label": {
+    "where": "ust",
+    "status": "always",
+    "text": "PERU",
+    "note_tr": "2010 serisinde üstte ortada PERU yazısı; sol üstte bayrak, sağ üstte hologram etiket.",
+    "certainty": "yüksek"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "bayrak",
+    "status": "always",
+    "note_tr": "Sol üst köşede Peru bayrağı (armasız).",
+    "certainty": "yüksek"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "kısa",
+    "rear": "kısa",
+    "note_tr": "Kaynak çelişkili: giriş metni Kuzey Amerika standardı 6×12 inç (152×305 mm), 4. bölüm 150×300 mm diyor. İki ölçü de \"kısa\" sınıfındadır.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "taksi",
+     "kind": "serit",
+     "status": "sometimes",
+     "note_tr": "Taksilerde üstü sarı, altı beyaz plaka (renk bilgisi kaynak sayfada yalnız görsellerde ve gözlem kaydında pe-001 yer alır).",
+     "evidence": [
+      "pe-001"
+     ]
+    },
+    {
+     "class": "ticari",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "Ticari araçlarda sarı plaka (renk bilgisi kaynak sayfada yalnız görsellerde ve gözlem kaydında pe-001 yer alır).",
+     "evidence": [
+      "pe-001"
+     ]
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-pe"
+   ],
+   "certainty": "orta",
+   "notes_tr": "Taksiler plaka karakterlerini araç yanlarında da büyük bir çıkartmayla taşır. 2010 serisinde ilk karakter bölgeyi veya ili gösterir; plaka 150×300 mm alüminyumdur ve zemininde dalga deseni ile gizli mühür vardır.",
+   "evidence": [
+    "pe-001"
+   ]
+  },
+  "BO": {
+   "name_tr": "Bolivya",
+   "name_en": "Bolivia",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "mavi",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "mavi",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "country_label": {
+    "where": "ust",
+    "status": "always",
+    "note_tr": "Üstte BOLIVIA yazısı.",
+    "certainty": "yüksek",
+    "text": "BOLIVIA"
+   },
+   "region_label": {
+    "where": "ust",
+    "status": "always",
+    "note_tr": "Üstteki küçük kutuda departman harfi; kutunun zemini hizmet türünü gösterir (beyaz: özel, kırmızı: kamu hizmeti, sarı: devlet).",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "bayrak",
+    "status": "sometimes",
+    "note_tr": "Üst soldaki kutuda Bolivya bayrağı; birçok güncel plakada görülmez.",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "kısa",
+    "rear": "kısa",
+    "note_tr": "300×152 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "diplomatik",
+     "bg": "beyaz",
+     "fg": "kırmızı",
+     "status": "rare"
+    },
+    {
+     "class": "konsolosluk",
+     "bg": "mavi",
+     "fg": "beyaz",
+     "status": "rare"
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-bo"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "1234ABC biçimi; Mercosur biçimi yalnız uluslararası taşıma için planlanmıştır.",
+   "evidence": [
+    "bo-001"
+   ]
+  },
+  "UY": {
+   "name_tr": "Uruguay",
+   "name_en": "Uruguay",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "orta"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "mercosur",
+    "status": "usually",
+    "color": "mavi",
+    "note_tr": "2015'te başladı, 2016'dan beri zorunlu.",
+    "certainty": "yüksek",
+    "variants": [
+     {
+      "kind": "yok",
+      "status": "rare",
+      "note_tr": "2016 öncesi departman plakalarında bant yoktur."
+     }
+    ]
+   },
+   "country_label": {
+    "where": "ust",
+    "status": "usually",
+    "certainty": "yüksek",
+    "text": "URUGUAY"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "orta",
+    "rear": "orta",
+    "note_tr": "400×130 mm (15,75×5,12 inç).",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [
+    {
+     "what_tr": "2000'lerin başına kadar departmanlara göre değişen plakalar",
+     "status": "rare"
+    },
+    {
+     "what_tr": "2016 öncesi özel plakalar: diplomatik ve konsolosluk (CC, DC, IO) altın sarısı karakterli",
+     "bg": "beyaz",
+     "fg": "altın",
+     "status": "rare"
+    },
+    {
+     "what_tr": "2016 öncesi özel plakalar: resmî araçlar (OF, ED, ID, JD, PL, PE, PJ, MD, MI) mavi karakterli",
+     "bg": "beyaz",
+     "fg": "mavi",
+     "status": "rare"
+    },
+    {
+     "what_tr": "2016 öncesi özel plakalar: ticari taşımacılık (AL/LQ kiralık, TP ağır taşıma, RE remis) kırmızı karakterli",
+     "bg": "beyaz",
+     "fg": "kırmızı",
+     "status": "rare"
+    },
+    {
+     "what_tr": "2016 öncesi özel plakalar: taksi (TX), okul aracı (EN), ambulans (AM), turizm (TU), toplu taşıma (TC), şehirler arası (IT), geçici giriş (AT), test (PR) ve spor araçlar (DP) yeşil karakterli",
+     "bg": "beyaz",
+     "fg": "yeşil",
+     "status": "rare"
+    }
+   ],
+   "sources": [
+    "wp-uy"
+   ],
+   "certainty": "orta",
+   "notes_tr": "ABC 1234 biçimi. 2016 Mercosur standardı: beyaz zemin, siyah karakterler ve çerçeve, üstte mavi bantta ülke adı, bayrak ve Mercosur simgesi; FE-Schrift yazı tipi. 2016 öncesi seride özel plakaların neredeyse tümünde URUGUAY yazısı bulunurdu; harf ve çerçeve rengi araç sınıfına göre değişirdi.",
+   "evidence": [
+    "uy-002"
+   ]
+  },
+  "MX": {
+   "name_tr": "Meksika",
+   "name_en": "Mexico",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "sometimes",
+      "note_tr": "Eyalete göre değişir; tasarımlar yaklaşık üç yılda bir yenilenir."
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "sometimes",
+      "note_tr": "Eyalete göre değişir."
+     }
+    ],
+    "exhaustive": false,
+    "note_tr": "Renk ve tasarım eyalete göre değişir; tek bir ulusal renk yoktur.",
+    "certainty": "orta"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "degisken",
+    "status": "usually",
+    "note_tr": "Eyalet adı plakanın üstünde veya altında yer alır.",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "kısa",
+    "rear": "kısa",
+    "note_tr": "305×152 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-mx"
+   ],
+   "certainty": "orta",
+   "notes_tr": "Numaralandırma ulusaldır; seri numaraları eyaletler arasında tekrarlanmaz."
+  },
+  "GT": {
+   "name_tr": "Guatemala",
+   "name_en": "Guatemala",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "kısa",
+    "rear": "kısa",
+    "note_tr": "300×152 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [
+    {
+     "what_tr": "1988–2021 plakaları beyaz zemin, mavi yazı",
+     "bg": "beyaz",
+     "fg": "mavi",
+     "status": "sometimes"
+    }
+   ],
+   "sources": [
+    "wp-gt"
+   ],
+   "certainty": "orta",
+   "notes_tr": "2021'de Mercosur benzeri yeni plaka ve FE-Schrift yazı tipi getirildi. Biçim 123ABC; ilk harf araç sınıfını gösterir (P: binek, C: ticari). Gözlem kaydı gt-006 sol yanda yeşilimsi bir iz de bildiriyor; kaynak sayfa bunu doğrulamıyor.",
+   "evidence": [
+    "gt-006"
+   ],
+   "slogan": {
+    "text": "Centro América",
+    "where": "bilinmiyor",
+    "status": "usually",
+    "certainty": "orta",
+    "note_tr": "Kaynak sayfanın infobox'ında slogan olarak veriliyor; plakadaki yeri belirtilmemiştir."
+   }
+  },
+  "TH": {
+   "name_tr": "Tayland",
+   "name_en": "Thailand",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always",
+      "note_tr": "1–7 koltuklu özel araç (4 kapılı kamyonetler dahil)."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "mavi",
+      "status": "sometimes",
+      "note_tr": "7 koltuktan fazla özel minibüs."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "yeşil",
+      "status": "sometimes",
+      "note_tr": "2 kapılı özel kamyonet."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "kırmızı",
+      "status": "sometimes",
+      "note_tr": "Özel motorlu üç tekerlek."
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always",
+      "note_tr": "1–7 koltuklu özel araç."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "mavi",
+      "status": "sometimes",
+      "note_tr": "7 koltuktan fazla özel minibüs."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "yeşil",
+      "status": "sometimes",
+      "note_tr": "2 kapılı özel kamyonet."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "kırmızı",
+      "status": "sometimes",
+      "note_tr": "Özel motorlu üç tekerlek."
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek",
+    "note_tr": "Zemin bütün özel araçlarda beyazdır; yazı rengi araç sınıfına göre değişir."
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "alt",
+    "status": "always",
+    "note_tr": "Kayıt ili Tayca olarak numaranın altında yazılır.",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "kısa",
+    "rear": "kısa",
+    "note_tr": "340×150 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "tay"
+   ],
+   "special": [
+    {
+     "class": "taksi",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "Taksi plakaları sarı zemindedir; yazı rengi taksi türüne göre değişir."
+    },
+    {
+     "class": "kiralik",
+     "bg": "yeşil",
+     "fg": "beyaz",
+     "status": "sometimes",
+     "note_tr": "İş, turizm ve kiralama araçları (otel ve havalimanı taksileri dahil): yeşil zemin, beyaz yazı."
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-th"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "Biçim: iki Tay harfi + dörde kadar rakam; Bangkok'ta 2012'den beri başa rakam eklenebilir."
+  },
+  "KH": {
+   "name_tr": "Kamboçya",
+   "name_en": "Cambodia",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "mavi",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "mavi",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "note_tr": "1–7 koltuklu özel araç: beyaz zemin, mavi yazı.",
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "bilinmiyor",
+    "status": "unknown",
+    "note_tr": "Kaynak sayfa üst bant ayrıntısını tarif etmiyor.",
+    "certainty": "orta"
+   },
+   "country_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "ust_alt",
+    "status": "always",
+    "note_tr": "İl adı üstte Khmerçe, altta İngilizce yazılır.",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "Ön 500×140 mm, arka 520×160 mm; kısa tip 320×160 mm.",
+    "alt": {
+     "rear": [
+      "kısa"
+     ]
+    },
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "khmer",
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "minibus",
+     "bg": "mavi",
+     "fg": "beyaz",
+     "status": "sometimes",
+     "note_tr": "7 koltuktan fazla özel araç (minibüs/kamyonet): mavi zemin, beyaz yazı."
+    },
+    {
+     "class": "diplomatik",
+     "bg": "sarı",
+     "fg": "mavi",
+     "status": "rare",
+     "note_tr": "Büyükelçilik ve konsolosluk araçları."
+    },
+    {
+     "class": "polis",
+     "bg": "kırmızı",
+     "fg": "beyaz",
+     "status": "rare"
+    },
+    {
+     "class": "ngo",
+     "bg": "açık mavi",
+     "fg": "beyaz",
+     "status": "rare"
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-kh"
+   ],
+   "certainty": "orta",
+   "notes_tr": "Biçim: sınıf numarası + 1–2 Latin harfi + dört rakam."
+  },
+  "MY": {
+   "name_tr": "Malezya",
+   "name_en": "Malaysia",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "siyah",
+      "fg": "beyaz",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "siyah",
+      "fg": "beyaz",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "note_tr": "Taksi, galeri ve diplomatik plakalar dışında bütün araçlar siyah zemin, beyaz yazı kullanır.",
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "bilinmiyor",
+    "rear": "bilinmiyor",
+    "note_tr": "Kaynak sayfada ölçü verilmemiştir; iki satırlı plakalar da görülür.",
+    "certainty": "orta"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "taksi",
+     "bg": "beyaz",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "Taksi plakaları H ön ekiyle başlar; yansıtıcı olmayan beyaz zemin, siyah yazı."
+    },
+    {
+     "class": "taksi",
+     "bg": "beyaz",
+     "fg": "kırmızı",
+     "status": "rare",
+     "note_tr": "3 Temmuz 2026'da başlatılan Teksi Madani programında yeni taksi plakaları beyaz zemin, kırmızı yazı ve gümüş şerit taşır."
+    },
+    {
+     "class": "diplomatik",
+     "bg": "kırmızı",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Diplomatik korpus plakaları <1C>-<2C>-DC biçimindedir; beyaz yazı, kırmızı veya siyah zemin."
+    },
+    {
+     "class": "elektrikli",
+     "kind": "serit",
+     "status": "rare",
+     "note_tr": "Eylül 2024'ten beri yeni elektrikli araçlarda Avrupa tipi beyaz plaka, yeşil şerit, MAL kodu ve bayrak."
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-my"
+   ],
+   "certainty": "orta",
+   "notes_tr": "İlk harf(ler) eyaleti gösterir. Standart yazı tipi yoktur; FE-Schrift ve Charles Wright sık görülür. Özel, ticari ve endüstriyel araçların tümü beyaz yazı, siyah zemindir; taksi, galeri ve diplomatik plakalar ayrıdır. Ölçüler sıkı uygulanmaz; iki satırlı plakalar da görülür.",
+   "evidence": [
+    "my-001"
+   ]
+  },
+  "ID": {
+   "name_tr": "Endonezya",
+   "name_en": "Indonesia",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "usually",
+      "note_tr": "Kasım 2022'den beri."
+     },
+     {
+      "bg": "siyah",
+      "fg": "beyaz",
+      "status": "sometimes",
+      "note_tr": "2011–2022 plakaları; geçiş süresince geçerli."
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "usually",
+      "note_tr": "Kasım 2022'den beri."
+     },
+     {
+      "bg": "siyah",
+      "fg": "beyaz",
+      "status": "sometimes",
+      "note_tr": "2011–2022 plakaları; geçiş süresince geçerli."
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "orta",
+    "rear": "orta",
+    "note_tr": "460×135 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "ticari",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "Otobüs, taksi, angkot ve ticari kamyonlar."
+    },
+    {
+     "class": "resmi",
+     "bg": "kırmızı",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Kamu araçları."
+    },
+    {
+     "class": "serbest_bolge",
+     "bg": "yeşil",
+     "fg": "siyah",
+     "status": "rare",
+     "note_tr": "Serbest ticaret bölgesi araçları (ör. Batam)."
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-id"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "Biçim: bölge harf(ler)i + rakam + harf(ler). Plakanın altında küçük rakamlarla geçerlilik ayı/yılı yazar.",
+   "evidence": [
+    "id-002"
+   ]
+  },
+  "PH": {
+   "name_tr": "Filipinler",
+   "name_en": "Philippines",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "orta",
+    "rear": "orta",
+    "note_tr": "390×140 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "ticari",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "Kamu hizmeti araçları (PUV)."
+    },
+    {
+     "class": "elektrikli",
+     "bg": "beyaz",
+     "fg": "yeşil",
+     "status": "rare",
+     "note_tr": "Elektrikli ve hibrit araçlarda yeşil yazı."
+    },
+    {
+     "class": "resmi",
+     "bg": "beyaz",
+     "fg": "kırmızı",
+     "status": "rare",
+     "note_tr": "Devlet araçları."
+    },
+    {
+     "class": "diplomatik",
+     "bg": "beyaz",
+     "fg": "mavi",
+     "status": "rare"
+    }
+   ],
+   "legacy": [
+    {
+     "what_tr": "1981 öncesi Kuzey Amerika ölçüsünde plakalar",
+     "status": "rare"
+    }
+   ],
+   "sources": [
+    "wp-ph"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "ABC 1234 biçimi; ilk harf bölgeyi gösterir. 2018'den beri plakada ayrı bölge kodu yazmaz."
+  },
+  "IN": {
+   "name_tr": "Hindistan",
+   "name_en": "India",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "Binek araç 500×120 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "ticari",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "Ticari taşıma araçları.",
+     "evidence": [
+      "in-002"
+     ]
+    },
+    {
+     "class": "elektrikli",
+     "bg": "yeşil",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Elektrikli araçlar: yeşil zemin, beyaz yazı.",
+     "evidence": [
+      "in-002"
+     ]
+    },
+    {
+     "class": "kiralik",
+     "bg": "siyah",
+     "fg": "sarı",
+     "status": "rare",
+     "note_tr": "Kiralık ticari araçlar."
+    },
+    {
+     "class": "diplomatik",
+     "bg": "mavi",
+     "fg": "beyaz",
+     "status": "rare"
+    },
+    {
+     "class": "gecici",
+     "bg": "sarı",
+     "fg": "kırmızı",
+     "status": "rare"
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-in"
+   ],
+   "certainty": "yüksek",
+   "code_label": {
+    "text": "IND",
+    "where": "sol",
+    "color": "mavi",
+    "status": "sometimes",
+    "note_tr": "HSRP plakalarda solda hologramun altında açık mavi IND yazısı; mavi şerit değildir."
+   },
+   "notes_tr": "Biçim: eyalet kodu + RTO numarası + harf(ler) + rakam. Ön ve arka plaka zorunludur; Latin harfleri ve Arap rakamları kullanılır.",
+   "evidence": [
+    "in-002"
+   ]
+  },
+  "LK": {
+   "name_tr": "Sri Lanka",
+   "name_en": "Sri Lanka",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "country_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "sol",
+    "status": "usually",
+    "note_tr": "Arma altında iki harfli bölge tanımlayıcısı: CP, EP, NC, NP, NW, SG, SP, UP, WP.",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "arma",
+    "status": "usually",
+    "note_tr": "Sol tarafta ülke arması; altında iki harfli bölge kodu.",
+    "certainty": "yüksek"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm; arka plaka daha kısa da olabilir.",
+    "alt": {
+     "rear": [
+      "kısa"
+     ]
+    },
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [
+    {
+     "what_tr": "1956 sonrası plakalarda Sinhala 'Sri' harfi",
+     "status": "rare"
+    }
+   ],
+   "sources": [
+    "wp-lk"
+   ],
+   "certainty": "orta",
+   "notes_tr": "2013'ten beri üç Latin harfi + dört rakam. Uluslararası araç kodu CL'dir (ISO ülke kodu LK değil). 1956 sonrası plakalarda Sinhala 'Sri' harfi kullanıldı.",
+   "evidence": [
+    "lk-001"
+   ]
+  },
+  "MN": {
+   "name_tr": "Moğolistan",
+   "name_en": "Mongolia",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "sembol",
+    "status": "always",
+    "note_tr": "Rakamların solunda kırmızı Soyombo simgesi.",
+    "certainty": "yüksek"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "kiril"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-mn"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "Dört rakam + üç Kiril harfi; son iki harf ili (aimag) gösterir. Rakamlar ile harfler arasında oval içinde MNG kodu bulunur.",
+   "evidence": [
+    "mn-001"
+   ],
+   "code_label": {
+    "text": "MNG",
+    "where": "orta",
+    "status": "usually",
+    "certainty": "orta",
+    "note_tr": "Rakamlar ile harfler arasında oval içinde MNG kodu."
+   }
+  },
+  "AU": {
+   "name_tr": "Avustralya",
+   "name_en": "Australia",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "mavi",
+      "status": "usually",
+      "note_tr": "ACT, Tasmanya, Viktorya ve Batı Avustralya: mavi yazı, beyaz zemin."
+     },
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "sometimes",
+      "note_tr": "Yeni Güney Galler: siyah yazı, sarı zemin."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "bordo",
+      "status": "sometimes",
+      "note_tr": "Queensland: bordo yazı, beyaz zemin."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "sometimes",
+      "note_tr": "Güney Avustralya: siyah yazı, beyaz zemin."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "okre",
+      "status": "sometimes",
+      "note_tr": "Kuzey Bölgesi: okre yazı, beyaz zemin."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "renkli",
+      "status": "sometimes",
+      "note_tr": "Bordo (Queensland) ve okre (Kuzey Bölgesi) yazılar 'renkli' olarak okunabilir."
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "mavi",
+      "status": "usually",
+      "note_tr": "ACT, Tasmanya, Viktorya ve Batı Avustralya: mavi yazı, beyaz zemin."
+     },
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "sometimes",
+      "note_tr": "Yeni Güney Galler: siyah yazı, sarı zemin."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "bordo",
+      "status": "sometimes",
+      "note_tr": "Queensland: bordo yazı, beyaz zemin."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "sometimes",
+      "note_tr": "Güney Avustralya: siyah yazı, beyaz zemin."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "okre",
+      "status": "sometimes",
+      "note_tr": "Kuzey Bölgesi: okre yazı, beyaz zemin."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "renkli",
+      "status": "sometimes",
+      "note_tr": "Bordo (Queensland) ve okre (Kuzey Bölgesi) yazılar 'renkli' olarak okunabilir."
+     }
+    ],
+    "exhaustive": false,
+    "note_tr": "Tek bir ulusal renk yoktur; her eyalet ve bölge kendi renk şemasını kullanır.",
+    "certainty": "yüksek"
+   },
+   "front_required": "unknown",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "ust_alt",
+    "status": "usually",
+    "note_tr": "Eyalet veya bölge adı plakanın üstünde ya da altında yazılıdır.",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "orta",
+    "rear": "orta",
+    "note_tr": "Standart Avustralya ölçüsü 372×134 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "alternatif_yakit",
+     "status": "sometimes",
+     "note_tr": "LPG, CNG, LNG, hidrojen ve elektrikli araçlarda plakaya perçinlenen küçük etiket (kırmızı eşkenar dörtgen, kırmızı daire, sarı beşgen, mavi üçgen).",
+     "kind": "serit"
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-au"
+   ],
+   "certainty": "orta",
+   "notes_tr": "Plakalar eyalet ve bölgelerce verilir. Ön plaka zorunluluğu kaynak sayfada belirtilmemiştir. Eyalet adı veya sloganı çoğu plakada altta kabartma, Batı Avustralya plakalarında üstte baskı olarak yer alır."
+  },
+  "CA": {
+   "name_tr": "Kanada",
+   "name_en": "Canada",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "sometimes",
+      "note_tr": "Eyalete göre değişir."
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "sometimes",
+      "note_tr": "Eyalete göre değişir."
+     }
+    ],
+    "exhaustive": false,
+    "note_tr": "Her eyalet ve bölge kendi renk şemasını ve logosunu kullanır.",
+    "certainty": "orta"
+   },
+   "front_required": "sometimes",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "degisken",
+    "status": "usually",
+    "note_tr": "Veren eyaletin adı plakada yer alır.",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "kısa",
+    "rear": "kısa",
+    "note_tr": "305×152 mm; Kuzeybatı Bölgeleri ve Nunavut'ta kutup ayısı biçimli plakalar görülür.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-ca"
+   ],
+   "certainty": "orta",
+   "notes_tr": "Yalnız Britanya Kolumbiyası, Manitoba ve Ontario ön plaka zorunluluğu ister; diğer bölgelerde ön plaka yoktur. I, O, Q ve U harfleri genellikle kullanılmaz."
+  },
+  "KE": {
+   "name_tr": "Kenya",
+   "name_en": "Kenya",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "bayrak",
+    "status": "sometimes",
+    "note_tr": "Ağustos 2022'de tanıtılan yeni plakalarda Kenya bayrağı, hologram ve FE-Schrift yazı tipi bulunur.",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm; kare tip 250×200 mm.",
+    "alt": {
+     "front": [
+      "kısa"
+     ],
+     "rear": [
+      "kısa"
+     ]
+    },
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "elektrikli",
+     "bg": "yeşil",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Mart 2024'ten beri elektrikli araç ve motosikletlerde yeşil zemin, beyaz yazı."
+    },
+    {
+     "class": "ngo",
+     "bg": "kırmızı",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "STK plakaları (KX serisi) kırmızı zemin, beyaz yazıdır."
+    },
+    {
+     "class": "ozel",
+     "bg": "yeşil",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Galeri ve montajcı plakaları (KD, KG serisi) yeşil zemin, beyaz yazıdır."
+    }
+   ],
+   "legacy": [
+    {
+     "what_tr": "Eski seri siyah zemin, beyaz/gümüş yazı",
+     "bg": "siyah",
+     "fg": "beyaz",
+     "status": "rare"
+    }
+   ],
+   "sources": [
+    "wp-ke"
+   ],
+   "certainty": "orta",
+   "notes_tr": "Biçim LLL NNNL; 2020–2026 arası KD serisi, Ağustos 2026’dan beri KE serisi. Ağustos 2022’de tanıtılan plakalarda mikroçip, FE-Schrift yazı tipi, Kenya bayrağı, hologram ve filigran vardır. Motosikletler KMCA, ağır iş makineleri KHMA, üç tekerlekli araçlar KTWC serisini kullanır.",
+   "evidence": [
+    "ke-002"
+   ]
+  },
+  "NZ": {
+   "name_tr": "Yeni Zelanda",
+   "name_en": "New Zealand",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "sometimes",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "orta",
+    "rear": "orta",
+    "note_tr": "360×124 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "ozel_siyah",
+     "bg": "siyah",
+     "fg": "beyaz",
+     "status": "sometimes",
+     "note_tr": "Yeni siyah plakalar beyaz veya gümüş yazılıdır; sağ altta küçük NZ logosu bulunur."
+    }
+   ],
+   "legacy": [
+    {
+     "what_tr": "2006 öncesi siyah zemin, gümüş yazı",
+     "bg": "siyah",
+     "fg": "gümüş",
+     "status": "rare"
+    }
+   ],
+   "sources": [
+    "wp-nz"
+   ],
+   "certainty": "orta",
+   "notes_tr": "En çok altı karakter. Motosiklet, moped, traktör ve römorkta yalnız arka plaka zorunludur; diğer araçlarda ön ve arka plaka gerekir.",
+   "evidence": [
+    "nz-002"
+   ]
+  },
+  "US": {
+   "name_tr": "ABD",
+   "name_en": "United States",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "sometimes",
+      "note_tr": "Eyalete göre değişir; birçok eyalet renkli zemin veya degrade kullanır."
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "sometimes",
+      "note_tr": "Eyalete göre değişir."
+     }
+    ],
+    "exhaustive": false,
+    "note_tr": "Tek bir ulusal renk yoktur; plakalar eyalet, bölge ve bazı yerli kabilelerce verilir.",
+    "certainty": "orta"
+   },
+   "front_required": "sometimes",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "degisken",
+    "status": "usually",
+    "note_tr": "Eyalet adı ve sloganı plakanın üstünde veya altında yer alır.",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "kısa",
+    "rear": "kısa",
+    "note_tr": "305×152 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-us"
+   ],
+   "certainty": "orta",
+   "notes_tr": "Seri biçimi eyalete göre değişir (ABC-123, 123-ABC, ABC-1234 vb.). Ön plaka zorunluluğu eyalete bağlıdır; kaynak sayfada eyalet listesi verilmemiştir.",
+   "evidence": [
+    "us-007"
+   ]
+  },
+  "ZA": {
+   "name_tr": "Güney Afrika",
+   "name_en": "South Africa",
+   "set": "core",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "sometimes",
+      "note_tr": "Eyalete göre değişir: siyah/beyaz, mavi/beyaz, yeşil/beyaz veya grafik zemin."
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "sometimes",
+      "note_tr": "Eyalete göre değişir."
+     }
+    ],
+    "exhaustive": false,
+    "note_tr": "Her eyaletin kendi renk şeması ve grafikleri vardır.",
+    "certainty": "orta"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "sag",
+    "status": "always",
+    "note_tr": "Plakanın sonunda eyalet kodu bulunur (GP, WP, ZN, MP, EC, L, NC, FS, NW).",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×113 mm veya 440×120 mm.",
+    "alt": {
+     "front": [
+      "orta"
+     ],
+     "rear": [
+      "orta"
+     ]
+    },
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "resmi",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "rare",
+     "note_tr": "Ulusal ve eyalet hükümeti araçları."
+    },
+    {
+     "class": "polis",
+     "bg": "beyaz",
+     "fg": "siyah",
+     "status": "rare",
+     "note_tr": "Polis araçları; Gauteng ve KwaZulu-Natal'da mavi yazı."
+    },
+    {
+     "class": "diplomatik",
+     "bg": "beyaz",
+     "fg": "kırmızı",
+     "status": "rare",
+     "note_tr": "Diplomatik plakalarda kırmızı, konsolosluk ve diğerlerinde yeşil yazı."
+    }
+   ],
+   "legacy": [
+    {
+     "what_tr": "Batı Kap'ta siyah zemin, beyaz yazı",
+     "bg": "siyah",
+     "fg": "beyaz",
+     "status": "rare"
+    },
+    {
+     "what_tr": "Batı Kap'ta sarı zemin, siyah yazı hâlâ geçerli",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "sometimes"
+    }
+   ],
+   "sources": [
+    "wp-za"
+   ],
+   "certainty": "orta",
+   "notes_tr": "Özel araçlarda ünlü harfler kullanılmaz. Batı Kap ve KwaZulu-Natal'de ilk harfler kasabayı gösterebiliyordu.",
+   "evidence": [
+    "za-012"
+   ]
+  },
+  "VN": {
+   "name_tr": "Vietnam",
+   "name_en": "Vietnam",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "certainty": "orta"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "ticari",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "Ticari ve inşaat araçları (2020'den beri sarı plaka)."
+    },
+    {
+     "class": "resmi",
+     "bg": "mavi",
+     "fg": "beyaz",
+     "status": "sometimes",
+     "note_tr": "Cumhurbaşkanlığı, hükümet ve kolluk araçları."
+    },
+    {
+     "class": "askeri",
+     "bg": "kırmızı",
+     "fg": "beyaz",
+     "status": "rare"
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-vn"
+   ],
+   "certainty": "orta",
+   "notes_tr": "Biçim: iki rakam (il) + harf + rakam. ASEAN kuralı gereği 2012'de VN mavi şeridi planlandı ancak hiç uygulanmadı."
+  },
+  "LA": {
+   "name_tr": "Laos",
+   "name_en": "Laos",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "turuncu",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "turuncu",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "ust",
+    "status": "always",
+    "note_tr": "Plakanın üstünde kayıt ili yazılıdır.",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-la"
+   ],
+   "certainty": "orta",
+   "notes_tr": "Biçim: iki harf + dört rakam; ilk harf araç sınıfını gösterir."
+  },
+  "MM": {
+   "name_tr": "Myanmar",
+   "name_en": "Myanmar",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "siyah",
+      "fg": "beyaz",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "siyah",
+      "fg": "beyaz",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "ust",
+    "status": "always",
+    "note_tr": "Üstte üç harfli bölge kodu ve ilçe numarası; altta aracın marka ve modeli yazılıdır.",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "orta",
+    "rear": "orta",
+    "note_tr": "358×162 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "taksi",
+     "bg": "kırmızı",
+     "fg": "beyaz",
+     "status": "sometimes",
+     "note_tr": "Kiralık araçlar ve römorklar."
+    },
+    {
+     "class": "tur",
+     "bg": "mavi",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Turizm araçları."
+    },
+    {
+     "class": "diplomatik",
+     "bg": "beyaz",
+     "fg": "siyah",
+     "status": "rare"
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-mm"
+   ],
+   "certainty": "orta",
+   "notes_tr": "Temmuz 2021'de yeni biçim getirildi; 2013'ten beri Latin harfleri kullanılır."
+  },
+  "BN": {
+   "name_tr": "Brunei",
+   "name_en": "Brunei",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "siyah",
+      "fg": "beyaz",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "siyah",
+      "fg": "beyaz",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "note_tr": "Kraliyet, diplomatik ve taksi plakaları dışında bütün araçlar siyah zemin, beyaz yazı kullanır.",
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "kısa",
+    "rear": "kısa",
+    "certainty": "yüksek",
+    "note_tr": "216×343 mm veya 533×152 mm.",
+    "alt": {
+     "front": [
+      "uzun"
+     ],
+     "rear": [
+      "uzun"
+     ]
+    }
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-bn"
+   ],
+   "certainty": "orta",
+   "notes_tr": "Biçim: bir veya daha fazla harf + dörde kadar rakam (ör. BB 1234)."
+  },
+  "KP": {
+   "name_tr": "Kuzey Kore",
+   "name_en": "North Korea",
+   "set": "eksik",
+   "private": {
+    "front": [],
+    "rear": [],
+    "exhaustive": false,
+    "note_tr": "Kaynak sayfa özel araç plaka renklerini vermiyor.",
+    "certainty": "düşük"
+   },
+   "front_required": "unknown",
+   "band": {
+    "kind": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "country_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "region_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "emblem": {
+    "kind": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "region_code": "bilinmiyor",
+   "shape": {
+    "front": "bilinmiyor",
+    "rear": "bilinmiyor",
+    "certainty": "düşük"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-kp"
+   ],
+   "certainty": "düşük",
+   "notes_tr": "Sistem kabaca Japon sistemine benzer; sayısal ön ek araç sınıfını gösterir. Detaylar kaynak sayfada yetersizdir."
+  },
+  "TL": {
+   "name_tr": "Doğu Timor",
+   "name_en": "Timor-Leste",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "orta",
+    "rear": "orta",
+    "note_tr": "372×134 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-tl"
+   ],
+   "certainty": "orta",
+   "code_label": {
+    "text": "TL / TLS",
+    "where": "degisken",
+    "status": "usually",
+    "note_tr": "Plakada TL veya TLS harfleri bulunur."
+   },
+   "notes_tr": "Beş rakam; Avustralya damgaları kullanılır. Biçim 2002'den beri geçerlidir."
+  },
+  "IL": {
+   "name_tr": "İsrail",
+   "name_en": "Israel",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ulke_kodu",
+    "status": "usually",
+    "certainty": "yüksek",
+    "code": "IL",
+    "note_tr": "Sol kenarda mavi şerit: İsrail bayrağı, altında IL ve İbranice ישראל ile Arapça إسرائيل. Dar plakalarda şerit numaranın altındadır.",
+    "variants": [
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "Eski plakalarda şerit yoktur."
+     }
+    ]
+   },
+   "country_label": {
+    "where": "sol",
+    "status": "usually",
+    "text": "ישראל / إسرائيل",
+    "note_tr": "Şeridin içinde İbranice ve Arapça ülke adı.",
+    "certainty": "yüksek"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "emblem": {
+    "kind": "bayrak",
+    "status": "usually",
+    "note_tr": "Şeridin üst kısmında İsrail bayrağı.",
+    "certainty": "yüksek"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm; Amerikan standardı 300×150 mm plakalar da vardır.",
+    "alt": {
+     "front": [
+      "kısa"
+     ],
+     "rear": [
+      "kısa"
+     ]
+    },
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "scripts_secondary": [
+    {
+     "script": "ibrani",
+     "status": "usually",
+     "note_tr": "Şeritte ülke adı İbranice yazılır."
+    },
+    {
+     "script": "arap",
+     "status": "usually",
+     "note_tr": "Şeritte ülke adı Arapça yazılır."
+    }
+   ],
+   "special": [
+    {
+     "class": "yurt_disi",
+     "bg": "beyaz",
+     "fg": "siyah",
+     "status": "rare",
+     "note_tr": "Yurt dışına çıkan araçlarda bazen mavi şeritsiz, beyaz zeminli 'kamuflaj' plaka kullanılır; kaynak sayfa bu bilgiyi doğrulanmamış olarak işaretliyor."
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-il"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "Temmuz 2017'den beri sekiz rakam (XXX-XX-XXX). Reflektörlü sarı zemin, kabartma siyah rakamlar. Motosiklet plakaları 165×175 mm ve iki satırlıdır."
+  },
+  "DZ": {
+   "name_tr": "Cezayir",
+   "name_en": "Algeria",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-dz"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "Plaka yalnızca rakamlardan oluşur: 5 rakam seri, 3 rakam araç sınıfı + üretim yılı, 2 rakam vilayet (ör. 02639-126-09). İlk rakam araç sınıfını verir (1 özel, 2 kamyon, 3 ticari, 4 otobüs, 5 çekici, 6 diğer traktörler, 7 özel araçlar, 8 römork, 9 motosiklet). Fransız plakalarıyla aynı yazı tipi ve ölçü kullanılır."
+  },
+  "NG": {
+   "name_tr": "Nijerya",
+   "name_en": "Nigeria",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "mavi",
+      "status": "usually",
+      "note_tr": "Zemin beyaz, karakterler mavi."
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "mavi",
+      "status": "usually",
+      "note_tr": "Zemin beyaz, karakterler mavi."
+     }
+    ],
+    "exhaustive": true,
+    "note_tr": "Kaynak sayfa bu bilgiyi kaynak gerektirir olarak işaretliyor.",
+    "certainty": "orta"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "country_label": {
+    "where": "alt",
+    "status": "usually",
+    "text": "FEDERAL REPUBLIC OF NIGERIA",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "ust",
+    "status": "usually",
+    "note_tr": "Eyalet adı ve sloganı üstte ortada yazılır.",
+    "certainty": "orta"
+   },
+   "emblem": {
+    "kind": "arma",
+    "status": "usually",
+    "note_tr": "Sol üst köşede Nijerya bayrağı veya ulusal arması.",
+    "certainty": "orta"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "kısa",
+    "rear": "kısa",
+    "note_tr": "Kuzey Amerika standardı 300×152 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "ticari",
+     "bg": "beyaz",
+     "fg": "kırmızı",
+     "status": "sometimes",
+     "note_tr": "Ticari araçlarda karakterler mavi yerine kırmızıdır."
+    },
+    {
+     "class": "resmi",
+     "status": "rare",
+     "note_tr": "Resmi araç plakaları yeşildir; kaynak metin zemin mi yazı mı olduğunu belirtmiyor."
+    },
+    {
+     "class": "diplomatik",
+     "bg": "mor",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Diplomatik plakalarda mor ve yeşil zemin, beyaz yazı."
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-ng"
+   ],
+   "certainty": "orta",
+   "notes_tr": "Biçim: ABC-123DE; ilk üç harf yerel yönetim bölgesini (LGA) gösterir. Zemininde Nijerya haritası silueti vardır. Nijerya, Liberya ve Somali Kuzey Amerika standardı ölçüyü kullanan üç Afrika ülkesinden biridir.",
+   "slogan": {
+    "text": "eyalete göre değişir",
+    "where": "ust",
+    "status": "usually",
+    "certainty": "orta",
+    "note_tr": "Eyalet sloganı üstte ortada yazılır; ör. Lagos: CENTRE OF EXCELLENCE."
+   }
+  },
+  "TZ": {
+   "name_tr": "Tanzanya",
+   "name_en": "Tanzania",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "orta"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "düşük"
+   },
+   "country_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "region_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "emblem": {
+    "kind": "bayrak",
+    "status": "usually",
+    "note_tr": "2006 sonrası plakalarda Tanzanya bayrağı ve hologram; bayrak solda veya sol üstte olabilir.",
+    "certainty": "orta"
+   },
+   "region_code": "bilinmiyor",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm; Britanya plakalarıyla aynı ölçü.",
+    "certainty": "orta"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-tz"
+   ],
+   "certainty": "orta",
+   "notes_tr": "Ana kara ve Zanzibar biraz farklı biçimler kullanır. 2006 sonrası iki düzen var: bayrak ve hologram solda, 'T' ve rakamlar sağda; ya da bayrak sol üstte, hologram sağ üstte ve karakterler ikinci satırda."
+  },
+  "UG": {
+   "name_tr": "Uganda",
+   "name_en": "Uganda",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "orta"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "country_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "region_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "emblem": {
+    "kind": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "region_code": "bilinmiyor",
+   "shape": {
+    "front": "bilinmiyor",
+    "rear": "bilinmiyor",
+    "certainty": "düşük"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "resmi",
+     "bg": "sarı",
+     "fg": "kırmızı",
+     "status": "rare",
+     "note_tr": "Eski Uganda hükümet araçları sarı/turuncu veya beyaz zemin üzerine kırmızı yazıdır ve UG ile başlar."
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-ug"
+   ],
+   "certainty": "orta",
+   "notes_tr": "Plakanın sağ bölümünde bir seri harfi bulunur. 1 Temmuz 2023'ten itibaren araç kayıt işlemleri Ulaştırma Bakanlığına devredildi. Kaynak sayfa plakanın düzenini ayrıntılı betimlemiyor."
+  },
+  "BW": {
+   "name_tr": "Botsvana",
+   "name_en": "Botswana",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "düşük"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "düşük"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "düşük"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "düşük"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "bilinmiyor",
+    "rear": "bilinmiyor",
+    "certainty": "düşük"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "taksi_otobus",
+     "bg": "mavi",
+     "fg": "beyaz",
+     "status": "sometimes",
+     "note_tr": "Kamu yolcu taşıma araçlarında ön ve arkada mavi zemin, beyaz yazı."
+    },
+    {
+     "class": "resmi",
+     "bg": "beyaz",
+     "fg": "kırmızı",
+     "status": "rare",
+     "side": "on",
+     "note_tr": "Hükümet araçları (BX ön eki): ön plakada beyaz zemin, kırmızı yazı."
+    },
+    {
+     "class": "resmi",
+     "bg": "kırmızı",
+     "fg": "beyaz",
+     "status": "rare",
+     "side": "arka",
+     "note_tr": "Hükümet araçları (BX ön eki): arka plakada kırmızı zemin, beyaz yazı."
+    },
+    {
+     "class": "askeri",
+     "bg": "yeşil",
+     "fg": "beyaz",
+     "status": "rare",
+     "side": "on",
+     "note_tr": "Savunma gücü araçları (BDF ön eki): ön plakada yeşil zemin, beyaz yazı."
+    },
+    {
+     "class": "askeri",
+     "bg": "yeşil",
+     "fg": "siyah",
+     "status": "rare",
+     "side": "arka",
+     "note_tr": "Savunma gücü araçları (BDF ön eki): arka plakada yeşil zemin, siyah yazı."
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-bw"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "Biçim: B 123 BCD; Q harfi O ile karışmaması için kullanılmaz. Diplomatik plakalar iki rakam, iki harf (CD, CC veya CT) ve üç rakamdan oluşur."
+  },
+  "ZW": {
+   "name_tr": "Zimbabve",
+   "name_en": "Zimbabwe",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "usually",
+      "note_tr": "Özel araçlarda siyah yazı sarı zemindedir."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "sometimes",
+      "note_tr": "2006'da beyaz zemin de getirildi."
+     }
+    ],
+    "rear": [
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "usually",
+      "note_tr": "Özel araçlarda siyah yazı sarı zemindedir."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "sometimes",
+      "note_tr": "2006'da beyaz zemin de getirildi."
+     }
+    ],
+    "exhaustive": false,
+    "certainty": "orta"
+   },
+   "front_required": "unknown",
+   "band": {
+    "kind": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "country_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "region_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "emblem": {
+    "kind": "arma",
+    "status": "sometimes",
+    "note_tr": "2006 serisi bazen Zimbabve armasını gösterir.",
+    "certainty": "düşük"
+   },
+   "region_code": "bilinmiyor",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "Britanya plakalarıyla aynı ölçü.",
+    "certainty": "orta"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "ticari",
+     "bg": "beyaz",
+     "fg": "kırmızı",
+     "status": "sometimes",
+     "note_tr": "Ticari araçlarda beyaz zemin, kırmızı yazı."
+    },
+    {
+     "class": "askeri",
+     "bg": "siyah",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Askeri plakalarda siyah zemin, beyaz yazı; son iki rakam yılı verir."
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-zw"
+   ],
+   "certainty": "orta",
+   "notes_tr": "2006'dan beri üç harf + dört rakam ve FE-Schrift yazı tipi. Kaynak metin beyaz zeminin sarının yerini alıp almadığını açıklamıyor."
+  },
+  "GH": {
+   "name_tr": "Gana",
+   "name_en": "Ghana",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "orta"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "country_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "region_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "emblem": {
+    "kind": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "bilinmiyor",
+    "rear": "bilinmiyor",
+    "certainty": "düşük"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-gh"
+   ],
+   "certainty": "orta",
+   "notes_tr": "Ocak 2009'dan beri biçim: iki harfli bölge kodu + dört rakam + iki rakamlı yıl (ör. AS 2567-12). Polis, itfaiye, ordu ve cezaevi için özel kodlar (GP, FS, GA, PS) vardır."
+  },
+  "MT": {
+   "name_tr": "Malta",
+   "name_en": "Malta",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "always",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi kutuda AB bayrağı ve altında M harfi.",
+    "code": "M"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-mt"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "1995'ten beri üç harf + üç rakam (ZZZ 999); FE-Schrift yazı tipi. Cumhurbaşkanı aracı plaka yerine Malta arması taşır."
+  },
+  "CY": {
+   "name_tr": "Kıbrıs",
+   "name_en": "Cyprus",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "usually",
+      "note_tr": "2013'ten sonra verilen plakalar ön ve arkada beyazdır."
+     },
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "sometimes",
+      "note_tr": "2004–2013 plakaları: ön beyaz, arka sarı."
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "orta"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "2004'ten beri sol kenarda mavi şerit: AB bayrağı ve CY.",
+    "variants": [
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "2004 öncesi plakalarda şerit yoktur."
+     }
+    ],
+    "code": "CY"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [
+    {
+     "class": "taksi",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "Taksi plakaları ön ve arkada sarıdır."
+    },
+    {
+     "class": "kiralik",
+     "bg": "kırmızı",
+     "fg": "siyah",
+     "status": "sometimes",
+     "note_tr": "Kiralık araç plakaları ön ve arkada kırmızıdır."
+    }
+   ],
+   "legacy": [],
+   "sources": [
+    "wp-cy"
+   ],
+   "certainty": "orta",
+   "notes_tr": "Üç harf + üç rakam; 2013'ten sonra FE-Schrift. Yeni plakalarda aracın ilk kayıt ayı ve yılı da yazar. 1973–2004 arasında plakalar plastikti."
+  },
+  "CR": {
+   "name_tr": "Kosta Rika",
+   "name_en": "Costa Rica",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "orta"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "country_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "region_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "emblem": {
+    "kind": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "region_code": "bilinmiyor",
+   "shape": {
+    "front": "kısa",
+    "rear": "kısa",
+    "note_tr": "Metin Kuzey Amerika standardı 152×300 mm der; infobox 520×110 mm yazar (çelişkili).",
+    "certainty": "orta"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-cr"
+   ],
+   "certainty": "orta",
+   "notes_tr": "Biçim: ABC-123. Ölçü kaynak sayfada çelişkili; plaka düzeni ve şerit bilgisi verilmemiştir."
+  },
+  "VE": {
+   "name_tr": "Venezuela",
+   "name_en": "Venezuela",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "usually"
+     },
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "sometimes",
+      "note_tr": "Bazı plakalar sarı, mavi veya kırmızı zemindedir."
+     },
+     {
+      "bg": "mavi",
+      "fg": "siyah",
+      "status": "sometimes"
+     },
+     {
+      "bg": "kırmızı",
+      "fg": "siyah",
+      "status": "sometimes"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "usually"
+     },
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "sometimes",
+      "note_tr": "Bazı plakalar sarı, mavi veya kırmızı zemindedir."
+     },
+     {
+      "bg": "mavi",
+      "fg": "siyah",
+      "status": "sometimes"
+     },
+     {
+      "bg": "kırmızı",
+      "fg": "siyah",
+      "status": "sometimes"
+     }
+    ],
+    "exhaustive": false,
+    "certainty": "orta"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "country_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "region_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "emblem": {
+    "kind": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "kısa",
+    "rear": "kısa",
+    "note_tr": "Kuzey Amerika standardı 300×150 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-ve"
+   ],
+   "certainty": "orta",
+   "notes_tr": "2008'den beri dört harf + üç rakam; son harf bölge kodudur. Kaynak sayfa renklerin hangi araç sınıflarına ait olduğunu açıklamıyor."
+  },
+  "SK": {
+   "name_tr": "Slovakya",
+   "name_en": "Slovakia",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "orta",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "ulke_kodu",
+      "status": "sometimes",
+      "note_tr": "AB bayrağı isteğe bağlıdır; mavi şeritte yalnız ülke kodu bulunabilir."
+     },
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "Eski plakalarda mavi şerit bulunmayabilir."
+     }
+    ],
+    "code": "SK"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "emblem": {
+    "kind": "arma",
+    "status": "usually",
+    "note_tr": "2023 serisinde daha küçük arma.",
+    "certainty": "orta"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-sk"
+   ],
+   "certainty": "orta",
+   "notes_tr": "1997–2022 arasında plaka iki harfli ilçe (okres) koduyla başlıyordu; Ocak 2023'ten beri ülke çapında numaralandırma var ve ilk iki harf rastgele. Biçim: AB123CD."
+  },
+  "SI": {
+   "name_tr": "Slovenya",
+   "name_en": "Slovenia",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "2004 öncesi plakalarda AB şeridi yoktur."
+     }
+    ],
+    "code": "SLO"
+   },
+   "border": {
+    "color": "yeşil",
+    "status": "usually",
+    "note_tr": "2008'den beri plakalarda yeşil çerçeve (2004 öncesindeki gibi)."
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×120 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-si"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "Bölge kodu ilk satırda, üstte yer alır. 2008'de eski yazı tipi ve yeşil çerçeve geri getirildi; AB şeridi korundu. Motosikletlerde yalnız arka plaka bulunur."
+  },
+  "HR": {
+   "name_tr": "Hırvatistan",
+   "name_en": "Croatia",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "2016 öncesi plakalarda AB şeridi yoktur."
+     }
+    ],
+    "code": "HR"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "emblem": {
+    "kind": "arma",
+    "status": "always",
+    "note_tr": "İki harfli şehir kodu ile rakamlar arasında Hırvatistan arması.",
+    "certainty": "yüksek"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-hr"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "İki harfli şehir kodu (ör. ZG = Zagreb), arma, üç-dört rakam ve bir-iki harf. 2016'dan beri AB şeritli yeni biçim."
+  },
+  "BG": {
+   "name_tr": "Bulgaristan",
+   "name_en": "Bulgaria",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "ulke_kodu",
+      "status": "sometimes",
+      "note_tr": "Eski kayıtlı araçlarda şeritte AB bayrağı yerine Bulgaristan bayrağı bulunur."
+     }
+    ],
+    "code": "BG"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-bg"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "Biçim: XX NNNN YY (il kodu, seri numarası, seri harfleri). 1992'den beri yalnız Kiril ve Latin alfabelerinde ortak görünen harfler kullanılır."
+  },
+  "LU": {
+   "name_tr": "Lüksemburg",
+   "name_en": "Luxembourg",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "sarı",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "always",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "Eski plakalarda AB şeridi yoktur."
+     }
+    ],
+    "code": "L"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [
+    {
+     "what_tr": "1966–1978 plakaları",
+     "bg": "siyah",
+     "fg": "beyaz",
+     "status": "rare"
+    }
+   ],
+   "sources": [
+    "wp-lu"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "En fazla altı karakter; güncel seri iki harf + dört rakam (XY 3456). Numaralar ulusal düzeyde verilir ve bölge bilgisi taşımaz. Hollanda ile birlikte sarı zeminli AB plakası kullanan iki ülkeden biridir."
+  },
+  "EE": {
+   "name_tr": "Estonya",
+   "name_en": "Estonia",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "usually"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "usually"
+     }
+    ],
+    "exhaustive": false,
+    "note_tr": "Plaka tiplerinin çoğunda siyah yazı, beyaz zemin.",
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "A9 ve B2 tiplerinde AB etiketi yoktur."
+     }
+    ],
+    "code": "EST"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm (metinde 520×113 mm).",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-ee"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "En yaygın tip A1: üç rakam + üç harf (123 ABC). 2013'ten önce ilk harf bölgeyi gösterirdi. Üçüncü rakam aracın muayene zamanını verir."
+  },
+  "LV": {
+   "name_tr": "Letonya",
+   "name_en": "Latvia",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "orta",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "ulke_kodu",
+      "status": "sometimes",
+      "note_tr": "AB bayrağı isteğe bağlıdır; mavi şeritte yalnız ülke kodu bulunabilir."
+     },
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "Eski plakalarda mavi şerit bulunmayabilir."
+     }
+    ],
+    "code": "LV"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "bilinmiyor",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-lv"
+   ],
+   "certainty": "orta",
+   "notes_tr": "İki harf, tire ve bir-dört rakam (ör. AB-1234). Römork plakaları tek harfle başlar. Kaynak sayfa bölge kodu ve şerit hakkında ayrıntı vermiyor."
+  },
+  "LT": {
+   "name_tr": "Litvanya",
+   "name_en": "Lithuania",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ab",
+    "status": "usually",
+    "certainty": "yüksek",
+    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "variants": [
+     {
+      "kind": "ulke_kodu",
+      "status": "sometimes",
+      "note_tr": "1990–2004 arasında şeritte AB bayrağı yerine küçük Litvanya bayrağı vardı."
+     },
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "2004 öncesi plakalarda AB şeridi yoktur."
+     }
+    ],
+    "code": "LT"
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "emblem": {
+    "kind": "arma",
+    "status": "usually",
+    "note_tr": "Ekim 2023'ten beri AB şeridi ile numara arasında Litvanya arması.",
+    "certainty": "yüksek"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm; Amerikan ölçüsünde plakalar da vardır.",
+    "alt": {
+     "front": [
+      "kısa"
+     ],
+     "rear": [
+      "kısa"
+     ]
+    },
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-lt"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "Üç harf + üç rakam, boşluksuz (ABC123). Bölge kodu kullanılmaz."
+  },
+  "IS": {
+   "name_tr": "İzlanda",
+   "name_en": "Iceland",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "mavi",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "mavi",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ulke_kodu",
+    "status": "always",
+    "certainty": "yüksek",
+    "code": "IS",
+    "note_tr": "Sol tarafta İzlanda arması ve IS kodu; mavi AB şeridi yoktur."
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "bayrak",
+    "status": "always",
+    "note_tr": "Sol tarafta İzlanda bayrağı.",
+    "certainty": "yüksek"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm; Kuzey Amerika standardı 305×155 mm plakalar da vardır.",
+    "alt": {
+     "front": [
+      "kısa"
+     ],
+     "rear": [
+      "kısa"
+     ]
+    },
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-is"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "2007'den beri üç harf + iki rakam (ABC12), Helvetica Neue; öncesinde AB 123. Plakalarda coğrafi kod yoktur. Ortada yıllık muayene etiketi bulunur. Plakalar Litla-Hraun cezaevinde üretilir."
+  },
+  "BY": {
+   "name_tr": "Belarus",
+   "name_en": "Belarus",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "orta"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ulke_kodu",
+    "status": "usually",
+    "certainty": "orta",
+    "code": "BY",
+    "note_tr": "Sol tarafta bayrak ve BY kodu; mavi şerit yoktur."
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "emblem": {
+    "kind": "bayrak",
+    "status": "usually",
+    "note_tr": "Sol tarafta Belarus bayrağı.",
+    "certainty": "orta"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-by"
+   ],
+   "certainty": "orta",
+   "notes_tr": "Biçim: 1234 AB-5; son rakam bölge kodudur. Elektrikli araçlarda E ön eki vardır. Harfler Kiril alfabesinden seçilir ama Latin harfleriyle aynı görünür. Kaynak sayfadaki görsel başlığı yeşil harfli yeni bir seriye değinir; metin bunu açıklamıyor."
+  },
+  "RS": {
+   "name_tr": "Sırbistan",
+   "name_en": "Serbia",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ulke_kodu",
+    "status": "always",
+    "certainty": "yüksek",
+    "code": "SRB",
+    "note_tr": "Sol kenarda mavi alan; içinde ülke kodu."
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-rs"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "1 Ocak 2011'den beri BG 123-AB biçimi; ilk iki harf bölgeyi gösterir (ör. BG = Belgrad)."
+  },
+  "BA": {
+   "name_tr": "Bosna-Hersek",
+   "name_en": "Bosnia and Herzegovina",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ulke_kodu",
+    "status": "usually",
+    "certainty": "orta",
+    "code": "BIH",
+    "note_tr": "AB plakaları sayfasına göre sol mavi şeritte yalnız ülke kodu; ülke sayfasının girişi şeritten söz etmiyor."
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "yüksek"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-ba"
+   ],
+   "certainty": "orta",
+   "notes_tr": "Biçim: X00-X-000; taksiler TA-000000. Plakalar ülke genelinde aynıdır ve kayıt yerini göstermez; arma içermez. Yalnız Latin ve Kiril alfabelerinde aynı görünen harfler (A, E, O, J, K, M, T) kullanılır. 1998 öncesi plakalarda bölge kodu vardı."
+  },
+  "MK": {
+   "name_tr": "Kuzey Makedonya",
+   "name_en": "North Macedonia",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ulke_kodu",
+    "status": "always",
+    "certainty": "yüksek",
+    "code": "NMK",
+    "note_tr": "Sol kenarda mavi alan; içinde NMK (Şubat 2019'a kadar MK).",
+    "variants": [
+     {
+      "kind": "yok",
+      "status": "sometimes",
+      "note_tr": "2012 öncesi plakalarda mavi alan yoktur."
+     }
+    ]
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "emblem": {
+    "kind": "sembol",
+    "status": "always",
+    "note_tr": "Bölge kodu ile rakamlar arasında kırmızı-sarı rozet; üzerinde dört Latin harfinin Kiril karşılıkları.",
+    "certainty": "yüksek"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-mk"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "İki harfli bölge kodu + dört rakam + iki harf (SK 1234 AB). Q, W, X ve Y harfleri Kiril karşılığı olmadığı için kullanılmaz."
+  },
+  "ME": {
+   "name_tr": "Karadağ",
+   "name_en": "Montenegro",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ulke_kodu",
+    "status": "always",
+    "certainty": "yüksek",
+    "code": "MNE",
+    "note_tr": "Sol kenarda mavi şerit."
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "emblem": {
+    "kind": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_code": "bilinmiyor",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-me"
+   ],
+   "certainty": "orta",
+   "notes_tr": "6 Haziran 2008'den beri AB biçiminde; eski Yugoslav biçimi kademeli olarak kaldırıldı. Motosiklet plakaları bu ölçüyü izlemez."
+  },
+  "AL": {
+   "name_tr": "Arnavutluk",
+   "name_en": "Albania",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ulke_kodu",
+    "status": "always",
+    "certainty": "yüksek",
+    "code": "AL",
+    "note_tr": "2011'den beri solda mavi şerit; içinde beyaz AL kodu ve çift başlı kartal."
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "emblem": {
+    "kind": "arma",
+    "status": "always",
+    "note_tr": "Şeritte beyaz çift başlı kartal.",
+    "certainty": "yüksek"
+   },
+   "region_code": "bilinmiyor",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×110 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-al"
+   ],
+   "certainty": "orta",
+   "notes_tr": "2011'den beri AB 123 CD biçimi. Kaynak sayfanın girişi bölge kodu hakkında bilgi vermiyor."
+  },
+  "MD": {
+   "name_tr": "Moldova",
+   "name_en": "Moldova",
+   "set": "expansion",
+   "private": {
+    "front": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "rear": [
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "always"
+     }
+    ],
+    "exhaustive": true,
+    "certainty": "yüksek"
+   },
+   "front_required": "always",
+   "band": {
+    "kind": "ulke_kodu",
+    "status": "always",
+    "certainty": "yüksek",
+    "code": "MD",
+    "note_tr": "Soldaki mavi şerit AB şeridinden daha geniştir; AB bayrağı yerine Moldova bayrağı ve altında MD."
+   },
+   "country_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "region_label": {
+    "where": "yok",
+    "status": "always",
+    "certainty": "orta"
+   },
+   "emblem": {
+    "kind": "bayrak",
+    "status": "always",
+    "note_tr": "Şeritte Moldova bayrağı.",
+    "certainty": "yüksek"
+   },
+   "region_code": "yok",
+   "shape": {
+    "front": "uzun",
+    "rear": "uzun",
+    "note_tr": "520×112 mm.",
+    "certainty": "yüksek"
+   },
+   "scripts": [
+    "latin"
+   ],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-md"
+   ],
+   "certainty": "yüksek",
+   "notes_tr": "2015'ten beri üç harf + üç rakam, FE-Schrift. 2015 öncesi plakalarda ilk iki harf bölgeyi gösterirdi ve solda Moldova arması ile MD kodu bulunurdu."
+  },
+  "JM": {
+   "name_tr": "Jamaika",
+   "name_en": "Jamaica",
+   "set": "eksik",
+   "private": {
+    "front": [],
+    "rear": [],
+    "exhaustive": false,
+    "certainty": "düşük"
+   },
+   "front_required": "unknown",
+   "band": {
+    "kind": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "country_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "region_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "emblem": {
+    "kind": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "region_code": "bilinmiyor",
+   "shape": {
+    "front": "kısa",
+    "rear": "kısa",
+    "note_tr": "Kuzey Amerika standardı 152×300 mm.",
+    "certainty": "orta"
+   },
+   "scripts": [],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-jm"
+   ],
+   "certainty": "düşük",
+   "notes_tr": "Kaynak sayfa yalnız ölçüyü veriyor; renk, şerit ve düzen bilgisi yok."
+  },
+  "BB": {
+   "name_tr": "Barbados",
+   "name_en": "Barbados",
+   "set": "eksik",
+   "private": {
+    "front": [],
+    "rear": [],
+    "exhaustive": false,
+    "certainty": "düşük"
+   },
+   "front_required": "unknown",
+   "band": {
+    "kind": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "country_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "region_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "emblem": {
+    "kind": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "region_code": "seride",
+   "shape": {
+    "front": "bilinmiyor",
+    "rear": "bilinmiyor",
+    "certainty": "düşük"
+   },
+   "scripts": [],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-bb"
+   ],
+   "certainty": "düşük",
+   "notes_tr": "Kaynak sayfa plakanın bir veya iki harfli bölge koduyla başladığını söylüyor; renk ve ölçü bilgisi yok."
+  },
+  "MU": {
+   "name_tr": "Mauritius",
+   "name_en": "Mauritius",
+   "set": "eksik",
+   "private": {
+    "front": [],
+    "rear": [],
+    "exhaustive": false,
+    "certainty": "düşük"
+   },
+   "front_required": "unknown",
+   "band": {
+    "kind": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "country_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "region_label": {
+    "where": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "emblem": {
+    "kind": "bilinmiyor",
+    "status": "unknown",
+    "certainty": "düşük"
+   },
+   "region_code": "bilinmiyor",
+   "shape": {
+    "front": "bilinmiyor",
+    "rear": "bilinmiyor",
+    "certainty": "düşük"
+   },
+   "scripts": [],
+   "special": [],
+   "legacy": [],
+   "sources": [
+    "wp-mu"
+   ],
+   "certainty": "düşük",
+   "notes_tr": "Kaynak sayfa neredeyse boş; renk, ölçü ve düzen bilgisi yok."
+  }
+ },
+ "schema_notes_tr": {
+  "private": "Özel (bireysel) araç plakalarının zemin (bg) ve yazı (fg) renkleri; exhaustive=true ise kaynak başka özel araç rengi listelemiyor demektir.",
+  "certainty": "yüksek = kaynak açıkça belirtiyor; orta = kaynak dolaylı destekliyor veya ayrıntı eksik; düşük = kaynak yetersiz.",
+  "front_required": "Ön plaka zorunluluğu: always / sometimes / unknown. 'always' = kaynak ön plakayı açıkça belirtiyor veya infobox'ta ön plaka rengi veriyor; kaynak hiçbir şey söylemiyorsa 'unknown'.",
+  "band": "Sol şerit türü: yok / ab (AB bayrağı + ülke kodu) / ulke_kodu (mavi şerit, ülke kodu ve bayrak) / mercosur (üstte mavi bant) / bilinmiyor. variants: aynı ülkede görülebilen diğer şerit durumları.",
+  "shape": "uzun ≥ 480 mm genişlik; orta 350–479 mm; kısa < 350 mm; bilinmiyor. alt: ek olarak görülebilen biçimler.",
+  "status": "always / usually / sometimes / rare (never ve unknown türetilmiş matriste kullanılır).",
+  "special": "Özel araç dışındaki sınıflar (ticari, taksi, elektrikli, diplomatik vb.). kind=\"serit\" ise bg/fg plaka zemini değil, şerit veya etiket rengidir.",
+  "legacy": "Artık üretilmeyen ama görülebilen plakalar. side: on / arka / ikisi (varsayılan).",
+  "set": "core = 50 ülkelik öğrenme çekirdeği; expansion = çekirdeğin dışındaki karıştırılabilir ülkeler; eksik = plaka verisi yetersiz, aday listesine katılmaz.",
+  "scripts_secondary": "Ana seri dışındaki yazılar (ör. şeritteki ülke adı): [{ script, status, note_tr }]. Ana yazı 'scripts' alanındadır.",
+  "region_code": "Bölge kodunun yeri: yok / seride (seri harfleri veya rakamları bölgeyi gösterir) / etiket (ayrı etiket veya kutu) / bilinmiyor. 'bolge_adi' ipucundan farklıdır: kod bölge adının kısaltmasıdır.",
+  "unknown_rule": "Bir alan için kaynak hiçbir şey söylemiyorsa 'yok' değil 'bilinmiyor' yazılır; 'yok' yalnızca kaynağın yokluğu gösterdiği durumlarda kullanılır.",
+  "slogan": "Plakada yazılı slogan (ülke veya bölge adı değil): { text, where, status, certainty, note_tr }. İsteğe bağlı alan; matriste kullanılmaz."
+ }
+}

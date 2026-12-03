@@ -1,0 +1,751 @@
+{
+ "schema_version": 1,
+ "updated_on": "2026-12-03",
+ "about_tr": "Plaka profillerinde kullanılan kaynaklar. Hepsi Wikipedia'nın kalıcı sürüm bağlantılarıdır (oldid); bir kaynak Almanca Wikipedia'dır.",
+ "sources": [
+  {
+   "id": "wp-jp",
+   "title": "Vehicle registration plates of Japan — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379438841",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-kr",
+   "title": "Vehicle registration plates of South Korea — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381542494",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-tw",
+   "title": "Vehicle registration plates of Taiwan — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1367199647",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-cn",
+   "title": "Vehicle registration plates of China — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383631512",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-hk",
+   "title": "Vehicle registration plates of Hong Kong — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387082267",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-sg",
+   "title": "Vehicle registration plates of Singapore — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388295013",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-eu",
+   "title": "European vehicle registration plate — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384834530",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-mercosur",
+   "title": "Vehicle registration plates of the Mercosur — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1333305036",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-gb",
+   "title": "Vehicle registration plates of the United Kingdom — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=36602200",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-de",
+   "title": "Vehicle registration plates of Germany — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386077008",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-fr",
+   "title": "Vehicle registration plates of France — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1360313366",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-it",
+   "title": "Vehicle registration plates of Italy — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376348433",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-es",
+   "title": "Vehicle registration plates of Spain — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386040336",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-nl",
+   "title": "Vehicle registration plates of the Netherlands — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388919679",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-be",
+   "title": "Vehicle registration plates of Belgium — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1369135514",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-at",
+   "title": "Vehicle registration plates of Austria — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1367179317",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-ch",
+   "title": "Vehicle registration plates of Switzerland — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386040158",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-pl",
+   "title": "Vehicle registration plates of Poland — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384406645",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-cz",
+   "title": "Vehicle registration plates of the Czech Republic — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1372467542",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-hu",
+   "title": "Vehicle registration plates of Hungary — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379779314",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-ro",
+   "title": "Vehicle registration plates of Romania — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389384527",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-gr",
+   "title": "Vehicle registration plates of Greece — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386447400",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-pt",
+   "title": "Vehicle registration plates of Portugal — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379435648",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-se",
+   "title": "Vehicle registration plates of Sweden — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379759664",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-fi",
+   "title": "Vehicle registration plates of Finland — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379379418",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-dk",
+   "title": "Vehicle registration plates of Denmark — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1338668056",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-ie",
+   "title": "Vehicle registration plates of the Republic of Ireland — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378565489",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-no",
+   "title": "Vehicle registration plates of Norway — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385833275",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-ru",
+   "title": "Vehicle registration plates of Russia — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1362238492",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-ua",
+   "title": "Vehicle registration plates of Ukraine — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1370202866",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-tr",
+   "title": "Vehicle registration plates of Turkey — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1359024284",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-ar",
+   "title": "Vehicle registration plates of Argentina — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1367699844",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-br",
+   "title": "Vehicle registration plates of Brazil — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1361898556",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-cl",
+   "title": "Vehicle registration plates of Chile — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1366530061",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-co",
+   "title": "Vehicle registration plates of Colombia — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1373706002",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-ec",
+   "title": "Vehicle registration plates of Ecuador — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1338002030",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-pe",
+   "title": "Vehicle registration plates of Peru — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1349342190",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-bo",
+   "title": "Vehicle registration plates of Bolivia — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1341292282",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-uy",
+   "title": "Vehicle registration plates of Uruguay — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1341501926",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-mx",
+   "title": "Vehicle registration plates of Mexico — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1368484692",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-gt",
+   "title": "Vehicle registration plates of Guatemala — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1347696568",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-th",
+   "title": "Vehicle registration plates of Thailand — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388995441",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-kh",
+   "title": "Vehicle registration plates of Cambodia — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1357532292",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-my",
+   "title": "Vehicle registration plates of Malaysia — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389054165",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-id",
+   "title": "Vehicle registration plates of Indonesia — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388206936",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-ph",
+   "title": "Vehicle registration plates of the Philippines — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389033289",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-in",
+   "title": "Vehicle registration plates of India — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384740023",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-lk",
+   "title": "Vehicle registration plates of Sri Lanka — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379163982",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-mn",
+   "title": "Vehicle registration plates of Mongolia — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376727365",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-au",
+   "title": "Vehicle registration plates of Australia — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389434645",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-ca",
+   "title": "Vehicle registration plates of Canada — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1355657060",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-ke",
+   "title": "Vehicle registration plates of Kenya — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378429185",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-nz",
+   "title": "Vehicle registration plates of New Zealand — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387748069",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-us",
+   "title": "Vehicle license plates of the United States — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388547389",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-za",
+   "title": "Vehicle registration plates of South Africa — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381762261",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-vn",
+   "title": "Vehicle registration plates of Vietnam — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379490999",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-la",
+   "title": "Vehicle registration plates of Laos — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1338002945",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-mm",
+   "title": "Vehicle registration plates of Myanmar — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377004889",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-bn",
+   "title": "Vehicle registration plates of Brunei — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1338001881",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-kp",
+   "title": "Vehicle registration plates of North Korea — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381440340",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-tl",
+   "title": "Vehicle registration plates of Timor-Leste — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1340753182",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-il",
+   "title": "Vehicle registration plates of Israel — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388732946",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-dz",
+   "title": "Vehicle registration plates of Algeria — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380710987",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-ng",
+   "title": "Vehicle registration plates of Nigeria — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1358193040",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-tz",
+   "title": "Vehicle registration plates of Tanzania — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1338003384",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-ug",
+   "title": "Vehicle registration plates of Uganda — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381169296",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-bw",
+   "title": "Vehicle registration plates of Botswana — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1338001869",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-zw",
+   "title": "Vehicle registration plates of Zimbabwe — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1340353174",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-gh",
+   "title": "Vehicle registration plates of Ghana — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1338002819",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-mt",
+   "title": "Vehicle registration plates of Malta — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1367984289",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-cy",
+   "title": "Vehicle registration plates of Cyprus — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383664577",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-cr",
+   "title": "Vehicle registration plates of Costa Rica — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1338002006",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-ve",
+   "title": "Vehicle registration plates of Venezuela — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1338003469",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-sk",
+   "title": "Vehicle registration plates of Slovakia — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383027990",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-si",
+   "title": "Vehicle registration plates of Slovenia — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1349122519",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-hr",
+   "title": "Vehicle registration plates of Croatia — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384994297",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-bg",
+   "title": "Vehicle registration plates of Bulgaria — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389347934",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-lu",
+   "title": "Vehicle registration plates of Luxembourg — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1367984246",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-ee",
+   "title": "Vehicle registration plates of Estonia — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1338002750",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-lv",
+   "title": "Vehicle registration plates of Latvia — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379779935",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-lt",
+   "title": "Vehicle registration plates of Lithuania — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387033686",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-is",
+   "title": "Vehicle registration plates of Iceland — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1371704297",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-by",
+   "title": "Vehicle registration plates of Belarus — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1368347962",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-rs",
+   "title": "Vehicle registration plates of Serbia — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388234415",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-ba",
+   "title": "Vehicle registration plates of Bosnia and Herzegovina — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1338001871",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-mk",
+   "title": "Vehicle registration plates of North Macedonia — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1344572551",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-me",
+   "title": "Vehicle registration plates of Montenegro — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1367985939",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-al",
+   "title": "Vehicle registration plates of Albania — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384246276",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-md",
+   "title": "Vehicle registration plates of Moldova — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1369300318",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-jm",
+   "title": "Vehicle registration plates of Jamaica — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1338002878",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-bb",
+   "title": "Vehicle registration plates of Barbados — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1367992026",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-mu",
+   "title": "Vehicle registration plates of Mauritius — Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1338003021",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "wp-de-ch",
+   "title": "Kontrollschild (Schweiz) — Wikipedia",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=272290826",
+   "type": "encyclopedia",
+   "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  }
+ ]
+}
