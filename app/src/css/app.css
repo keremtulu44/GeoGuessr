@@ -29,6 +29,8 @@
   --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "DejaVu Sans", sans-serif;
   /* Plaka şemaları: Latin rakamlar için kalın sans; Hangul, CJK ve Tay yazıları için sistem yazıları. */
   --plate-font: "DIN Alternate", "Roboto", "Noto Sans", "Noto Sans CJK KR", "Noto Sans CJK JP", "Apple SD Gothic Neo", "Malgun Gothic", "Hiragino Sans", "Yu Gothic", "Meiryo", "Noto Sans Thai", "Leelawadee UI", "Tahoma", "Arial", sans-serif;
+  /* Sahne şemaları: levha yazıları ve yazı örnekleri için Latin, Kiril, Yunan, CJK, Tay, Khmer ve Hindistan yazıları. */
+  --scene-font: "Noto Sans", "Segoe UI", "Roboto", "Noto Sans Devanagari", "Nirmala UI", "Kohinoor Devanagari", "Noto Sans Bengali", "Kohinoor Bangla", "Noto Sans Gurmukhi", "Raavi", "Noto Sans Gujarati", "Shruti", "Noto Sans Kannada", "Tunga", "Noto Sans Telugu", "Gautami", "Kohinoor Telugu", "Noto Sans Tamil", "Latha", "Kohinoor Tamil", "Noto Sans Oriya", "Kalinga", "Kohinoor Odia", "Noto Sans Malayalam", "Kartika", "Kohinoor Malayalam", "Noto Sans Sinhala", "Iskoola Pota", "Kohinoor Sinhala", "Noto Sans Khmer", "Leelawadee UI", "Noto Sans Thai", "Noto Sans CJK KR", "Noto Sans CJK JP", "Noto Sans CJK TC", "Malgun Gothic", "Apple SD Gothic Neo", "Hiragino Sans", "Yu Gothic", "Meiryo", "Microsoft YaHei", "PingFang TC", "Noto Sans Meetei Mayek", "Tahoma", "Arial", sans-serif;
 }
 
 :root[data-theme="dark"] {
@@ -669,6 +671,8 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
 .scene-grid .scene-box { grid-column: 1 / -1; }
 .scene-grid.full { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .scene-grid.full .scene-box:not(.wide) { grid-column: span 1; }
+.scene-grid.has-scene { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.scene-grid.has-scene .scene-box:not(.wide) { grid-column: span 1; }
 .scene-box { border: 1px solid var(--line); border-radius: 8px; background: var(--panel-2); padding: 8px; min-height: 92px; display: flex; flex-direction: column; gap: 6px; }
 .scene-box.dim { border-style: dashed; }
 .scene-title { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 600; }
@@ -678,6 +682,10 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
 .scene-plates .plate-figure { flex: 1 1 200px; max-width: 320px; }
 .vehicle-svg { display: block; width: 100%; max-width: 170px; height: auto; margin: 0 auto; }
 .scene-caption { margin: 4px 0 0; text-align: center; color: var(--muted); font-size: 0.8rem; }
+.scene-figure { margin: 0; display: flex; flex-direction: column; gap: 4px; align-items: center; }
+.scene-svg { display: block; width: 100%; max-width: 190px; height: auto; margin: 0 auto; }
+.scene-svg text { font-family: var(--scene-font); }
+.scene-figure figcaption { color: var(--muted); font-size: 0.78rem; text-align: center; }
 
 /* seçenekler */
 .tr-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 8px; margin-top: 12px; }
@@ -728,6 +736,13 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
 .fb-ranking li.zero { color: var(--muted); }
 .fb-survivors { margin-top: 8px; align-items: center; }
 .fb-sources { margin-top: 10px; }
+.fb-scenes { display: grid; gap: 8px; margin-top: 10px; }
+.fb-scene { border: 1px solid var(--line); border-radius: 8px; background: var(--panel-2); padding: 8px 10px; }
+.fb-scene h4 { margin: 0 0 4px; font-size: 0.86rem; }
+.fb-scene-records { margin: 0; padding-left: 18px; }
+.fb-scene-records li { margin: 2px 0; }
+.fb-scene-id { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.74rem; color: var(--muted); }
+.fb-scene p { margin: 4px 0 0; }
 .fb-sources h3 { margin: 0 0 2px; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
 
 /* öğretim kartı */
@@ -738,6 +753,11 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
 .tr-vehicles { display: flex; flex-wrap: wrap; gap: 18px; margin: 10px 0; }
 .tr-vehicle-fig { margin: 0; text-align: center; flex: 1 1 170px; max-width: 220px; }
 .tr-vehicle-fig figcaption { color: var(--muted); font-size: 0.8rem; }
+.tr-scenes { display: flex; flex-wrap: wrap; gap: 14px; margin: 10px 0; }
+.tr-scenes .scene-figure { flex: 1 1 150px; max-width: 210px; }
+.tr-scene-list { display: grid; gap: 10px; margin-bottom: 12px; }
+.tr-scene-item { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 12px; align-items: start; border: 1px solid var(--line); border-radius: 8px; background: var(--panel-2); padding: 10px; }
+.tr-scene-text p { margin: 0 0 4px; }
 
 .tr-summary { max-width: 820px; }
 .tr-country .stats { margin-bottom: 6px; }
@@ -752,7 +772,8 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
 }
 
 @media (max-width: 560px) {
-  .scene-grid.full { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .scene-grid.full, .scene-grid.has-scene { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tr-scene-item { grid-template-columns: minmax(0, 1fr); }
   .tr-search-input { min-width: 0; width: 100%; }
   .app-main { padding: 12px 10px 6px; }
   .app-head { padding: 10px; }

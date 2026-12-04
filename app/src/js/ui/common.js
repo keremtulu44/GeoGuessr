@@ -70,7 +70,17 @@ export const BAND_LABEL = {
 };
 export const EMBLEM_LABEL = { yok: 'yok', arma: 'arma', sembol: 'simge', bayrak: 'bayrak', bilinmiyor: 'bilinmiyor' };
 export const FRONT_LABEL = { always: 'zorunlu', usually: 'genellikle zorunlu', sometimes: 'ülkenin bir kısmında yok', unknown: 'bilinmiyor' };
-export const SOURCE_TYPE_LABEL = { encyclopedia: 'Ansiklopedi', legislation: 'Mevzuat', official: 'Resmî kurum' };
+export const SOURCE_TYPE_LABEL = {
+  encyclopedia: 'Ansiklopedi',
+  legislation: 'Mevzuat',
+  official: 'Resmî kurum',
+  // Gözlem (sahne) kaynakları.
+  text_guide: 'Metin rehberi',
+  text_reference: 'Metin kaynağı',
+  technical_reference: 'Teknik kaynak',
+  geographic_geometry: 'Coğrafi veri',
+  official_reference: 'Resmî kaynak',
+};
 export const SOURCE_GROUP_LABEL = {
   wikipedia: 'Vikipedi',
   'eu-eurlex': 'AB mevzuatı (EUR-Lex)',

@@ -101,12 +101,19 @@ function trainerOpen(seed = null) {
 
 test('eğitim: yol, zayıf ülke önerileri, arama ve ülke kartı', () => {
   const t = trainerOpen();
-  assert.equal(t.$$('.tr-unit').length, 18);
-  assert.equal(t.$$('.tr-lesson').length, 107);
+  assert.equal(t.$$('.tr-unit').length, 19);
+  assert.equal(t.$$('.tr-lesson').length, 112);
   assert.equal(t.$('.tr-lesson[data-lesson="temeller:trafik"]').disabled, false);
   assert.equal(t.$('.tr-lesson[data-lesson="temeller:yazi"]').disabled, true);
   assert.equal(t.$('.tr-lesson[data-lesson="east-asia:nereye"]').disabled, true);
-  assert.equal(t.$$('.tr-lesson.locked').length, 106);
+  // Sahne birimi: ilk dersi açık, ötekiler sıralı; küme birimlerini açmaz.
+  assert.equal(t.$('.tr-lesson[data-lesson="sahne:levha-yazi"]').disabled, false);
+  assert.equal(t.$('.tr-lesson[data-lesson="sahne:levha-renk"]').disabled, true);
+  assert.equal(t.$$('.tr-lesson.locked').length, 110);
+  const sahneUnit = t.$('.tr-unit[data-unit="sahne"]');
+  assert.ok(sahneUnit, 'sahne birimi yok');
+  assert.ok(sahneUnit.textContent.includes('Her zaman açık'));
+  assert.equal(sahneUnit.querySelectorAll('.tr-lesson').length, 5);
   assert.deepEqual(t.$$('.weak-card').map((w) => w.dataset.cc), ['JP', 'KR', 'TW']);
   const input = t.$('.tr-search-input');
   input.value = 'japon';
@@ -191,13 +198,15 @@ test('eğitim: eleme kartı — her ülke işaretlenir, kontrol ve satır geri b
   assert.equal(t.kindOf(card), 'ele');
   assert.equal(t.$$('.tr-ele-row').length, card.options.length);
   assert.equal(t.$('.ele-submit').disabled, true);
-  // İlk ülkeyi işaretle: düğme hâlâ kapalı.
-  const [first, second] = card.options;
+  // Doğru yanıtı işaretle: düğme hâlâ kapalı.
+  const first = card.options.find((o) => card.marks[o.cc] === 'kalir');
+  const second = card.options.find((o) => o !== first);
   t.$(`.mark-btn[data-cc="${first.cc}"][data-mark="kalir"]`).click();
   assert.equal(t.$('.ele-submit').disabled, true);
-  // İkinci ülkeyi bilerek yanlış işaretle, kalanları doğru.
-  for (const o of card.options.slice(1)) {
-    const want = o.cc === second.cc ? (card.marks[o.cc] === 'kalir' ? 'elenir' : 'kalir') : card.marks[o.cc];
+  // Bir ülkeyi bilerek yanlış işaretle, kalanları doğru.
+  for (const o of card.options) {
+    if (o === first) continue;
+    const want = o === second ? (card.marks[o.cc] === 'kalir' ? 'elenir' : 'kalir') : card.marks[o.cc];
     t.$(`.mark-btn[data-cc="${o.cc}"][data-mark="${want}"]`).click();
   }
   assert.equal(t.$('.ele-submit').disabled, false);
@@ -221,13 +230,13 @@ test('eğitim: seviye belirleme testi birimleri açar, taç vermez', () => {
   t.byText('.action-bar .btn', 'Yola dön').click();
   assert.equal(t.$$('.tr-lesson.locked').length, 0);
   const saved = t.saved();
-  assert.equal(saved.placement.index, 18);
+  assert.equal(saved.placement.index, 19);
   assert.deepEqual(saved.countries, {});
   assert.equal(saved.xp, 0);
 });
 
 test('eğitim: süreli derste süre dolunca soru yanlış sayılır', () => {
-  const t = trainerOpen({ trainer: { placement: { at: Date.now(), index: 18, unitId: null } } });
+  const t = trainerOpen({ trainer: { placement: { at: Date.now(), index: 19, unitId: null } } });
   const w = t.dom.window;
   const realNow = w.Date.now;
   const realInterval = w.setInterval;
@@ -473,4 +482,120 @@ test('plaka şemaları: her ülke için ön ve arka çizim üretilir, sayısal d
   }
   assert.deepEqual(bad, []);
   assert.equal($('.face-rehber').hidden, false);
+});
+
+test('eğitim: sahne dersi — öğretim şemaları, sahne kartı, kayıt gerekçesi ve kaynak', () => {
+  const t = trainerOpen();
+  t.$('.tr-lesson[data-lesson="sahne:levha-yazi"]').click();
+  // Öğretim kartı: puanlanmaz; levha şemaları ve açıklamaları görünür.
+  assert.ok(t.$('.tr-teach'));
+  assert.equal(t.$('.feedback'), null);
+  assert.ok(t.$$('.tr-teach .tr-scenes .scene-svg').length >= 4, 'öğretim şemaları yok');
+  assert.equal(t.$$('.tr-teach .tr-scenes figcaption').length, t.$$('.tr-teach .tr-scenes .scene-svg').length);
+  assert.ok(t.$$('.tr-teach .fb-sources a[href^="http"]').length >= 1, 'öğretim kaynağı yok');
+  let guard = 0;
+  while (t.current() && !t.current().scored && guard++ < 10) t.solve(false);
+  // İlk puanlanan kart: plaka ve araç kutusu boş, tek sahne kutusu dolu.
+  const card = t.current();
+  assert.ok(card.variant === 'sahne' || card.variant === 'sahne-bolge', card.variant);
+  assert.equal(card.plate, false);
+  assert.equal(card.vehicle, false);
+  assert.equal(card.scenes.length, 1);
+  assert.equal(t.$$('.scene-box .plate-svg').length, 0);
+  assert.equal(t.$$('.scene-box .vehicle-svg').length, 0);
+  assert.equal(t.$$('.scene-box .scene-svg').length, 1);
+  assert.equal(t.$('.scene-box .scene-figure figcaption'), null, 'açıklama cevaptan önce görünmemeli');
+  assert.equal(t.$('.scene-box .scene-svg').getAttribute('aria-label'), card.scenes[0].box === 'yazi' ? 'Yazı örneği' : 'Levha şeması');
+  assert.equal(t.$$('.tr-opt').length, card.options.length);
+  assert.ok(t.$('.tr-question').textContent.includes(card.variant === 'sahne' ? 'ülkelerden hangisini destekler' : 'hangi bölgeyi destekler'));
+  t.solve(false);
+  // Geri bildirim: kayıt metni, uyarısı, "destekler; elemez" notu ve kaynak.
+  assert.ok(t.$('.feedback.ok'));
+  const fb = t.$('.fb-scene');
+  assert.ok(fb, 'sahne gerekçesi yok');
+  assert.equal(t.$$('.fb-scene').length, 1);
+  assert.ok(fb.textContent.includes(card.scenes[0].value_tr));
+  assert.ok(fb.textContent.includes('destekler; elemez'));
+  assert.ok(t.$$('.fb-scene-records li').length >= 1);
+  assert.ok(t.$$('.fb-scene-records li .fb-scene-id').length >= 1);
+  assert.ok(t.$$('.fb-sources a[href^="http"]').length >= 1);
+  assert.equal(t.$$('.scene-box .scene-figure figcaption').length, 1);
+  assert.equal(t.$$('.scene-title-hidden').length, 0);
+  // Yanlış cevap: doğru yanıt gösterilir, soru dersin sonunda tekrarlanır.
+  t.advance();
+  const before = t.api.debug().state.lesson.queue.length;
+  t.solve(true);
+  assert.ok(t.$('.feedback.bad').textContent.includes('Doğru yanıt'));
+  assert.equal(t.api.debug().state.lesson.queue.length, before + 1);
+  t.advance();
+  t.finishLesson();
+  assert.ok(t.$('.tr-summary').textContent.includes('Ders geçildi'));
+  const saved = t.saved();
+  assert.equal(saved.lessons['sahne:levha-yazi'].passed, true);
+  // Ülke puanı yalnızca yanıtı ülke olan sahne kartında yazılır; bölge kartında yazılmaz.
+  if (card.variant === 'sahne') assert.ok(saved.countries[card.cc], 'ülke puanı yazılmadı');
+  else assert.deepEqual(saved.countries, {});
+  assert.ok(Object.keys(saved.traits).some((k) => k.startsWith('sahne:')), 'sahne ailesi puanlanmadı');
+  assert.equal(saved.lessons['sahne:levha-yazi'].crown, undefined, 'sahne dersi taç vermez');
+  t.byText('.action-bar .btn', 'Yola dön').click();
+  assert.equal(t.$('.tr-lesson[data-lesson="sahne:levha-renk"]').disabled, false);
+  assert.equal(t.$('.tr-lesson[data-lesson="east-asia:nereye"]').disabled, true, 'sahne dersi küme açmamalı');
+});
+
+test('eğitim: plaka kartındaki sahne kutusu — şema, açıklama ve gerekçe; eleme tablosuna girmez', () => {
+  const t = trainerOpen({ trainer: { placement: { at: Date.now(), index: 19, unitId: null } } });
+  t.$('.tr-lesson[data-lesson="east-asia:tani"]').click();
+  let card = null;
+  let guard = 0;
+  while (t.api.debug().state.view === 'lesson' && guard++ < 40) {
+    card = t.current();
+    if (card.scored && card.scenes && card.scenes.length) break;
+    t.solve(false);
+    if (t.api.debug().state.view === 'lesson') t.advance();
+  }
+  assert.ok(card && card.scenes && card.scenes.length, 'sahne kutulu plaka kartı bulunamadı');
+  assert.ok(t.$$('.scene-box .plate-svg').length >= 1, 'plaka kutusu boş');
+  assert.equal(t.$$('.scene-box .scene-svg').length, card.scenes.length);
+  assert.equal(t.$('.scene-grid').classList.contains('has-scene'), true);
+  assert.equal(t.$('.scene-box .scene-figure figcaption'), null);
+  t.solve(false);
+  assert.ok(t.$('.feedback.ok'));
+  assert.equal(t.$$('.scene-box .scene-figure figcaption').length, card.scenes.length);
+  assert.equal(t.$$('.fb-scene').length, card.scenes.length);
+  assert.ok(t.$('.fb-scene').textContent.includes('destekler; elemez'));
+  // Sahne ipucu eleme tablosunda sütun değildir: sütunlar yalnızca kartın plaka ve trafik ipuçlarıdır.
+  const heads = t.$$('.fb-table thead th').map((th) => th.textContent).filter((x) => !['Aday', 'Sonuç'].includes(x));
+  const labels = card.cues.map((c) => c.label_tr);
+  assert.ok(heads.length >= 1 && heads.length <= card.cues.length, `${heads.length} sütun`);
+  for (const head of heads) assert.ok(labels.some((l) => head.includes(l)), `beklenmeyen sütun: ${head}`);
+  for (const cue of card.scenes) assert.ok(!card.cues.some((c) => c.id === cue.id || c.kind === 'sahne'), 'sahne ipucu ipucu listesinde');
+});
+
+test('eğitim: ülke kartında levha ve yazı kayıtları şemalarıyla listelenir', () => {
+  const t = trainerOpen();
+  const input = t.$('.tr-search-input');
+  input.value = 'malezya';
+  input.dispatchEvent(new t.dom.window.Event('input', { bubbles: true }));
+  t.$('.tr-search-results .country-pill').click();
+  const list = t.$('.tr-country .tr-scene-list');
+  assert.ok(list, 'sahne listesi yok');
+  assert.ok(t.$$('.tr-scene-list .scene-svg').length >= 2);
+  assert.ok(list.textContent.includes('BERHENTI'));
+  assert.ok(t.$$('.tr-scene-list .source-list a[href^="http"]').length >= 1);
+  // Kaydı olmayan ülke: liste yerine açıklama.
+  t.byText('.tr-country .btn', 'Geri').click();
+  const input2 = t.$('.tr-search-input');
+  input2.value = 'filipinler';
+  input2.dispatchEvent(new t.dom.window.Event('input', { bubbles: true }));
+  t.$('.tr-search-results .country-pill').click();
+  assert.equal(t.$('.tr-country .tr-scene-list'), null);
+  assert.ok(t.$('.tr-country').textContent.includes('levha ya da yazı kaydı yok'));
+  // Yalnızca puanlanmayan kaydı olan ülke: kayıt görünür, puanlanan kartta kullanılmaz notuyla.
+  t.byText('.tr-country .btn', 'Geri').click();
+  const input3 = t.$('.tr-search-input');
+  input3.value = 'arjantin';
+  input3.dispatchEvent(new t.dom.window.Event('input', { bubbles: true }));
+  t.$('.tr-search-results .country-pill').click();
+  assert.equal(t.$$('.tr-country .tr-scene-list .tr-scene-item').length, 1);
+  assert.ok(t.$('.tr-scene-item').textContent.includes('puanlanan kartta kullanılmaz'));
 });

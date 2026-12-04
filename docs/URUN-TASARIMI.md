@@ -46,6 +46,24 @@ nasıl kurulduğunu kaydeder. Uygulama `app/` altındadır; veri `data/` altınd
 | Şerit ve bant | 4 | AB şeridi, bayrak + kod şeridi, Mercosur üst bandı, şeritsiz plakalar |
 | Eleme mantığı | 5 | Yalnızca "asla + yüksek güven" eler; bilinmiyor elemez; özel/eski plaka çelişkidir |
 
+### Bölüm 1 — Sahne: levha ve yazı (5 ders)
+
+Plaka dışındaki ipuçları için ayrı bir birim. Her zaman açıktır; ülke tacı vermez ve
+bölge kümelerinin açılmasını geciktirmez. Sahne ipuçları ülkeyi **elemez, destekler**.
+
+| Ders | Seviye | İçerik |
+|---|---:|---|
+| Levha yazısı | 1 | Dur, yol ver, tek yön, hız, yol numarası ve durak levhalarındaki yazı |
+| Levha rengi ve biçimi | 2 | Viraj oku, uyarı levhası, yön levhası, yaya geçidi, yerleşim levhası, levha arkası ve ayağı |
+| Harfler | 3 | Ülkeye özgü harfler ve aksanlar (ä ö ü ß, ı İ ğ ş, Ł Ą Ę Ń, Æ Ø Å, ы э ё ъ …) |
+| Sokak adları | 4 | Sokak adı sözcükleri ve son ekleri (utca, tie, -vej, -vägen, Rua, улица …) |
+| Yazı sistemi | 5 | Latin dışı yazılar (Hangul, Tay, Khmer, Sinhala, kanji + hiragana, Devanagari, Yunan, Kiril) ve çift dilli yazı |
+
+Her ders iki ya da üç öğretim kartıyla açılır, ardından 8 puanlanan kart gelir. Kart
+ya "Bu levha/yazı hangi ülkeyi destekler?" (ülke kartı) ya da "… ülke içinde hangi
+bölgeyi destekler?" (bölge kartı) sorar. Doğru yanıt, değerin kayıtlı olduğu ülkedir
+(ya da bölge kümesidir); yanlış seçeneklerin aynı ailede kayıtlı başka bir değeri vardır.
+
 ### Bölge kümeleri (17 birim)
 
 Sıra, plaka karışabilirliğine göre kolaydan zora dizildi: önce dışarıdan en az
@@ -78,7 +96,8 @@ bulunabilir (ör. Şili). `role: learning_cluster_not_exclusive_filter`.
 ### Açılma kuralı
 
 - Temeller her zaman açıktır.
-- Bir birim, bir önceki birimin 1. seviyesi geçilince açılır.
+- Sahne birimi her zaman açıktır; ilk dersi açık, kalanları sırayla açılır. Kapı değildir.
+- Bir küme birimi, bir önceki küme biriminin (ya da Temeller'in) 1. seviyesi geçilince açılır.
 - Birim içinde bir ders, bir önceki ders geçilince açılır.
 - Seviye belirleme testi, yerleştirilen birime kadar olan birimlerin tüm derslerini açar.
 - Geçme ölçütü: ilk denemede doğru sayısı `round(0,7 × soru sayısı)`.
@@ -118,8 +137,15 @@ yalnızca plaka çiziminde Latin dışı harf gerçekten görünüyorsa kullanı
 
 - Izgara: plaka kutusu üstte tam genişlik; altında levha, direk, yol çizgisi, yazı, araç.
 - Kutuların başlıkları cevap verilene kadar gizlidir; cevaptan sonra açılır.
-- Faz 1'de plaka ve araç (trafik yönü) kutuları doludur. Diğer kutular "bu derste yok"
-  olarak soluk görünür; "Nereye bakmalı?" dersinde tam ızgara gösterilir.
+- Faz 1'de plaka ve araç (trafik yönü) kutuları doludur. Faz 2'de levha ve yazı kutuları
+  dolur: kutuya kaynakta tanımlanan görünür özelliği şemalaştıran bir çizim konur
+  (`app/src/js/trainer/scene-draw.js`; fotoğraf ya da resmî standart çizimi değildir).
+  Direk ve yol çizgisi kutuları Faz 3'te dolar. Boş kutular "bu derste yok" olarak soluk
+  görünür; "Nereye bakmalı?" dersinde tam ızgara gösterilir.
+- Plaka kartında sahne kutusu yalnızca seçeneklerin hiçbirini ilgilendirmeyen bir özellikse
+  gösterilir: özelliğin desteklediği, "ayrıca" gösterdiği ya da uyarıda "farklı" dediği
+  ülkeler yanlış seçenek olamaz. Böylece kutu, plaka ipuçlarının eleme sonucunu değiştirmez.
+- Sahne kartında plaka ve araç kutuları boştur; yalnızca sorulan kutu doludur.
 - Plaka kutusu seviyenin bulanıklığını taşır. Araç kutusu direksiyon yönünü ve
   şeridi gösteren bir şemadır; ülke kodu içermez.
 - Gerçek turda aynı anda birden çok ipucu görünür; kartlar bunu kutu ızgarasıyla
@@ -133,7 +159,9 @@ Her cevaptan sonra:
 2. **Gerekçe izi**: seçenekler × görünen ipuçları tablosu (destekler / elenir / doğrulanmalı).
 3. **Nereye bak**: bu kartta ilk ve ikinci bakılacak ipucu.
 4. **Kaynak**: ülke profilinin kaynak bağlantıları ve tür rozeti.
-5. Yanlış cevapta doğru yanıt gösterilir ve soru dersin sonunda tekrarlanır.
+5. **Sahne kaydı** (sahne kutusu varsa): gözlem metni, kayıt numarası, uyarısı ve
+   "Bu ipucu ülkeyi destekler; elemez." notu.
+6. Yanlış cevapta doğru yanıt gösterilir ve soru dersin sonunda tekrarlanır.
 
 ## 7. Ustalık
 
@@ -144,6 +172,8 @@ Her cevaptan sonra:
 - **Çatlak**: taçlı bir ülkenin gücü 0,35'in altına düşerse ya da tekrarı gecikirse taç çatlar;
   güç 0,6'ya çıkınca onarılır. Çatlak ülke tekrar kuyruğuna girer.
 - **Tekrar kuyruğu**: zamanı gelen ülke, çift ve ipuçlarından bir tekrar dersi üretilir.
+- **Sahne ailesi**: her sahne ailesi (`sahne:<aile>`) ayrı bir ipucu olarak puanlanır; ülke
+  puanı yalnızca yanıtı ülke olan sahne kartında yazılır, bölge kartında yazılmaz.
 
 ## 8. Oyunlaştırma
 
@@ -171,9 +201,9 @@ Her cevaptan sonra:
 
 | Faz | Kapsam | Durum |
 |---|---|---|
-| 1 | 50 ülkenin plakaları + Temeller (trafik yönü dahil) | bu faz |
-| 2 | Yazı ve levhalar (yer adı örnekleri) | sırada |
-| 3 | Direkler, yol çizgileri, levha biçimleri | sırada |
+| 1 | 50 ülkenin plakaları + Temeller (trafik yönü dahil) | tamam |
+| 2 | Yazı ve levhalar (yer adı örnekleri) | tamam |
+| 3 | Direkler ve yol çizgileri | sırada |
 | 4 | Plaka varyantları ve 90 ülke | sırada |
 
 Faz 1'de üretilen içerik tamamen mevcut veriden türetilir:
@@ -182,6 +212,12 @@ Faz 1'de üretilen içerik tamamen mevcut veriden türetilir:
 `data/learning/clusters.json`, `data/learning/country-routes.json` ve yeni
 `data/learning/trafik-yonu.json` (50 ülkenin trafik yönü, Vikipedi tablosunun
 belirli sürümüne bağlı).
+
+Faz 2'nin verisi `data/learning/sahne-ipuclari.json` dosyasıdır: 46 aile, 156 özellik.
+Her özellik `data/observations.json` içindeki levha ve yazı kayıtlarına (208 kaydın
+198'i) bağlıdır; gözlem metni ve uyarısı olduğu gibi kullanılır. Kullanılmayan 10 kayıt
+gerekçesiyle `unused_clues` altında durur. Dosya elle küratörlüdür; tutarlılığı
+mantık testi denetler (kayıt bağlantıları, kapsam, çizim tarifleri, bölge grupları).
 
 ## 12. Çalışma yöntemi
 
@@ -194,7 +230,7 @@ belirli sürümüne bağlı).
 ## 13. Açık sorular
 
 - Yayımlama hedefi seçilmedi.
-- Faz 2'de levha ve yazı kutularının içeriği (yer adı örnekleri) henüz tasarlanmadı.
+- Faz 3'te direk ve yol çizgisi kutularının içeriği henüz tasarlanmadı.
 - Faz 4'te 90 ülkeye çıkarken genişletme kümesindeki 36 ülkenin yolu henüz planlanmadı.
 - Kaynak bekleyen plaka ayrıntıları: Endonezya ölçüleri, Kolombiya renkleri, FR ve JP resmî
   ölçüleri, TR 2025 sonrası yeni yönetmelik, KR ticari renk, MY diplomatik renkler, NG yazı rengi,
@@ -224,3 +260,31 @@ Tasarım kararlarının uygulanırken netleşen ya da daraltılan noktaları:
 - **Doğrulama.** `npm test`: 28 mantık testi (bütün dersler için tek doğru yanıt ve kaynak bağlantısı, bulanıklık
   ipucu tablosu, açılma kuralı, ustalık, seviye belirleme) ve 18 arayüz testi (yol, ders akışı, eleme kartı,
   süre dolması, tekrar kuyruğu).
+
+## 15. Faz 2 uygulama notları (4 Aralık 2026)
+
+- **Kural.** Sahne ipucu ülkeyi elemez. `sceneOutcome` yalnızca destek / olası / çelişki /
+  bilinmiyor döndürür; sahne ipucu eleme tablosuna hiç girmez. Plaka kartında sahne kutusu
+  kaldırılsa da çözüm aynıdır (mantık testi bunu doğrular).
+- **Seçenekler.** Ülke kartında yanlış seçenek, aynı ailede kayıtlı başka bir değeri olan
+  çekirdek ülkedir; özelliğin desteklediği, "ayrıca" gösterdiği ya da "karşıt" dediği
+  ülkeler seçenek olamaz. Bölge kartında seçenek, aynı ülkede kayıtlı başka bir bölge
+  kümesidir; bölge etiketi başka bir kayıtla örtüşen üç özellik bölge kartı seçeneği
+  olmaktan çıkarılmıştır (`option: false`).
+- **Puanlanmayan özellikler.** 15 özellik `usable: false` işaretlidir: ya yaygındır ya da
+  tek başına ayırt edici değildir. Ülke kartında ve öğretimde görünür, puanlanan kartta
+  kullanılmaz. On bir kullanılabilir özellik de yeterli yanlış adayı olmadığı için ülke
+  kartı üretemez; yalnızca öğretim kartlarında görünür.
+- **Kapsam.** 48 ülkenin puanlanabilir sahne özelliği vardır (AR ve PH yok); 25 ülkede
+  hem levha hem yazı kutusu dolabilir. Filipinler'in hiç levha/yazı kaydı yoktur.
+- **Çizimler.** 15 çizim türü vardır (dur, yol ver, levha metni, hız, flama, kalkan,
+  durak, viraj oku, uyarı, yön, yaya, yerleşim, levha arkası, levha ayağı, harf/yazı
+  örneği). Yazı örnekleri yazı sistemini gösterir, belirli bir tabela metni değildir.
+  Latin dışı yazılar için yazı tipi yedeği tanımlıdır; şemalar 240×132 görünüm alanındadır.
+- **Ülke puanı.** Yanıtı ülke olan sahne kartı ülke gücünü günceller (taç vermez, çünkü
+  seviyesi yoktur); bölge kartı yalnızca aileyi puanlar.
+- **Tekrar.** Tekrar kuyruğundaki `sahne:<aile>` ipucundan o aileden bir sahne kartı
+  üretilir.
+- **Doğrulama.** `npm test`: 31 mantık + 21 arayüz testi. 112 ders × 3 tohum = 2.415 kart,
+  0 sorun; bulanıklık düşüşü 9 (hepsi Kuzey Amerika). Gerçek tarayıcı denetimi yapılmadı
+  (ortamda chromium yok); şemalar resvg ile resme çevrilip gözle denetlendi.

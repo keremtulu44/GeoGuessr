@@ -9,6 +9,8 @@ import {
 } from '../trainer/generate.js';
 import { BLUR_LABEL, FINAL_LABEL } from '../trainer/cues.js';
 import { renderVehicle } from '../trainer/vehicle.js';
+import { renderSceneFeature } from '../trainer/scene-draw.js';
+import { sceneCue } from '../trainer/scene.js';
 import {
   normalizeProgress, blankProgress, recordAnswer, recordLesson, refreshCracks, answerTargets,
   lessonStatus, unitCrowns, dueItems, weakList, countryInfo, weekXp, relativeTime, WEEKLY_GOALS,
@@ -21,7 +23,7 @@ const pct = (x) => `${Math.max(0, Math.min(100, Math.round(x * 100)))}%`;
 const sideLabel = (side) => (side === 'on' ? 'Ön' : 'Arka');
 const trafficLabel = (side) => (side === 'sol' ? 'Trafik soldan akar' : 'Trafik sağdan akar');
 
-// Tam ızgaradaki boş kutular (Faz 2–3'te dolacak).
+// Sahne kutuları: levha ve yazı Faz 2'de, direk ve yol çizgisi Faz 3'te dolar.
 const EMPTY_BOXES = [['levha', 'Levha'], ['direk', 'Direk'], ['yol', 'Yol çizgisi'], ['yazi', 'Yazı']];
 
 export function mountTrainer(ctx) {
@@ -90,6 +92,14 @@ export function mountTrainer(ctx) {
 
   const dimBody = (text) => h('p', { class: 'scene-dim' }, text);
 
+  // Sahne kutusundaki şema; açıklaması cevaptan sonra görünür.
+  function sceneFigure(cue, revealed, caption = null) {
+    return h('figure', { class: 'scene-figure' },
+      renderSceneFeature(cue),
+      revealed ? h('figcaption', null, caption || cue.value_tr) : null,
+    );
+  }
+
   function sceneCard(card, revealed) {
     const full = card.grid === 'tam';
     const hasPlate = Boolean(card.plate) && card.sides.length > 0;
@@ -104,8 +114,11 @@ export function mountTrainer(ctx) {
       }))
       : dimBody('bu soruda yok');
     boxes.push(sceneBox('plaka', `Plaka · ${BLUR_LABEL[card.blur] || card.blur}`, plateBody, { wide: true, dim: !hasPlate, revealed }));
-    if (full) {
-      for (const [id, title] of EMPTY_BOXES) boxes.push(sceneBox(id, title, dimBody('bu derste yok'), { dim: true, revealed }));
+    const byBox = new Map((card.scenes || []).map((cue) => [cue.box, cue]));
+    for (const [id, title] of EMPTY_BOXES) {
+      const cue = byBox.get(id);
+      if (cue) boxes.push(sceneBox(id, title, sceneFigure(cue, revealed), { revealed }));
+      else if (full) boxes.push(sceneBox(id, title, dimBody('bu derste yok'), { dim: true, revealed }));
     }
     let vehicleBody = dimBody('bu soruda yok');
     if (hasVehicle) {
@@ -117,7 +130,7 @@ export function mountTrainer(ctx) {
         revealed ? h('p', { class: 'scene-caption' }, trafficLabel(traffic.side)) : null);
     }
     boxes.push(sceneBox('arac', 'Araç', vehicleBody, { dim: !hasVehicle, revealed }));
-    return h('div', { class: `scene-grid${full ? ' full' : ''}` }, boxes);
+    return h('div', { class: `scene-grid${full ? ' full' : byBox.size ? ' has-scene' : ''}` }, boxes);
   }
 
   function answerLabel(card) {
@@ -168,12 +181,26 @@ export function mountTrainer(ctx) {
     );
   }
 
+  // Sahne kutularının gerekçesi: kayıt metni, uyarısı ve "destekler, elemez" notu.
+  function sceneBlock(list) {
+    return h('div', { class: 'fb-scenes' }, list.map((sc) => h('div', { class: 'fb-scene' },
+      h('h4', null, `${sc.box_tr} kutusu · ${sc.label_tr}: ${sc.value_tr}`),
+      h('ul', { class: 'fb-scene-records' }, sc.records.map((r) => h('li', null,
+        h('span', { class: 'fb-scene-id' }, r.id),
+        ` ${r.text_tr}`,
+        r.caveat_tr ? h('span', { class: 'muted' }, ` Uyarı: ${r.caveat_tr}`) : null,
+      ))),
+      h('p', { class: 'muted small' }, sc.note_tr),
+    )));
+  }
+
   function explainBlock(card) {
     const ex = card.explain;
     if (!ex) return null;
     const kids = [];
     if (ex.look) kids.push(h('p', { class: 'fb-look' }, h('strong', null, 'Nereye bak: '), ex.look));
-    if (ex.lines && ex.lines.length) kids.push(h('ul', { class: 'fb-lines' }, ex.lines.map((l) => h('li', null, l))));
+    // Sahne kartında kayıt metinleri aşağıdaki sahne bloğunda gösterilir.
+    if (ex.lines && ex.lines.length && ex.kind !== 'sahne') kids.push(h('ul', { class: 'fb-lines' }, ex.lines.map((l) => h('li', null, l))));
     if (ex.kind === 'table' && ex.table) kids.push(traceTable(ex.table, card));
     if (ex.kind === 'regions') kids.push(regionsTable(ex, card));
     if (ex.kind === 'ranking') {
@@ -182,6 +209,7 @@ export function mountTrainer(ctx) {
         `: ${r.value_tr} · ${r.power > 0 ? `${r.power} adayı eler` : 'aday elemez'}`,
       ))));
     }
+    if (ex.scenes && ex.scenes.length) kids.push(sceneBlock(ex.scenes));
     if (ex.survivors) {
       kids.push(h('div', { class: 'chips fb-survivors' },
         h('span', { class: 'muted small' }, 'Kalan adaylar:'),
@@ -495,12 +523,17 @@ export function mountTrainer(ctx) {
         ? h('div', { class: 'tr-vehicles' }, card.vehicles.map((side) => h('figure', { class: 'tr-vehicle-fig' },
           renderVehicle(side), h('figcaption', null, trafficLabel(side)))))
         : null,
+      card.scenes.length
+        ? h('div', { class: 'tr-scenes' }, card.scenes.map((sc) => sceneFigure(sc, true, sc.caption_tr)))
+        : null,
       h('div', { class: 'fb-sources' }, h('h3', null, 'Kaynak'), sourceList(card.sources)),
       h('div', { class: 'action-bar' }, h('button', { class: 'btn primary', onclick: next }, 'Devam')),
     );
   }
 
   function typeLabel(card) {
+    if (card.variant === 'sahne') return 'Sahne · Destek';
+    if (card.variant === 'sahne-bolge') return 'Sahne · Bölge';
     const kind = kindOf(card);
     const base = card.type === 'hiz' ? `Hız · ${TYPE_LABEL[kind] || kind}` : TYPE_LABEL[card.type] || card.type;
     // Bulanıklık düzeyi cevaptan önce de görünür: sorunun ne kadar zor olduğu bilinsin.
@@ -750,16 +783,36 @@ export function mountTrainer(ctx) {
                 h('h3', null, unit.title_tr),
                 h('p', { class: 'muted small' }, unit.subtitle_tr),
               ),
-              h('span', { class: 'tr-crowns', title: 'birim tacı' }, `★ ${unitCrowns(progress, unit)} / 5`),
+              h('span', { class: 'tr-crowns', title: 'birim tacı' }, `★ ${unitCrowns(progress, unit)} / ${unit.lessons.filter((l) => l.level >= 1).length}`),
             ),
             h('div', { class: 'tr-lessons' }, unit.lessons.map(lessonButton)),
             unit.kind === 'cluster'
               ? h('p', { class: 'muted small tr-unit-countries' }, `Ülkeler: ${unit.countries.map((cc) => env.nameOf(cc)).join(', ')}`)
-              : null,
+              : unit.kind === 'sahne'
+                ? h('p', { class: 'muted small tr-unit-countries' }, 'Her zaman açık; ülke tacı vermez ve küme birimlerinin açılmasını geciktirmez. Sahne ipuçları ülkeyi destekler, elemez.')
+                : null,
           );
         }),
       ),
     );
+  }
+
+  // Ülke kartındaki sahne kayıtları: şema, gözlem metni, uyarı ve kaynak.
+  function countrySceneList(cc) {
+    const list = env.scene.featuresOf(cc);
+    if (!list.length) return h('p', { class: 'muted' }, 'Bu ülke için levha ya da yazı kaydı yok.');
+    return h('div', { class: 'tr-scene-list' }, list.map((f) => h('article', { class: 'tr-scene-item' },
+      h('figure', { class: 'scene-figure' }, renderSceneFeature(sceneCue(f)), h('figcaption', null, f.value_tr)),
+      h('div', { class: 'tr-scene-text' },
+        h('p', null, f.clues.map((c) => c.observation_tr).join(' ')),
+        h('p', { class: 'muted small' }, `Uyarı: ${f.clues.map((c) => c.caveat_tr).join(' ')}`),
+        h('p', { class: 'muted small' }, [
+          f.kind === 'bolge' ? `Bölgesel kayıt: ${f.region_tr}` : 'Ülke kaydı',
+          f.usable ? null : 'puanlanan kartta kullanılmaz',
+        ].filter(Boolean).join(' · ')),
+        sourceList(f.sources),
+      ),
+    )));
   }
 
   function countryView() {
@@ -786,6 +839,8 @@ export function mountTrainer(ctx) {
       h('h3', null, 'Karıştırılan komşular'),
       h('div', { class: 'country-pills' }, others.map((x) => h('button', { class: 'country-pill', dataset: { cc: x }, onclick: () => openCountry(x) },
         env.nameOf(x), h('span', { class: 'pill-meta' }, x)))),
+      h('h3', null, 'Levha ve yazı ipuçları'),
+      countrySceneList(cc),
       h('div', { class: 'action-bar' },
         h('button', { class: 'btn primary', onclick: () => startWeakLesson(cc) }, 'Bu ülkeyi çalış'),
         h('button', { class: 'btn', onclick: () => ctx.openCountry(cc) }, 'Rehberde aç'),

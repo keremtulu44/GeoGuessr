@@ -20,6 +20,23 @@ kullanılmaz; trafik yönü kartında ülke puanlanmaz; seviye 0 taç sayılmaz;
 Üretim doğrulaması: 107 ders × 3 tohum = 2.262 kart, 0 sorun, 9 bulanıklık düşüşü (hepsi Kuzey Amerika;
 ABD/Kanada tam bulanıkta havuzdan ayrılmıyor). Zayıf ülke dersleri 50 ülke × 2 tohum, 0 sorun.
 
-Faz 2'ye geçmeden önce kullanıcı onayı gerekir. Açık kalanlar: yayımlama hedefi, Faz 2'de levha ve yazı
-kutularının içeriği, Faz 4'te 36 genişletme ülkesinin yolu, kaynak bekleyen plaka ayrıntıları (URUN-TASARIMI §13).
-Gerçek tarayıcıda görsel denetim yapılmadı (ortamda chromium yok); arayüz jsdom testleriyle doğrulandı.
+### Eğitim (Faz 2: levha ve yazı) — 4 Aralık 2026
+
+Kullanıcı "Faz 2'ye geç, işin bitince Faz 3'e geç" dedi; Faz 3 için yeniden onay istenmeyecek.
+Faz 2 kodda tamam: `data/learning/sahne-ipuclari.json` (46 aile, 156 özellik, 198 gözlem kaydı),
+`app/src/js/trainer/scene.js`, `scene-draw.js`; `env.js` içinde `sahne` birimi (5 ders, her zaman açık,
+kapı değil), `generate.js` içinde sahne kartları ve plaka kartlarına sahne kutusu, `progress.js` içinde
+`sahne:` ipucu puanı. `npm test` şimdi 31 mantık + 21 arayüz testidir; `app/dist/index.html` 1,29 MB.
+Üretim doğrulaması: 112 ders × 3 tohum = 2.415 kart, 0 sorun, 9 bulanıklık düşüşü (hepsi Kuzey Amerika).
+
+Bilerek yapılan seçimler: sahne ipucu ülkeyi elemez, yalnızca destekler; plaka kartındaki sahne kutusu
+yanlış seçeneklerin hiçbirini ilgilendirmez; yanlış seçeneklerin aynı ailede kayıtlı başka bir değeri
+vardır; bölge kartında ülke puanlanmaz; 15 özellik `usable: false` (ülke kartında görünür, puanlanan
+kartta yok). `sahne-ipuclari.json` elle küratörlüdür; üretim betiği depoya alınmadı, tutarlılığı
+mantık testi denetler.
+
+Sıradaki: Faz 3 (direk ve yol çizgisi kutuları; `data/observations.json` içinde direk 102, yol_cizgisi 55
+kayıt), ardından Faz 4 (plaka varyantları, 90 ülke). Açık kalanlar: yayımlama hedefi, Faz 4'te 36
+genişletme ülkesinin yolu, kaynak bekleyen plaka ayrıntıları (URUN-TASARIMI §13).
+Gerçek tarayıcıda görsel denetim yapılmadı (ortamda chromium yok); arayüz jsdom testleriyle doğrulandı,
+sahne şemaları resvg ile resme çevrilip gözle denetlendi.

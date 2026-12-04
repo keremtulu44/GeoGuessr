@@ -52,6 +52,34 @@ export function loadRaw() {
       source_ids: o.source_ids,
       image: o.image,
     }));
+  // Sahne ipuçları (levha ve yazı; ileride direk ve yol çizgisi): öğretim verisi ve gözlem kayıtları.
+  const scene = readJson('data/learning/sahne-ipuclari.json');
+  const allObservations = readJson('data/observations.json');
+  const observationById = new Map(allObservations.map((o) => [o.id, o]));
+  const clueIds = [...new Set(scene.features.flatMap((f) => f.clues))];
+  const sceneObservations = clueIds.map((id) => {
+    const o = observationById.get(id);
+    if (!o) throw new Error(`Sahne ipucu gözlemi bulunamadı: ${id}`);
+    return {
+      id: o.id,
+      country_code: o.country_code,
+      category: o.category,
+      observation_tr: o.observation_tr,
+      caveat_tr: o.caveat_tr,
+      strength: o.strength,
+      scope: o.scope,
+      region_tr: o.region_tr,
+      source_ids: o.source_ids,
+    };
+  });
+  const generalSources = readJson('data/sources.json');
+  const sceneSources = {};
+  for (const o of sceneObservations) {
+    for (const sid of o.source_ids) {
+      const src = generalSources.find((x) => x.id === sid);
+      if (src && src.url) sceneSources[sid] = { id: src.id, title: src.title, url: src.url, type: src.type };
+    }
+  }
   const neighbours = readJson('data/relations/confusion-neighbours.json');
   const lookalikes = readJson('data/plates/lookalikes.json').pairs.map(slimPair);
   // Eğitim yolu ve ders iskeleti (ürün tasarımı: docs/URUN-TASARIMI.md).
@@ -85,6 +113,9 @@ export function loadRaw() {
     traffic,
     clusters,
     trafficObservations,
+    scene,
+    sceneObservations,
+    sceneSources,
     diagrams,
     meta: {
       accessed_on: accessed[accessed.length - 1] || '',

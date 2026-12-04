@@ -10,6 +10,9 @@ import {
   blurFallbacks, targetCues, trafficCue, cueOutcome, eliminatedBy, compatibleWith,
   rankCues, pruneCues, explainTable, cueLines, lookText, visualScript,
 } from './cues.js';
+import {
+  sceneCue, sceneRecords, BOX_LABEL, BOX_NOUN, SCENE_TRAIT_PREFIX,
+} from './scene.js';
 
 export const TYPE_LABEL = {
   ipucu: 'Öğretim',
@@ -88,6 +91,7 @@ function baseCard(type, ctx, extra) {
     vehicle: ctx.vehicle,
     grid: 'faz1',
     cues: ctx.cues,
+    scenes: [],
     scored: true,
     timeLimitSec: null,
     level: null,
@@ -132,9 +136,67 @@ function choiceExplain(env, c, options) {
   };
 }
 
+// ---------- sahne ipuçları (levha ve yazı; Faz 3'te direk ve yol çizgisi) ----------
+
+// Plaka kartına sahne kutusu ekler. Kutu yalnızca seçeneklerin hiçbirini ilgilendirmeyen bir
+// özellikse eklenir: özelliğin desteklediği, gösterebildiği ya da uyarıda farklı dediği ülkeler
+// seçenek olamaz. Sahne ipucu eleme tablosuna girmez; yalnızca hedefi destekler.
+export function attachScene(env, card, others, rng) {
+  const scene = env.scene;
+  if (!scene || !card.cc || !card.plate) return card;
+  const involved = new Set(others);
+  const list = scene.featuresFor(card.cc).filter((f) => scene.related(f).every((cc) => !involved.has(cc)));
+  const cues = uniq(list.map((f) => f.box)).map((box) => sceneCue(pick(list.filter((f) => f.box === box), rng))).filter(Boolean);
+  if (cues.length) card.scenes = cues;
+  return card;
+}
+
+function sceneExplain(env, cue) {
+  const feature = env.scene.featureById.get(cue.featureId);
+  return {
+    box: cue.box,
+    box_tr: BOX_LABEL[cue.box],
+    label_tr: cue.label_tr,
+    value_tr: cue.value_tr,
+    records: sceneRecords(feature),
+    note_tr: 'Bu ipucu ülkeyi destekler; elemez.',
+  };
+}
+
 function buildExplain(env, c) {
+  const ex = buildExplainBase(env, c);
+  if (c.scenes && c.scenes.length) ex.scenes = c.scenes.map((cue) => sceneExplain(env, cue));
+  return ex;
+}
+
+function buildExplainBase(env, c) {
   const kind = kindOf(c);
   const sub = subOf(c);
+  if (c.variant === 'sahne' || c.variant === 'sahne-bolge') {
+    const cue = c.scenes[0];
+    const feature = env.scene.featureById.get(cue.featureId);
+    const lines = feature.clues.map((x) => (x.region_tr ? `${x.observation_tr} (${x.region_tr})` : x.observation_tr));
+    if (c.variant === 'sahne') {
+      const extra = cue.supports.filter((cc) => cc !== c.answer);
+      const others = c.options.filter((o) => o.cc !== c.answer).map((o) => {
+        const values = env.scene.byFamily.get(cue.familyId)
+          .filter((f) => f.id !== feature.id && f.supports.includes(o.cc)).map((f) => f.value_tr);
+        return `${o.label_tr}: ${values.join(' / ')}`;
+      });
+      return {
+        kind: 'sahne',
+        lines,
+        look: 'Sahne ipucu yalnızca destekler: aynı özellik başka ülkelerde de görülebilir ve ülkeyi tek başına belirlemez.',
+        note: `${extra.length ? `Bu değer ayrıca ${names(env, extra)} için de kayıtlıdır. ` : ''}Diğer seçeneklerin bu ailedeki kayıtlı değeri — ${others.join('; ')}.`,
+      };
+    }
+    return {
+      kind: 'sahne',
+      lines,
+      look: 'Bölgesel ipucu ülkeyi değil, ülke içindeki bölgeyi destekler.',
+      note: 'Ülke doğrulanmadan bölge ipucu ülke eleme kuralı yapılmaz.',
+    };
+  }
   if (kind === 'nereye') {
     const ranking = rankCues(env, c.cues, c.candidates).map((r) => ({
       id: r.cue.id, label_tr: r.cue.label_tr, value_tr: r.cue.value_tr, power: r.power,
@@ -226,7 +288,8 @@ function buildExplain(env, c) {
 function finalize(env, c) {
   c.sources = c.sources || env.sourcesFor(c.cc);
   c.explain = buildExplain(env, c);
-  c.key = `${c.type}:${c.variant || ''}:${c.cc}:${c.options.map((o) => o.id).sort().join(',')}`;
+  const sceneKey = c.scenes && c.scenes.length ? `:${c.scenes.map((x) => x.featureId).join(',')}` : '';
+  c.key = `${c.type}:${c.variant || ''}:${c.cc}:${c.options.map((o) => o.id).sort().join(',')}${sceneKey}`;
   return c;
 }
 
@@ -238,7 +301,7 @@ export function makeTani(env, cc, pool, blur, rng, o = {}) {
     const ds = rankedDistractors(env, ctx, pool, rng, o.filter).slice(0, 3);
     if (ds.length < 3) continue;
     const options = shuffle([cc, ...ds], rng).map((x) => countryOption(env, x));
-    return finalize(env, baseCard(o.type || 'tani', ctx, {
+    return finalize(env, attachScene(env, baseCard(o.type || 'tani', ctx, {
       variant: o.variant || null,
       question_tr: o.question || 'Bu plaka hangi ülkeye ait?',
       options,
@@ -246,7 +309,7 @@ export function makeTani(env, cc, pool, blur, rng, o = {}) {
       level: o.level ?? null,
       grid: o.grid || 'faz1',
       timeLimitSec: o.timeLimitSec ?? null,
-    }));
+    }), ds, rng));
   }
   return null;
 }
@@ -269,7 +332,7 @@ export function makeAyirt(env, cc, pool, blur, rng, o = {}) {
       if (!cands.length) continue;
       const other = cands[0];
       const options = shuffle([cc, other], rng).map((x) => countryOption(env, x));
-      return finalize(env, baseCard(o.type || 'ayirt', ctx, {
+      return finalize(env, attachScene(env, baseCard(o.type || 'ayirt', ctx, {
         variant: o.variant || null,
         other,
         pairKey: env.pairKey(cc, other),
@@ -279,7 +342,7 @@ export function makeAyirt(env, cc, pool, blur, rng, o = {}) {
         level: o.level ?? null,
         grid: o.grid || 'faz1',
         timeLimitSec: o.timeLimitSec ?? null,
-      }));
+      }), [other], rng));
     }
   }
   return null;
@@ -300,7 +363,7 @@ export function makeAyirtTest(env, cc, pool, blur, rng, o = {}) {
       sep.sort((a, b) => reach(a) - reach(b));
       const right = sep[0];
       const options = shuffle([right, ...sample(non, 3, rng)], rng).map(cueOption);
-      return finalize(env, baseCard('ayirt-test', ctx, {
+      return finalize(env, attachScene(env, baseCard('ayirt-test', ctx, {
         other,
         pairKey: env.pairKey(cc, other),
         question_tr: `Bu plakayı ${env.nameOf(other)}'dan ayıran ipucu hangisi?`,
@@ -308,7 +371,7 @@ export function makeAyirtTest(env, cc, pool, blur, rng, o = {}) {
         answer: right.id,
         level: o.level ?? null,
         grid: o.grid || 'faz1',
-      }));
+      }), [other], rng));
     }
     }
   }
@@ -329,14 +392,14 @@ export function makeEle(env, cc, pool, blur, rng, o = {}) {
     const options = shuffle([cc, ...cands.slice(0, size - 1)], rng);
     const marks = {};
     for (const x of options) marks[x] = x === cc ? 'kalir' : 'elenir';
-    return finalize(env, baseCard('ele', ctx, {
+    return finalize(env, attachScene(env, baseCard('ele', ctx, {
       question_tr: 'Görünen ipuçlarına göre her ülkeyi işaretle: kalır ya da elenir.',
       options: options.map((x) => countryOption(env, x)),
       answer: cc,
       marks,
       level: o.level ?? null,
       grid: o.grid || 'faz1',
-    }));
+    }), cands.slice(0, size - 1), rng));
   }
   return null;
 }
@@ -359,7 +422,7 @@ export function makeBolgesel(env, cc, pool, blur, rng, o = {}) {
     }
     if (picked) {
       const options = shuffle([cc, ...picked], rng).map((x) => countryOption(env, x));
-      return finalize(env, baseCard(o.type || 'bolgesel', ctx, {
+      return finalize(env, attachScene(env, baseCard(o.type || 'bolgesel', ctx, {
         variant: o.type === 'hiz' ? 'bolgesel:ulke' : 'ulke',
         question_tr: 'Bu plakadaki bölgesel ipucu (şerit ya da üst bant) hangi ülkeye ait?',
         options,
@@ -367,7 +430,7 @@ export function makeBolgesel(env, cc, pool, blur, rng, o = {}) {
         level: o.level ?? null,
         grid: o.grid || 'faz1',
         timeLimitSec: o.timeLimitSec ?? null,
-      }));
+      }), picked, rng));
     }
     // Bölge varyantı: yalnızca hedefin kümesi uyumlu kalmalı.
     const own = new Set(env.units.filter((u) => u.kind === 'cluster' && u.countries.includes(cc)).map((u) => u.id));
@@ -378,11 +441,12 @@ export function makeBolgesel(env, cc, pool, blur, rng, o = {}) {
     shuffle(others, rng);
     others.sort((a, b) => a.elim - b.elim);
     if (!own.size || others.length < 3) continue;
+    const chosen = others.slice(0, 3).map((r) => r.u);
     const options = shuffle([
       { id: [...own][0], label_tr: env.unitById.get([...own][0]).title_tr },
-      ...others.slice(0, 3).map((r) => ({ id: r.u.id, label_tr: r.u.title_tr })),
+      ...chosen.map((u) => ({ id: u.id, label_tr: u.title_tr })),
     ], rng);
-    return finalize(env, baseCard(o.type || 'bolgesel', ctx, {
+    return finalize(env, attachScene(env, baseCard(o.type || 'bolgesel', ctx, {
       variant: o.type === 'hiz' ? 'bolgesel:bolge' : 'bolge',
       question_tr: 'Bu plaka hangi bölge kümesine ait?',
       options,
@@ -390,7 +454,7 @@ export function makeBolgesel(env, cc, pool, blur, rng, o = {}) {
       level: o.level ?? null,
       grid: o.grid || 'faz1',
       timeLimitSec: o.timeLimitSec ?? null,
-    }));
+    }), chosen.flatMap((u) => u.countries), rng));
   }
   return null;
 }
@@ -417,14 +481,14 @@ export function makeNereye(env, cc, pool, blur, rng, o = {}) {
         const wrong = uniq([ranked[1] ? ranked[1].cue : null, ...sample(rest, 4, rng)].filter(Boolean)).slice(0, 3);
         if (wrong.length < 3) continue;
         const options = shuffle([ranked[0].cue, ...wrong], rng).map(cueOption);
-        return finalize(env, baseCard('nereye', ctx, {
+        return finalize(env, attachScene(env, baseCard('nereye', ctx, {
           question_tr: 'Adaylar arasında ilk nereye bakarsın?',
           candidates: shuffle(cand, rng),
           options,
           answer: ranked[0].cue.id,
           level: o.level ?? null,
           grid: o.grid || 'tam',
-        }));
+        }), cand, rng));
       }
     }
   }
@@ -472,7 +536,7 @@ export function makeYeterli(env, cc, pool, blur, rng, o = {}) {
       const survivors = cand.filter((x) => compatibleWith(env, x, cues));
       const yes = survivors.length === 1;
       if (yes !== wantYes) continue;
-      return finalize(env, baseCard('yeterli', ctx, {
+      const card = baseCard('yeterli', ctx, {
         variant,
         cues,
         traits: uniq(cues.map((c) => c.trait)),
@@ -487,7 +551,8 @@ export function makeYeterli(env, cc, pool, blur, rng, o = {}) {
         grid: 'faz1',
         plate: variant === 'plaka' && ctx.sides.length > 0,
         sources: o.cueId === 'trafik_yonu' ? env.trafficSourcesFor(cc) : undefined,
-      }));
+      });
+      return finalize(env, variant === 'plaka' ? attachScene(env, card, cand, rng) : card);
     }
   }
   return null;
@@ -539,6 +604,87 @@ export function makeYazi(env, cc, rng) {
     answer: script,
     traits: ['yazi'],
   }));
+}
+
+// Sahne kartı: kutu gösterilir, plaka ve araç kutusu boştur. Doğru yanıt, bu değerin kayıtlı
+// olduğu ülkedir; yanlış seçeneklerin aynı ailede kayıtlı başka bir değeri vardır.
+export function makeSahne(env, feature, rng, o = {}) {
+  if (!feature || !feature.usable || !feature.option) return null;
+  return feature.kind === 'bolge' ? makeSahneBolge(env, feature, rng, o) : makeSahneUlke(env, feature, rng, o);
+}
+
+function makeSahneUlke(env, feature, rng, o = {}) {
+  const targets = feature.supports.filter((cc) => env.coreSet.has(cc));
+  const wrong = env.scene.wrongCandidates(feature);
+  if (!targets.length || wrong.length < 2) return null;
+  const cc = pick(targets, rng);
+  const ds = sample(wrong, Math.min(3, wrong.length), rng);
+  const cue = sceneCue(feature);
+  const options = shuffle([cc, ...ds], rng).map((x) => countryOption(env, x));
+  return finalize(env, {
+    type: o.type || 'tani',
+    variant: 'sahne',
+    cc,
+    sides: [],
+    blur: 'net',
+    mask: [],
+    plate: false,
+    vehicle: false,
+    grid: 'faz1',
+    cues: [cue],
+    scenes: [cue],
+    scored: true,
+    timeLimitSec: null,
+    level: null,
+    traits: [cue.trait],
+    question_tr: `Bu ${BOX_NOUN[cue.box]} aşağıdaki ülkelerden hangisini destekler?`,
+    options,
+    answer: cc,
+    sources: feature.sources,
+  });
+}
+
+function makeSahneBolge(env, feature, rng, o = {}) {
+  const cc = feature.supports[0];
+  const others = env.scene.regionCandidates(feature);
+  if (!env.coreSet.has(cc) || !feature.regionGroup || others.length < 2) return null;
+  const ds = sample(others, Math.min(3, others.length), rng);
+  const cue = sceneCue(feature);
+  const options = shuffle([
+    { id: feature.regionGroup, label_tr: feature.region_tr },
+    ...ds.map((x) => ({ id: x.group, label_tr: x.label_tr })),
+  ], rng);
+  return finalize(env, {
+    type: o.type || 'tani',
+    variant: 'sahne-bolge',
+    cc,
+    sides: [],
+    blur: 'net',
+    mask: [],
+    plate: false,
+    vehicle: false,
+    grid: 'faz1',
+    cues: [cue],
+    scenes: [cue],
+    scored: true,
+    timeLimitSec: null,
+    level: null,
+    traits: [cue.trait],
+    question_tr: `Bu ${BOX_NOUN[cue.box]} ${env.nameOf(cc)} içinde hangi bölgeyi destekler?`,
+    options,
+    answer: feature.regionGroup,
+    sources: feature.sources,
+  });
+}
+
+// Tekrar dersi için: bir sahne ailesinden üretilebilen ilk kart.
+export function makeSahneFamily(env, familyId, rng) {
+  const list = shuffle((env.scene.byFamily.get(familyId) || []).filter((f) => f.usable), rng);
+  for (const f of list) {
+    const made = makeSahne(env, f, rng);
+    if (made) return made;
+  }
+  return null;
 }
 
 // ---------- öğretim kartları (puanlanmaz) ----------
@@ -680,9 +826,124 @@ function ipucu(env, key) {
       examples: [ex('JP', 'Japonya: kei araçlarda sarı zemin de görülür', 'tam')],
       sources: unionSources(env, ['JP']),
     },
+    // ---- sahne birimi (levha ve yazı) ----
+    'levha-yazi-1': {
+      title_tr: 'Dur, yol ver ve tek yön',
+      body_tr: [
+        'Dur levhasının yazısı ülkeye göre değişir: Türkiye’de DUR, Meksika ve Guatemala’da ALTO, Malezya’da BERHENTI.',
+        'Yol ver levhası GIVE WAY (Birleşik Krallık, Avustralya; Yeni Zelanda’da kırmızı yazı) ya da YIELD (İrlanda; ABD de kullanır) olabilir.',
+        'Tek yön levhası: Einbahnstraße (Almanya), EINBAHN (Avusturya), ONE WAY (ABD; Kanada’da da benzeri var).',
+        'Bu yazılar ülkeyi destekler ama elemez: aynı yazı birkaç ülkede görülebilir. Levha kutusu, plakadan bağımsız ikinci bir ipucudur.',
+      ],
+      scenes: [['dur-dur', 'Türkiye: DUR'], ['dur-alto', 'Meksika, Guatemala: ALTO'], ['dur-berhenti', 'Malezya: BERHENTI'], ['tekyon-einbahnstrasse', 'Almanya: Einbahnstraße'], ['tekyon-einbahn', 'Avusturya: EINBAHN'], ['tekyon-one-way', 'ABD: ONE WAY']],
+    },
+    'levha-yazi-2': {
+      title_tr: 'Hız, yol numarası ve durak',
+      body_tr: [
+        'Hız levhasının yazısı: SPEED LIMIT (ABD), MAXIMUM (Kanada), Sone (Norveç). Sollama yasağı: sarı, yana bakan üçgende NO PASSING ZONE (ABD).',
+        'Yol numarası: üstünde MEXICO yazan kalkan (Meksika), sarı altıgen (Malezya), yeşil levhada kırmızı kalkan (Yeni Zelanda), SS / SR / SP (İtalya), A / M / B (Birleşik Krallık).',
+        'Otobüs durağı: sarı-yeşil H (Almanya, Avusturya), küçük siyah-sarı levha (Danimarka), mavi zeminde büyük beyaz M (Norveç, İsveç).',
+      ],
+      scenes: [['hiz-speed-limit', 'ABD: SPEED LIMIT'], ['hiz-maximum', 'Kanada: MAXIMUM'], ['gecis-no-passing', 'ABD: NO PASSING ZONE'], ['yolno-mexico', 'Meksika: MEXICO kalkanı'], ['yolno-altigen', 'Malezya: sarı altıgen'], ['yolno-ss-sr-sp', 'İtalya: SS / SR / SP'], ['durak-h', 'Almanya, Avusturya: H'], ['m-levhasi', 'Norveç, İsveç: M']],
+    },
+    'levha-renk-1': {
+      title_tr: 'Viraj okları ve uyarı levhaları',
+      body_tr: [
+        'Viraj oklarının renk düzeni: mavi zemin, beyaz ok (Fransa, İspanya); siyah zemin, beyaz ok (Birleşik Krallık, İspanya, Yunanistan, İtalya, İsviçre); siyah zemin, sarı ok (İrlanda, Brezilya, Kamboçya, Portekiz); sarı zemin, siyah ok (Şili, Uruguay, Tayvan); kırmızı zemin, beyaz ok (Macaristan, Ukrayna).',
+        'Uyarı levhası: sarı eşkenar dörtgen (İrlanda); kırmızı kenarlı beyaz üçgen (Birleşik Krallık, Güney Afrika, Kenya); kırmızı kenarlı sarı üçgen (Kore, İsveç, Yunanistan).',
+        'Renk düzeni yaygın olabilir. Ayırt edici olan, aynı ailedeki farklı düzenlerdir: önce zemin rengine, sonra ok rengine bak.',
+      ],
+      scenes: [['viraj-mavi-beyaz', 'Fransa, İspanya: mavi-beyaz'], ['viraj-siyah-beyaz', 'Birleşik Krallık, İspanya, Yunanistan, İtalya, İsviçre: siyah-beyaz'], ['viraj-siyah-sari', 'İrlanda, Brezilya, Kamboçya, Portekiz: siyah-sarı'], ['viraj-sari-siyah', 'Şili, Uruguay, Tayvan: sarı-siyah'], ['viraj-kirmizi-beyaz', 'Macaristan, Ukrayna: kırmızı-beyaz'], ['uyari-sari-baklava', 'İrlanda: sarı eşkenar dörtgen'], ['uyari-kirmizi-beyaz-ucgen', 'Birleşik Krallık, Güney Afrika, Kenya: beyaz üçgen'], ['uyari-kirmizi-sari-ucgen', 'Kore, İsveç, Yunanistan: sarı üçgen']],
+    },
+    'levha-renk-2': {
+      title_tr: 'Yön, yaya ve yerleşim levhaları',
+      body_tr: [
+        'Yön levhası: mavi zemin (Finlandiya, İtalya, İsviçre, Belçika), yeşil zemin (Polonya, Kore, Kenya), sarı zemin (Norveç), beyaz zemin (Fransa, İspanya, Portekiz).',
+        'Yaya geçidi levhasındaki şerit sayısı: yedi (İsviçre), beş (Almanya, Finlandiya, İtalya, Portekiz, Macaristan, Danimarka), dört (Norveç, İsveç), üç (Rusya, Ukrayna); iki yatay noktalı çizgi (Belçika, Yunanistan), tek yatay çizgi (Polonya).',
+        'Yerleşim levhası: sarı zemin (Almanya), üstte ve altta kalın mavi şerit (Yunanistan), altında iki harfli kanton kısaltması (İsviçre).',
+      ],
+      scenes: [['yon-mavi', 'Finlandiya, İtalya, İsviçre, Belçika: mavi'], ['yon-yesil', 'Polonya, Kore, Kenya: yeşil'], ['yon-sari', 'Norveç: sarı'], ['yaya-7', 'İsviçre: yedi şerit'], ['yaya-5', 'Almanya, Finlandiya, İtalya, Portekiz, Macaristan, Danimarka: beş şerit'], ['yaya-3', 'Rusya, Ukrayna: üç şerit'], ['yaya-2-cizgi', 'Belçika, Yunanistan: iki çizgi'], ['yerlesim-sari', 'Almanya: sarı'], ['yerlesim-mavi-serit', 'Yunanistan: mavi şeritli'], ['yerlesim-kanton', 'İsviçre: kanton kısaltması']],
+    },
+    'levha-renk-3': {
+      title_tr: 'Levha arkası ve ayağı',
+      body_tr: [
+        'Levhanın arka yüzü: turkuaz-mavi (Ekvador), turuncu (Belçika), siyah ya da koyu gri (Brezilya, Almanya, Romanya), ön kenarı arkaya kıvrık (Hollanda).',
+        'Levha ayağı: siyah-beyaz şeritli (Peru, Sri Lanka, Hindistan, Malezya), kalın kare kesitli beyaz ve altı siyah (Tayland), üst ucunda uzun yarıklar (Şili), haç biçimli beyaz destek (Kolombiya), mavi-beyaz bant (Finlandiya, İsveç).',
+        'Arka yüz ve ayak her levhada görülmez; "bazen" olan bir ipucudur. Görürsen destekler, görmezsen bir şey söylemez.',
+      ],
+      scenes: [['arka-turkuaz', 'Ekvador: turkuaz arka yüz'], ['arka-turuncu', 'Belçika: turuncu arka yüz ve ayak'], ['arka-siyah', 'Brezilya, Almanya, Romanya: siyah arka yüz'], ['arka-kivrik-kenar', 'Hollanda: kıvrık kenar'], ['ayak-siyah-beyaz', 'Peru, Sri Lanka, Hindistan, Malezya: siyah-beyaz şerit'], ['ayak-kare-siyah-taban', 'Tayland: kare kesit, altı siyah'], ['ayak-yarik', 'Şili: yarıklar'], ['ayak-hac', 'Kolombiya: haç destek'], ['ayak-mavi-beyaz', 'Finlandiya, İsveç: mavi-beyaz bant']],
+    },
+    'yazi-harf-1': {
+      title_tr: 'Aksanlar ve özel harfler',
+      body_tr: [
+        'Almanca: ä ö ü ß (Almanya, Avusturya, İsviçre). Macarca: ő ű. Çekçe: ř ě ů. Rumence: ă ș ț. Portekizce: ã õ ç. Lehçe: Ł Ą Ę Ń. Türkçe: ı İ ğ ş ç ö ü.',
+        'İskandinav dilleri: Æ Ø Å (Danimarka, Norveç), Å Ä Ö (İsveç, Finlandiya), ä ö ve çift ünlüler (Finlandiya).',
+        'Kiril: ы э ё ъ (Rusya), Ө Ү (Moğolistan), Є Ґ І Ї (Ukrayna).',
+      ],
+      scenes: [['harf-almanca', 'Almanya, Avusturya, İsviçre: ä ö ü ß'], ['harf-macarca', 'Macaristan: ő ű'], ['harf-cekce', 'Çekya: ř ě ů'], ['harf-rumence', 'Romanya: ă ș ț'], ['harf-portekizce', 'Portekiz: ã õ ç'], ['harf-lehce', 'Polonya: Ł Ą Ę Ń'], ['harf-turkce', 'Türkiye: ı İ ğ ş ç ö ü'], ['harf-danca-norvecce', 'Danimarka, Norveç: Æ Ø Å'], ['harf-isvecce', 'İsveç, Finlandiya: Å Ä Ö'], ['harf-rusca', 'Rusya: ы э ё ъ'], ['harf-mogolca', 'Moğolistan: Ө Ү'], ['harf-ukraynaca', 'Ukrayna: Є Ґ І Ї']],
+    },
+    'yazi-harf-2': {
+      title_tr: 'Harf ipucu nasıl okunur?',
+      body_tr: [
+        'Tek harf çoğu zaman ülkeyi belirlemez: Æ Ø Å hem Danca hem Norveççede var; ä ve ö Almanca, Fince ve İsveççede görülür.',
+        'Birden fazla sözcüğe bak: harflerin bir arada bulunması (ör. ı, İ, ğ, ş, ç, ö, ü) daha güçlü bir ipucudur. İtalyancada çift ünsüzler ve çok sayıda i, Lehçede sz ve cz kümeleri görülür.',
+        'Harf ipucu destekler; plaka ya da trafik yönü gibi eleyici bir ipucuyla birlikte kullanılır.',
+      ],
+      scenes: [['harf-danca-norvecce', 'Danimarka, Norveç: Æ Ø Å'], ['harf-italyanca', 'İtalya: çift ünsüzler, çok sayıda i'], ['harf-lehce-kume', 'Polonya: sz, cz, w']],
+    },
+    'yazi-sokak-1': {
+      title_tr: 'Sokak adı sözcükleri',
+      body_tr: [
+        'Sokak adının sonu ya da başı: utca / út (Macaristan), tie / katu (Finlandiya), -vej (Danimarka), vei / veien / gate / gata (Norveç, İsveç), -vägen / -gatan (İsveç, Norveç), Rua (Portekiz, İspanya), fontein / dorp / kop / berg (Güney Afrika).',
+        'Kiril: улица / ул. (Rusya), вулиця / вул. (Ukrayna), город / г. (Rusya), місто / м. (Ukrayna). Ukraynaca sözcük baştaki в harfiyle ayrılır.',
+      ],
+      scenes: [['sokak-utca', 'Macaristan: utca / út'], ['sokak-tie', 'Finlandiya: tie / katu'], ['sokak-vej', 'Danimarka: -vej'], ['sokak-vei', 'Norveç, İsveç: vei / gate'], ['sokak-vagen', 'İsveç, Norveç: -vägen / -gatan'], ['sokak-rua', 'Portekiz, İspanya: Rua'], ['sokak-afrikaans', 'Güney Afrika: fontein / dorp'], ['sokak-ulitsa', 'Rusya: улица / ул.'], ['sokak-vulitsa', 'Ukrayna: вулиця / вул.'], ['sokak-gorod', 'Rusya: город / г.'], ['sokak-misto', 'Ukrayna: місто / м.']],
+    },
+    'yazi-sokak-2': {
+      title_tr: 'Etiketler, birimler ve bölgesel adlar',
+      body_tr: [
+        'Fiyat etiketinde Rp (Endonezya); mil ve feet birimleri (ABD, Birleşik Krallık).',
+        'İspanya’da bölgeye göre: carrer ve Gual permanent (Katalanca bölgeler), kalea (Bask ülkesi / kuzey Navarra), Rúa ve A Pena / O Burgo (Galicia).',
+        'Bölgesel ad ülkeyi değil, ülke içindeki bölgeyi destekler.',
+      ],
+      scenes: [['para-rp', 'Endonezya: Rp'], ['birim-mil', 'ABD, Birleşik Krallık: mph / feet'], ['es-carrer', 'Katalanca bölgeler: carrer'], ['es-kalea', 'Bask ülkesi / kuzey Navarra: kalea'], ['es-rua', 'Galicia: Rúa'], ['es-a-pena', 'Galicia: A Pena / O Burgo']],
+    },
+    'yazi-sistem-1': {
+      title_tr: 'Yazı sistemleri',
+      body_tr: [
+        'Latin dışı yazılar en güçlü sahne ipucudur: Hangul (Kore), Tay yazısı (Tayland), Khmer (Kamboçya), Sinhala (Sri Lanka), kanji + hiragana (Japonya), geleneksel Çince (Tayvan), Devanagari (Hindistan), Yunan alfabesi (Yunanistan), Kiril (Rusya, Moğolistan, Ukrayna).',
+        'Yalnızca kanji içeren kısa bir tabeladan Japonca–Çince ayrımı yapılamaz; hiragana işaretlerine bak.',
+      ],
+      scenes: [['sistem-hangul', 'Kore: Hangul'], ['sistem-tay', 'Tayland: Tay yazısı'], ['sistem-khmer', 'Kamboçya: Khmer'], ['sistem-sinhala', 'Sri Lanka: Sinhala'], ['sistem-kanji-hiragana', 'Japonya: kanji + hiragana'], ['sistem-geleneksel-cince', 'Tayvan: geleneksel Çince'], ['sistem-devanagari', 'Hindistan: Devanagari'], ['sistem-yunan', 'Yunanistan: Yunan alfabesi'], ['sistem-kiril', 'Rusya, Moğolistan, Ukrayna: Kiril']],
+    },
+    'yazi-sistem-2': {
+      title_tr: 'Çift dilli yazılar ve bölgeler',
+      body_tr: [
+        'Çift dilli levhalar: İngilizce + italik İrlandaca (İrlanda), Yunanca sarı + Latin beyaz (Yunanistan), Malayca + Çince tabelalar (Malezya, Endonezya).',
+        'Hindistan’da eyalete göre yazı değişir: Marathi (Maharashtra), Gurmukhi (Punjab), Gujarati (Gujarat), Kannada (Karnataka), Telugu (Telangana), Tamil (Tamil Nadu), Odia (Odisha), Malayalam (Kerala), Meitei (Manipur).',
+        'Bölgesel yazı ülkeyi göstermez; ülke doğrulanmadan bölge ipucu ülke eleme kuralı yapılmaz.',
+      ],
+      scenes: [['ikidil-irlandaca', 'İrlanda: İngilizce + İrlandaca'], ['ikidil-yunanca', 'Yunanistan: Yunanca + Latin'], ['ikidil-malayca-cince', 'Malezya, Endonezya: Malayca + Çince'], ['in-maharashtra', 'Maharashtra: Marathi'], ['in-punjab', 'Punjab: Gurmukhi'], ['in-gujarat', 'Gujarat: Gujarati'], ['in-karnataka', 'Karnataka: Kannada'], ['in-tamil-nadu', 'Tamil Nadu: Tamil'], ['in-kerala', 'Kerala: Malayalam']],
+    },
   };
   const c = cards[key];
   if (!c) throw new Error(`Öğretim kartı bulunamadı: ${key}`);
+  const scenes = (c.scenes || []).map(([id, caption_tr]) => {
+    const f = env.scene.featureById.get(id);
+    if (!f) throw new Error(`Öğretim sahnesi bulunamadı: ${id}`);
+    return { featureId: id, box: f.box, draw: f.draw, caption_tr };
+  });
+  // Sahne örneklerinin kaynakları, örnekte geçen bütün kayıtların kaynaklarının birleşimidir.
+  const sceneSources = [];
+  const seenSources = new Set();
+  for (const sc of scenes) {
+    for (const src of env.scene.featureById.get(sc.featureId).sources) {
+      if (!seenSources.has(src.id)) {
+        seenSources.add(src.id);
+        sceneSources.push(src);
+      }
+    }
+  }
   return {
     type: 'ipucu',
     variant: key,
@@ -699,9 +960,10 @@ function ipucu(env, key) {
     traits: [],
     title_tr: c.title_tr,
     body_tr: c.body_tr,
-    examples: c.examples,
+    examples: c.examples || [],
+    scenes,
     vehicles: c.vehicles || [],
-    sources: c.sources,
+    sources: c.sources || sceneSources,
     options: [],
     answer: null,
   };
@@ -877,13 +1139,63 @@ function temellerCards(env, lesson, rng) {
   return out;
 }
 
+const SAHNE = {
+  'levha-yazi': { ipucu: ['levha-yazi-1', 'levha-yazi-2'], cards: ['ulke', 'ulke', 'ulke', 'ulke', 'ulke', 'ulke', 'ulke', 'ulke'] },
+  'levha-renk': { ipucu: ['levha-renk-1', 'levha-renk-2', 'levha-renk-3'], cards: ['ulke', 'ulke', 'bolge', 'ulke', 'ulke', 'bolge', 'ulke', 'ulke'] },
+  'yazi-harf': { ipucu: ['yazi-harf-1', 'yazi-harf-2'], cards: ['ulke', 'ulke', 'ulke', 'ulke', 'ulke', 'ulke', 'ulke', 'ulke'] },
+  'yazi-sokak': { ipucu: ['yazi-sokak-1', 'yazi-sokak-2'], cards: ['ulke', 'ulke', 'bolge', 'ulke', 'ulke', 'bolge', 'ulke', 'ulke'] },
+  'yazi-sistem': { ipucu: ['yazi-sistem-1', 'yazi-sistem-2'], cards: ['ulke', 'ulke', 'ulke', 'bolge', 'ulke', 'bolge', 'bolge', 'ulke'] },
+};
+
+// Sahne dersi: öğretim kartları, sonra ülke ve bölge kartları. Aynı özellik iki kez hedef olmaz;
+// ülke kartlarında daha önce hedef olmamış ülke yeğlenir.
+function sahneCards(env, lesson, rng) {
+  const spec = SAHNE[lesson.key];
+  if (!spec) throw new Error(`Sahne dersi tarifi yok: ${lesson.id}`);
+  const out = spec.ipucu.map((key) => ipucu(env, key));
+  const pool = {
+    ulke: shuffle(env.scene.featuresByLesson(lesson.key, 'ulke'), rng),
+    bolge: shuffle(env.scene.featuresByLesson(lesson.key, 'bolge'), rng),
+  };
+  const usedKeys = new Set();
+  const usedFeatures = new Set();
+  const seenCc = new Set();
+  const take = (kind) => {
+    const passes = [
+      (f) => !usedFeatures.has(f.id) && (kind === 'bolge' || f.supports.some((cc) => !seenCc.has(cc))),
+      (f) => !usedFeatures.has(f.id),
+      () => true,
+    ];
+    for (const pass of passes) {
+      for (const f of pool[kind]) {
+        if (!pass(f)) continue;
+        const made = makeSahne(env, f, rng);
+        if (!made || usedKeys.has(made.key)) continue;
+        usedFeatures.add(f.id);
+        usedKeys.add(made.key);
+        seenCc.add(made.cc);
+        return made;
+      }
+    }
+    return null;
+  };
+  spec.cards.slice(0, lesson.count).forEach((kind) => {
+    const made = take(kind) || take(kind === 'bolge' ? 'ulke' : 'bolge');
+    if (!made) throw new Error(`${lesson.id}: sahne kartı üretilemedi (${kind})`);
+    out.push(made);
+  });
+  return out;
+}
+
 export function generateLesson(env, lessonId, seed = 1) {
   const lesson = env.lessonById.get(lessonId);
   if (!lesson) throw new Error(`Ders bulunamadı: ${lessonId}`);
   const unit = env.unitById.get(lesson.unitId);
   const rng = mulberry32(hashString(lessonId) ^ (seed >>> 0));
   let cards;
-  if (unit.kind === 'temeller') {
+  if (unit.kind === 'sahne') {
+    cards = sahneCards(env, lesson, rng);
+  } else if (unit.kind === 'temeller') {
     cards = temellerCards(env, lesson, rng);
   } else {
     const recipe = UNIT_RECIPES[lesson.key].slice(0, lesson.count);
@@ -950,6 +1262,10 @@ export function generateReviewLesson(env, due, seed = 1) {
     if (env.coreSet.has(a) && env.coreSet.has(b)) slots.push(['ayirt', 'yari', rng() < 0.5 ? a : b]);
   }
   for (const trait of due.traits.slice(0, 3)) {
+    if (trait.startsWith(SCENE_TRAIT_PREFIX)) {
+      slots.push(['sahne', null, trait.slice(SCENE_TRAIT_PREFIX.length)]);
+      continue;
+    }
     const cc = pick(env.core.filter((x) => env.hardValue(x, trait)), rng);
     if (cc) slots.push(['yeterli', 'net', cc, trait]);
   }
@@ -958,13 +1274,18 @@ export function generateReviewLesson(env, due, seed = 1) {
   const cards = [];
   for (const [type, blur, target, cueId] of slots.slice(0, 10)) {
     let made = null;
-    for (const t of [type, 'tani']) {
-      const fn = t === 'yeterli'
-        ? () => makeYeterli(env, target, env.core, blur, rng, { cueId })
-        : () => makeUnitCard(env, t, target, env.compareSet(target), { ...lesson, blur }, rng);
-      made = fn();
-      if (made && !used.has(made.key)) break;
-      made = null;
+    if (type === 'sahne') {
+      made = makeSahneFamily(env, target, rng);
+      if (made && used.has(made.key)) made = null;
+    } else {
+      for (const t of [type, 'tani']) {
+        const fn = t === 'yeterli'
+          ? () => makeYeterli(env, target, env.core, blur, rng, { cueId })
+          : () => makeUnitCard(env, t, target, env.compareSet(target), { ...lesson, blur }, rng);
+        made = fn();
+        if (made && !used.has(made.key)) break;
+        made = null;
+      }
     }
     if (!made) continue;
     used.add(made.key);
@@ -1018,6 +1339,15 @@ export function solveCard(env, card) {
     const correct = [visualScript(env.plateModel(card.cc, 'arka'))];
     return { ok: correct[0] === card.answer, correct };
   }
+  if (card.variant === 'sahne') {
+    // Yalnızca bu değerin kayıtlı olduğu ülke doğrudur.
+    const correct = card.options.filter((o) => card.scenes[0].supports.includes(o.cc)).map((o) => o.cc);
+    return { ok: correct.length === 1 && correct[0] === card.answer, correct };
+  }
+  if (card.variant === 'sahne-bolge') {
+    const correct = card.options.filter((o) => o.id === card.scenes[0].regionGroup).map((o) => o.id);
+    return { ok: correct.length === 1 && correct[0] === card.answer, correct };
+  }
   if (kind === 'bolgesel' && sub === 'bolge') {
     const correct = card.options
       .filter((o) => env.unitById.get(o.id).countries.some((x) => !eliminatedBy(env, x, card.cues)))
@@ -1037,6 +1367,21 @@ export function checkCard(env, card) {
   if (!solved.ok) problems.push(`tek doğru yanıt yok (çözülen: ${solved.correct.join(',')}; kart: ${card.answer})`);
   if (!card.options.some((o) => o.id === card.answer)) problems.push('yanıt seçenekler arasında değil');
   if (card.type === 'ele' && card.marks[card.answer] !== 'kalir') problems.push('ele kartında hedef kalır işaretli değil');
+  if (card.variant === 'sahne') {
+    // Yanlış seçeneklerin aynı ailede kayıtlı başka bir değeri olmalı; "kaydı yok" eleme gerekçesi olamaz.
+    const feature = env.scene.featureById.get(card.scenes[0].featureId);
+    const wrong = env.scene.wrongCandidates(feature);
+    for (const o of card.options) {
+      if (o.cc !== card.answer && !wrong.includes(o.cc)) problems.push(`sahne seçeneği ${o.cc} bu ailede farklı bir değerle kayıtlı değil`);
+    }
+  }
+  if (card.variant === 'sahne-bolge') {
+    const feature = env.scene.featureById.get(card.scenes[0].featureId);
+    const groups = env.scene.regionCandidates(feature).map((x) => x.group);
+    for (const o of card.options) {
+      if (o.id !== card.answer && !groups.includes(o.id)) problems.push(`bölge seçeneği ${o.id} bu ülkede kayıtlı değil`);
+    }
+  }
   if (!card.sources || !card.sources.length) problems.push('kaynak bağlantısı yok');
   else if (card.sources.some((s) => !s || !s.url)) problems.push('kaynak bağlantısı eksik');
   if (!card.question_tr) problems.push('soru metni yok');

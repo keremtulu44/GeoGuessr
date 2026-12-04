@@ -1,0 +1,2805 @@
+{
+  "schema_version": 1,
+  "updated_on": "2026-12-04",
+  "about_tr": "Sahne ipuçları: levha ve yazı (Faz 2), ileride direk ve yol çizgisi (Faz 3). Her özellik bir ya da daha çok gözlem kaydına (data/observations.json) bağlıdır; gözlem metni ve uyarısı olduğu gibi kullanılır. Çizim tarifleri (draw) yalnızca kaynakta tanımlanan görünür özelliği şemalaştırır; fotoğraf ya da resmî standart çizimi değildir. Harf ve sözcük örnekleri yazı sistemini göstermek içindir, belirli bir tabela metni değildir.",
+  "policy_tr": "Sahne ipuçları ülkeyi elemez, destekler. \"supports\" gözlem kaydı olan ülkelerdir (her özelliğin clues kayıtlarından türetilir). \"also\" kayıt metninde, aynı ailedeki başka bir kaydın uyarısında ya da dil bağlamında adı geçen ve özelliği gösterebilen çekirdek ülkelerdir; seçenek olamaz. \"contrasts\" uyarıda farklı olduğu söylenen ama kendi kaydı olmayan ülkelerdir. \"common\" uyarıda yaygın olduğu söylenen özelliklerdir; yalnızca aynı ailede belgelenmiş farklı değerlerle birlikte sorulur. \"usable: false\" olanlar puanlanan kartta kullanılmaz (ülke kartında ve öğretimde görünür). Bölge ailelerinde \"region_group\" aynı bölgeyi gösteren kayıtları toplar; \"option: false\" bölge etiketi başka bir kayıtla örtüşenleri bölge kartı seçeneği olmaktan çıkarır.",
+  "families": [
+    {
+      "id": "dur",
+      "kind": "ulke",
+      "label_tr": "Dur levhası yazısı",
+      "lesson": "levha-yazi"
+    },
+    {
+      "id": "yol-ver",
+      "kind": "ulke",
+      "label_tr": "Yol ver levhası",
+      "lesson": "levha-yazi"
+    },
+    {
+      "id": "tek-yon",
+      "kind": "ulke",
+      "label_tr": "Tek yön levhası yazısı",
+      "lesson": "levha-yazi"
+    },
+    {
+      "id": "hiz-yazi",
+      "kind": "ulke",
+      "label_tr": "Hız levhası yazısı",
+      "lesson": "levha-yazi"
+    },
+    {
+      "id": "gecis-yasagi",
+      "kind": "ulke",
+      "label_tr": "Sollama yasağı levhası",
+      "lesson": "levha-yazi"
+    },
+    {
+      "id": "yol-numarasi",
+      "kind": "ulke",
+      "label_tr": "Yol numarası gösterimi",
+      "lesson": "levha-yazi"
+    },
+    {
+      "id": "durak",
+      "kind": "ulke",
+      "label_tr": "Otobüs durağı levhası",
+      "lesson": "levha-yazi"
+    },
+    {
+      "id": "park-yazisi",
+      "kind": "ulke",
+      "label_tr": "Park kısıtlaması levhası yazısı",
+      "lesson": "levha-yazi"
+    },
+    {
+      "id": "m-levhasi",
+      "kind": "ulke",
+      "label_tr": "M levhası",
+      "lesson": "levha-yazi"
+    },
+    {
+      "id": "at-bolge",
+      "kind": "bolge",
+      "label_tr": "Güterweg levhası (Avusturya)",
+      "lesson": "levha-yazi"
+    },
+    {
+      "id": "gb-bolge",
+      "kind": "bolge",
+      "label_tr": "Bölgesel levha (Birleşik Krallık)",
+      "lesson": "levha-yazi"
+    },
+    {
+      "id": "viraj-oku",
+      "kind": "ulke",
+      "label_tr": "Viraj oku renkleri",
+      "lesson": "levha-renk"
+    },
+    {
+      "id": "uyari",
+      "kind": "ulke",
+      "label_tr": "Uyarı levhası biçimi ve rengi",
+      "lesson": "levha-renk"
+    },
+    {
+      "id": "yon",
+      "kind": "ulke",
+      "label_tr": "Yön levhası rengi",
+      "lesson": "levha-renk"
+    },
+    {
+      "id": "yon-bicim",
+      "kind": "ulke",
+      "label_tr": "Yön levhası biçimi",
+      "lesson": "levha-renk"
+    },
+    {
+      "id": "yaya",
+      "kind": "ulke",
+      "label_tr": "Yaya geçidi levhası şeritleri",
+      "lesson": "levha-renk"
+    },
+    {
+      "id": "yaya-bicim",
+      "kind": "ulke",
+      "label_tr": "Yaya levhası biçimi",
+      "lesson": "levha-renk"
+    },
+    {
+      "id": "yerlesim",
+      "kind": "ulke",
+      "label_tr": "Yerleşim levhası",
+      "lesson": "levha-renk"
+    },
+    {
+      "id": "levha-arkasi",
+      "kind": "ulke",
+      "label_tr": "Levha arkası",
+      "lesson": "levha-renk"
+    },
+    {
+      "id": "levha-ayagi",
+      "kind": "ulke",
+      "label_tr": "Levha ayağı ve bağlantısı",
+      "lesson": "levha-renk"
+    },
+    {
+      "id": "levha-cercevesi",
+      "kind": "ulke",
+      "label_tr": "Levha çerçevesi",
+      "lesson": "levha-renk"
+    },
+    {
+      "id": "hiz-bicim",
+      "kind": "ulke",
+      "label_tr": "Hız levhası biçimi",
+      "lesson": "levha-renk"
+    },
+    {
+      "id": "kavsak-oku",
+      "kind": "ulke",
+      "label_tr": "Kavşak oku levhası",
+      "lesson": "levha-renk"
+    },
+    {
+      "id": "cikmaz-yol",
+      "kind": "ulke",
+      "label_tr": "Çıkmaz yol levhası",
+      "lesson": "levha-renk"
+    },
+    {
+      "id": "ca-bolge",
+      "kind": "bolge",
+      "label_tr": "Bölgesel levha ve yazı (Kanada)",
+      "lesson": "levha-renk"
+    },
+    {
+      "id": "de-bolge",
+      "kind": "bolge",
+      "label_tr": "Bölgesel ipucu (Almanya)",
+      "lesson": "levha-renk"
+    },
+    {
+      "id": "fr-bolge",
+      "kind": "bolge",
+      "label_tr": "Bölgesel levha biçimi (Fransa)",
+      "lesson": "levha-renk"
+    },
+    {
+      "id": "harf",
+      "kind": "ulke",
+      "label_tr": "Harfler ve aksanlar",
+      "lesson": "yazi-harf"
+    },
+    {
+      "id": "sokak",
+      "kind": "ulke",
+      "label_tr": "Sokak adı sözcükleri",
+      "lesson": "yazi-sokak"
+    },
+    {
+      "id": "para",
+      "kind": "ulke",
+      "label_tr": "Fiyat etiketi",
+      "lesson": "yazi-sokak"
+    },
+    {
+      "id": "sokak-levhasi",
+      "kind": "ulke",
+      "label_tr": "Sokak adı levhası",
+      "lesson": "yazi-sokak"
+    },
+    {
+      "id": "birim",
+      "kind": "ulke",
+      "label_tr": "Ölçü birimleri",
+      "lesson": "yazi-sokak"
+    },
+    {
+      "id": "es-bolge",
+      "kind": "bolge",
+      "label_tr": "Bölgesel yazı ve levha (İspanya)",
+      "lesson": "yazi-sokak"
+    },
+    {
+      "id": "nl-bolge",
+      "kind": "bolge",
+      "label_tr": "Bölgesel yazı (Hollanda)",
+      "lesson": "yazi-sokak"
+    },
+    {
+      "id": "pl-bolge",
+      "kind": "bolge",
+      "label_tr": "Bölgesel yazı (Polonya)",
+      "lesson": "yazi-sokak"
+    },
+    {
+      "id": "sistem",
+      "kind": "ulke",
+      "label_tr": "Yazı sistemi",
+      "lesson": "yazi-sistem"
+    },
+    {
+      "id": "iki-dil",
+      "kind": "ulke",
+      "label_tr": "Çift dilli yazı",
+      "lesson": "yazi-sistem"
+    },
+    {
+      "id": "in-yazi",
+      "kind": "bolge",
+      "label_tr": "Bölgesel yazı (Hindistan)",
+      "lesson": "yazi-sistem"
+    },
+    {
+      "id": "it-bolge",
+      "kind": "bolge",
+      "label_tr": "Bölgesel yazı (İtalya)",
+      "lesson": "yazi-sistem"
+    },
+    {
+      "id": "be-bolge",
+      "kind": "bolge",
+      "label_tr": "Bölgesel yazı (Belçika)",
+      "lesson": "yazi-sistem"
+    },
+    {
+      "id": "fi-bolge",
+      "kind": "bolge",
+      "label_tr": "Bölgesel yazı (Finlandiya)",
+      "lesson": "yazi-sistem"
+    },
+    {
+      "id": "no-bolge",
+      "kind": "bolge",
+      "label_tr": "Bölgesel yazı (Norveç)",
+      "lesson": "yazi-sistem"
+    },
+    {
+      "id": "ro-bolge",
+      "kind": "bolge",
+      "label_tr": "Bölgesel yazı (Romanya)",
+      "lesson": "yazi-sistem"
+    },
+    {
+      "id": "ch-bolge",
+      "kind": "bolge",
+      "label_tr": "Bölgesel yazı (İsviçre)",
+      "lesson": "yazi-sistem"
+    },
+    {
+      "id": "lk-bolge",
+      "kind": "bolge",
+      "label_tr": "Bölgesel yazı (Sri Lanka)",
+      "lesson": "yazi-sistem"
+    },
+    {
+      "id": "kh-bolge",
+      "kind": "bolge",
+      "label_tr": "Bölgesel yazı (Kamboçya)",
+      "lesson": "yazi-sistem"
+    }
+  ],
+  "features": [
+    {
+      "id": "dur-dur",
+      "family": "dur",
+      "value_tr": "DUR",
+      "clues": [
+        "tr-002"
+      ],
+      "draw": {
+        "kind": "stop",
+        "text": "DUR"
+      }
+    },
+    {
+      "id": "dur-alto",
+      "family": "dur",
+      "value_tr": "ALTO",
+      "clues": [
+        "mx-002",
+        "gt-002"
+      ],
+      "draw": {
+        "kind": "stop",
+        "text": "ALTO"
+      }
+    },
+    {
+      "id": "dur-berhenti",
+      "family": "dur",
+      "value_tr": "BERHENTI",
+      "clues": [
+        "my-003"
+      ],
+      "draw": {
+        "kind": "stop",
+        "text": "BERHENTI"
+      }
+    },
+    {
+      "id": "yolver-give-way",
+      "family": "yol-ver",
+      "value_tr": "GIVE WAY (siyah yazı)",
+      "clues": [
+        "gb-005",
+        "au-003"
+      ],
+      "draw": {
+        "kind": "give_way",
+        "text": "GIVE WAY",
+        "fg": "siyah"
+      },
+      "contrasts": [
+        {
+          "cc": "NZ",
+          "note_tr": "Yeni Zelanda’da GIVE WAY yazısı kırmızıdır (au-003 uyarısı)."
+        }
+      ]
+    },
+    {
+      "id": "yolver-yield",
+      "family": "yol-ver",
+      "value_tr": "YIELD",
+      "clues": [
+        "ie-006"
+      ],
+      "draw": {
+        "kind": "give_way",
+        "text": "YIELD",
+        "fg": "siyah"
+      },
+      "also": [
+        "US"
+      ]
+    },
+    {
+      "id": "yolver-kalin-kenar",
+      "family": "yol-ver",
+      "value_tr": "Çok kalın kırmızı kenar ve dışta ince beyaz hat",
+      "clues": [
+        "ro-015"
+      ],
+      "draw": {
+        "kind": "give_way",
+        "text": null,
+        "fg": "siyah",
+        "borderWidth": "thick",
+        "outer": "beyaz"
+      }
+    },
+    {
+      "id": "tekyon-einbahnstrasse",
+      "family": "tek-yon",
+      "value_tr": "Einbahnstraße",
+      "clues": [
+        "de-005"
+      ],
+      "draw": {
+        "kind": "sign_text",
+        "bg": "mavi",
+        "fg": "beyaz",
+        "text": [
+          "Einbahnstraße"
+        ],
+        "arrow": "right"
+      },
+      "also": [
+        "CH"
+      ]
+    },
+    {
+      "id": "tekyon-einbahn",
+      "family": "tek-yon",
+      "value_tr": "EINBAHN",
+      "clues": [
+        "at-003"
+      ],
+      "draw": {
+        "kind": "sign_text",
+        "bg": "mavi",
+        "fg": "beyaz",
+        "text": [
+          "EINBAHN"
+        ],
+        "arrow": "right"
+      },
+      "also": [
+        "CH"
+      ]
+    },
+    {
+      "id": "tekyon-one-way",
+      "family": "tek-yon",
+      "value_tr": "ONE WAY",
+      "clues": [
+        "us-004"
+      ],
+      "draw": {
+        "kind": "sign_text",
+        "bg": "siyah",
+        "fg": "beyaz",
+        "text": [
+          "ONE WAY"
+        ],
+        "arrow": "right"
+      },
+      "also": [
+        "CA"
+      ]
+    },
+    {
+      "id": "hiz-speed-limit",
+      "family": "hiz-yazi",
+      "value_tr": "SPEED LIMIT",
+      "clues": [
+        "us-001"
+      ],
+      "draw": {
+        "kind": "speed",
+        "text": "SPEED LIMIT",
+        "number": "55"
+      }
+    },
+    {
+      "id": "hiz-maximum",
+      "family": "hiz-yazi",
+      "value_tr": "MAXIMUM",
+      "clues": [
+        "ca-001"
+      ],
+      "draw": {
+        "kind": "speed",
+        "text": "MAXIMUM",
+        "number": "80"
+      }
+    },
+    {
+      "id": "hiz-sone",
+      "family": "hiz-yazi",
+      "value_tr": "Sone",
+      "clues": [
+        "no-005"
+      ],
+      "draw": {
+        "kind": "speed",
+        "text": "Sone",
+        "number": "30"
+      }
+    },
+    {
+      "id": "gecis-no-passing",
+      "family": "gecis-yasagi",
+      "value_tr": "Sarı, yana bakan üçgende NO PASSING ZONE",
+      "clues": [
+        "us-003"
+      ],
+      "draw": {
+        "kind": "pennant",
+        "lines": [
+          "NO PASSING",
+          "ZONE"
+        ]
+      }
+    },
+    {
+      "id": "yolno-mexico",
+      "family": "yol-numarasi",
+      "value_tr": "Üstünde MEXICO yazan ulusal yol kalkanı",
+      "clues": [
+        "mx-005"
+      ],
+      "draw": {
+        "kind": "shield",
+        "shape": "shield",
+        "bg": "beyaz",
+        "fg": "siyah",
+        "top": "MEXICO",
+        "number": "15"
+      }
+    },
+    {
+      "id": "yolno-altigen",
+      "family": "yol-numarasi",
+      "value_tr": "Sarı altıgen kalkan",
+      "clues": [
+        "my-004"
+      ],
+      "draw": {
+        "kind": "shield",
+        "shape": "hexagon",
+        "bg": "sarı",
+        "fg": "siyah",
+        "number": "12"
+      }
+    },
+    {
+      "id": "yolno-kirmizi-kalkan",
+      "family": "yol-numarasi",
+      "value_tr": "Yeşil yön levhasında kırmızı kalkan",
+      "clues": [
+        "nz-004"
+      ],
+      "draw": {
+        "kind": "shield",
+        "shape": "rect",
+        "bg": "yeşil",
+        "fg": "beyaz",
+        "inner": {
+          "bg": "kırmızı",
+          "fg": "beyaz",
+          "number": "1"
+        }
+      }
+    },
+    {
+      "id": "yolno-ss-sr-sp",
+      "family": "yol-numarasi",
+      "value_tr": "SS / SR / SP önekleri",
+      "clues": [
+        "it-005"
+      ],
+      "draw": {
+        "kind": "shield",
+        "shape": "rect",
+        "bg": "beyaz",
+        "fg": "siyah",
+        "number": "SS 12",
+        "sub": "SP 34"
+      }
+    },
+    {
+      "id": "yolno-a-m-b",
+      "family": "yol-numarasi",
+      "value_tr": "A / M / B önekleri",
+      "clues": [
+        "gb-006"
+      ],
+      "draw": {
+        "kind": "shield",
+        "shape": "rect",
+        "bg": "beyaz",
+        "fg": "siyah",
+        "number": "A 12",
+        "sub": "M 1 · B 123"
+      },
+      "also": [
+        "AU"
+      ]
+    },
+    {
+      "id": "yolno-a2-c222",
+      "family": "yol-numarasi",
+      "value_tr": "A2 / C222 gibi harf-rakam",
+      "clues": [
+        "au-005"
+      ],
+      "draw": {
+        "kind": "shield",
+        "shape": "rect",
+        "bg": "beyaz",
+        "fg": "siyah",
+        "number": "A2",
+        "sub": "C222"
+      },
+      "also": [
+        "GB"
+      ]
+    },
+    {
+      "id": "durak-h",
+      "family": "durak",
+      "value_tr": "Sarı-yeşil H simgesi",
+      "clues": [
+        "de-002"
+      ],
+      "draw": {
+        "kind": "bus_stop",
+        "bg": "sarı",
+        "fg": "yeşil",
+        "symbol": "H"
+      },
+      "also": [
+        "AT"
+      ]
+    },
+    {
+      "id": "durak-siyah-sari",
+      "family": "durak",
+      "value_tr": "Küçük siyah-sarı levha",
+      "clues": [
+        "dk-005"
+      ],
+      "draw": {
+        "kind": "bus_stop",
+        "bg": "siyah",
+        "fg": "sarı"
+      }
+    },
+    {
+      "id": "park-anfang-ende",
+      "family": "park-yazisi",
+      "value_tr": "Anfang / Ende",
+      "clues": [
+        "at-005"
+      ],
+      "draw": {
+        "kind": "sign_text",
+        "bg": "beyaz",
+        "fg": "siyah",
+        "border": "kırmızı",
+        "text": [
+          "Anfang",
+          "Ende"
+        ]
+      },
+      "also": [
+        "DE"
+      ]
+    },
+    {
+      "id": "m-levhasi",
+      "family": "m-levhasi",
+      "value_tr": "Mavi zeminde büyük beyaz M",
+      "clues": [
+        "no-004"
+      ],
+      "draw": {
+        "kind": "bus_stop",
+        "bg": "mavi",
+        "fg": "beyaz",
+        "symbol": "M",
+        "size": "large"
+      },
+      "also": [
+        "SE"
+      ]
+    },
+    {
+      "id": "viraj-mavi-beyaz",
+      "family": "viraj-oku",
+      "value_tr": "Mavi zemin, beyaz ok",
+      "clues": [
+        "fr-004",
+        "es-003"
+      ],
+      "draw": {
+        "kind": "chevron",
+        "bg": "mavi",
+        "fg": "beyaz",
+        "n": 3
+      }
+    },
+    {
+      "id": "viraj-siyah-beyaz",
+      "family": "viraj-oku",
+      "value_tr": "Siyah zemin, beyaz ok",
+      "clues": [
+        "gb-003",
+        "es-003",
+        "gr-004",
+        "it-013",
+        "ch-010"
+      ],
+      "draw": {
+        "kind": "chevron",
+        "bg": "siyah",
+        "fg": "beyaz",
+        "n": 3
+      },
+      "also": [
+        "HU"
+      ]
+    },
+    {
+      "id": "viraj-siyah-sari",
+      "family": "viraj-oku",
+      "value_tr": "Siyah zemin, sarı ok",
+      "clues": [
+        "ie-004",
+        "br-004",
+        "kh-004",
+        "pt-002"
+      ],
+      "draw": {
+        "kind": "chevron",
+        "bg": "siyah",
+        "fg": "sarı",
+        "n": 3
+      },
+      "contrasts": [
+        {
+          "cc": "TH",
+          "note_tr": "Tayland’da yaygın oklar sarı zemin üzerinde siyahtır (kh-004 uyarısı)."
+        }
+      ]
+    },
+    {
+      "id": "viraj-sari-siyah",
+      "family": "viraj-oku",
+      "value_tr": "Sarı zemin, siyah ok",
+      "clues": [
+        "cl-005",
+        "uy-010",
+        "tw-009"
+      ],
+      "draw": {
+        "kind": "chevron",
+        "bg": "sarı",
+        "fg": "siyah",
+        "n": 3
+      },
+      "also": [
+        "TH"
+      ],
+      "common": true
+    },
+    {
+      "id": "viraj-kirmizi-beyaz",
+      "family": "viraj-oku",
+      "value_tr": "Kırmızı zemin, beyaz ok",
+      "clues": [
+        "hu-008",
+        "ua-004"
+      ],
+      "draw": {
+        "kind": "chevron",
+        "bg": "kırmızı",
+        "fg": "beyaz",
+        "n": 3
+      },
+      "also": [
+        "RU"
+      ]
+    },
+    {
+      "id": "viraj-beyaz-kirmizi",
+      "family": "viraj-oku",
+      "value_tr": "Beyaz zemin, kırmızı ok",
+      "clues": [
+        "ar-004",
+        "cz-004",
+        "pl-011",
+        "tr-006",
+        "za-005",
+        "at-004",
+        "dk-006"
+      ],
+      "draw": {
+        "kind": "chevron",
+        "bg": "beyaz",
+        "fg": "kırmızı",
+        "n": 3
+      },
+      "common": true,
+      "usable": false
+    },
+    {
+      "id": "viraj-sari-cerceve",
+      "family": "viraj-oku",
+      "value_tr": "Kırmızı-beyaz ok, sarı dış çerçeve",
+      "clues": [
+        "ro-005"
+      ],
+      "draw": {
+        "kind": "chevron",
+        "bg": "beyaz",
+        "fg": "kırmızı",
+        "n": 2,
+        "outer": "sarı"
+      },
+      "common": true
+    },
+    {
+      "id": "viraj-mavi-sari",
+      "family": "viraj-oku",
+      "value_tr": "Mavi zemin, sarı ok",
+      "clues": [
+        "se-004"
+      ],
+      "draw": {
+        "kind": "chevron",
+        "bg": "mavi",
+        "fg": "sarı",
+        "n": 3
+      }
+    },
+    {
+      "id": "uyari-sari-baklava",
+      "family": "uyari",
+      "value_tr": "Sarı eşkenar dörtgen",
+      "clues": [
+        "ie-005"
+      ],
+      "draw": {
+        "kind": "warning",
+        "shape": "diamond",
+        "fill": "sarı",
+        "border": "siyah"
+      },
+      "also": [
+        "AU",
+        "NZ"
+      ],
+      "common": true
+    },
+    {
+      "id": "uyari-kirmizi-beyaz-ucgen",
+      "family": "uyari",
+      "value_tr": "Kırmızı kenarlı beyaz üçgen",
+      "clues": [
+        "gb-004",
+        "za-011",
+        "ke-007"
+      ],
+      "draw": {
+        "kind": "warning",
+        "shape": "triangle",
+        "fill": "beyaz",
+        "border": "kırmızı"
+      }
+    },
+    {
+      "id": "uyari-kirmizi-sari-ucgen",
+      "family": "uyari",
+      "value_tr": "Kırmızı kenarlı sarı üçgen",
+      "clues": [
+        "kr-004",
+        "se-003",
+        "gr-003"
+      ],
+      "draw": {
+        "kind": "warning",
+        "shape": "triangle",
+        "fill": "sarı",
+        "border": "kırmızı"
+      },
+      "also": [
+        "FI",
+        "PL"
+      ]
+    },
+    {
+      "id": "uyari-ince-sari-hat",
+      "family": "uyari",
+      "value_tr": "Kırmızı çerçeveli sarı üçgen, en dışta ince sarı hat",
+      "clues": [
+        "fi-002"
+      ],
+      "draw": {
+        "kind": "warning",
+        "shape": "triangle",
+        "fill": "sarı",
+        "border": "kırmızı",
+        "outer": "sarı"
+      }
+    },
+    {
+      "id": "uyari-ince-kirmizi-cerceve",
+      "family": "uyari",
+      "value_tr": "Sarı üçgen, ince kırmızı çerçeve",
+      "clues": [
+        "pl-009"
+      ],
+      "draw": {
+        "kind": "warning",
+        "shape": "triangle",
+        "fill": "sarı",
+        "border": "kırmızı",
+        "borderWidth": "thin"
+      }
+    },
+    {
+      "id": "yon-mavi",
+      "family": "yon",
+      "value_tr": "Mavi zemin, beyaz yazı",
+      "clues": [
+        "fi-003",
+        "it-003",
+        "ch-005",
+        "be-008"
+      ],
+      "draw": {
+        "kind": "direction",
+        "bg": "mavi",
+        "fg": "beyaz"
+      },
+      "common": true
+    },
+    {
+      "id": "yon-yesil",
+      "family": "yon",
+      "value_tr": "Yeşil zemin, beyaz yazı",
+      "clues": [
+        "pl-005",
+        "kr-012",
+        "ke-006"
+      ],
+      "draw": {
+        "kind": "direction",
+        "bg": "yeşil",
+        "fg": "beyaz"
+      },
+      "common": true
+    },
+    {
+      "id": "yon-sari",
+      "family": "yon",
+      "value_tr": "Sarı zemin, siyah çerçeve",
+      "clues": [
+        "no-003"
+      ],
+      "draw": {
+        "kind": "direction",
+        "bg": "sarı",
+        "fg": "siyah"
+      }
+    },
+    {
+      "id": "yon-beyaz",
+      "family": "yon",
+      "value_tr": "Beyaz zemin, siyah yazı",
+      "clues": [
+        "fr-003",
+        "es-004",
+        "pt-011",
+        "ch-005",
+        "be-008"
+      ],
+      "draw": {
+        "kind": "direction",
+        "bg": "beyaz",
+        "fg": "siyah"
+      },
+      "common": true
+    },
+    {
+      "id": "yonbicim-boru",
+      "family": "yon-bicim",
+      "value_tr": "Boru çerçeveli, alçak; kırmızı-beyaz veya mavi-beyaz",
+      "clues": [
+        "dk-003"
+      ],
+      "draw": {
+        "kind": "direction",
+        "bg": "mavi",
+        "fg": "beyaz",
+        "tube": "kırmızı",
+        "low": true
+      }
+    },
+    {
+      "id": "yonbicim-ok",
+      "family": "yon-bicim",
+      "value_tr": "Mavi ok biçimli levha, kırmızı ya da mavi yol numarası kutusu",
+      "clues": [
+        "ro-004"
+      ],
+      "draw": {
+        "kind": "direction",
+        "bg": "mavi",
+        "fg": "beyaz",
+        "arrowShape": true,
+        "box": "kırmızı"
+      }
+    },
+    {
+      "id": "yaya-7",
+      "family": "yaya",
+      "value_tr": "Mavi uzun dikdörtgende yedi şerit",
+      "clues": [
+        "ch-004"
+      ],
+      "draw": {
+        "kind": "pedestrian",
+        "shape": "rect",
+        "bg": "mavi",
+        "stripes": 7
+      }
+    },
+    {
+      "id": "yaya-5",
+      "family": "yaya",
+      "value_tr": "Beş şerit",
+      "clues": [
+        "de-006",
+        "fi-005",
+        "it-015",
+        "pt-013",
+        "hu-010",
+        "dk-015"
+      ],
+      "draw": {
+        "kind": "pedestrian",
+        "shape": "square",
+        "bg": "mavi",
+        "stripes": 5
+      },
+      "also": [
+        "NO"
+      ]
+    },
+    {
+      "id": "yaya-4",
+      "family": "yaya",
+      "value_tr": "Dört şerit",
+      "clues": [
+        "no-013",
+        "se-013"
+      ],
+      "draw": {
+        "kind": "pedestrian",
+        "shape": "square",
+        "bg": "mavi",
+        "stripes": 4
+      },
+      "also": [
+        "HU"
+      ]
+    },
+    {
+      "id": "yaya-3",
+      "family": "yaya",
+      "value_tr": "Üç şerit",
+      "clues": [
+        "ru-004",
+        "ua-005"
+      ],
+      "draw": {
+        "kind": "pedestrian",
+        "shape": "square",
+        "bg": "mavi",
+        "stripes": 3
+      }
+    },
+    {
+      "id": "yaya-2-cizgi",
+      "family": "yaya",
+      "value_tr": "İki yatay noktalı çizgi",
+      "clues": [
+        "be-005",
+        "gr-017"
+      ],
+      "draw": {
+        "kind": "pedestrian",
+        "shape": "square",
+        "bg": "mavi",
+        "lines": 2,
+        "dotted": true
+      },
+      "also": [
+        "AT"
+      ]
+    },
+    {
+      "id": "yaya-1-cizgi",
+      "family": "yaya",
+      "value_tr": "Tek yatay çizgi",
+      "clues": [
+        "pl-004"
+      ],
+      "draw": {
+        "kind": "pedestrian",
+        "shape": "square",
+        "bg": "mavi",
+        "lines": 1
+      }
+    },
+    {
+      "id": "yaya-besgen",
+      "family": "yaya-bicim",
+      "value_tr": "Mavi beşgen",
+      "clues": [
+        "kr-005"
+      ],
+      "draw": {
+        "kind": "pedestrian",
+        "shape": "pentagon",
+        "bg": "mavi"
+      }
+    },
+    {
+      "id": "yerlesim-sari",
+      "family": "yerlesim",
+      "value_tr": "Sarı zemin, siyah yazı",
+      "clues": [
+        "de-004"
+      ],
+      "draw": {
+        "kind": "town",
+        "bg": "sarı",
+        "fg": "siyah"
+      }
+    },
+    {
+      "id": "yerlesim-mavi-serit",
+      "family": "yerlesim",
+      "value_tr": "Üstte ve altta kalın mavi şerit",
+      "clues": [
+        "gr-015"
+      ],
+      "draw": {
+        "kind": "town",
+        "bg": "beyaz",
+        "fg": "siyah",
+        "bands": "mavi"
+      }
+    },
+    {
+      "id": "yerlesim-kanton",
+      "family": "yerlesim",
+      "value_tr": "Altında iki harfli kanton kısaltması",
+      "clues": [
+        "ch-009"
+      ],
+      "draw": {
+        "kind": "town",
+        "bg": "beyaz",
+        "fg": "siyah",
+        "canton": "ZH"
+      }
+    },
+    {
+      "id": "yerlesim-siluet",
+      "family": "yerlesim",
+      "value_tr": "Yeşil yer adı levhası ve ayrı beyaz-siyah yapı siluetli işaret",
+      "clues": [
+        "pl-010"
+      ],
+      "draw": {
+        "kind": "town",
+        "bg": "yeşil",
+        "fg": "beyaz",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "yerlesim-ro",
+      "family": "yerlesim",
+      "value_tr": "Sarı siluet levhasının altında beyaz yer adı levhası",
+      "clues": [
+        "ro-013"
+      ],
+      "draw": {
+        "kind": "town",
+        "bg": "beyaz",
+        "fg": "siyah",
+        "above": {
+          "bg": "sarı",
+          "fg": "siyah"
+        }
+      }
+    },
+    {
+      "id": "arka-turkuaz",
+      "family": "levha-arkasi",
+      "value_tr": "Turkuaz-mavi arka yüz",
+      "clues": [
+        "ec-006"
+      ],
+      "draw": {
+        "kind": "sign_back",
+        "back": "turkuaz",
+        "post": "gri"
+      }
+    },
+    {
+      "id": "arka-turuncu",
+      "family": "levha-arkasi",
+      "value_tr": "Turuncu arka yüz ve ayak",
+      "clues": [
+        "be-004"
+      ],
+      "draw": {
+        "kind": "sign_back",
+        "back": "turuncu",
+        "post": "turuncu"
+      }
+    },
+    {
+      "id": "arka-siyah",
+      "family": "levha-arkasi",
+      "value_tr": "Siyah ya da koyu gri arka yüz",
+      "clues": [
+        "br-003",
+        "de-016",
+        "ro-014"
+      ],
+      "draw": {
+        "kind": "sign_back",
+        "back": "siyah",
+        "post": "gri"
+      },
+      "also": [
+        "IT"
+      ],
+      "common": true
+    },
+    {
+      "id": "arka-kivrik-kenar",
+      "family": "levha-arkasi",
+      "value_tr": "Ön kenar arkaya kıvrık; arka yüzde çerçeve",
+      "clues": [
+        "nl-006"
+      ],
+      "draw": {
+        "kind": "sign_back",
+        "back": "gri",
+        "post": "gri",
+        "frame": "açık"
+      }
+    },
+    {
+      "id": "ayak-siyah-beyaz",
+      "family": "levha-ayagi",
+      "value_tr": "Siyah-beyaz şeritli ayak",
+      "clues": [
+        "pe-002",
+        "lk-005",
+        "in-006"
+      ],
+      "draw": {
+        "kind": "sign_post",
+        "pattern": "stripes-bw"
+      },
+      "also": [
+        "MY"
+      ],
+      "common": true
+    },
+    {
+      "id": "ayak-kare-siyah-taban",
+      "family": "levha-ayagi",
+      "value_tr": "Kalın kare kesitli beyaz ayak, altı siyah",
+      "clues": [
+        "th-005"
+      ],
+      "draw": {
+        "kind": "sign_post",
+        "section": "square",
+        "post": "beyaz",
+        "base": "siyah"
+      }
+    },
+    {
+      "id": "ayak-kare-beyaz",
+      "family": "levha-ayagi",
+      "value_tr": "Kalın kare kesitli beyaz ayak",
+      "clues": [
+        "bo-004"
+      ],
+      "draw": {
+        "kind": "sign_post",
+        "section": "square",
+        "post": "beyaz"
+      }
+    },
+    {
+      "id": "ayak-yarik",
+      "family": "levha-ayagi",
+      "value_tr": "Üst ucunda uzun yarıklar",
+      "clues": [
+        "cl-004"
+      ],
+      "draw": {
+        "kind": "sign_post",
+        "post": "gri",
+        "slots": true
+      }
+    },
+    {
+      "id": "ayak-hac",
+      "family": "levha-ayagi",
+      "value_tr": "Beyaz metal destekler haç biçimi",
+      "clues": [
+        "co-002"
+      ],
+      "draw": {
+        "kind": "sign_post",
+        "post": "beyaz",
+        "cross": true
+      }
+    },
+    {
+      "id": "ayak-mavi-beyaz",
+      "family": "levha-ayagi",
+      "value_tr": "Mavi-beyaz işaretleme bantları",
+      "clues": [
+        "fi-012"
+      ],
+      "draw": {
+        "kind": "sign_post",
+        "post": "gri",
+        "pattern": "bands-blue-white"
+      },
+      "also": [
+        "SE"
+      ]
+    },
+    {
+      "id": "ayak-kirmizi-beyaz",
+      "family": "levha-ayagi",
+      "value_tr": "Geçici kare ayakta kırmızı-beyaz kaplama",
+      "clues": [
+        "cz-011"
+      ],
+      "draw": {
+        "kind": "sign_post",
+        "section": "square",
+        "post": "beyaz",
+        "pattern": "stripes-rw"
+      }
+    },
+    {
+      "id": "ayak-oyuk",
+      "family": "levha-ayagi",
+      "value_tr": "Beyaz ahşap direğin arkasında dikdörtgen oyuklar",
+      "clues": [
+        "uy-007"
+      ],
+      "draw": {
+        "kind": "sign_post",
+        "section": "square",
+        "post": "beyaz",
+        "holes": 4
+      }
+    },
+    {
+      "id": "ayak-civata",
+      "family": "levha-ayagi",
+      "value_tr": "Uzun dikdörtgen düzende dört cıvata",
+      "clues": [
+        "hu-006"
+      ],
+      "draw": {
+        "kind": "sign_post",
+        "post": "gri",
+        "bolts": true
+      }
+    },
+    {
+      "id": "ayak-siyah-taban",
+      "family": "levha-ayagi",
+      "value_tr": "Ayağın altı siyah boyalı",
+      "clues": [
+        "ru-010"
+      ],
+      "draw": {
+        "kind": "sign_post",
+        "post": "gri",
+        "base": "siyah"
+      }
+    },
+    {
+      "id": "cerceve-gri-metal",
+      "family": "levha-cercevesi",
+      "value_tr": "Yuvarlak gri metal dış çerçeve",
+      "clues": [
+        "ch-008"
+      ],
+      "draw": {
+        "kind": "direction",
+        "bg": "mavi",
+        "fg": "beyaz",
+        "frame": "gri"
+      },
+      "usable": false
+    },
+    {
+      "id": "hizbicim-beyaz-zemin",
+      "family": "hiz-bicim",
+      "value_tr": "Kırmızı daire, büyük beyaz dikdörtgen zemin üzerinde",
+      "clues": [
+        "au-004"
+      ],
+      "draw": {
+        "kind": "speed",
+        "number": "80",
+        "ring": "kırmızı",
+        "plate": true
+      },
+      "contrasts": [
+        {
+          "cc": "NZ",
+          "note_tr": "Yeni Zelanda’da yaygın hız levhaları zeminsiz kırmızı dairedir (au-004 uyarısı)."
+        }
+      ]
+    },
+    {
+      "id": "kavsak-sari-baklava",
+      "family": "kavsak-oku",
+      "value_tr": "Sarı eşkenar dörtgende T-kavşak oku",
+      "clues": [
+        "ca-002"
+      ],
+      "draw": {
+        "kind": "warning",
+        "shape": "diamond",
+        "fill": "sarı",
+        "border": "siyah",
+        "symbol": "t"
+      },
+      "contrasts": [
+        {
+          "cc": "US",
+          "note_tr": "ABD’de kavşak levhaları dikdörtgendir (ca-002 uyarısı)."
+        }
+      ]
+    },
+    {
+      "id": "cikmaz-beyaz-ters-t",
+      "family": "cikmaz-yol",
+      "value_tr": "Mavi zeminde beyaz ters T",
+      "clues": [
+        "at-011"
+      ],
+      "draw": {
+        "kind": "sign_text",
+        "bg": "mavi",
+        "fg": "beyaz",
+        "symbol": "ters-t"
+      },
+      "also": [
+        "CH"
+      ],
+      "usable": false
+    },
+    {
+      "id": "at-guterweg-yesil",
+      "family": "at-bolge",
+      "value_tr": "Yeşil Güterweg levhası",
+      "clues": [
+        "at-017"
+      ],
+      "draw": {
+        "kind": "sign_text",
+        "bg": "yeşil",
+        "fg": "beyaz",
+        "text": [
+          "Güterweg"
+        ]
+      },
+      "region_group": "burgenland"
+    },
+    {
+      "id": "at-guterweg-beyaz",
+      "family": "at-bolge",
+      "value_tr": "Siyah çerçeveli beyaz Güterweg levhası",
+      "clues": [
+        "at-018"
+      ],
+      "draw": {
+        "kind": "sign_text",
+        "bg": "beyaz",
+        "fg": "siyah",
+        "border": "siyah",
+        "text": [
+          "Güterweg"
+        ]
+      },
+      "region_group": "oberoesterreich"
+    },
+    {
+      "id": "gb-passing-place",
+      "family": "gb-bolge",
+      "value_tr": "Baklava biçimli Passing Place levhası",
+      "clues": [
+        "gb-019"
+      ],
+      "draw": {
+        "kind": "sign_text",
+        "shape": "diamond",
+        "bg": "beyaz",
+        "fg": "siyah",
+        "border": "siyah",
+        "text": [
+          "Passing",
+          "Place"
+        ]
+      },
+      "usable": false,
+      "region_group": "iskocya"
+    },
+    {
+      "id": "ca-quebec-viraj",
+      "family": "ca-bolge",
+      "value_tr": "Kırmızı-beyaz viraj okları",
+      "clues": [
+        "ca-006"
+      ],
+      "draw": {
+        "kind": "chevron",
+        "bg": "beyaz",
+        "fg": "kırmızı",
+        "n": 2
+      },
+      "region_group": "quebec"
+    },
+    {
+      "id": "ca-ontario-kutu",
+      "family": "ca-bolge",
+      "value_tr": "Hız levhasının altında siyah kutuda beyaz km/h ya da begins",
+      "clues": [
+        "ca-010"
+      ],
+      "draw": {
+        "kind": "speed",
+        "text": "MAXIMUM",
+        "number": "80",
+        "tab": {
+          "text": "km/h"
+        }
+      },
+      "region_group": "ontario"
+    },
+    {
+      "id": "ca-fransizca",
+      "family": "ca-bolge",
+      "value_tr": "Yoğun yerel Fransızca",
+      "clues": [
+        "ca-007"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "Français"
+        ]
+      },
+      "lesson": "yazi-sistem",
+      "region_group": "quebec-nb",
+      "option": false
+    },
+    {
+      "id": "de-hamburg-bisiklet",
+      "family": "de-bolge",
+      "value_tr": "Beyaz bisiklet yön levhasında kırmızı yazı",
+      "clues": [
+        "de-012"
+      ],
+      "draw": {
+        "kind": "direction",
+        "bg": "beyaz",
+        "fg": "kırmızı"
+      },
+      "region_group": "hamburg-nrw"
+    },
+    {
+      "id": "de-dogu-guney-ekler",
+      "family": "de-bolge",
+      "value_tr": "-ow / -itz (doğu), -weiler / -ach (güney) yer adı sonları",
+      "clues": [
+        "de-010"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "-ow  -itz",
+          "-weiler  -ach"
+        ]
+      },
+      "lesson": "yazi-sokak",
+      "region_group": "dogu-guney"
+    },
+    {
+      "id": "fr-koyu-yesil-arka",
+      "family": "fr-bolge",
+      "value_tr": "Koyu yeşil levha arkası ve direği",
+      "clues": [
+        "fr-011"
+      ],
+      "draw": {
+        "kind": "sign_back",
+        "back": "koyu yeşil",
+        "post": "koyu yeşil"
+      },
+      "region_group": "bretagne-paris",
+      "option": false
+    },
+    {
+      "id": "fr-kahverengi",
+      "family": "fr-bolge",
+      "value_tr": "Kahverengi arka yüz ve direk",
+      "clues": [
+        "fr-013"
+      ],
+      "draw": {
+        "kind": "sign_back",
+        "back": "kahverengi",
+        "post": "kahverengi"
+      },
+      "region_group": "seine-et-marne"
+    },
+    {
+      "id": "fr-bordo",
+      "family": "fr-bolge",
+      "value_tr": "Bordo renkli yön levhası bağlantıları ve süsleri",
+      "clues": [
+        "fr-014"
+      ],
+      "draw": {
+        "kind": "sign_back",
+        "back": "beyaz",
+        "post": "bordo",
+        "frame": "bordo"
+      },
+      "region_group": "haute-garonne"
+    },
+    {
+      "id": "fr-marne-blok",
+      "family": "fr-bolge",
+      "value_tr": "Giriş-çıkış levhalarının tek kalın blokta birleşmesi",
+      "clues": [
+        "fr-015"
+      ],
+      "draw": {
+        "kind": "town",
+        "bg": "beyaz",
+        "fg": "siyah",
+        "merged": true
+      },
+      "region_group": "marne"
+    },
+    {
+      "id": "es-carrer",
+      "family": "es-bolge",
+      "value_tr": "carrer",
+      "clues": [
+        "es-009"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "carrer"
+        ],
+        "style": "street"
+      },
+      "region_group": "katalan"
+    },
+    {
+      "id": "es-gual",
+      "family": "es-bolge",
+      "value_tr": "Gual permanent yazısı",
+      "clues": [
+        "es-010"
+      ],
+      "draw": {
+        "kind": "sign_text",
+        "bg": "beyaz",
+        "fg": "siyah",
+        "border": "kırmızı",
+        "text": [
+          "Gual permanent"
+        ]
+      },
+      "region_group": "katalan"
+    },
+    {
+      "id": "es-kalea",
+      "family": "es-bolge",
+      "value_tr": "kalea",
+      "clues": [
+        "es-011"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "kalea"
+        ],
+        "style": "street"
+      },
+      "region_group": "bask"
+    },
+    {
+      "id": "es-rua",
+      "family": "es-bolge",
+      "value_tr": "Rúa (vurgulu)",
+      "clues": [
+        "es-012"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "Rúa"
+        ],
+        "style": "street"
+      },
+      "region_group": "galicia"
+    },
+    {
+      "id": "es-a-pena",
+      "family": "es-bolge",
+      "value_tr": "A / O / As / Os ile başlayan yer adları",
+      "clues": [
+        "es-013"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "A Pena",
+          "O Burgo",
+          "As Cruces"
+        ],
+        "style": "street"
+      },
+      "region_group": "galicia"
+    },
+    {
+      "id": "es-iki-dilli-cerceve",
+      "family": "es-bolge",
+      "value_tr": "Kalın siyah çerçeveli iki dilli ek levha",
+      "clues": [
+        "es-018"
+      ],
+      "draw": {
+        "kind": "sign_text",
+        "bg": "beyaz",
+        "fg": "siyah",
+        "border": "siyah",
+        "borderWidth": "thick",
+        "bars": 2
+      },
+      "region_group": "bask"
+    },
+    {
+      "id": "es-k-z",
+      "family": "es-bolge",
+      "value_tr": "Yoğun k ve z harfleri",
+      "clues": [
+        "es-020"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "k  z"
+        ]
+      },
+      "region_group": "bask"
+    },
+    {
+      "id": "harf-almanca",
+      "family": "harf",
+      "value_tr": "ä ö ü ß",
+      "clues": [
+        "de-001",
+        "at-010"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "ä  ö  ü  ß"
+        ]
+      },
+      "also": [
+        "CH"
+      ]
+    },
+    {
+      "id": "harf-macarca",
+      "family": "harf",
+      "value_tr": "ő ű",
+      "clues": [
+        "hu-001"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "ő  ű"
+        ]
+      },
+      "also": [
+        "RO"
+      ]
+    },
+    {
+      "id": "harf-cekce",
+      "family": "harf",
+      "value_tr": "ř ě ů",
+      "clues": [
+        "cz-005"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "ř  ě  ů"
+        ]
+      }
+    },
+    {
+      "id": "harf-rumence",
+      "family": "harf",
+      "value_tr": "ă ș ț",
+      "clues": [
+        "ro-002"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "ă  ș  ț"
+        ]
+      }
+    },
+    {
+      "id": "harf-portekizce",
+      "family": "harf",
+      "value_tr": "ã õ ç",
+      "clues": [
+        "pt-007"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "ã  õ  ç"
+        ]
+      }
+    },
+    {
+      "id": "harf-lehce",
+      "family": "harf",
+      "value_tr": "Ł Ą Ę Ń",
+      "clues": [
+        "pl-012"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "Ł  Ą  Ę  Ń"
+        ]
+      }
+    },
+    {
+      "id": "harf-lehce-kume",
+      "family": "harf",
+      "value_tr": "sz, cz kümeleri ve sık W",
+      "clues": [
+        "pl-006"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "sz  cz  w"
+        ]
+      }
+    },
+    {
+      "id": "harf-turkce",
+      "family": "harf",
+      "value_tr": "ı İ ğ ş ç ö ü",
+      "clues": [
+        "tr-001"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "ı  İ  ğ  ş",
+          "ç  ö  ü"
+        ]
+      }
+    },
+    {
+      "id": "harf-danca-norvecce",
+      "family": "harf",
+      "value_tr": "Æ Ø Å",
+      "clues": [
+        "dk-011",
+        "no-009"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "Æ  Ø  Å"
+        ]
+      }
+    },
+    {
+      "id": "harf-isvecce",
+      "family": "harf",
+      "value_tr": "Å Ä Ö",
+      "clues": [
+        "se-008"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "Å  Ä  Ö"
+        ]
+      },
+      "also": [
+        "FI"
+      ]
+    },
+    {
+      "id": "harf-fince",
+      "family": "harf",
+      "value_tr": "ä ö ve çift ünlüler",
+      "clues": [
+        "fi-010"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "ä  ö",
+          "aa  ee  ii"
+        ]
+      }
+    },
+    {
+      "id": "harf-rusca",
+      "family": "harf",
+      "value_tr": "ы э ё ъ",
+      "clues": [
+        "ru-002"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "ы  э  ё  ъ"
+        ]
+      },
+      "also": [
+        "MN"
+      ]
+    },
+    {
+      "id": "harf-mogolca",
+      "family": "harf",
+      "value_tr": "Ө Ү",
+      "clues": [
+        "mn-002"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "Ө  Ү"
+        ]
+      }
+    },
+    {
+      "id": "harf-ukraynaca",
+      "family": "harf",
+      "value_tr": "Є Ґ І Ї",
+      "clues": [
+        "ua-008"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "Є  Ґ  І  Ї"
+        ]
+      }
+    },
+    {
+      "id": "harf-italyanca",
+      "family": "harf",
+      "value_tr": "Çift ünsüzler ve çok sayıda i",
+      "clues": [
+        "it-009"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "ss  tt  ll",
+          "i  ì"
+        ]
+      }
+    },
+    {
+      "id": "sokak-utca",
+      "family": "sokak",
+      "value_tr": "utca / út",
+      "clues": [
+        "hu-002"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "utca",
+          "út"
+        ],
+        "style": "street"
+      }
+    },
+    {
+      "id": "sokak-tie",
+      "family": "sokak",
+      "value_tr": "tie / katu",
+      "clues": [
+        "fi-001"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "tie",
+          "katu"
+        ],
+        "style": "street"
+      }
+    },
+    {
+      "id": "sokak-vej",
+      "family": "sokak",
+      "value_tr": "-vej",
+      "clues": [
+        "dk-009"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "-vej"
+        ],
+        "style": "street"
+      }
+    },
+    {
+      "id": "sokak-vei",
+      "family": "sokak",
+      "value_tr": "vei / veien / gate / gata",
+      "clues": [
+        "no-006"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "vei  veien",
+          "gate  gata"
+        ],
+        "style": "street"
+      },
+      "also": [
+        "SE"
+      ]
+    },
+    {
+      "id": "sokak-vagen",
+      "family": "sokak",
+      "value_tr": "-vägen / -gatan",
+      "clues": [
+        "se-014"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "-vägen  -gatan"
+        ],
+        "style": "street"
+      },
+      "also": [
+        "NO"
+      ]
+    },
+    {
+      "id": "sokak-rua",
+      "family": "sokak",
+      "value_tr": "Rua",
+      "clues": [
+        "pt-008"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "Rua"
+        ],
+        "style": "street"
+      },
+      "also": [
+        "ES"
+      ]
+    },
+    {
+      "id": "sokak-ulitsa",
+      "family": "sokak",
+      "value_tr": "улица / ул.",
+      "clues": [
+        "ru-007"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "улица",
+          "ул."
+        ],
+        "style": "street"
+      }
+    },
+    {
+      "id": "sokak-vulitsa",
+      "family": "sokak",
+      "value_tr": "вулиця / вул.",
+      "clues": [
+        "ua-009"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "вулиця",
+          "вул."
+        ],
+        "style": "street"
+      }
+    },
+    {
+      "id": "sokak-gorod",
+      "family": "sokak",
+      "value_tr": "город / г.",
+      "clues": [
+        "ru-008"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "город",
+          "г."
+        ],
+        "style": "street"
+      }
+    },
+    {
+      "id": "sokak-misto",
+      "family": "sokak",
+      "value_tr": "місто / м.",
+      "clues": [
+        "ua-010"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "місто",
+          "м."
+        ],
+        "style": "street"
+      }
+    },
+    {
+      "id": "sokak-afrikaans",
+      "family": "sokak",
+      "value_tr": "fontein / dorp / kop / berg",
+      "clues": [
+        "za-004"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "fontein  dorp",
+          "kop  berg"
+        ],
+        "style": "street"
+      }
+    },
+    {
+      "id": "para-rp",
+      "family": "para",
+      "value_tr": "Rp",
+      "clues": [
+        "id-006"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "Rp"
+        ]
+      }
+    },
+    {
+      "id": "sokaklevha-mavi",
+      "family": "sokak-levhasi",
+      "value_tr": "Beyaz yazılı mavi sokak adı levhası",
+      "clues": [
+        "nl-005"
+      ],
+      "draw": {
+        "kind": "sign_text",
+        "bg": "mavi",
+        "fg": "beyaz",
+        "bars": 1
+      },
+      "usable": false
+    },
+    {
+      "id": "birim-mil",
+      "family": "birim",
+      "value_tr": "Mil (mph) ve feet",
+      "clues": [
+        "us-002"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "mph",
+          "feet"
+        ]
+      },
+      "also": [
+        "GB"
+      ],
+      "usable": false
+    },
+    {
+      "id": "sistem-hangul",
+      "family": "sistem",
+      "value_tr": "Hangul",
+      "clues": [
+        "kr-001"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "한글"
+        ]
+      }
+    },
+    {
+      "id": "sistem-tay",
+      "family": "sistem",
+      "value_tr": "Tay yazısı",
+      "clues": [
+        "th-002"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "ภาษาไทย"
+        ]
+      }
+    },
+    {
+      "id": "sistem-khmer",
+      "family": "sistem",
+      "value_tr": "Khmer yazısı",
+      "clues": [
+        "kh-002"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "ភាសាខ្មែរ"
+        ]
+      }
+    },
+    {
+      "id": "sistem-sinhala",
+      "family": "sistem",
+      "value_tr": "Sinhala yazısı",
+      "clues": [
+        "lk-002"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "සිංහල"
+        ]
+      }
+    },
+    {
+      "id": "sistem-kanji-hiragana",
+      "family": "sistem",
+      "value_tr": "Kanji + hiragana",
+      "clues": [
+        "jp-002"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "日本語",
+          "ひらがな"
+        ]
+      }
+    },
+    {
+      "id": "sistem-geleneksel-cince",
+      "family": "sistem",
+      "value_tr": "Geleneksel Çince",
+      "clues": [
+        "tw-001"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "中文",
+          "繁體"
+        ]
+      }
+    },
+    {
+      "id": "sistem-devanagari",
+      "family": "sistem",
+      "value_tr": "Devanagari",
+      "clues": [
+        "in-004"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "हिन्दी"
+        ]
+      }
+    },
+    {
+      "id": "sistem-yunan",
+      "family": "sistem",
+      "value_tr": "Yunan alfabesi",
+      "clues": [
+        "gr-014"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "α  θ  ξ  ψ"
+        ]
+      }
+    },
+    {
+      "id": "sistem-kiril",
+      "family": "sistem",
+      "value_tr": "Kiril",
+      "clues": [
+        "ru-002",
+        "mn-002"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "Кириллица"
+        ]
+      },
+      "also": [
+        "UA"
+      ]
+    },
+    {
+      "id": "ikidil-irlandaca",
+      "family": "iki-dil",
+      "value_tr": "İngilizce ve italik İrlandaca",
+      "clues": [
+        "ie-008"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "English",
+          "Gaeilge"
+        ],
+        "style": "bilingual",
+        "italic": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "ikidil-yunanca",
+      "family": "iki-dil",
+      "value_tr": "Yunanca yer adı sarı, Latin karşılığı beyaz",
+      "clues": [
+        "gr-001"
+      ],
+      "draw": {
+        "kind": "direction",
+        "bg": "mavi",
+        "fg": "beyaz",
+        "lines": [
+          "sarı",
+          "beyaz"
+        ]
+      }
+    },
+    {
+      "id": "ikidil-malayca-cince",
+      "family": "iki-dil",
+      "value_tr": "Malayca Latin harfleri ve Çince tabelalar",
+      "clues": [
+        "my-006"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "Bahasa Melayu",
+          "中文"
+        ]
+      },
+      "also": [
+        "ID"
+      ]
+    },
+    {
+      "id": "in-maharashtra",
+      "family": "in-yazi",
+      "value_tr": "Marathice ळ karakteri",
+      "clues": [
+        "in-007"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "ळ"
+        ]
+      },
+      "region_group": "maharashtra"
+    },
+    {
+      "id": "in-punjab",
+      "family": "in-yazi",
+      "value_tr": "Gurmukhi ਨ, ਲ, ਅ biçimleri",
+      "clues": [
+        "in-008"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "ਨ  ਲ  ਅ"
+        ]
+      },
+      "region_group": "punjab"
+    },
+    {
+      "id": "in-gujarat",
+      "family": "in-yazi",
+      "value_tr": "Gujarati yazısı",
+      "clues": [
+        "in-009"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "ગુજરાતી"
+        ]
+      },
+      "region_group": "gujarat"
+    },
+    {
+      "id": "in-kuzeydogu",
+      "family": "in-yazi",
+      "value_tr": "Bengalce yazı",
+      "clues": [
+        "in-010"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "বাংলা"
+        ]
+      },
+      "region_group": "kuzeydogu",
+      "option": false
+    },
+    {
+      "id": "in-assam",
+      "family": "in-yazi",
+      "value_tr": "ৰ ve ৱ karakterleri",
+      "clues": [
+        "in-011"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "ৰ  ৱ"
+        ]
+      },
+      "region_group": "assam"
+    },
+    {
+      "id": "in-karnataka",
+      "family": "in-yazi",
+      "value_tr": "Kannada yazısı",
+      "clues": [
+        "in-012"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "ಕನ್ನಡ"
+        ]
+      },
+      "region_group": "karnataka"
+    },
+    {
+      "id": "in-telangana",
+      "family": "in-yazi",
+      "value_tr": "Telugu yazısı",
+      "clues": [
+        "in-013"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "తెలుగు"
+        ]
+      },
+      "region_group": "telangana"
+    },
+    {
+      "id": "in-tamil-nadu",
+      "family": "in-yazi",
+      "value_tr": "Tamil yazısı",
+      "clues": [
+        "in-014"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "தமிழ்"
+        ]
+      },
+      "region_group": "tamil-nadu"
+    },
+    {
+      "id": "in-odisha",
+      "family": "in-yazi",
+      "value_tr": "Odia yazısı",
+      "clues": [
+        "in-015"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "ଓଡ଼ିଆ"
+        ]
+      },
+      "region_group": "odisha"
+    },
+    {
+      "id": "in-kerala",
+      "family": "in-yazi",
+      "value_tr": "Malayalam yazısı",
+      "clues": [
+        "in-016"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "മലയാളം"
+        ]
+      },
+      "region_group": "kerala"
+    },
+    {
+      "id": "in-manipur",
+      "family": "in-yazi",
+      "value_tr": "Meitei yazısı",
+      "clues": [
+        "in-017"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "ꯃꯤꯇꯩ"
+        ]
+      },
+      "region_group": "manipur"
+    },
+    {
+      "id": "in-mizoram",
+      "family": "in-yazi",
+      "value_tr": "Latin harfli Mizo yazısı",
+      "clues": [
+        "in-018"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "Mizo"
+        ]
+      },
+      "region_group": "mizoram"
+    },
+    {
+      "id": "it-guney-tirol",
+      "family": "it-bolge",
+      "value_tr": "İtalyanca-Almanca çift dilli yer adları",
+      "clues": [
+        "it-016"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "Italiano",
+          "Deutsch"
+        ],
+        "style": "bilingual"
+      },
+      "region_group": "guney-tirol"
+    },
+    {
+      "id": "it-aosta",
+      "family": "it-bolge",
+      "value_tr": "Aynı sokak levhasında via ve rue",
+      "clues": [
+        "it-017"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "via / rue"
+        ],
+        "style": "street"
+      },
+      "region_group": "aosta"
+    },
+    {
+      "id": "be-bruksel",
+      "family": "be-bolge",
+      "value_tr": "Aynı levhada Fransızca-Hollandaca çift adlar",
+      "clues": [
+        "be-017"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "Rue / Straat"
+        ],
+        "style": "bilingual"
+      },
+      "region_group": "bruksel"
+    },
+    {
+      "id": "be-dil-bolgeleri",
+      "family": "be-bolge",
+      "value_tr": "Hollandaca kuzey, Fransızca güney",
+      "clues": [
+        "be-016"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "Nederlands",
+          "Français",
+          "Deutsch"
+        ]
+      },
+      "usable": false,
+      "region_group": "dil-bolgeleri"
+    },
+    {
+      "id": "fi-cift-dil",
+      "family": "fi-bolge",
+      "value_tr": "Fince-İsveççe çift dilli yer adları",
+      "clues": [
+        "fi-018"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "Suomi",
+          "Svenska"
+        ],
+        "style": "bilingual"
+      },
+      "usable": false,
+      "region_group": "guney-bati"
+    },
+    {
+      "id": "nl-frizce",
+      "family": "nl-bolge",
+      "value_tr": "Frizce çift yer adları ve -wei / -leane",
+      "clues": [
+        "nl-009"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "-wei",
+          "-leane"
+        ],
+        "style": "street"
+      },
+      "usable": false,
+      "region_group": "friesland"
+    },
+    {
+      "id": "no-sami",
+      "family": "no-bolge",
+      "value_tr": "Sámi çift dilli yer adları (Á, Đ)",
+      "clues": [
+        "no-015"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "Á  Đ",
+          "Sámi çift ad"
+        ],
+        "style": "bilingual"
+      },
+      "usable": false,
+      "region_group": "kuzey"
+    },
+    {
+      "id": "pl-owo-ow",
+      "family": "pl-bolge",
+      "value_tr": "-owo (kuzey) / -ów (güney) yer adı sonları",
+      "clues": [
+        "pl-019"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "kuzey -owo",
+          "güney -ów"
+        ]
+      },
+      "usable": false,
+      "region_group": "kuzey-guney"
+    },
+    {
+      "id": "ro-macarca",
+      "family": "ro-bolge",
+      "value_tr": "Macarca çift dilli yer adları",
+      "clues": [
+        "ro-020"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "Română",
+          "Magyar"
+        ],
+        "style": "bilingual"
+      },
+      "usable": false,
+      "region_group": "merkez-bati"
+    },
+    {
+      "id": "ch-diller",
+      "family": "ch-bolge",
+      "value_tr": "Almanca, Fransızca, İtalyanca ve Romanşça",
+      "clues": [
+        "ch-013"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "Deutsch",
+          "Français",
+          "Italiano",
+          "Rumantsch"
+        ]
+      },
+      "usable": false,
+      "region_group": "dil-bolgeleri"
+    },
+    {
+      "id": "lk-tamil",
+      "family": "lk-bolge",
+      "value_tr": "Yalnız Tamilce yerel levhalar",
+      "clues": [
+        "lk-016"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "தமிழ்"
+        ]
+      },
+      "usable": false,
+      "region_group": "kuzey-dogu"
+    },
+    {
+      "id": "kh-cince",
+      "family": "kh-bolge",
+      "value_tr": "Khmerce yanında Çince yazı",
+      "clues": [
+        "kh-019"
+      ],
+      "draw": {
+        "kind": "glyph",
+        "lines": [
+          "ភាសាខ្មែរ",
+          "中文"
+        ]
+      },
+      "usable": false,
+      "region_group": "preah-sihanouk"
+    }
+  ],
+  "unused_clues": {
+    "be-006": "Ek levha rengi tek başına ayırt edici değil; aile yok.",
+    "cz-013": "Yürüyüş yolu işareti; yaya geçidi ailesine girmez.",
+    "cz-018": "Ok ucu ayrıntısı; Slovakya çekirdek sette yok.",
+    "de-018": "Park kısıtlaması levhasındaki ok; görsel ayrıntı zayıf.",
+    "ec-005": "Viraj boyunca ok yoğunluğu; Kolombiya ile ortak.",
+    "hu-009": "Levha direğinin yüksekliği; şemayla gösterilmez.",
+    "hu-012": "Yön levhasındaki ikinci kenar payı; ince ayrıntı.",
+    "in-003": "Birçok yazı sistemi ve İngilizce; tek bir görünür özellik değil.",
+    "ph-004": "İngilizce tabelalar; ülkeye özgü değil.",
+    "pt-010": "Avcılık işaretleri; aile yok."
+  }
+}

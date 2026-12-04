@@ -2,6 +2,7 @@
 // Çalıştır: npm test
 
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import test from 'node:test';
 
 import { loadRaw } from './app_data.mjs';
@@ -12,8 +13,12 @@ import { evaluate, evaluateCountry, judgeMark, verdictFor } from '../app/src/js/
 import { buildCase, mulberry32 } from '../app/src/js/drill-core.js';
 import { describePlate } from '../app/src/js/plate-model.js';
 import { createTrainerEnv } from '../app/src/js/trainer/env.js';
-import { generateLesson, generateWeakLesson, generateReviewLesson, checkCard } from '../app/src/js/trainer/generate.js';
+import {
+  generateLesson, generateWeakLesson, generateReviewLesson, checkCard, solveCard,
+} from '../app/src/js/trainer/generate.js';
 import { targetCues, visualScript } from '../app/src/js/trainer/cues.js';
+import { sceneCue, sceneOutcome } from '../app/src/js/trainer/scene.js';
+import { SCENE_DRAW_KINDS, SCENE_COLOURS } from '../app/src/js/trainer/scene-draw.js';
 import * as trainer from '../app/src/js/trainer/progress.js';
 import { createPlacement, PLACEMENT_TOTAL, smoothedMiss } from '../app/src/js/trainer/placement.js';
 
@@ -356,10 +361,14 @@ test('plaka modeli: kurgusal seri belgelenmiş biçime uyar', () => {
 const env = createTrainerEnv(raw, dataset, matrix, raw.lookalikes);
 const T0 = Date.UTC(2026, 11, 4, 12);
 
-test('eğitim: yol 18 birim ve 107 ders içerir; 50 ülkenin hepsi bir birimde', () => {
-  assert.equal(env.units.length, 18);
+test('eğitim: yol 19 birim ve 112 ders içerir; 50 ülkenin hepsi bir birimde', () => {
+  assert.equal(env.units.length, 19);
   assert.equal(env.units[0].kind, 'temeller');
-  assert.equal(env.units.reduce((n, u) => n + u.lessons.length, 0), 107);
+  // Sahne birimi (levha ve yazı) Temeller'den sonra gelir; kümelerin açılmasını geciktirmez.
+  assert.equal(env.units[1].kind, 'sahne');
+  assert.equal(env.units[1].lessons.length, 5);
+  assert.equal(env.units.filter((u) => u.kind === 'cluster').length, 17);
+  assert.equal(env.units.reduce((n, u) => n + u.lessons.length, 0), 112);
   assert.equal(env.core.length, 50);
   const inUnits = new Set(env.units.filter((u) => u.kind === 'cluster').flatMap((u) => u.countries));
   assert.equal(inUnits.size, 50);
@@ -399,6 +408,12 @@ test('eğitim: bütün dersler tek doğru yanıtlı ve kaynak bağlantılı kart
   const review = generateReviewLesson(env, { countries: ['JP', 'KR'], pairs: ['JP-KR'], traits: ['yazi'] }, 1);
   assert.ok(review && review.cards.length >= 3, 'tekrar dersi üretilemedi');
   for (const card of review.cards) for (const p of checkCard(env, card)) problems.push(`tekrar: ${p}`);
+  // Tekrar kuyruğundaki sahne ailesinden sahne kartı üretilir.
+  const sceneReview = generateReviewLesson(env, { countries: ['JP', 'KR'], pairs: [], traits: ['sahne:dur'] }, 1);
+  assert.ok(sceneReview && sceneReview.cards.length >= 3, 'sahne tekrarlı ders üretilemedi');
+  assert.equal(sceneReview.cards.filter((c) => c.variant === 'sahne').length, 1, 'sahne kartı yok');
+  assert.equal(sceneReview.cards.find((c) => c.variant === 'sahne').scenes[0].familyId, 'dur');
+  for (const card of sceneReview.cards) for (const p of checkCard(env, card)) problems.push(`sahne tekrar: ${p}`);
   assert.deepEqual(problems, []);
   assert.ok(cards > 2000 && scored > 2000, `${cards} kart, ${scored} puanlanan`);
 });
@@ -444,6 +459,14 @@ test('eğitim: açılma kuralı ve geçme ölçütü', () => {
   assert.equal(st('temeller:trafik'), 'open');
   assert.equal(st('temeller:yazi'), 'locked');
   assert.equal(st('east-asia:nereye'), 'locked');
+  // Sahne birimi her zaman açıktır ve kapı değildir: ilk dersi açık, ötekiler sırayla açılır.
+  assert.equal(st('sahne:levha-yazi'), 'open');
+  assert.equal(st('sahne:levha-renk'), 'locked');
+  assert.equal(st('east-asia:nereye'), 'locked', 'sahne birimi kümeleri açmaz');
+  pass('sahne:levha-yazi');
+  assert.equal(st('sahne:levha-renk'), 'open');
+  assert.equal(st('east-asia:nereye'), 'locked');
+  assert.equal(trainer.unitCrowns(s, env.unitById.get('sahne')), 1);
   pass('temeller:trafik');
   assert.equal(st('temeller:trafik'), 'passed');
   assert.equal(st('temeller:yazi'), 'open');
@@ -464,7 +487,7 @@ test('eğitim: açılma kuralı ve geçme ölçütü', () => {
   assert.equal(failed.passed, false);
   assert.equal(st('east-asia:ayirt'), 'open');
   // Seviye belirleme: yerleştirilen birimden önceki bütün dersler açılır.
-  s.placement = { at: T0, index: 5, unitId: 'oceania' };
+  s.placement = { at: T0, index: 6, unitId: 'oceania' };
   assert.equal(st('africa:hiz'), 'open');
   assert.equal(st('oceania:nereye'), 'open');
   assert.equal(st('oceania:tani'), 'locked');
@@ -592,4 +615,170 @@ test('eğitim: zayıf ülke listesi ve tekrar kuyruğu', () => {
   assert.deepEqual(trainer.dueItems(s, env, T0).countries, []);
   assert.deepEqual(trainer.dueItems(s, env, T0 + 6 * 3600000 + 1).countries, ['DE']);
   assert.deepEqual(trainer.dueItems(s, env, T0 + 72 * 3600000 + 1).countries.sort(), ['DE', 'FR']);
+});
+
+// ---------- sahne ipuçları (levha ve yazı) ----------
+
+test('eğitim: sahne verisi tutarlı — kayıtlar, kapsam, çizim tarifleri ve kullanılmayan kayıtlar', () => {
+  const scene = env.scene;
+  const problems = [];
+  const ids = new Set();
+  const used = new Set();
+  const COLOUR_KEYS = new Set(['bg', 'fg', 'fill', 'border', 'outer', 'back', 'post', 'base', 'frame', 'tube', 'box', 'bands', 'ring']);
+  const ALIAS = ['kirmizi', 'yesil', 'sari'];
+  const isColour = (v) => typeof v === 'string' && (v in SCENE_COLOURS || ALIAS.includes(v));
+  const checkDraw = (id, d) => {
+    if (!SCENE_DRAW_KINDS.includes(d.kind)) problems.push(`${id}: çizim türü ${d.kind}`);
+    for (const [k, v] of Object.entries(d)) {
+      if (COLOUR_KEYS.has(k) && !isColour(v)) problems.push(`${id}: renk ${k}=${v}`);
+      if (k === 'inner' && v) for (const kk of ['bg', 'fg']) if (!isColour(v[kk])) problems.push(`${id}: iç renk ${kk}=${v[kk]}`);
+      if (k === 'lines' && d.kind === 'direction' && Array.isArray(v)) v.forEach((c) => { if (!isColour(c)) problems.push(`${id}: çizgi rengi ${c}`); });
+    }
+  };
+  for (const f of scene.features) {
+    if (ids.has(f.id)) problems.push(`${f.id}: yinelenen kimlik`);
+    ids.add(f.id);
+    if (!['levha', 'dil'].includes(f.clues[0].category)) problems.push(`${f.id}: kategori ${f.clues[0].category}`);
+    const scope = f.kind === 'bolge' ? 'region' : 'country';
+    for (const c of f.clues) {
+      used.add(c.id);
+      if (c.category !== f.clues[0].category) problems.push(`${f.id}: karışık kategori`);
+      if (c.scope !== scope) problems.push(`${f.id}: kapsam ${c.scope}`);
+      if (!env.coreSet.has(c.country_code)) problems.push(`${f.id}: çekirdek olmayan ülke ${c.country_code}`);
+      if (!c.observation_tr || !c.caveat_tr) problems.push(`${f.id}: gözlem metni ya da uyarısı yok`);
+      if (!f.sources.length || f.sources.some((src) => !/^https?:\/\//.test(src.url))) problems.push(`${f.id}: kaynak bağlantısı yok`);
+    }
+    if (f.kind === 'bolge' && (!f.regionGroup || !f.region_tr)) problems.push(`${f.id}: bölge bilgisi yok`);
+    if (f.kind === 'ulke' && f.regionGroup) problems.push(`${f.id}: ülke kaydında bölge grubu var`);
+    for (const cc of f.also) if (f.supports.includes(cc)) problems.push(`${f.id}: also içinde destek ${cc}`);
+    for (const c of f.contrasts) if (f.supports.includes(c.cc)) problems.push(`${f.id}: contrasts içinde destek ${c.cc}`);
+    if (!f.value_tr) problems.push(`${f.id}: değer metni yok`);
+    if (!env.unitById.get('sahne').lessons.some((l) => l.key === f.lesson)) problems.push(`${f.id}: ders yok (${f.lesson})`);
+    checkDraw(f.id, f.draw);
+  }
+  for (const [fam, list] of scene.byFamily) {
+    const values = list.map((f) => f.value_tr);
+    if (new Set(values).size !== values.length) problems.push(`${fam}: aynı değer metni iki kez`);
+  }
+  // Levha ve yazı kayıtlarının hepsi ya bir özelliğe bağlıdır ya da gerekçesiyle listelenmiştir.
+  const all = JSON.parse(readFileSync(new URL('../data/observations.json', import.meta.url), 'utf8'))
+    .filter((o) => ['levha', 'dil'].includes(o.category));
+  const unused = all.filter((o) => !used.has(o.id)).map((o) => o.id);
+  const listed = Object.keys(scene.doc.unused_clues).sort();
+  assert.deepEqual(unused.sort(), listed, 'kullanılmayan kayıt listesi güncel değil');
+  assert.deepEqual(problems, []);
+  assert.equal(scene.features.length, 156);
+  assert.equal(scene.families.length, 46);
+  assert.equal(all.length, 208);
+  assert.equal(used.size, 198);
+});
+
+test('eğitim: sahne ipucu ülkeyi elemez; kutu yalnızca seçenekleri ilgilendirmeyen özellikse eklenir', () => {
+  const scene = env.scene;
+  // Hiçbir özellik hiçbir ülkeyi elemez.
+  for (const f of scene.features) {
+    const cue = sceneCue(f);
+    for (const cc of env.core) {
+      const o = sceneOutcome(cue, cc);
+      assert.ok(['destek', 'olası', 'çelişki', 'bilinmiyor'].includes(o), `${f.id}/${cc}: ${o}`);
+    }
+    assert.equal(sceneOutcome(cue, f.supports[0]), 'destek');
+    for (const cc of f.also) assert.equal(sceneOutcome(cue, cc), 'olası');
+    for (const c of f.contrasts) assert.equal(sceneOutcome(cue, c.cc), 'çelişki');
+  }
+  // Plaka kartlarında sahne kutusu eleme sonucunu değiştirmez ve seçeneklerle çakışmaz.
+  const problems = [];
+  let withScene = 0;
+  let boxes = 0;
+  for (const unit of env.units.filter((u) => u.kind === 'cluster')) {
+    for (const lesson of unit.lessons) {
+      const gen = generateLesson(env, lesson.id, 1);
+      for (const card of gen.cards) {
+        if (!card.scenes || !card.scenes.length) continue;
+        withScene += 1;
+        if (card.cues.some((c) => c.kind === 'sahne')) problems.push(`${lesson.id}: sahne ipucu eleme listesine girdi`);
+        if (new Set(card.scenes.map((c) => c.box)).size !== card.scenes.length) problems.push(`${lesson.id}: aynı kutuda iki özellik`);
+        if (card.scenes.some((c) => !['levha', 'yazi'].includes(c.box))) problems.push(`${lesson.id}: beklenmeyen kutu`);
+        // Kutunun özelliği, yanlış seçeneklerin hiçbirini ilgilendirmemelidir: ne desteklediği, ne de
+        // "ayrıca" ya da "karşıt" dediği ülkeler yanlış seçenek olamaz. Doğru yanıtın kendi kaydı
+        // elbette gösterilebilir. "Nereye bak" ve "yeterli mi" kartlarında adayların hepsi sayılır;
+        // bölgesel kartta yanlış birimlerin ülkeleri sayılır.
+        const others = [];
+        if (card.candidates) others.push(...card.candidates);
+        else {
+          for (const o of card.options) {
+            if (o.cc) { if (o.cc !== card.answer) others.push(o.cc); } else if (env.unitById.get(o.id)) {
+              if (o.id !== card.answer) others.push(...env.unitById.get(o.id).countries);
+            }
+          }
+          if (card.other) others.push(card.other);
+        }
+        for (const cue of card.scenes) {
+          boxes += 1;
+          for (const cc of [...cue.supports, ...cue.also, ...cue.contrasts.map((c) => c.cc)]) {
+            if (others.includes(cc)) problems.push(`${lesson.id}: ${cue.featureId} kutusu seçenek ${cc} ile çakışıyor`);
+          }
+        }
+        // Sahne kutuları kaldırılsa da çözüm aynıdır.
+        assert.deepEqual(solveCard(env, { ...card, scenes: [] }), solveCard(env, card));
+      }
+    }
+  }
+  assert.deepEqual(problems, []);
+  assert.ok(withScene > 100 && boxes > 100, `${withScene} kart, ${boxes} kutu`);
+  // Sahne kaydı olan ülkeler plaka kartlarında kutu alır; olmayanlar almaz.
+  const covered = env.core.filter((cc) => scene.featuresFor(cc).length > 0).sort();
+  assert.equal(covered.length, 48);
+  assert.deepEqual(env.core.filter((cc) => !scene.featuresFor(cc).length).sort(), ['AR', 'PH']);
+});
+
+test('eğitim: sahne kartları — tek doğru yanıt, belgelenmiş farklı değerler ve bölge kartları', () => {
+  const problems = [];
+  let ulke = 0;
+  let bolge = 0;
+  const ccs = new Set();
+  const regions = new Set();
+  for (const lesson of env.unitById.get('sahne').lessons) {
+    for (const seed of [1, 2, 3, 4, 5]) {
+      const gen = generateLesson(env, lesson.id, seed);
+      assert.equal(gen.scored, 8);
+      assert.equal(gen.cards.filter((c) => !c.scored).length, lesson.key === 'levha-renk' ? 3 : 2);
+      if (new Set(gen.cards.map((c) => c.key)).size !== gen.cards.length) problems.push(`${lesson.id}#${seed}: yinelenen kart`);
+      for (const card of gen.cards.filter((c) => c.scored)) {
+        for (const p of checkCard(env, card)) problems.push(`${lesson.id}#${seed} ${card.variant}: ${p}`);
+        if (card.plate || card.vehicle || card.scenes.length !== 1) problems.push(`${lesson.id}#${seed}: sahne kartında plaka ya da araç kutusu dolu`);
+        if (card.options.length < 3) problems.push(`${lesson.id}#${seed}: ${card.options.length} seçenek`);
+        const cue = card.scenes[0];
+        const feature = env.scene.featureById.get(cue.featureId);
+        if (card.variant === 'sahne') {
+          ulke += 1;
+          ccs.add(card.cc);
+          if (!cue.supports.includes(card.answer)) problems.push(`${cue.featureId}: yanıt desteklenmiyor`);
+          const wrong = env.scene.wrongCandidates(feature);
+          for (const o of card.options) {
+            if (o.cc === card.answer) continue;
+            if (!wrong.includes(o.cc)) problems.push(`${cue.featureId}: ${o.cc} farklı değerle kayıtlı değil`);
+            if (cue.also.includes(o.cc) || cue.contrasts.some((c) => c.cc === o.cc)) problems.push(`${cue.featureId}: ${o.cc} ilgili ülke`);
+          }
+        } else if (card.variant === 'sahne-bolge') {
+          bolge += 1;
+          regions.add(card.cc);
+          if (card.answer !== cue.regionGroup) problems.push(`${cue.featureId}: bölge yanıtı`);
+          const groups = env.scene.regionCandidates(feature).map((x) => x.group);
+          for (const o of card.options) if (o.id !== card.answer && !groups.includes(o.id)) problems.push(`${cue.featureId}: ${o.id} kayıtlı bölge değil`);
+        } else {
+          problems.push(`${lesson.id}#${seed}: beklenmeyen tür ${card.variant}`);
+        }
+        // Puan hedefi: sahne ailesi; bölge kartında ülke puanlanmaz.
+        const t = trainer.answerTargets(env, card);
+        assert.deepEqual(t.traits, [cue.trait]);
+        assert.equal(t.cc, card.variant === 'sahne' ? card.cc : null);
+        assert.equal(t.pairKey, null);
+      }
+    }
+  }
+  assert.deepEqual(problems, []);
+  assert.ok(ulke >= 150 && bolge >= 20, `${ulke} ülke kartı, ${bolge} bölge kartı`);
+  assert.ok(ccs.size >= 25, `${ccs.size} farklı ülke`);
+  assert.deepEqual([...regions].sort(), ['ES', 'FR', 'IN']);
 });

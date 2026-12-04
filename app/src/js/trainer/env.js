@@ -3,6 +3,7 @@
 import { hardValue } from '../drill-core.js';
 import { describePlate } from '../plate-model.js';
 import { uniq } from './core.js';
+import { createScene } from './scene.js';
 
 const TRAFFIC_VALUE = { sol: 'soldan akar', sag: 'sağdan akar' };
 
@@ -35,13 +36,40 @@ function buildUnits(raw, core) {
       timeLimitSec: null,
     })),
   });
+  // Sahne birimi (levha ve yazı; Faz 3'te direk ve yol çizgisi) plaka yoluna bağlı değildir:
+  // her zaman açıktır, ülke tacı vermez ve küme birimlerinin açılmasını geciktirmez.
+  const sc = path.sahne;
+  if (sc) {
+    units.push({
+      id: sc.id,
+      index: 1,
+      kind: 'sahne',
+      title_tr: sc.title_tr,
+      subtitle_tr: sc.subtitle_tr,
+      clusterTitle_tr: sc.title_tr,
+      countries: [],
+      lessons: sc.lessons.map((l) => ({
+        id: `${sc.id}:${l.key}`,
+        unitId: sc.id,
+        key: l.key,
+        kind: l.key,
+        title_tr: l.title_tr,
+        level: l.level,
+        crownLevel: null,
+        blur: 'net',
+        focus: 'sahne',
+        count: 8,
+        timeLimitSec: null,
+      })),
+    });
+  }
   path.order.forEach((id, i) => {
     const c = clusterById.get(id);
     if (!c) throw new Error(`Yol sırasındaki küme bulunamadı: ${id}`);
     const countries = c.country_codes.filter((cc) => coreSet.has(cc));
     units.push({
       id,
-      index: i + 1,
+      index: i + 2,
       kind: 'cluster',
       title_tr: c.title_tr.split(':')[0].trim(),
       subtitle_tr: `${countries.length} ülke · plaka ve trafik yönü`,
@@ -90,6 +118,7 @@ export function createTrainerEnv(raw, dataset, matrix, lookalikes = []) {
     list.sort((a, b) => b.similarity - a.similarity || a.key.localeCompare(b.key));
   }
 
+  const scene = createScene(raw, coreSet);
   const units = buildUnits(raw, core);
   const unitById = new Map(units.map((u) => [u.id, u]));
   const lessonById = new Map();
@@ -211,6 +240,7 @@ export function createTrainerEnv(raw, dataset, matrix, lookalikes = []) {
     coreSet,
     traffic,
     trafficObs,
+    scene,
     trafficSource: (id) => trafficSources.get(id) || null,
     units,
     unitById,

@@ -159,7 +159,7 @@ const eliminates = (cell) => cell === 'elenir' || (typeof cell === 'string' && /
 
 // Bir kartın puan yazacağı ülke, çift ve ipuçları.
 // Ülke: plakası gösterilen ya da cevabı ülke olan kartlar. Trafik yönü kartında ülke görünmez;
-// yalnızca ipucu puanlanır. İpuçları: adaylardan en az birini eleyenler (gerekçe tablosunun
+// yalnızca ipucu puanlanır. Bölgesel sahne kartında ülke soruda verilir; ülke puanlanmaz. İpuçları: adaylardan en az birini eleyenler (gerekçe tablosunun
 // sütunları), "nereye bakarsın?" ve "hangi ipucu ayırır?" kartlarında doğru ve seçilen ipucu.
 export function answerTargets(env, card, chosen = null) {
   const kind = kindOf(card);
@@ -181,7 +181,7 @@ export function answerTargets(env, card, chosen = null) {
     }
   }
   if (!ids.size) for (const t of card.traits || []) ids.add(t);
-  const showsCountry = Boolean(card.plate) || card.variant === 'trafik-ulke';
+  const showsCountry = Boolean(card.plate) || card.variant === 'trafik-ulke' || card.variant === 'sahne';
   return {
     cc: card.scored && card.cc && showsCountry ? card.cc : null,
     traits: [...ids],
@@ -215,16 +215,17 @@ const isPassed = (state, lesson) => Boolean(state.lessons[lesson.id] && state.le
 
 // Açılma: Temeller'in ilk dersi her zaman açık; bir ders bir önceki ders geçilince açılır;
 // bir birim, bir önceki birimin 1. seviyesi geçilince açılır; seviye belirleme testi
-// yerleştirilen birime kadar olan birimlerin bütün derslerini açar.
+// yerleştirilen birime kadar olan birimlerin bütün derslerini açar. Sahne birimi (levha ve yazı)
+// her zaman açıktır ve kapı değildir: küme birimleri bir önceki kümeye ya da Temeller'e bağlıdır.
 export function isUnlocked(state, env, lesson) {
   const unit = env.unitById.get(lesson.unitId);
   const placed = state.placement ? state.placement.index : null;
   if (placed != null && unit.index < placed) return true;
   const idx = unit.lessons.findIndex((l) => l.id === lesson.id);
   if (idx > 0) return isPassed(state, unit.lessons[idx - 1]);
-  if (unit.index === 0) return true;
+  if (unit.index === 0 || unit.kind === 'sahne') return true;
   if (placed != null && unit.index === placed) return true;
-  const prev = env.units[unit.index - 1];
+  const prev = [...env.units.slice(0, unit.index)].reverse().find((u) => u.kind !== 'sahne');
   const gate = prev.lessons.find((l) => l.level === 1) || prev.lessons[0];
   return isPassed(state, gate);
 }

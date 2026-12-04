@@ -1,17 +1,79 @@
 {
   "schema_version": 1,
   "updated_on": "2026-12-04",
-  "about_tr": "Öğrenme yolunun sırası ve ders iskeleti. Birim içeriği (ülkeler, ipuçları, alıştırmalar) buradan değil; data/learning/clusters.json, data/plates/profiles.json ve data/learning/trafik-yonu.json dosyalarından üretilir. Sıra, çekirdek 50 ülke içinde plaka benzerliği en düşük kümelerden en yüksek olanlara doğrudur.",
+  "about_tr": "Öğrenme yolunun sırası ve ders iskeleti. Birim içeriği (ülkeler, ipuçları, alıştırmalar) buradan değil; data/learning/clusters.json, data/plates/profiles.json ve data/learning/trafik-yonu.json dosyalarından üretilir. Sıra, çekirdek 50 ülke içinde plaka benzerliği en düşük kümelerden en yüksek olanlara doğrudur. \"sahne\" birimi plaka yoluna bağlı değildir: her zaman açıktır, ülke tacı vermez ve küme birimlerinin açılmasını geciktirmez.",
   "temeller": {
     "id": "temeller",
     "title_tr": "Temeller",
     "subtitle_tr": "Trafik yönü, yazı, renk, şerit ve eleme mantığı",
     "lessons": [
-      { "key": "trafik", "title_tr": "Trafik yönü", "level": 1, "focus": "trafik_yonu", "blur": "net" },
-      { "key": "yazi", "title_tr": "Plakada yazı", "level": 2, "focus": "yazi", "blur": "net" },
-      { "key": "renk", "title_tr": "Plaka rengi", "level": 3, "focus": "renk", "blur": "tam" },
-      { "key": "serit", "title_tr": "Şerit ve bant", "level": 4, "focus": "duzen", "blur": "yari" },
-      { "key": "eleme", "title_tr": "Eleme mantığı", "level": 5, "focus": "eleme", "blur": "tam" }
+      {
+        "key": "trafik",
+        "title_tr": "Trafik yönü",
+        "level": 1,
+        "focus": "trafik_yonu",
+        "blur": "net"
+      },
+      {
+        "key": "yazi",
+        "title_tr": "Plakada yazı",
+        "level": 2,
+        "focus": "yazi",
+        "blur": "net"
+      },
+      {
+        "key": "renk",
+        "title_tr": "Plaka rengi",
+        "level": 3,
+        "focus": "renk",
+        "blur": "tam"
+      },
+      {
+        "key": "serit",
+        "title_tr": "Şerit ve bant",
+        "level": 4,
+        "focus": "duzen",
+        "blur": "yari"
+      },
+      {
+        "key": "eleme",
+        "title_tr": "Eleme mantığı",
+        "level": 5,
+        "focus": "eleme",
+        "blur": "tam"
+      }
+    ]
+  },
+  "sahne": {
+    "id": "sahne",
+    "title_tr": "Levha ve yazı",
+    "subtitle_tr": "Levha yazıları, renk ve biçimler, harfler, sokak adları, yazı sistemleri",
+    "lessons": [
+      {
+        "key": "levha-yazi",
+        "title_tr": "Levha yazıları",
+        "level": 1
+      },
+      {
+        "key": "levha-renk",
+        "title_tr": "Levha renk ve biçimi",
+        "level": 2
+      },
+      {
+        "key": "yazi-harf",
+        "title_tr": "Harfler ve aksanlar",
+        "level": 3
+      },
+      {
+        "key": "yazi-sokak",
+        "title_tr": "Sokak adları",
+        "level": 4
+      },
+      {
+        "key": "yazi-sistem",
+        "title_tr": "Yazı sistemleri ve bölgeler",
+        "level": 5
+      }
     ]
   },
   "order": [
@@ -34,11 +96,48 @@
     "cyrillic"
   ],
   "ladder": [
-    { "key": "nereye", "title_tr": "Nereye bakmalı?", "level": 0, "blur": "net", "count": 8 },
-    { "key": "tani", "title_tr": "Tanı", "level": 1, "blur": "net", "count": 7 },
-    { "key": "ayirt", "title_tr": "Ayırt et", "level": 2, "blur": "yari", "count": 7 },
-    { "key": "ele", "title_tr": "Ele", "level": 3, "blur": "tam", "count": 6 },
-    { "key": "bolgesel", "title_tr": "Bölgesel ipucu", "level": 4, "blur": "tam", "count": 6 },
-    { "key": "hiz", "title_tr": "Hız ve karma", "level": 5, "blur": "karma", "count": 8, "time_limit_sec": 12 }
+    {
+      "key": "nereye",
+      "title_tr": "Nereye bakmalı?",
+      "level": 0,
+      "blur": "net",
+      "count": 8
+    },
+    {
+      "key": "tani",
+      "title_tr": "Tanı",
+      "level": 1,
+      "blur": "net",
+      "count": 7
+    },
+    {
+      "key": "ayirt",
+      "title_tr": "Ayırt et",
+      "level": 2,
+      "blur": "yari",
+      "count": 7
+    },
+    {
+      "key": "ele",
+      "title_tr": "Ele",
+      "level": 3,
+      "blur": "tam",
+      "count": 6
+    },
+    {
+      "key": "bolgesel",
+      "title_tr": "Bölgesel ipucu",
+      "level": 4,
+      "blur": "tam",
+      "count": 6
+    },
+    {
+      "key": "hiz",
+      "title_tr": "Hız ve karma",
+      "level": 5,
+      "blur": "karma",
+      "count": 8,
+      "time_limit_sec": 12
+    }
   ]
 }
