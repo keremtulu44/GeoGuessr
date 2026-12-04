@@ -143,7 +143,7 @@ export function plateFigure(ctx, profile, side) {
     renderPlate(model, ctx.dataset.traits.colours),
     h('figcaption', null,
       h('strong', null, side === 'on' ? 'Ön' : 'Arka'),
-      ` · ${model.widthMm}×${model.heightMm} mm · ${model.bg} zemin, ${model.fg} yazı`,
+      ` · ${model.sizeLabel} · ${model.bg} zemin, ${model.fg} yazı`,
       model.status && model.status !== 'always' ? h('span', { class: 'muted' }, ` (${STATUS_LABEL[model.status] || model.status})`) : null,
     ),
   );

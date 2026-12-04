@@ -52,7 +52,17 @@
     "front": "kısa",
     "rear": "kısa",
     "note_tr": "Orta boy 33×16,5 cm; büyük araçlarda 44×22 cm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      330,
+      165
+     ],
+     "rear": [
+      330,
+      165
+     ]
+    }
    },
    "scripts": [
     "kanji",
@@ -153,13 +163,23 @@
    "shape": {
     "front": "uzun",
     "rear": "uzun",
-    "note_tr": "520×110 mm; ticari araçların iki satırlı arka plakaları 355×155 mm olabilir.",
-    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      520,
+      110
+     ],
+     "rear": [
+      520,
+      110
+     ]
+    },
     "alt": {
      "rear": [
       "kısa"
      ]
-    }
+    },
+    "note_tr": "520×110 mm; özel plakalar 335×155 mm ve 440×220 mm olarak da verilir. Ticari araçların iki satırlı plakaları 355×155 mm.",
+    "certainty": "yüksek"
    },
    "scripts": [
     "hangul"
@@ -170,7 +190,7 @@
      "bg": "sarı",
      "fg": "siyah",
      "status": "sometimes",
-     "note_tr": "Ticari araç plakalarının sarı zeminde olduğu gözlem kaydında (kr-006) görülür; Wikipedia sayfası güncel rengi metinde belirtmiyor.",
+     "note_tr": "Ticari araç plakalarının sarı zeminde olduğu gözlem kaydında (kr-006) görülür; kaynak sayfa güncel rengi metinde belirtmiyor. Biçim: üstte il/şehir adı ve sınıf numarası, altta harf + dört rakam.",
      "evidence": [
       "kr-006"
      ]
@@ -181,6 +201,13 @@
      "fg": "siyah",
      "status": "rare",
      "note_tr": "Ocak 2024'ten itibaren 58.000 ABD doları ve üzeri değerindeki şirket araçlarında neon yeşil plaka."
+    },
+    {
+     "class": "diplomatik",
+     "bg": "mavi",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Diplomatik plakalarda mavi zemin, beyaz yazı; üstte 외교, altı rakam iki üçlü hâlinde (ör. 086-001). İlk üç rakam ülkeyi gösterir."
     }
    ],
    "legacy": [
@@ -477,13 +504,13 @@
       "bg": "siyah",
       "fg": "beyaz",
       "status": "usually",
-      "note_tr": "Infobox: ön plakada beyaz zemin üzerine siyah yazı (standart)."
+      "note_tr": "Standart: siyah zemin üzerine beyaz yazı (her iki uçta)."
      },
      {
       "bg": "beyaz",
       "fg": "siyah",
       "status": "sometimes",
-      "note_tr": "Infobox: ön plakada siyah yazı, beyaz zemin."
+      "note_tr": "Alternatif: ön plakada beyaz zemin üzerine siyah yazı."
      }
     ],
     "rear": [
@@ -491,17 +518,17 @@
       "bg": "siyah",
       "fg": "beyaz",
       "status": "usually",
-      "note_tr": "Infobox: arka plakada beyaz zemin üzerine siyah yazı (standart)."
+      "note_tr": "Standart: siyah zemin üzerine beyaz yazı (her iki uçta)."
      },
      {
       "bg": "sarı",
       "fg": "siyah",
       "status": "sometimes",
-      "note_tr": "Infobox: arka plakada siyah yazı, sarı zemin."
+      "note_tr": "Alternatif: arka plakada sarı zemin üzerine siyah yazı."
      }
     ],
     "exhaustive": true,
-    "note_tr": "Kaynak infobox'ı: ön ve arka plakada beyaz zemin üzerine siyah yazı \"standart\"; ayrıca önde siyah yazı beyaz zemin, arkada siyah yazı sarı zemin. Bayi ve taksi/kiralık araçlarda plaka çerçevesi şirket adı taşıyabilir.",
+    "note_tr": "Kaynak infobox'ı: ön ve arka plakada siyah zemin üzerine beyaz yazı \"standart\"; ayrıca önde siyah yazı beyaz zemin, arkada siyah yazı sarı zemin. Bayi ve taksi/kiralık araçlarda plaka çerçevesi şirket adı taşıyabilir.",
     "certainty": "yüksek"
    },
    "front_required": "always",
@@ -674,27 +701,62 @@
     "certainty": "orta"
    },
    "region_label": {
-    "where": "ust",
+    "where": "sag",
     "status": "usually",
-    "note_tr": "2009'dan beri sağ üstte bölge logosu ve departman numarası.",
+    "text": "00",
+    "note_tr": "2009 sonrası plakalarda sağ şeritte departman numarası ve bölge sembolü.",
     "certainty": "yüksek"
    },
    "emblem": {
     "kind": "sembol",
     "status": "usually",
-    "note_tr": "Bölge logosu.",
+    "in_box": true,
+    "note_tr": "Sağ şeritte bölge sembolü.",
     "certainty": "yüksek"
    },
-   "region_code": "yok",
+   "region_code": "etiket",
    "shape": {
     "front": "uzun",
     "rear": "uzun",
+    "dims": {
+     "front": [
+      520,
+      110
+     ],
+     "rear": [
+      520,
+      110
+     ]
+    },
+    "note_tr": "520×110 mm; bayi bilgisi taşıyan yatay kartuşlu tip 520×120 mm.",
     "certainty": "yüksek"
    },
    "scripts": [
     "latin"
    ],
-   "special": [],
+   "special": [
+    {
+     "class": "gecici",
+     "bg": "kırmızı",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Fransa topraklarında transit olan araçlarda kırmızı zemin, beyaz yazı; sağ şerit son kullanma tarihini gösterir. Gex ve Savoie serbest ticaret bölgelerinde de kırmızı plaka kullanılır. 2026'dan beri geçici plakalar pembe zemindedir."
+    },
+    {
+     "class": "diplomatik",
+     "bg": "yeşil",
+     "fg": "turuncu",
+     "status": "rare",
+     "note_tr": "Diplomatik araçlarda yeşil zemin, turuncu veya beyaz yazı."
+    },
+    {
+     "class": "askeri",
+     "bg": "açık mavi",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Almanya'da konuşlu Fransız kuvvetleri ve sivil unsurlarının (FFECSA) araçlarında açık mavi zemin, beyaz yazı."
+    }
+   ],
    "legacy": [
     {
      "what_tr": "1993–2007 arası üretilen plakalarda ön beyaz, arka sarı zeminliydi",
@@ -718,7 +780,14 @@
     "wp-fr"
    ],
    "certainty": "yüksek",
-   "notes_tr": "2009'dan beri AA-123-AA biçimi; eski plakalarda departman kodu son gruptadır. Mavi şerit 1998'de getirildi, 2004'te yeni plakalarda zorunlu oldu."
+   "notes_tr": "2009'dan beri AA-123-AA biçimi; eski plakalarda departman kodu son gruptadır. Mavi şerit 1998'de getirildi, 2004'te yeni plakalarda zorunlu oldu. 2009 sonrası plakalarda sağ şerit departman numarasını ve bölge sembolünü taşır; plaka araç satılınca ya da sahibi başka bölgeye taşınınca değişmez.",
+   "band_right": {
+    "kind": "il_kodu",
+    "color": "mavi",
+    "status": "usually",
+    "text": "00",
+    "note_tr": "2009 sonrası plakalarda sağda mavi şerit: departman numarası ve bölge sembolü. Kaynak görselinde numara yer tutucusu olarak 00 kullanılır. Geçici plakalarda şerit son kullanma tarihini gösterir."
+   }
   },
   "IT": {
    "name_tr": "İtalya",
@@ -786,6 +855,16 @@
     "alt": {
      "rear": [
       "orta"
+     ]
+    },
+    "dims": {
+     "front": [
+      360,
+      110
+     ],
+     "rear": [
+      520,
+      110
      ]
     }
    },
@@ -1120,20 +1199,62 @@
    "emblem": {
     "kind": "arma",
     "status": "usually",
-    "note_tr": "Üst ortada eyalet arması.",
+    "places": [
+     "orta"
+    ],
+    "note_tr": "İlçe kodu ile numara arasında eyalet arması; diplomatik araçlarda tire, federal resmi araçlarda Avusturya kartalı.",
     "certainty": "yüksek"
    },
-   "region_code": "yok",
+   "region_code": "seride",
    "shape": {
     "front": "uzun",
     "rear": "uzun",
     "note_tr": "520×120 mm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      520,
+      120
+     ],
+     "rear": [
+      520,
+      120
+     ]
+    }
    },
    "scripts": [
     "latin"
    ],
-   "special": [],
+   "special": [
+    {
+     "class": "galeri",
+     "bg": "yeşil",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Galeri plakalarında yeşil zemin, beyaz yazı."
+    },
+    {
+     "class": "gecici",
+     "bg": "açık mavi",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Geçici plakalarda camgöbeği zemin, beyaz yazı."
+    },
+    {
+     "class": "yabanci_romork",
+     "bg": "kırmızı",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Yabancı römork plakalarında kırmızı zemin, beyaz yazı."
+    },
+    {
+     "class": "moped",
+     "bg": "kırmızı",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Moped plakaları kırmızı zemin, beyaz yazılıdır ve farklı biçimdedir."
+    }
+   ],
    "legacy": [
     {
      "what_tr": "2002 öncesi AB sembolsüz plakalar",
@@ -1144,10 +1265,20 @@
     "wp-at"
    ],
    "certainty": "yüksek",
-   "notes_tr": "İlk harf eyaleti gösterir (ör. S Salzburg); plakanın üstünde eyalet arması bulunur.",
+   "notes_tr": "Bir veya iki harfli ilçe kodu (ör. S = Salzburg, W = Viyana), eyalet arması, ardından üç-altı karakterli numara. Plakanın üst ve alt kenarında kırmızı-beyaz-kırmızı şeritler vardır. Motosikletler ve küçük alanlı araçlar için iki satırlı plakalar da vardır.",
    "evidence": [
     "at-001"
-   ]
+   ],
+   "trim": {
+    "where": "ust_alt",
+    "colors": [
+     "kırmızı",
+     "beyaz",
+     "kırmızı"
+    ],
+    "status": "always",
+    "note_tr": "Plakanın üst ve alt kenarında kırmızı-beyaz-kırmızı şeritler (Avusturya ulusal renkleri)."
+   }
   },
   "CH": {
    "name_tr": "İsviçre",
@@ -1192,14 +1323,29 @@
     "kind": "arma",
     "status": "always",
     "note_tr": "Arka plakada İsviçre ve kanton armaları.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "side": "arka",
+    "places": [
+     "sol",
+     "sag"
+    ]
    },
    "region_code": "seride",
    "shape": {
     "front": "kısa",
     "rear": "uzun",
     "note_tr": "Ön 300×80 mm; arka 500×110 mm veya 300×160 mm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      300,
+      80
+     ],
+     "rear": [
+      500,
+      110
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -1440,7 +1586,10 @@
     "kind": "arma",
     "status": "usually",
     "note_tr": "2022'den beri harfler ile sayılar arasında Macaristan arması.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "places": [
+     "orta"
+    ]
    },
    "region_code": "yok",
    "shape": {
@@ -1909,8 +2058,18 @@
    "shape": {
     "front": "uzun",
     "rear": "uzun",
-    "note_tr": "Kaynak sayfada ölçü verilmemiştir; AB standart ölçüsü varsayılmıştır.",
-    "certainty": "orta"
+    "dims": {
+     "front": [
+      442,
+      118
+     ],
+     "rear": [
+      442,
+      118
+     ]
+    },
+    "note_tr": "442×118 mm veya 200×256 mm. Eski model: 118×397 mm ve 118×338 mm.",
+    "certainty": "yüksek"
    },
    "scripts": [
     "latin"
@@ -1921,10 +2080,52 @@
      "bg": "beyaz",
      "fg": "mavi",
      "status": "rare",
-     "note_tr": "Åland plakaları mavi yazılıdır ve AB şeridi yoktur.",
+     "note_tr": "Åland plakaları mavi yazılıdır, AB şeridi yoktur ve ÅL ile başlar. Uluslararası kod 13 Eylül 2025'e kadar FIN, sonrasında AX.",
      "evidence": [
       "fi-020"
      ]
+    },
+    {
+     "class": "diplomatik",
+     "bg": "mavi",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Diplomatik plakalarda mavi zemin, beyaz yazı; C veya CD harfleri."
+    },
+    {
+     "class": "muze",
+     "bg": "siyah",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Müze kayıtlı araçlarda siyah zemin, beyaz yazı (118×338 mm)."
+    },
+    {
+     "class": "traktor",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "rare",
+     "note_tr": "Traktör ve benzeri iş araçlarında sarı zemin, siyah yazı; harf ile rakam arasında orta nokta."
+    },
+    {
+     "class": "askeri",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "rare",
+     "note_tr": "Askeri araçlarda sarı zemin, siyah yazı."
+    },
+    {
+     "class": "gecici",
+     "bg": "beyaz",
+     "fg": "kırmızı",
+     "status": "rare",
+     "note_tr": "Geçici plakalar beyaz zemin üzerine kırmızı yazılı, tek kullanımlık yapışkan etiketlerdir."
+    },
+    {
+     "class": "test",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "rare",
+     "note_tr": "Test plakalarında sarı zemin, siyah yazı; solda dikey KOE harfleri."
     }
    ],
    "legacy": [],
@@ -1932,7 +2133,7 @@
     "wp-fi"
    ],
    "certainty": "yüksek",
-   "notes_tr": "1989'dan beri coğrafi bağlantı yoktur; Åland kendi plaka tipini kullanır.",
+   "notes_tr": "1989'dan beri coğrafi bağlantı yoktur; Åland kendi plaka tipini kullanır. Standart plaka iki veya üç harf ile en çok üç rakamdan oluşur (ör. ABC-123); harf ve rakam arasında tire vardır.",
    "evidence": [
     "fi-007"
    ]
@@ -2294,7 +2495,9 @@
     "kind": "bolge_kodu",
     "color": "beyaz",
     "status": "always",
-    "note_tr": "Sağdaki kutuda bölge numarası, RUS kodu ve isteğe bağlı bayrak."
+    "note_tr": "Sağdaki kutuda bölge numarası, RUS kodu ve isteğe bağlı bayrak.",
+    "text": "77",
+    "code": "RUS"
    },
    "notes_tr": "Yalnız Latin harfine benzeyen 12 Kiril harfi kullanılır (А В Е К М Н О Р С Т У Х); plaka Latin gibi görünür.",
    "evidence": [
@@ -3096,7 +3299,7 @@
    "shape": {
     "front": "kısa",
     "rear": "kısa",
-    "note_tr": "Kaynak çelişkili: giriş metni Kuzey Amerika standardı 6×12 inç (152×305 mm), 4. bölüm 150×300 mm diyor. İki ölçü de \"kısa\" sınıfındadır.",
+    "note_tr": "Kaynak çelişkili: giriş metni Kuzey Amerika standardı 6×12 inç (152×305 mm), 2010 serisi bölümü 150×300 mm (motosiklet 110×190 mm) diyor. İki ölçü de \"kısa\" sınıfındadır.",
     "certainty": "yüksek"
    },
    "scripts": [
@@ -3107,7 +3310,7 @@
      "class": "taksi",
      "kind": "serit",
      "status": "sometimes",
-     "note_tr": "Taksilerde üstü sarı, altı beyaz plaka (renk bilgisi kaynak sayfada yalnız görsellerde ve gözlem kaydında pe-001 yer alır).",
+     "note_tr": "Taksilerde üstü sarı, altı beyaz plaka (renk bilgisi kaynak sayfada yalnız görsellerde ve gözlem kaydında pe-001 yer alır). Taksi plakaları 600–699 rakamlarıyla biter.",
      "evidence": [
       "pe-001"
      ]
@@ -3121,9 +3324,21 @@
      "evidence": [
       "pe-001"
      ]
+    },
+    {
+     "class": "ozel",
+     "status": "rare",
+     "note_tr": "Özel seri plakaları küçük E harfiyle başlar: diplomatik (CA; CC, CD, MI, TA), acil (UA), sergi (EX), devlet (GA), polis (PA), geçici (ZA), kullanılmış ithal (RM)."
     }
    ],
-   "legacy": [],
+   "legacy": [
+    {
+     "what_tr": "1995–2009 serisi: siyah yazı, sarı zemin (ABC-123; sonra AB-1234)",
+     "bg": "sarı",
+     "fg": "siyah",
+     "status": "rare"
+    }
+   ],
    "sources": [
     "wp-pe"
    ],
@@ -3448,7 +3663,7 @@
     "wp-gt"
    ],
    "certainty": "orta",
-   "notes_tr": "2021'de Mercosur benzeri yeni plaka ve FE-Schrift yazı tipi getirildi. Biçim 123ABC; ilk harf araç sınıfını gösterir (P: binek, C: ticari). Gözlem kaydı gt-006 sol yanda yeşilimsi bir iz de bildiriyor; kaynak sayfa bunu doğrulamıyor.",
+   "notes_tr": "2021'de Mercosur benzeri yeni plaka ve FE-Schrift yazı tipi getirildi. Biçim 123ABC; ilk harf araç sınıfını gösterir (P: binek, C: ticari). Bazı bölgelerde düz baskı kullanılır. Gözlem kaydı gt-006 sol yanda yeşilimsi bir iz de bildiriyor; kaynak sayfa bunu doğrulamıyor.",
    "evidence": [
     "gt-006"
    ],
@@ -3548,7 +3763,17 @@
     "front": "kısa",
     "rear": "kısa",
     "note_tr": "340×150 mm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      340,
+      150
+     ],
+     "rear": [
+      340,
+      150
+     ]
+    }
    },
    "scripts": [
     "tay"
@@ -3754,6 +3979,27 @@
      "kind": "serit",
      "status": "rare",
      "note_tr": "Eylül 2024'ten beri yeni elektrikli araçlarda Avrupa tipi beyaz plaka, yeşil şerit, MAL kodu ve bayrak."
+    },
+    {
+     "class": "konsolosluk",
+     "bg": "siyah",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Konsolosluk korpusu plakaları 1C-2C-CC biçimindedir; beyaz yazı, siyah zemin."
+    },
+    {
+     "class": "birlesmis_milletler",
+     "bg": "siyah",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "BM plakaları 1C-2C-UN biçimindedir; beyaz yazı, siyah veya kırmızı zemin."
+    },
+    {
+     "class": "uluslararasi",
+     "bg": "siyah",
+     "fg": "beyaz",
+     "status": "rare",
+     "note_tr": "Diğer uluslararası kuruluş plakaları PA son ekiyle biter; kaynak örneği siyah zemin, beyaz yazıdır."
     }
    ],
    "legacy": [],
@@ -4108,7 +4354,8 @@
     "where": "sol",
     "status": "usually",
     "note_tr": "Arma altında iki harfli bölge tanımlayıcısı: CP, EP, NC, NP, NW, SG, SP, UP, WP.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "text": "WP"
    },
    "emblem": {
     "kind": "arma",
@@ -4116,7 +4363,7 @@
     "note_tr": "Sol tarafta ülke arması; altında iki harfli bölge kodu.",
     "certainty": "yüksek"
    },
-   "region_code": "yok",
+   "region_code": "etiket",
    "shape": {
     "front": "uzun",
     "rear": "uzun",
@@ -4126,7 +4373,17 @@
       "kısa"
      ]
     },
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      520,
+      110
+     ],
+     "rear": [
+      520,
+      110
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -4142,7 +4399,7 @@
     "wp-lk"
    ],
    "certainty": "orta",
-   "notes_tr": "2013'ten beri üç Latin harfi + dört rakam. Uluslararası araç kodu CL'dir (ISO ülke kodu LK değil). 1956 sonrası plakalarda Sinhala 'Sri' harfi kullanıldı.",
+   "notes_tr": "2013'ten beri üç Latin harfi + dört rakam. Ülke arması plakanın solunda, altında iki harfli il kodu (CP, EP, NC, NP, NW, SG, SP, UP, WP) bulunur. Uluslararası araç kodu CL'dir (ISO ülke kodu LK değil). 1956 sonrası plakalarda Sinhala \"Sri\" harfi kullanıldı.",
    "evidence": [
     "lk-001"
    ]
@@ -4659,7 +4916,7 @@
     "wp-us"
    ],
    "certainty": "orta",
-   "notes_tr": "Seri biçimi eyalete göre değişir (ABC-123, 123-ABC, ABC-1234 vb.). Ön plaka zorunluluğu eyalete bağlıdır; kaynak sayfada eyalet listesi verilmemiştir.",
+   "notes_tr": "Seri biçimi eyalete göre değişir (ABC-123, 123-ABC, ABC-1234 vb.). Ön plaka zorunluluğu eyalete bağlıdır (Haziran 2026 itibarıyla): ön ve arka plaka zorunlu 24 bölge (ABD Virjin Adaları, Amerikan Samoası, Kaliforniya, Kolorado, Konektikut, Columbia Bölgesi, Guam, Hawaii, Illinois, Iowa, Maine, Maryland, Minnesota, New Hampshire, New Jersey, New York, Kuzey Dakota, Kuzey Mariana Adaları, Oregon, Teksas, Vermont, Virginia, Washington, Wisconsin); yalnız arka plaka 23 bölge (Alabama, Alaska, Arizona, Arkansas, Delaware, Florida, Georgia, Indiana, Kansas, Kentucky, Louisiana, Michigan, Mississippi, New Mexico, Kuzey Karolina, Ohio, Oklahoma, Pensilvanya, Porto Riko, Güney Karolina, Tennessee, Utah, Batı Virginia); çoğu araçta ön ve arka 9 bölge (Idaho, Massachusetts, Missouri, Montana, Nebraska, Nevada, Rhode Island, Güney Dakota, Wyoming).",
    "evidence": [
     "us-007"
    ]
@@ -5425,7 +5682,7 @@
      "bg": "mor",
      "fg": "beyaz",
      "status": "rare",
-     "note_tr": "Diplomatik plakalarda mor ve yeşil zemin, beyaz yazı."
+     "note_tr": "Diplomatik plakalarda mor ve yeşil zemin, beyaz yazı; eyalet adı yerine CORPS DIPLOMATIQUE yazar. Konsolosluk korpusunda CC veya CORPS CONSULAIRE."
     }
    ],
    "legacy": [],
@@ -6334,7 +6591,10 @@
     "kind": "arma",
     "status": "always",
     "note_tr": "İki harfli şehir kodu ile rakamlar arasında Hırvatistan arması.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "places": [
+     "orta"
+    ]
    },
    "region_code": "seride",
    "shape": {
@@ -7171,7 +7431,8 @@
     "kind": "arma",
     "status": "always",
     "note_tr": "Şeritte beyaz çift başlı kartal.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "in_band": true
    },
    "region_code": "bilinmiyor",
    "shape": {
@@ -7408,6 +7669,15 @@
   "scripts_secondary": "Ana seri dışındaki yazılar (ör. şeritteki ülke adı): [{ script, status, note_tr }]. Ana yazı 'scripts' alanındadır.",
   "region_code": "Bölge kodunun yeri: yok / seride (seri harfleri veya rakamları bölgeyi gösterir) / etiket (ayrı etiket veya kutu) / bilinmiyor. 'bolge_adi' ipucundan farklıdır: kod bölge adının kısaltmasıdır.",
   "unknown_rule": "Bir alan için kaynak hiçbir şey söylemiyorsa 'yok' değil 'bilinmiyor' yazılır; 'yok' yalnızca kaynağın yokluğu gösterdiği durumlarda kullanılır.",
-  "slogan": "Plakada yazılı slogan (ülke veya bölge adı değil): { text, where, status, certainty, note_tr }. İsteğe bağlı alan; matriste kullanılmaz."
+  "slogan": "Plakada yazılı slogan (ülke veya bölge adı değil): { text, where, status, certainty, note_tr }. İsteğe bağlı alan; matriste kullanılmaz.",
+  "shape.dims": "İsteğe bağlı kesin ölçüler: { front: [en, boy], rear: [en, boy] } (mm). Verilmezse biçim sınıfının yaklaşık ölçüsü kullanılır.",
+  "emblem.side": "Arma/bayrak yalnız bir taraftaysa: \"on\" veya \"arka\" (varsayılan: iki taraf).",
+  "emblem.places": "Arma yerleşimi: [\"sol\"], [\"sag\"], [\"sol\", \"sag\"] ya da [\"orta\"] (seri içinde; çizimde seri ikiye bölünür). Varsayılan: sol.",
+  "band_right.text": "Sağ şerit/kutu üzerindeki metin (ör. bölge numarası).",
+  "emblem.in_band": "Arma/bayrak sol şeridin içindeyse true. Verilmezse yalnız bayrak türü şeritte çizilir.",
+  "emblem.in_box": "Arma/bayrak sağ şerit ya da kutunun içindeyse true. Verilmezse yalnız bölge kutusundaki bayrak çizilir.",
+  "band_right.color": "Sağ şeridin rengi (palet adı); verilmezse mavi.",
+  "region_label.text": "Bölge adının çizimde kullanılacak kısa örneği (ör. \"WP\", \"00\", \"足立\"). Verilmezse \"BÖLGE\" ya da \"GP\" kullanılır.",
+  "trim": "Plaka kenar şeritleri: { where: \"ust_alt\", colors: [palet adları], status, note_tr }. Yalnız çizimde kullanılır; eleme özelliği değildir."
  }
 }

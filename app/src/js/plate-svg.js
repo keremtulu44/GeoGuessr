@@ -1,33 +1,47 @@
 // Şematik plaka çizimi (SVG). plate-model.js çıktısını alır, çizer.
+// Çizim fotoğraf değildir: renk, şerit, biçim ve yazı düzenini gösteren bir şemadır.
 
 import { s } from './dom.js';
 
 const INK = '#222b30';
 const BAND_BLUE = '#1f4fa3';
 const RAINBOW = ['#f3c81f', '#1f8a4c', '#1f4fa3', '#c62828'];
+const STRONG = new Set(['always', 'usually']);
+// İsteğe bağlı ya da seyrek görülen öğeler soluk çizilir.
+const strongOpacity = (status) => (!status || STRONG.has(status) ? 1 : 0.4);
 
 function fillFor(name, palette, fallback) {
   if (name === 'renkli') return fallback;
   return (palette && palette[name]) || fallback;
 }
 
-// Metin genişliği kaba tahmini (ölçüm gerektirmez).
+// Metin genişliği kaba tahmini (ölçüm gerektirmez). Kalın büyük harf ve rakam 0,75 em;
+// Hangul, CJK ve Tay yazıları yaklaşık 1 em genişliğindedir.
+function textEm(text) {
+  let em = 0;
+  for (const ch of text) {
+    const c = ch.codePointAt(0);
+    const wide = (c >= 0x0e00 && c <= 0x0e7f) || (c >= 0x1100 && c <= 0x11ff) || (c >= 0x2e80 && c <= 0xa4cf)
+      || (c >= 0xac00 && c <= 0xd7a3) || (c >= 0xf900 && c <= 0xfaff) || (c >= 0xff00 && c <= 0xff60);
+    em += wide ? 1 : 0.75;
+  }
+  return em;
+}
+
 function fitFont(text, maxWidth, wanted, min = 8) {
-  const len = [...text].length;
-  const est = len * 0.62;
-  if (!est) return wanted;
-  return Math.max(min, Math.min(wanted, maxWidth / est));
+  const em = textEm(text);
+  if (!em) return wanted;
+  return Math.max(min, Math.min(wanted, maxWidth / em));
 }
 
-function star(cx, cy, r, colour) {
-  return s('circle', { cx, cy, r, fill: colour });
-}
-
-// Küçük bayrak simgesi: renk iddia etmeyen beyaz flama.
-function pennant(x, y, w, hgt, colour = '#ffffff') {
-  return s('g', { class: 'pennant' },
-    s('rect', { x, y, width: Math.max(1.6, w * 0.08), height: hgt, fill: colour }),
-    s('path', { d: `M${x + w * 0.08} ${y} L${x + w} ${y + hgt * 0.3} L${x + w * 0.08} ${y + hgt * 0.6} Z`, fill: colour }),
+// Küçük bayrak simgesi: direk + dikdörtgen bez. Renk iddia etmez.
+function flag(x, y, w, hgt, colour, fill = 'none', line = colour) {
+  const pole = Math.max(1.4, w * 0.07);
+  const bodyH = hgt * 0.68;
+  return s('g', { class: 'flag' },
+    s('rect', { x, y, width: pole, height: hgt, fill: colour }),
+    s('rect', { x: x + pole, y, width: w - pole, height: bodyH, fill, stroke: colour, 'stroke-width': Math.max(1.2, w * 0.05) }),
+    s('line', { x1: x + pole, y1: y + bodyH / 2, x2: x + w, y2: y + bodyH / 2, stroke: line, 'stroke-width': Math.max(0.8, w * 0.035), opacity: 0.6 }),
   );
 }
 
@@ -48,6 +62,12 @@ function shield(cx, cy, size, colour) {
   );
 }
 
+function emblemNode(kind, cx, cy, size, colour) {
+  return kind === 'bayrak'
+    ? flag(cx - size * 0.4, cy - size * 0.45, size * 0.8, size * 0.9, colour)
+    : shield(cx, cy, size, colour);
+}
+
 export function renderPlate(model, palette) {
   const pad = 14;
   const w = model.widthMm;
@@ -60,7 +80,7 @@ export function renderPlate(model, palette) {
     viewBox: `0 0 ${w + pad * 2} ${hgt + pad * 2}`,
     class: 'plate-svg',
     role: 'img',
-    'aria-label': `${model.side === 'on' ? 'Ön' : 'Arka'} plaka şeması: ${model.bg} zemin, ${model.fg} yazı, ${model.widthMm}×${model.heightMm} mm`,
+    'aria-label': `${model.side === 'on' ? 'Ön' : 'Arka'} plaka şeması: ${model.bg} zemin, ${model.fg} yazı, ${model.sizeLabel}`,
   });
   const defs = s('defs');
   const gradId = `gökkuşağı-${model.side}-${model.cc || 'x'}`;
@@ -86,10 +106,12 @@ export function renderPlate(model, palette) {
   let top = y0 + 5;
   let bottom = y0 + hgt - 5;
   const bandW = Math.min(0.42 * hgt, 56);
+  const emblem = model.emblem;
+  const bandEmblem = emblem && emblem.inBand ? emblem : null;
+  const boxEmblem = emblem && emblem.inBox ? emblem : null;
 
-  // Sol şerit
+  // Sol şerit: AB yıldızları ya da bayrak / arma (yalnız profilde varsa) ve ülke kodu
   if (model.band.kind !== 'yok') {
-    const optional = model.band.status && !['always', 'usually'].includes(model.band.status);
     svg.append(s('rect', {
       x: x0 + 1.5,
       y: y0 + 1.5,
@@ -97,24 +119,27 @@ export function renderPlate(model, palette) {
       height: hgt - 3,
       rx: 5,
       fill: BAND_BLUE,
-      opacity: optional ? 0.55 : 1,
+      opacity: strongOpacity(model.band.status) === 1 ? 1 : 0.55,
     }));
     const cx = x0 + 1.5 + bandW / 2;
     if (model.band.kind === 'ab') {
       const ring = 0.13 * hgt;
       for (let i = 0; i < 12; i += 1) {
         const a = (i / 12) * Math.PI * 2;
-        svg.append(star(cx + Math.cos(a) * ring, y0 + hgt * 0.27 + Math.sin(a) * ring, Math.max(1.1, hgt * 0.016), '#f6d743'));
+        svg.append(s('circle', { cx: cx + Math.cos(a) * ring, cy: y0 + hgt * 0.27 + Math.sin(a) * ring, r: Math.max(1.1, hgt * 0.016), fill: '#f6d743' }));
       }
-    } else {
-      svg.append(pennant(cx - hgt * 0.13, y0 + hgt * 0.14, hgt * 0.26, hgt * 0.3));
+    } else if (bandEmblem && bandEmblem.kind === 'bayrak') {
+      svg.append(s('g', { opacity: strongOpacity(bandEmblem.status) },
+        flag(cx - hgt * 0.13, y0 + hgt * 0.12, hgt * 0.26, hgt * 0.3, '#ffffff', '#ffffff', BAND_BLUE)));
+    } else if (bandEmblem) {
+      svg.append(s('g', { opacity: strongOpacity(bandEmblem.status) }, shield(cx, y0 + hgt * 0.24, hgt * 0.24, '#ffffff')));
     }
     if (model.band.code) {
       svg.append(s('text', {
         x: cx,
-        y: y0 + hgt * (model.band.kind === 'ab' ? 0.74 : 0.7),
+        y: y0 + hgt * (model.band.kind === 'ab' || bandEmblem ? 0.76 : 0.62),
         'text-anchor': 'middle',
-        'font-size': fitFont(model.band.code, bandW - 6, hgt * 0.24),
+        'font-size': fitFont(model.band.code, bandW - 6, hgt * (model.band.kind === 'ab' || bandEmblem ? 0.22 : 0.27)),
         'font-weight': 700,
         fill: '#ffffff',
       }, model.band.code));
@@ -134,32 +159,97 @@ export function renderPlate(model, palette) {
     left = x0 + bandW + 6;
   }
 
-  // Sağ şerit (ör. İtalya il kodu)
+  // Sağ şerit: il kodu / tarih şeridi (renkli) ya da bölge kutusu (beyaz, çerçeveli)
   if (model.bandRight) {
-    svg.append(s('rect', {
-      x: x0 + w - bandW - 1.5,
-      y: y0 + 1.5,
-      width: bandW,
-      height: hgt - 3,
-      rx: 5,
-      fill: BAND_BLUE,
-      opacity: model.bandRight.status && !['always', 'usually'].includes(model.bandRight.status) ? 0.55 : 1,
-    }));
-    svg.append(s('text', {
-      x: x0 + w - bandW / 2 - 1.5,
-      y: y0 + hgt * 0.62,
-      'text-anchor': 'middle',
-      'font-size': hgt * 0.13,
-      fill: '#ffffff',
-    }, 'İL'));
-    right = x0 + w - bandW - 6;
+    const br = model.bandRight;
+    const bx = x0 + w - bandW - 1.5;
+    const cx = bx + bandW / 2;
+    const opacity = strongOpacity(br.status);
+    if (br.kind === 'bolge_kodu') {
+      svg.append(s('rect', {
+        x: bx,
+        y: y0 + 1.5,
+        width: bandW,
+        height: hgt - 3,
+        rx: 4,
+        fill: '#ffffff',
+        stroke: INK,
+        'stroke-width': 2,
+        opacity,
+      }));
+      if (br.text) {
+        svg.append(s('text', {
+          x: cx,
+          y: y0 + hgt * 0.48,
+          'text-anchor': 'middle',
+          'font-size': fitFont(br.text, bandW - 8, hgt * 0.3),
+          'font-weight': 700,
+          fill: INK,
+          opacity,
+        }, br.text));
+      }
+      if (br.code) {
+        svg.append(s('text', {
+          x: cx,
+          y: y0 + hgt * 0.74,
+          'text-anchor': 'middle',
+          'font-size': fitFont(br.code, bandW - 8, hgt * 0.17),
+          'font-weight': 700,
+          fill: INK,
+          opacity,
+        }, br.code));
+      }
+      if (boxEmblem) {
+        svg.append(s('g', { opacity: strongOpacity(boxEmblem.status) },
+          flag(cx - hgt * 0.09, y0 + hgt * 0.79, hgt * 0.18, hgt * 0.15, INK)));
+      }
+    } else {
+      svg.append(s('rect', {
+        x: bx,
+        y: y0 + 1.5,
+        width: bandW,
+        height: hgt - 3,
+        rx: 5,
+        fill: fillFor(br.color, palette, BAND_BLUE),
+        opacity: opacity === 1 ? 1 : 0.55,
+      }));
+      const label = br.text || (br.kind === 'tarih' ? 'YIL' : 'İL');
+      if (boxEmblem) {
+        svg.append(s('g', { opacity: strongOpacity(boxEmblem.status) },
+          emblemNode(boxEmblem.kind, cx, y0 + hgt * 0.27, hgt * 0.22, '#ffffff')));
+      }
+      svg.append(s('text', {
+        x: cx,
+        y: y0 + hgt * (boxEmblem ? 0.76 : 0.62),
+        'text-anchor': 'middle',
+        'font-size': fitFont(label, bandW - 8, hgt * (boxEmblem ? 0.17 : 0.22)),
+        'font-weight': 700,
+        fill: '#ffffff',
+        opacity,
+      }, label));
+    }
+    right = bx - 5;
+  }
+
+  // Üst ve alt kenar şeritleri (ör. Avusturya: kırmızı-beyaz-kırmızı)
+  if (model.trim && model.trim.where === 'ust_alt') {
+    const n = model.trim.colors.length;
+    const th = hgt * 0.02;
+    const opacity = strongOpacity(model.trim.status);
+    model.trim.colors.forEach((name, i) => {
+      const fill = fillFor(name, palette, '#ffffff');
+      svg.append(s('rect', { x: x0 + 1.5, y: y0 + 1.5 + i * th, width: w - 3, height: th, fill, opacity }));
+      svg.append(s('rect', { x: x0 + 1.5, y: y0 + hgt - 1.5 - (i + 1) * th, width: w - 3, height: th, fill, opacity }));
+    });
+    top += n * th + 2;
+    bottom -= n * th + 2;
   }
 
   // Mercosur üst bandı
   if (model.topBand) {
     const th = hgt * 0.27;
-    svg.append(s('rect', { x: x0 + 1.5, y: y0 + 1.5, width: w - 3, height: th, rx: 5, fill: BAND_BLUE }));
-    svg.append(pennant(x0 + 12, y0 + th * 0.2, th * 0.6, th * 0.62));
+    svg.append(s('rect', { x: x0 + 1.5, y: y0 + 1.5, width: w - 3, height: th, rx: 5, fill: BAND_BLUE, opacity: strongOpacity(model.topBand.status) }));
+    svg.append(flag(x0 + 12, y0 + th * 0.2, th * 0.6, th * 0.62, '#ffffff', '#ffffff', BAND_BLUE));
     svg.append(s('text', {
       x: x0 + w / 2,
       y: y0 + th * 0.72,
@@ -188,8 +278,11 @@ export function renderPlate(model, palette) {
     else bottom -= hgt * 0.2;
   }
 
-  // Bölge adı
-  if (model.regionText) {
+  // Bölge adı: güçlü (her zaman / genellikle) ya da değişken ise çizilir; seyrek görülenler profilde kalır.
+  // Sağ şerit varsa bölge bilgisi şeritte gösterilir; yoksa üst / alt ya da yan blokta çizilir.
+  const drawRegion = model.regionText && (model.regionStrong || model.regionVariable);
+  const sideRegion = drawRegion && !model.bandRight && (model.regionWhere === 'sol' || model.regionWhere === 'sag') ? model.regionWhere : null;
+  if (drawRegion && !sideRegion) {
     const small = fitFont(model.regionText, (right - left) * 0.5, hgt * 0.15, 6);
     if (model.regionWhere === 'ust' || model.regionWhere === 'ust_alt') {
       svg.append(s('text', { x: (left + right) / 2, y: top + small, 'text-anchor': 'middle', 'font-size': small, fill: fg }, model.regionText));
@@ -198,12 +291,6 @@ export function renderPlate(model, palette) {
     if (model.regionWhere === 'alt' || model.regionWhere === 'ust_alt') {
       svg.append(s('text', { x: (left + right) / 2, y: bottom - 2, 'text-anchor': 'middle', 'font-size': small, fill: fg }, model.regionText));
       bottom -= small + 4;
-    }
-    if (model.regionWhere === 'sol') {
-      svg.append(s('text', { x: left + 2, y: bottom - 2, 'text-anchor': 'start', 'font-size': small, fill: fg }, model.regionText));
-    }
-    if (model.regionWhere === 'sag') {
-      svg.append(s('text', { x: right - 2, y: bottom - 2, 'text-anchor': 'end', 'font-size': small, fill: fg }, model.regionText));
     }
   }
 
@@ -214,33 +301,97 @@ export function renderPlate(model, palette) {
     bottom -= fs + 3;
   }
 
-  // Arma / bayrak (şerit dışında)
+  // Arma / bayrak (şerit ve kutu dışında) ve yan bölge bloğu
   let serialLeft = left;
-  if (model.emblem && !model.emblem.inBand) {
+  let serialRight = right;
+  const freeEmblem = emblem && !emblem.inBand && !emblem.inBox ? emblem : null;
+  const sideEmblem = sideRegion && freeEmblem && freeEmblem.places.includes(sideRegion) ? freeEmblem : null;
+  const sideTail = sideRegion && !sideEmblem ? model.regionText : '';
+  const midEmblem = freeEmblem && freeEmblem.places.includes('orta') ? freeEmblem : null;
+  if (sideRegion && sideEmblem) {
+    // Yan blok: arma üstte, bölge kodu altta.
+    const size = hgt * 0.3;
+    const rfs = Math.max(6, Math.min(hgt * 0.17, (size * 1.5 - 4) / Math.max(textEm(model.regionText), 0.01)));
+    const blockW = Math.max(size * 1.5, textEm(model.regionText) * rfs + 6);
+    const cx = sideRegion === 'sag' ? right - blockW / 2 : left + blockW / 2;
+    // Kalkanın yüksekliği 1,3×boyut, bayrağınki 0,9×boyut; metin bunun altına gelir.
+    const emH = sideEmblem.kind === 'bayrak' ? size * 0.9 : size * 1.3;
+    const totalH = emH + 3 + rfs;
+    const yTop = (top + bottom) / 2 - totalH / 2;
+    const node = sideEmblem.kind === 'bayrak'
+      ? flag(cx - size * 0.4, yTop, size * 0.8, size * 0.9, fg)
+      : shield(cx, yTop + size / 2, size, fg);
+    svg.append(s('g', { opacity: strongOpacity(sideEmblem.status) }, node));
+    svg.append(s('text', {
+      x: cx,
+      y: yTop + emH + 3 + rfs * 0.8,
+      'text-anchor': 'middle',
+      'font-size': rfs,
+      'font-weight': 600,
+      fill: fg,
+    }, model.regionText));
+    if (sideRegion === 'sag') serialRight -= blockW + 6;
+    else serialLeft += blockW + 6;
+  }
+  if (freeEmblem) {
     const size = hgt * 0.34;
-    const cx = left + size * 0.75;
     const cy = (top + bottom) / 2 - size * 0.2;
-    if (model.emblem.kind === 'bayrak') svg.append(pennant(cx - size * 0.4, cy - size * 0.45, size * 0.8, size * 0.9, fg));
-    else svg.append(shield(cx, cy, size, fg));
-    serialLeft = left + size * 1.6;
+    const opacity = strongOpacity(freeEmblem.status);
+    for (const place of freeEmblem.places) {
+      if (place === 'orta') continue;
+      if (sideRegion && sideEmblem && place === sideRegion) continue;
+      const cx = place === 'sag' ? right - size * 0.75 : left + size * 0.75;
+      svg.append(s('g', { opacity }, emblemNode(freeEmblem.kind, cx, cy, size, fg)));
+      if (place === 'sag') serialRight -= size * 1.6;
+      else serialLeft += size * 1.6;
+    }
+  }
+  if (midEmblem && model.serialSplit == null) {
+    // Seri içi arma konumu tanımlı değilse sol başa çizilir.
+    const size = hgt * 0.3;
+    svg.append(s('g', { opacity: strongOpacity(midEmblem.status) }, emblemNode(midEmblem.kind, left + size * 0.75, (top + bottom) / 2 - size * 0.2, size, fg)));
+    serialLeft += size * 1.6;
   }
 
   // Seri
   const lines = model.twoLine ? model.serialLines : [model.serialLines[0]];
-  const areaW = right - serialLeft;
+  const areaW = serialRight - serialLeft;
   const areaH = bottom - top;
   const lineH = areaH / lines.length;
+  const midW = midEmblem && model.serialSplit != null ? hgt * 0.36 : 0;
   lines.forEach((line, i) => {
-    const fs = fitFont(line, areaW * 0.92, Math.min(lineH * 0.78, hgt * 0.62));
-    svg.append(s('text', {
-      x: (serialLeft + right) / 2,
+    const last = i === lines.length - 1;
+    const tail = last && sideTail ? ` ${sideTail}` : '';
+    const fs = fitFont(line + tail, areaW * 0.9 - midW, Math.min(lineH * 0.78, hgt * (lines.length > 1 ? 0.62 : 0.5)));
+    const cyLine = top + lineH * i + lineH / 2;
+    if (midEmblem && last && model.serialSplit != null && model.serialSplit > 0 && model.serialSplit < line.length) {
+      // Seri içi arma: baş kısım, arma, kalan kısım.
+      const head = line.slice(0, model.serialSplit);
+      const rest = line.slice(model.serialSplit).trimStart() + tail;
+      const size = Math.min(fs * 0.95, lineH * 0.62);
+      const gap = size * 0.55;
+      const totalW = (textEm(head) + textEm(rest)) * fs + size + gap * 2;
+      const xStart = (serialLeft + serialRight) / 2 - totalW / 2;
+      const headW = textEm(head) * fs;
+      const yText = cyLine + fs * 0.36;
+      svg.append(s('text', { x: xStart + headW, y: yText, 'text-anchor': 'end', 'font-size': fs, 'font-weight': 700, 'letter-spacing': fs * 0.04, fill: fg }, head));
+      svg.append(s('g', { opacity: strongOpacity(midEmblem.status) }, emblemNode(midEmblem.kind, xStart + headW + gap + size / 2, cyLine - size * 0.15, size, fg)));
+      svg.append(s('text', { x: xStart + headW + gap * 2 + size, y: yText, 'text-anchor': 'start', 'font-size': fs, 'font-weight': 700, 'letter-spacing': fs * 0.04, fill: fg }, rest));
+      return;
+    }
+    const text = s('text', {
+      x: (serialLeft + serialRight) / 2,
       y: top + lineH * i + lineH / 2 + fs * 0.36,
       'text-anchor': 'middle',
       'font-size': fs,
       'font-weight': 700,
-      'letter-spacing': fs * 0.06,
+      'letter-spacing': fs * 0.04,
       fill: fg,
-    }, line));
+    }, line);
+    if (tail) {
+      text.append(s('tspan', { 'font-size': fs * 0.78, 'font-weight': 600 }, tail));
+    }
+    svg.append(text);
   });
 
   return svg;
