@@ -153,7 +153,9 @@ export function mountGuide(ctx) {
     add('Ülke adı', `${WHERE_LABEL[cl.where] || cl.where}${cl.text ? ` · "${cl.text}"` : ''} · ${statusOf(cl.status)}${cl.note_tr ? ` — ${cl.note_tr}` : ''}`);
     const rl = p.region_label;
     add('Bölge adı', `${WHERE_LABEL[rl.where] || rl.where}${rl.text ? ` · "${rl.text}"` : ''} · ${statusOf(rl.status)}${rl.note_tr ? ` — ${rl.note_tr}` : ''}`);
-    add('Bölge kodu', REGION_CODE_LABEL[p.region_code] || p.region_code);
+    add('Bölge kodu', `${REGION_CODE_LABEL[p.region_code] || p.region_code}${p.region_code_certainty ? ` · ${p.region_code_certainty} güven` : ''}${p.region_code_note_tr ? ` — ${p.region_code_note_tr}` : ''}`);
+    if (p.side_code) add('Yan kod', `${p.side_code.text} · ${statusOf(p.side_code.status)}${p.side_code.note_tr ? ` — ${p.side_code.note_tr}` : ''}`);
+    add('Seri biçimi', p.serial_format ? `${p.serial_format}${p.serial_format_note_tr ? ` — ${p.serial_format_note_tr}` : ''}` : 'doğrulanmadı');
     const em = p.emblem;
     add('Arma / simge', `${EMBLEM_LABEL[em.kind] || em.kind} · ${statusOf(em.status)}${em.note_tr ? ` — ${em.note_tr}` : ''}`);
     add('Ön plaka', FRONT_LABEL[p.front_required] || p.front_required);

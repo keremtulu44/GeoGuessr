@@ -107,6 +107,9 @@ export function renderPlate(model, palette) {
   let bottom = y0 + hgt - 5;
   const bandW = Math.min(0.42 * hgt, 56);
   const emblem = model.emblem;
+  // Üst köşeye çizilen arma (ör. Peru, Bolivya, Nijerya bayrağı) üstteki yazıya yer bırakır.
+  const cornerEmblem = Boolean(emblem && !emblem.inBand && !emblem.inBox && (emblem.places.includes('ust_sol') || emblem.places.includes('ust_sag')));
+  const cornerPad = cornerEmblem ? hgt * 0.3 : 0;
   const bandEmblem = emblem && emblem.inBand ? emblem : null;
   const boxEmblem = emblem && emblem.inBox ? emblem : null;
 
@@ -269,7 +272,7 @@ export function renderPlate(model, palette) {
       x: (left + right) / 2,
       y: atTop ? top + hgt * 0.15 : bottom - hgt * 0.05,
       'text-anchor': 'middle',
-      'font-size': fitFont(model.countryText, right - left - 40, hgt * 0.15, 6),
+      'font-size': fitFont(model.countryText, right - left - 40 - cornerPad, hgt * 0.15, 6),
       'font-weight': 700,
       'letter-spacing': 1,
       fill: fg,
@@ -283,7 +286,7 @@ export function renderPlate(model, palette) {
   const drawRegion = model.regionText && (model.regionStrong || model.regionVariable);
   const sideRegion = drawRegion && !model.bandRight && (model.regionWhere === 'sol' || model.regionWhere === 'sag') ? model.regionWhere : null;
   if (drawRegion && !sideRegion) {
-    const small = fitFont(model.regionText, (right - left) * 0.5, hgt * 0.15, 6);
+    const small = fitFont(model.regionText, (right - left) * 0.5 - cornerPad * 0.5, hgt * 0.15, 6);
     if (model.regionWhere === 'ust' || model.regionWhere === 'ust_alt') {
       svg.append(s('text', { x: (left + right) / 2, y: top + small, 'text-anchor': 'middle', 'font-size': small, fill: fg }, model.regionText));
       top += small + 4;
@@ -301,36 +304,45 @@ export function renderPlate(model, palette) {
     bottom -= fs + 3;
   }
 
-  // Arma / bayrak (şerit ve kutu dışında) ve yan bölge bloğu
+  // Arma / bayrak (şerit ve kutu dışında) ve yan blok
   let serialLeft = left;
   let serialRight = right;
   const freeEmblem = emblem && !emblem.inBand && !emblem.inBox ? emblem : null;
-  const sideEmblem = sideRegion && freeEmblem && freeEmblem.places.includes(sideRegion) ? freeEmblem : null;
-  const sideTail = sideRegion && !sideEmblem ? model.regionText : '';
   const midEmblem = freeEmblem && freeEmblem.places.includes('orta') ? freeEmblem : null;
-  if (sideRegion && sideEmblem) {
-    // Yan blok: arma üstte, bölge kodu altta.
+  // Yan blok: bölge adı + arma (ör. Sri Lanka), etiketli arma (ör. Kenya: bayrak + KENYA)
+  // ya da bölge kodu üstte, arma altta (ör. Slovenya).
+  let block = null;
+  if (sideRegion && freeEmblem && freeEmblem.places.includes(sideRegion)) {
+    block = { where: sideRegion, emblem: freeEmblem, text: model.regionText, codeAbove: false };
+  } else if (model.sideCode && freeEmblem && freeEmblem.places.includes('sol')) {
+    block = { where: 'sol', emblem: freeEmblem, text: model.sideCode.text, codeAbove: true };
+  } else if (freeEmblem && freeEmblem.label && freeEmblem.places.includes('sol')) {
+    block = { where: 'sol', emblem: freeEmblem, text: freeEmblem.label, codeAbove: false };
+  }
+  const sideTail = sideRegion && !block ? model.regionText : '';
+  if (block) {
     const size = hgt * 0.3;
-    const rfs = Math.max(6, Math.min(hgt * 0.17, (size * 1.5 - 4) / Math.max(textEm(model.regionText), 0.01)));
-    const blockW = Math.max(size * 1.5, textEm(model.regionText) * rfs + 6);
-    const cx = sideRegion === 'sag' ? right - blockW / 2 : left + blockW / 2;
-    // Kalkanın yüksekliği 1,3×boyut, bayrağınki 0,9×boyut; metin bunun altına gelir.
-    const emH = sideEmblem.kind === 'bayrak' ? size * 0.9 : size * 1.3;
+    const rfs = Math.max(6, Math.min(hgt * 0.17, (size * 1.5 - 4) / Math.max(textEm(block.text), 0.01)));
+    const blockW = Math.max(size * 1.5, textEm(block.text) * rfs + 6);
+    const cx = block.where === 'sag' ? right - blockW / 2 : left + blockW / 2;
+    // Kalkanın yüksekliği 1,3×boyut, bayrağınki 0,9×boyut; metin bunun altına ya da üstüne gelir.
+    const emH = block.emblem.kind === 'bayrak' ? size * 0.9 : size * 1.3;
     const totalH = emH + 3 + rfs;
     const yTop = (top + bottom) / 2 - totalH / 2;
-    const node = sideEmblem.kind === 'bayrak'
-      ? flag(cx - size * 0.4, yTop, size * 0.8, size * 0.9, fg)
-      : shield(cx, yTop + size / 2, size, fg);
-    svg.append(s('g', { opacity: strongOpacity(sideEmblem.status) }, node));
+    const emOff = block.codeAbove ? rfs + 3 : 0;
+    const node = block.emblem.kind === 'bayrak'
+      ? flag(cx - size * 0.4, yTop + emOff, size * 0.8, size * 0.9, fg)
+      : shield(cx, yTop + size / 2 + emOff, size, fg);
+    svg.append(s('g', { opacity: strongOpacity(block.emblem.status) }, node));
     svg.append(s('text', {
       x: cx,
-      y: yTop + emH + 3 + rfs * 0.8,
+      y: block.codeAbove ? yTop + rfs * 0.8 : yTop + emH + 3 + rfs * 0.8,
       'text-anchor': 'middle',
       'font-size': rfs,
       'font-weight': 600,
       fill: fg,
-    }, model.regionText));
-    if (sideRegion === 'sag') serialRight -= blockW + 6;
+    }, block.text));
+    if (block.where === 'sag') serialRight -= blockW + 6;
     else serialLeft += blockW + 6;
   }
   if (freeEmblem) {
@@ -339,7 +351,14 @@ export function renderPlate(model, palette) {
     const opacity = strongOpacity(freeEmblem.status);
     for (const place of freeEmblem.places) {
       if (place === 'orta') continue;
-      if (sideRegion && sideEmblem && place === sideRegion) continue;
+      if (block && place === block.where) continue;
+      if (place === 'ust_sol' || place === 'ust_sag') {
+        // Köşe arması: seriyi daraltmaz, plakanın üst köşesine küçük çizilir.
+        const cs = hgt * 0.2;
+        const ccx = place === 'ust_sag' ? right - cs * 0.7 : left + cs * 0.7;
+        svg.append(s('g', { opacity }, emblemNode(freeEmblem.kind, ccx, y0 + cs * 0.8, cs, fg)));
+        continue;
+      }
       const cx = place === 'sag' ? right - size * 0.75 : left + size * 0.75;
       svg.append(s('g', { opacity }, emblemNode(freeEmblem.kind, cx, cy, size, fg)));
       if (place === 'sag') serialRight -= size * 1.6;

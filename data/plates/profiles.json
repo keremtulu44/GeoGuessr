@@ -103,7 +103,9 @@
    "region_code": "etiket",
    "evidence": [
     "jp-003"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "さ 21-41"
   },
   "KR": {
    "name_tr": "Güney Kore",
@@ -235,7 +237,9 @@
    "region_code": "yok",
    "evidence": [
     "kr-006"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "123가 4567"
   },
   "TW": {
    "name_tr": "Tayvan",
@@ -285,7 +289,17 @@
     "front": "kısa",
     "rear": "kısa",
     "note_tr": "320×150 mm; Kuzey Amerika tipi ölçü ve biçim.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      320,
+      150
+     ],
+     "rear": [
+      320,
+      150
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -318,7 +332,10 @@
     "wp-tw"
    ],
    "certainty": "yüksek",
-   "region_code": "yok"
+   "region_code": "yok",
+   "region_code_certainty": "yüksek",
+   "serial_format": "ABC-1234",
+   "serial_format_note_tr": "AB-0001 ve 0001-AB düzenleri de var."
   },
   "CN": {
    "name_tr": "Çin",
@@ -369,7 +386,17 @@
     "front": "orta",
     "rear": "orta",
     "note_tr": "440×140 mm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      440,
+      140
+     ],
+     "rear": [
+      440,
+      140
+     ]
+    }
    },
    "scripts": [
     "hanzi",
@@ -411,7 +438,9 @@
     "wp-cn"
    ],
    "certainty": "yüksek",
-   "region_code": "seride"
+   "region_code": "seride",
+   "region_code_certainty": "orta",
+   "serial_format": "沪A·12345"
   },
   "HK": {
    "name_tr": "Hong Kong",
@@ -492,7 +521,9 @@
     "wp-hk"
    ],
    "certainty": "orta",
-   "region_code": "yok"
+   "region_code": "yok",
+   "region_code_certainty": "yüksek",
+   "serial_format": "AB 1234"
   },
   "SG": {
    "name_tr": "Singapur",
@@ -576,7 +607,9 @@
     "wp-sg"
    ],
    "certainty": "yüksek",
-   "region_code": "yok"
+   "region_code": "yok",
+   "region_code_certainty": "orta",
+   "serial_format": "SGP 1234 A"
   },
   "DE": {
    "name_tr": "Almanya",
@@ -651,7 +684,9 @@
     "wp-de"
    ],
    "certainty": "yüksek",
-   "notes_tr": "Plaka sonundaki E harfi elektrikli aracı gösterir; zemin rengi değişmez. Alan kodu plakanın başındadır."
+   "notes_tr": "Plaka sonundaki E harfi elektrikli aracı gösterir; zemin rengi değişmez. Alan kodu plakanın başındadır.",
+   "region_code_certainty": "orta",
+   "serial_format": "B MW 1234"
   },
   "FR": {
    "name_tr": "Fransa",
@@ -787,7 +822,9 @@
     "status": "usually",
     "text": "00",
     "note_tr": "2009 sonrası plakalarda sağda mavi şerit: departman numarası ve bölge sembolü. Kaynak görselinde numara yer tutucusu olarak 00 kullanılır. Geçici plakalarda şerit son kullanma tarihini gösterir."
-   }
+   },
+   "region_code_certainty": "orta",
+   "serial_format": "AA-123-AA"
   },
   "IT": {
    "name_tr": "İtalya",
@@ -881,12 +918,15 @@
     "kind": "il_kodu",
     "color": "mavi",
     "status": "usually",
-    "note_tr": "Sağdaki mavi şeritte isteğe bağlı il kodu ve ilk tescil yılı."
+    "note_tr": "Sağdaki mavi şeritte isteğe bağlı il kodu (ör. RM = Roma) ve ilk tescil yılı.",
+    "text": "RM"
    },
    "evidence": [
     "it-001"
    ],
-   "notes_tr": "Sol mavi AB şeridi ve sağ mavi şerit birlikte görülür."
+   "notes_tr": "Sol mavi AB şeridi ve sağ mavi şerit birlikte görülür.",
+   "region_code_certainty": "orta",
+   "serial_format": "AB 123 CD"
   },
   "ES": {
    "name_tr": "İspanya",
@@ -950,7 +990,17 @@
     "front": "uzun",
     "rear": "uzun",
     "note_tr": "500×110 mm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      500,
+      110
+     ],
+     "rear": [
+      500,
+      110
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -964,7 +1014,18 @@
    "notes_tr": "2000'den beri 1234 ABC biçimi; coğrafi bağlantı yoktur.",
    "evidence": [
     "es-001"
-   ]
+   ],
+   "region_code_certainty": "yüksek",
+   "region_code_status": "usually",
+   "region_code_note_tr": "2000'den beri bölge kodu yoktur.",
+   "region_code_variants": [
+    {
+     "value": "seride",
+     "status": "sometimes",
+     "note_tr": "2000 öncesi plakalarda il kodu seri başındaydı; bu plakalar hâlâ geçerli."
+    }
+   ],
+   "serial_format": "1234 ABC"
   },
   "NL": {
    "name_tr": "Hollanda",
@@ -1060,7 +1121,10 @@
     "wp-nl"
    ],
    "certainty": "yüksek",
-   "notes_tr": "Ön ve arka plaka sarıdır; AB'de bu ayrımı yapan ülkelerden biridir."
+   "notes_tr": "Ön ve arka plaka sarıdır; AB'de bu ayrımı yapan ülkelerden biridir.",
+   "region_code_certainty": "orta",
+   "serial_format": "AB-123-C",
+   "serial_format_note_tr": "A-001-AA, 00-AAA-1, 9-XXX-99 gibi başka düzenler de var."
   },
   "BE": {
    "name_tr": "Belçika",
@@ -1142,7 +1206,9 @@
    "notes_tr": "Kırmızı yazı AB içinde benzersizdir. Arka plaka devlet, ön plaka araç sahibi tarafından üretilir.",
    "evidence": [
     "be-001"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "1-AAA-345"
   },
   "AT": {
    "name_tr": "Avusturya",
@@ -1278,7 +1344,9 @@
     ],
     "status": "always",
     "note_tr": "Plakanın üst ve alt kenarında kırmızı-beyaz-kırmızı şeritler (Avusturya ulusal renkleri)."
-   }
+   },
+   "region_code_certainty": "orta",
+   "serial_format": "S 123 AB"
   },
   "CH": {
    "name_tr": "İsviçre",
@@ -1360,7 +1428,9 @@
    "notes_tr": "İki harfli kanton kodu plakanın başındadır; AB şeridi yoktur. Arka plaka İsviçre ve kanton armalarını taşır; uzun veya yüksek biçimde olabilir. Numara araca değil sahibine verilir.",
    "evidence": [
     "ch-002"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "ZH 123456"
   },
   "PL": {
    "name_tr": "Polonya",
@@ -1453,7 +1523,9 @@
    "notes_tr": "Bölge kodu plakanın başındadır.",
    "evidence": [
     "pl-001"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "PZ 7Y934"
   },
   "CZ": {
    "name_tr": "Çekya",
@@ -1528,7 +1600,9 @@
     "wp-cz"
    ],
    "certainty": "yüksek",
-   "notes_tr": "EL ile başlayan plakalar elektrikli araçlara aittir; renk değişmez."
+   "notes_tr": "EL ile başlayan plakalar elektrikli araçlara aittir; renk değişmez.",
+   "region_code_certainty": "yüksek",
+   "serial_format": "1A2 3456"
   },
   "HU": {
    "name_tr": "Macaristan",
@@ -1627,7 +1701,9 @@
    "notes_tr": "2022'den beri dört harf + arma + üç sayı; coğrafi bağlantı yoktur.",
    "evidence": [
     "hu-003"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "AA AB-123"
   },
   "RO": {
    "name_tr": "Romanya",
@@ -1717,7 +1793,9 @@
    "notes_tr": "İl kodu plakanın başındadır.",
    "evidence": [
     "ro-001"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "AB 123 CDE"
   },
   "GR": {
    "name_tr": "Yunanistan",
@@ -1813,7 +1891,9 @@
    "notes_tr": "Harfler Yunanca gibi görünür ama Latin alfabesindendir (Α Β Ε Ζ Η Ι Κ Μ Ν Ο Ρ Τ Υ Χ). AB şeridi 2004'ten beri kullanılır; 2003 öncesi taksi plakalarında harfler kırmızıydı.",
    "evidence": [
     "gr-007"
-   ]
+   ],
+   "region_code_certainty": "yüksek",
+   "serial_format": "ABC-1234"
   },
   "PT": {
    "name_tr": "Portekiz",
@@ -1907,7 +1987,9 @@
    "notes_tr": "Coğrafi bağlantı yoktur; 2020'den beri AA-00-AA biçimi.",
    "evidence": [
     "pt-001"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "AA-00-AA"
   },
   "SE": {
    "name_tr": "İsveç",
@@ -1995,7 +2077,10 @@
    "notes_tr": "Son rakam vergi ayını gösterir. Kuzey Amerika tipi kısa plakalar da görülebilir.",
    "evidence": [
     "se-007"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "ABC 12A",
+   "serial_format_note_tr": "ABC 123 düzeni de var."
   },
   "FI": {
    "name_tr": "Finlandiya",
@@ -2136,7 +2221,9 @@
    "notes_tr": "1989'dan beri coğrafi bağlantı yoktur; Åland kendi plaka tipini kullanır. Standart plaka iki veya üç harf ile en çok üç rakamdan oluşur (ör. ABC-123); harf ve rakam arasında tire vardır.",
    "evidence": [
     "fi-007"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "ABC-123"
   },
   "DK": {
    "name_tr": "Danimarka",
@@ -2233,7 +2320,9 @@
    "notes_tr": "Coğrafi bağlantı yoktur. Kaynak sayfada kırmızı çerçeve bilgisi doğrulanamadı.",
    "evidence": [
     "dk-007"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "AB 12 345"
   },
   "IE": {
    "name_tr": "İrlanda",
@@ -2317,7 +2406,10 @@
    "notes_tr": "İl/şehir kodu plakanın ortasındaki harf grubudur (ör. 123-WD-12345).",
    "evidence": [
     "ie-002"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "241-D-12345",
+   "serial_format_note_tr": "123-AB-12345 düzeni de var."
   },
   "NO": {
    "name_tr": "Norveç",
@@ -2402,7 +2494,9 @@
    "notes_tr": "Elektrikli araçlar EL, EK, EV gibi harflerle başlar; renk değişmez.",
    "evidence": [
     "no-007"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "AB 12345"
   },
   "RU": {
    "name_tr": "Rusya",
@@ -2453,7 +2547,17 @@
     "front": "uzun",
     "rear": "uzun",
     "note_tr": "520×112 mm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      520,
+      112
+     ],
+     "rear": [
+      520,
+      112
+     ]
+    }
    },
    "scripts": [
     "kiril"
@@ -2503,7 +2607,9 @@
    "evidence": [
     "ru-001"
    ],
-   "latin_like_scripts": true
+   "latin_like_scripts": true,
+   "region_code_certainty": "yüksek",
+   "serial_format": "А123ВС 77"
   },
   "UA": {
    "name_tr": "Ukrayna",
@@ -2586,7 +2692,9 @@
    "evidence": [
     "ua-001"
    ],
-   "latin_like_scripts": true
+   "latin_like_scripts": true,
+   "region_code_certainty": "yüksek",
+   "serial_format": "АА 1234 ВС"
   },
   "TR": {
    "name_tr": "Türkiye",
@@ -2673,7 +2781,9 @@
    "notes_tr": "İlk iki rakam ili gösterir (ör. 34 İstanbul). Plakalar yetkili özel atölyelerde üretilir; standart yazı tipi yoktur.",
    "evidence": [
     "tr-003"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "34 ABC 123"
   },
   "GB": {
    "name_tr": "Birleşik Krallık",
@@ -2725,14 +2835,25 @@
     "kind": "bayrak",
     "status": "sometimes",
     "note_tr": "Sol şeritte isteğe bağlı UK kodu ve bayrak.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "label": "UK"
    },
    "region_code": "seride",
    "shape": {
     "front": "uzun",
     "rear": "uzun",
     "note_tr": "Ön 520×111 mm; arka aynı boyut veya iki satırlı 285×203 mm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      520,
+      111
+     ],
+     "rear": [
+      520,
+      111
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -2765,7 +2886,9 @@
    "certainty": "yüksek",
    "evidence": [
     "gb-002"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "AB12 CDE"
   },
   "AR": {
    "name_tr": "Arjantin",
@@ -2825,7 +2948,17 @@
     "front": "orta",
     "rear": "orta",
     "note_tr": "400×130 mm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      400,
+      130
+     ],
+     "rear": [
+      400,
+      130
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -2847,7 +2980,9 @@
    "notes_tr": "2016'dan beri AB 123 CD biçimi.",
    "evidence": [
     "ar-001"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "AB 123 CD"
   },
   "BR": {
    "name_tr": "Brezilya",
@@ -2907,7 +3042,17 @@
     "front": "orta",
     "rear": "orta",
     "note_tr": "400×130 mm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      400,
+      130
+     ],
+     "rear": [
+      400,
+      130
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -2952,7 +3097,9 @@
     "wp-br"
    ],
    "certainty": "yüksek",
-   "notes_tr": "Plakalar eyaletlerce verilir ama ülke çapında standarttır. ABC1234 biçimi."
+   "notes_tr": "Plakalar eyaletlerce verilir ama ülke çapında standarttır. ABC1234 biçimi.",
+   "region_code_certainty": "orta",
+   "serial_format": "ABC1234"
   },
   "CL": {
    "name_tr": "Şili",
@@ -3002,7 +3149,17 @@
     "front": "orta",
     "rear": "orta",
     "certainty": "yüksek",
-    "note_tr": "360×130 mm."
+    "note_tr": "360×130 mm.",
+    "dims": {
+     "front": [
+      360,
+      130
+     ],
+     "rear": [
+      360,
+      130
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -3083,7 +3240,9 @@
    "notes_tr": "2007'den beri dört harf + iki rakam (BB·BB·10). Renkler araç sınıfına göre değişir; özel araçta beyaz zemin, siyah yazı.",
    "evidence": [
     "cl-003"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "ABCD-12"
   },
   "CO": {
    "name_tr": "Kolombiya",
@@ -3121,15 +3280,16 @@
    "region_label": {
     "where": "alt",
     "status": "always",
-    "note_tr": "Plakanın altında tescil edildiği şehir veya departman.",
-    "certainty": "yüksek"
+    "note_tr": "Plakanın altında tescil edildiği şehir veya departman (ör. BOGOTA D.C.).",
+    "certainty": "yüksek",
+    "text": "BOGOTA D.C."
    },
    "emblem": {
     "kind": "yok",
     "status": "always",
     "certainty": "orta"
    },
-   "region_code": "yok",
+   "region_code": "seride",
    "shape": {
     "front": "bilinmiyor",
     "rear": "bilinmiyor",
@@ -3159,7 +3319,10 @@
    "notes_tr": "ABC-123 biçimi; ön ve arka plaka zorunludur.",
    "evidence": [
     "co-001"
-   ]
+   ],
+   "region_code_certainty": "yüksek",
+   "region_code_note_tr": "İlk harf tescil bölgesini gösterir; il veya şehir adı plakanın altında yazılıdır.",
+   "serial_format": "ABC 123"
   },
   "EC": {
    "name_tr": "Ekvador",
@@ -3222,7 +3385,17 @@
       "uzun"
      ]
     },
-    "alt_note_tr": "Gözlem kaydı ec-001 kısa ve uzun plakaların bir arada görüldüğünü bildiriyor."
+    "alt_note_tr": "Gözlem kaydı ec-001 kısa ve uzun plakaların bir arada görüldüğünü bildiriyor.",
+    "dims": {
+     "front": [
+      404,
+      154
+     ],
+     "rear": [
+      404,
+      154
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -3247,7 +3420,9 @@
    "evidence": [
     "ec-001",
     "ec-002"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "ABC-1234"
   },
   "PE": {
    "name_tr": "Peru",
@@ -3293,7 +3468,10 @@
     "kind": "bayrak",
     "status": "always",
     "note_tr": "Sol üst köşede Peru bayrağı (armasız).",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "places": [
+     "ust_sol"
+    ]
    },
    "region_code": "seride",
    "shape": {
@@ -3346,7 +3524,9 @@
    "notes_tr": "Taksiler plaka karakterlerini araç yanlarında da büyük bir çıkartmayla taşır. 2010 serisinde ilk karakter bölgeyi veya ili gösterir; plaka 150×300 mm alüminyumdur ve zemininde dalga deseni ile gizli mühür vardır.",
    "evidence": [
     "pe-001"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "ABC-123"
   },
   "BO": {
    "name_tr": "Bolivya",
@@ -3393,14 +3573,27 @@
     "kind": "bayrak",
     "status": "sometimes",
     "note_tr": "Üst soldaki kutuda Bolivya bayrağı; birçok güncel plakada görülmez.",
-    "certainty": "orta"
+    "certainty": "orta",
+    "places": [
+     "ust_sol"
+    ]
    },
-   "region_code": "yok",
+   "region_code": "etiket",
    "shape": {
     "front": "kısa",
     "rear": "kısa",
     "note_tr": "300×152 mm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      300,
+      152
+     ],
+     "rear": [
+      300,
+      152
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -3427,7 +3620,10 @@
    "notes_tr": "1234ABC biçimi; Mercosur biçimi yalnız uluslararası taşıma için planlanmıştır.",
    "evidence": [
     "bo-001"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "region_code_note_tr": "Üstteki küçük kutuda departman harfi.",
+   "serial_format": "1234ABC"
   },
   "UY": {
    "name_tr": "Uruguay",
@@ -3487,7 +3683,17 @@
     "front": "orta",
     "rear": "orta",
     "note_tr": "400×130 mm (15,75×5,12 inç).",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      400,
+      130
+     ],
+     "rear": [
+      400,
+      130
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -3530,7 +3736,9 @@
    "notes_tr": "ABC 1234 biçimi. 2016 Mercosur standardı: beyaz zemin, siyah karakterler ve çerçeve, üstte mavi bantta ülke adı, bayrak ve Mercosur simgesi; FE-Schrift yazı tipi. 2016 öncesi seride özel plakaların neredeyse tümünde URUGUAY yazısı bulunurdu; harf ve çerçeve rengi araç sınıfına göre değişirdi.",
    "evidence": [
     "uy-002"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "ABC 1234"
   },
   "MX": {
    "name_tr": "Meksika",
@@ -3595,7 +3803,9 @@
     "wp-mx"
    ],
    "certainty": "orta",
-   "notes_tr": "Numaralandırma ulusaldır; seri numaraları eyaletler arasında tekrarlanmaz."
+   "notes_tr": "Numaralandırma ulusaldır; seri numaraları eyaletler arasında tekrarlanmaz.",
+   "region_code_certainty": "orta",
+   "serial_format": "ABC-123-A"
   },
   "GT": {
    "name_tr": "Guatemala",
@@ -3645,7 +3855,17 @@
     "front": "kısa",
     "rear": "kısa",
     "note_tr": "300×152 mm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      300,
+      152
+     ],
+     "rear": [
+      300,
+      152
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -3673,7 +3893,11 @@
     "status": "usually",
     "certainty": "orta",
     "note_tr": "Kaynak sayfanın infobox'ında slogan olarak veriliyor; plakadaki yeri belirtilmemiştir."
-   }
+   },
+   "region_code_certainty": "yüksek",
+   "serial_format": "P123ABC",
+   "serial_prefix": "P",
+   "serial_format_note_tr": "Baştaki harf araç sınıfını gösterir (P: binek, C: ticari)."
   },
   "TH": {
    "name_tr": "Tayland",
@@ -3799,7 +4023,10 @@
     "wp-th"
    ],
    "certainty": "yüksek",
-   "notes_tr": "Biçim: iki Tay harfi + dörde kadar rakam; Bangkok'ta 2012'den beri başa rakam eklenebilir."
+   "notes_tr": "Biçim: iki Tay harfi + dörde kadar rakam; Bangkok'ta 2012'den beri başa rakam eklenebilir.",
+   "region_code_certainty": "orta",
+   "serial_format": "กข 1234",
+   "serial_format_note_tr": "Bangkok'ta başa rakam eklenebilir."
   },
   "KH": {
    "name_tr": "Kamboçya",
@@ -3857,7 +4084,17 @@
       "kısa"
      ]
     },
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      500,
+      140
+     ],
+     "rear": [
+      520,
+      160
+     ]
+    }
    },
    "scripts": [
     "khmer",
@@ -3896,7 +4133,9 @@
     "wp-kh"
    ],
    "certainty": "orta",
-   "notes_tr": "Biçim: sınıf numarası + 1–2 Latin harfi + dört rakam."
+   "notes_tr": "Biçim: sınıf numarası + 1–2 Latin harfi + dört rakam.",
+   "region_code_certainty": "orta",
+   "serial_format": "2D-0888"
   },
   "MY": {
    "name_tr": "Malezya",
@@ -4010,7 +4249,9 @@
    "notes_tr": "İlk harf(ler) eyaleti gösterir. Standart yazı tipi yoktur; FE-Schrift ve Charles Wright sık görülür. Özel, ticari ve endüstriyel araçların tümü beyaz yazı, siyah zemindir; taksi, galeri ve diplomatik plakalar ayrıdır. Ölçüler sıkı uygulanmaz; iki satırlı plakalar da görülür.",
    "evidence": [
     "my-001"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "WXY 1234"
   },
   "ID": {
    "name_tr": "Endonezya",
@@ -4074,7 +4315,17 @@
     "front": "orta",
     "rear": "orta",
     "note_tr": "460×135 mm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      460,
+      135
+     ],
+     "rear": [
+      460,
+      135
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -4110,7 +4361,9 @@
    "notes_tr": "Biçim: bölge harf(ler)i + rakam + harf(ler). Plakanın altında küçük rakamlarla geçerlilik ayı/yılı yazar.",
    "evidence": [
     "id-002"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "B 1234 XYZ"
   },
   "PH": {
    "name_tr": "Filipinler",
@@ -4160,7 +4413,17 @@
     "front": "orta",
     "rear": "orta",
     "note_tr": "390×140 mm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      390,
+      140
+     ],
+     "rear": [
+      390,
+      140
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -4204,7 +4467,9 @@
     "wp-ph"
    ],
    "certainty": "yüksek",
-   "notes_tr": "ABC 1234 biçimi; ilk harf bölgeyi gösterir. 2018'den beri plakada ayrı bölge kodu yazmaz."
+   "notes_tr": "ABC 1234 biçimi; ilk harf bölgeyi gösterir. 2018'den beri plakada ayrı bölge kodu yazmaz.",
+   "region_code_certainty": "orta",
+   "serial_format": "ABC 1234"
   },
   "IN": {
    "name_tr": "Hindistan",
@@ -4253,8 +4518,18 @@
    "shape": {
     "front": "uzun",
     "rear": "uzun",
-    "note_tr": "Binek araç 500×120 mm.",
-    "certainty": "yüksek"
+    "note_tr": "Hafif motorlu araç (LMV) 500×120 mm; orta ve ağır ticari araçlar 340×200 mm; iki tekerlekli arka plaka 200×100 mm.",
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      500,
+      120
+     ],
+     "rear": [
+      500,
+      120
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -4315,7 +4590,9 @@
    "notes_tr": "Biçim: eyalet kodu + RTO numarası + harf(ler) + rakam. Ön ve arka plaka zorunludur; Latin harfleri ve Arap rakamları kullanılır.",
    "evidence": [
     "in-002"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "DL 01 AB 1234"
   },
   "LK": {
    "name_tr": "Sri Lanka",
@@ -4402,7 +4679,9 @@
    "notes_tr": "2013'ten beri üç Latin harfi + dört rakam. Ülke arması plakanın solunda, altında iki harfli il kodu (CP, EP, NC, NP, NW, SG, SP, UP, WP) bulunur. Uluslararası araç kodu CL'dir (ISO ülke kodu LK değil). 1956 sonrası plakalarda Sinhala \"Sri\" harfi kullanıldı.",
    "evidence": [
     "lk-001"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "ABC 1234"
   },
   "MN": {
    "name_tr": "Moğolistan",
@@ -4473,7 +4752,9 @@
     "status": "usually",
     "certainty": "orta",
     "note_tr": "Rakamlar ile harfler arasında oval içinde MNG kodu."
-   }
+   },
+   "region_code_certainty": "yüksek",
+   "serial_format": "1234 УБА"
   },
   "AU": {
    "name_tr": "Avustralya",
@@ -4587,7 +4868,17 @@
     "front": "orta",
     "rear": "orta",
     "note_tr": "Standart Avustralya ölçüsü 372×134 mm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      372,
+      134
+     ],
+     "rear": [
+      372,
+      134
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -4605,7 +4896,10 @@
     "wp-au"
    ],
    "certainty": "orta",
-   "notes_tr": "Plakalar eyalet ve bölgelerce verilir. Ön plaka zorunluluğu kaynak sayfada belirtilmemiştir. Eyalet adı veya sloganı çoğu plakada altta kabartma, Batı Avustralya plakalarında üstte baskı olarak yer alır."
+   "notes_tr": "Plakalar eyalet ve bölgelerce verilir. Ön plaka zorunluluğu kaynak sayfada belirtilmemiştir. Eyalet adı veya sloganı çoğu plakada altta kabartma, Batı Avustralya plakalarında üstte baskı olarak yer alır.",
+   "region_code_certainty": "orta",
+   "serial_format": "ABC-123",
+   "serial_format_note_tr": "Eyalete göre değişir; örnek Victoria düzeni."
   },
   "CA": {
    "name_tr": "Kanada",
@@ -4670,7 +4964,10 @@
     "wp-ca"
    ],
    "certainty": "orta",
-   "notes_tr": "Yalnız Britanya Kolumbiyası, Manitoba ve Ontario ön plaka zorunluluğu ister; diğer bölgelerde ön plaka yoktur. I, O, Q ve U harfleri genellikle kullanılmaz."
+   "notes_tr": "Yalnız Britanya Kolumbiyası, Manitoba ve Ontario ön plaka zorunluluğu ister; diğer bölgelerde ön plaka yoktur. I, O, Q ve U harfleri genellikle kullanılmaz.",
+   "region_code_certainty": "orta",
+   "serial_format": "ABC-123",
+   "serial_format_note_tr": "Eyalete göre değişir; örnek Alberta düzeni."
   },
   "KE": {
    "name_tr": "Kenya",
@@ -4701,9 +4998,11 @@
     "certainty": "orta"
    },
    "country_label": {
-    "where": "yok",
-    "status": "always",
-    "certainty": "orta"
+    "where": "sol",
+    "status": "usually",
+    "text": "KENYA",
+    "certainty": "orta",
+    "note_tr": "Yeni seride bayrağın yanında dikey KENYA yazısı (Wikipedia bilgi kutusu görseli)."
    },
    "region_label": {
     "where": "yok",
@@ -4714,7 +5013,8 @@
     "kind": "bayrak",
     "status": "sometimes",
     "note_tr": "Ağustos 2022'de tanıtılan yeni plakalarda Kenya bayrağı, hologram ve FE-Schrift yazı tipi bulunur.",
-    "certainty": "orta"
+    "certainty": "orta",
+    "label": "KENYA"
    },
    "region_code": "yok",
    "shape": {
@@ -4772,7 +5072,9 @@
    "notes_tr": "Biçim LLL NNNL; 2020–2026 arası KD serisi, Ağustos 2026’dan beri KE serisi. Ağustos 2022’de tanıtılan plakalarda mikroçip, FE-Schrift yazı tipi, Kenya bayrağı, hologram ve filigran vardır. Motosikletler KMCA, ağır iş makineleri KHMA, üç tekerlekli araçlar KTWC serisini kullanır.",
    "evidence": [
     "ke-002"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "KDA 123A"
   },
   "NZ": {
    "name_tr": "Yeni Zelanda",
@@ -4822,7 +5124,17 @@
     "front": "orta",
     "rear": "orta",
     "note_tr": "360×124 mm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      360,
+      124
+     ],
+     "rear": [
+      360,
+      124
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -4851,7 +5163,9 @@
    "notes_tr": "En çok altı karakter. Motosiklet, moped, traktör ve römorkta yalnız arka plaka zorunludur; diğer araçlarda ön ve arka plaka gerekir.",
    "evidence": [
     "nz-002"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "ABC-123"
   },
   "US": {
    "name_tr": "ABD",
@@ -4919,7 +5233,10 @@
    "notes_tr": "Seri biçimi eyalete göre değişir (ABC-123, 123-ABC, ABC-1234 vb.). Ön plaka zorunluluğu eyalete bağlıdır (Haziran 2026 itibarıyla): ön ve arka plaka zorunlu 24 bölge (ABD Virjin Adaları, Amerikan Samoası, Kaliforniya, Kolorado, Konektikut, Columbia Bölgesi, Guam, Hawaii, Illinois, Iowa, Maine, Maryland, Minnesota, New Hampshire, New Jersey, New York, Kuzey Dakota, Kuzey Mariana Adaları, Oregon, Teksas, Vermont, Virginia, Washington, Wisconsin); yalnız arka plaka 23 bölge (Alabama, Alaska, Arizona, Arkansas, Delaware, Florida, Georgia, Indiana, Kansas, Kentucky, Louisiana, Michigan, Mississippi, New Mexico, Kuzey Karolina, Ohio, Oklahoma, Pensilvanya, Porto Riko, Güney Karolina, Tennessee, Utah, Batı Virginia); çoğu araçta ön ve arka 9 bölge (Idaho, Massachusetts, Missouri, Montana, Nebraska, Nevada, Rhode Island, Güney Dakota, Wyoming).",
    "evidence": [
     "us-007"
-   ]
+   ],
+   "region_code_certainty": "orta",
+   "serial_format": "ABC-1234",
+   "serial_format_note_tr": "Eyalete göre değişir; örnek düzen."
   },
   "ZA": {
    "name_tr": "Güney Afrika",
@@ -4931,7 +5248,19 @@
       "bg": "beyaz",
       "fg": "siyah",
       "status": "sometimes",
-      "note_tr": "Eyalete göre değişir: siyah/beyaz, mavi/beyaz, yeşil/beyaz veya grafik zemin."
+      "note_tr": "Batı Kap, Mpumalanga ve Limpopo: siyah yazı; Doğu Kap, Free State ve North West: grafik zemin üzerinde siyah yazı."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "mavi",
+      "status": "sometimes",
+      "note_tr": "Gauteng ve KwaZulu-Natal: mavi yazı."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "yeşil",
+      "status": "sometimes",
+      "note_tr": "Northern Cape: yeşil yazı."
      }
     ],
     "rear": [
@@ -4939,11 +5268,23 @@
       "bg": "beyaz",
       "fg": "siyah",
       "status": "sometimes",
-      "note_tr": "Eyalete göre değişir."
+      "note_tr": "Batı Kap, Mpumalanga ve Limpopo: siyah yazı; Doğu Kap, Free State ve North West: grafik zemin üzerinde siyah yazı."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "mavi",
+      "status": "sometimes",
+      "note_tr": "Gauteng ve KwaZulu-Natal: mavi yazı."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "yeşil",
+      "status": "sometimes",
+      "note_tr": "Northern Cape: yeşil yazı."
      }
     ],
     "exhaustive": false,
-    "note_tr": "Her eyaletin kendi renk şeması ve grafikleri vardır.",
+    "note_tr": "Her eyaletin kendi renk şeması ve grafikleri vardır; Batı Kap'ta sarı zemin hâlâ yasaldır.",
     "certainty": "orta"
    },
    "front_required": "always",
@@ -4968,7 +5309,7 @@
     "status": "always",
     "certainty": "orta"
    },
-   "region_code": "yok",
+   "region_code": "etiket",
    "shape": {
     "front": "uzun",
     "rear": "uzun",
@@ -4981,7 +5322,17 @@
       "orta"
      ]
     },
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      520,
+      113
+     ],
+     "rear": [
+      520,
+      113
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -5030,7 +5381,11 @@
    "notes_tr": "Özel araçlarda ünlü harfler kullanılmaz. Batı Kap ve KwaZulu-Natal'de ilk harfler kasabayı gösterebiliyordu.",
    "evidence": [
     "za-012"
-   ]
+   ],
+   "region_code_certainty": "yüksek",
+   "region_code_note_tr": "Eyalet kodu seri sonunda ayrı bir grup (GP, WP, ZN, MP, EC, L, NC, FS, NW).",
+   "serial_format": "ABC 123",
+   "serial_format_note_tr": "Eyalet kodu ayrıca yazılır."
   },
   "VN": {
    "name_tr": "Vietnam",
@@ -5111,7 +5466,9 @@
     "wp-vn"
    ],
    "certainty": "orta",
-   "notes_tr": "Biçim: iki rakam (il) + harf + rakam. ASEAN kuralı gereği 2012'de VN mavi şeridi planlandı ancak hiç uygulanmadı."
+   "notes_tr": "Biçim: iki rakam (il) + harf + rakam. ASEAN kuralı gereği 2012'de VN mavi şeridi planlandı ancak hiç uygulanmadı.",
+   "region_code_certainty": "orta",
+   "serial_format": "30A-123.45"
   },
   "LA": {
    "name_tr": "Laos",
@@ -5172,7 +5529,9 @@
     "wp-la"
    ],
    "certainty": "orta",
-   "notes_tr": "Biçim: iki harf + dört rakam; ilk harf araç sınıfını gösterir."
+   "notes_tr": "Biçim: iki harf + dört rakam; ilk harf araç sınıfını gösterir.",
+   "region_code_certainty": "orta",
+   "serial_format": "AA 1234"
   },
   "MM": {
    "name_tr": "Myanmar",
@@ -5211,19 +5570,30 @@
     "where": "ust",
     "status": "always",
     "note_tr": "Üstte üç harfli bölge kodu ve ilçe numarası; altta aracın marka ve modeli yazılıdır.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "text": "YGN"
    },
    "emblem": {
     "kind": "yok",
     "status": "always",
     "certainty": "orta"
    },
-   "region_code": "yok",
+   "region_code": "etiket",
    "shape": {
     "front": "orta",
     "rear": "orta",
     "note_tr": "358×162 mm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      358,
+      162
+     ],
+     "rear": [
+      358,
+      162
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -5255,7 +5625,10 @@
     "wp-mm"
    ],
    "certainty": "orta",
-   "notes_tr": "Temmuz 2021'de yeni biçim getirildi; 2013'ten beri Latin harfleri kullanılır."
+   "notes_tr": "Temmuz 2021'de yeni biçim getirildi; 2013'ten beri Latin harfleri kullanılır.",
+   "region_code_certainty": "yüksek",
+   "region_code_note_tr": "Üstte üç harfli bölge kodu (ör. YGN) ve ilçe numarası.",
+   "serial_format": "3G-7224"
   },
   "BN": {
    "name_tr": "Brunei",
@@ -5325,7 +5698,9 @@
     "wp-bn"
    ],
    "certainty": "orta",
-   "notes_tr": "Biçim: bir veya daha fazla harf + dörde kadar rakam (ör. BB 1234)."
+   "notes_tr": "Biçim: bir veya daha fazla harf + dörde kadar rakam (ör. BB 1234).",
+   "region_code_certainty": "orta",
+   "serial_format": "BB 1234"
   },
   "KP": {
    "name_tr": "Kuzey Kore",
@@ -5374,7 +5749,8 @@
     "wp-kp"
    ],
    "certainty": "düşük",
-   "notes_tr": "Sistem kabaca Japon sistemine benzer; sayısal ön ek araç sınıfını gösterir. Detaylar kaynak sayfada yetersizdir."
+   "notes_tr": "Sistem kabaca Japon sistemine benzer; sayısal ön ek araç sınıfını gösterir. Detaylar kaynak sayfada yetersizdir.",
+   "region_code_certainty": "düşük"
   },
   "TL": {
    "name_tr": "Doğu Timor",
@@ -5424,7 +5800,17 @@
     "front": "orta",
     "rear": "orta",
     "note_tr": "372×134 mm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      372,
+      134
+     ],
+     "rear": [
+      372,
+      134
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -5441,7 +5827,9 @@
     "status": "usually",
     "note_tr": "Plakada TL veya TLS harfleri bulunur."
    },
-   "notes_tr": "Beş rakam; Avustralya damgaları kullanılır. Biçim 2002'den beri geçerlidir."
+   "notes_tr": "Beş rakam; Avustralya damgaları kullanılır. Biçim 2002'den beri geçerlidir.",
+   "region_code_certainty": "orta",
+   "serial_format": "12345"
   },
   "IL": {
    "name_tr": "İsrail",
@@ -5542,7 +5930,9 @@
     "wp-il"
    ],
    "certainty": "yüksek",
-   "notes_tr": "Temmuz 2017'den beri sekiz rakam (XXX-XX-XXX). Reflektörlü sarı zemin, kabartma siyah rakamlar. Motosiklet plakaları 165×175 mm ve iki satırlıdır."
+   "notes_tr": "Temmuz 2017'den beri sekiz rakam (XXX-XX-XXX). Reflektörlü sarı zemin, kabartma siyah rakamlar. Motosiklet plakaları 165×175 mm ve iki satırlıdır.",
+   "region_code_certainty": "orta",
+   "serial_format": "123-45-678"
   },
   "DZ": {
    "name_tr": "Cezayir",
@@ -5603,7 +5993,9 @@
     "wp-dz"
    ],
    "certainty": "yüksek",
-   "notes_tr": "Plaka yalnızca rakamlardan oluşur: 5 rakam seri, 3 rakam araç sınıfı + üretim yılı, 2 rakam vilayet (ör. 02639-126-09). İlk rakam araç sınıfını verir (1 özel, 2 kamyon, 3 ticari, 4 otobüs, 5 çekici, 6 diğer traktörler, 7 özel araçlar, 8 römork, 9 motosiklet). Fransız plakalarıyla aynı yazı tipi ve ölçü kullanılır."
+   "notes_tr": "Plaka yalnızca rakamlardan oluşur: 5 rakam seri, 3 rakam araç sınıfı + üretim yılı, 2 rakam vilayet (ör. 02639-126-09). İlk rakam araç sınıfını verir (1 özel, 2 kamyon, 3 ticari, 4 otobüs, 5 çekici, 6 diğer traktörler, 7 özel araçlar, 8 römork, 9 motosiklet). Fransız plakalarıyla aynı yazı tipi ve ölçü kullanılır.",
+   "region_code_certainty": "orta",
+   "serial_format": "02639-126-09"
   },
   "NG": {
    "name_tr": "Nijerya",
@@ -5616,6 +6008,12 @@
       "fg": "mavi",
       "status": "usually",
       "note_tr": "Zemin beyaz, karakterler mavi."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "sometimes",
+      "note_tr": "Wikipedia bilgi kutusu \"siyah yazı\" diyor; mavi yazılı plakalar da görülür."
      }
     ],
     "rear": [
@@ -5624,10 +6022,16 @@
       "fg": "mavi",
       "status": "usually",
       "note_tr": "Zemin beyaz, karakterler mavi."
+     },
+     {
+      "bg": "beyaz",
+      "fg": "siyah",
+      "status": "sometimes",
+      "note_tr": "Wikipedia bilgi kutusu \"siyah yazı\" diyor; mavi yazılı plakalar da görülür."
      }
     ],
     "exhaustive": true,
-    "note_tr": "Kaynak sayfa bu bilgiyi kaynak gerektirir olarak işaretliyor.",
+    "note_tr": "Zemin beyaz; yazı rengi için kaynaklar çelişiyor (mavi ya da siyah).",
     "certainty": "orta"
    },
    "front_required": "always",
@@ -5652,14 +6056,27 @@
     "kind": "arma",
     "status": "usually",
     "note_tr": "Sol üst köşede Nijerya bayrağı veya ulusal arması.",
-    "certainty": "orta"
+    "certainty": "orta",
+    "places": [
+     "ust_sol"
+    ]
    },
    "region_code": "seride",
    "shape": {
     "front": "kısa",
     "rear": "kısa",
     "note_tr": "Kuzey Amerika standardı 300×152 mm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      300,
+      152
+     ],
+     "rear": [
+      300,
+      152
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -5692,12 +6109,14 @@
    "certainty": "orta",
    "notes_tr": "Biçim: ABC-123DE; ilk üç harf yerel yönetim bölgesini (LGA) gösterir. Zemininde Nijerya haritası silueti vardır. Nijerya, Liberya ve Somali Kuzey Amerika standardı ölçüyü kullanan üç Afrika ülkesinden biridir.",
    "slogan": {
-    "text": "eyalete göre değişir",
+    "text": "CENTRE OF EXCELLENCE",
     "where": "ust",
     "status": "usually",
     "certainty": "orta",
-    "note_tr": "Eyalet sloganı üstte ortada yazılır; ör. Lagos: CENTRE OF EXCELLENCE."
-   }
+    "note_tr": "Eyalet sloganı üstte ortada yazılır; örnek Lagos: CENTRE OF EXCELLENCE."
+   },
+   "region_code_certainty": "orta",
+   "serial_format": "ABC-123DE"
   },
   "TZ": {
    "name_tr": "Tanzanya",
@@ -5759,7 +6178,9 @@
     "wp-tz"
    ],
    "certainty": "orta",
-   "notes_tr": "Ana kara ve Zanzibar biraz farklı biçimler kullanır. 2006 sonrası iki düzen var: bayrak ve hologram solda, 'T' ve rakamlar sağda; ya da bayrak sol üstte, hologram sağ üstte ve karakterler ikinci satırda."
+   "notes_tr": "Ana kara ve Zanzibar biraz farklı biçimler kullanır. 2006 sonrası iki düzen var: bayrak ve hologram solda, 'T' ve rakamlar sağda; ya da bayrak sol üstte, hologram sağ üstte ve karakterler ikinci satırda.",
+   "region_code_certainty": "düşük",
+   "serial_format": "T 123ABC"
   },
   "UG": {
    "name_tr": "Uganda",
@@ -5827,7 +6248,8 @@
     "wp-ug"
    ],
    "certainty": "orta",
-   "notes_tr": "Plakanın sağ bölümünde bir seri harfi bulunur. 1 Temmuz 2023'ten itibaren araç kayıt işlemleri Ulaştırma Bakanlığına devredildi. Kaynak sayfa plakanın düzenini ayrıntılı betimlemiyor."
+   "notes_tr": "Plakanın sağ bölümünde bir seri harfi bulunur. 1 Temmuz 2023'ten itibaren araç kayıt işlemleri Ulaştırma Bakanlığına devredildi. Kaynak sayfa plakanın düzenini ayrıntılı betimlemiyor.",
+   "region_code_certainty": "düşük"
   },
   "BW": {
    "name_tr": "Botsvana",
@@ -5927,7 +6349,9 @@
     "wp-bw"
    ],
    "certainty": "yüksek",
-   "notes_tr": "Biçim: B 123 BCD; Q harfi O ile karışmaması için kullanılmaz. Diplomatik plakalar iki rakam, iki harf (CD, CC veya CT) ve üç rakamdan oluşur."
+   "notes_tr": "Biçim: B 123 BCD; Q harfi O ile karışmaması için kullanılmaz. Diplomatik plakalar iki rakam, iki harf (CD, CC veya CT) ve üç rakamdan oluşur.",
+   "region_code_certainty": "orta",
+   "serial_format": "B123BCD"
   },
   "ZW": {
    "name_tr": "Zimbabve",
@@ -5987,7 +6411,7 @@
     "note_tr": "2006 serisi bazen Zimbabve armasını gösterir.",
     "certainty": "düşük"
    },
-   "region_code": "bilinmiyor",
+   "region_code": "yok",
    "shape": {
     "front": "uzun",
     "rear": "uzun",
@@ -6018,7 +6442,10 @@
     "wp-zw"
    ],
    "certainty": "orta",
-   "notes_tr": "2006'dan beri üç harf + dört rakam ve FE-Schrift yazı tipi. Kaynak metin beyaz zeminin sarının yerini alıp almadığını açıklamıyor."
+   "notes_tr": "2006'dan beri üç harf + dört rakam ve FE-Schrift yazı tipi. Kaynak metin beyaz zeminin sarının yerini alıp almadığını açıklamıyor.",
+   "region_code_certainty": "orta",
+   "region_code_note_tr": "2006'dan beri üç harf + dört rakam; bölge kodu yoktur.",
+   "serial_format": "ABC 1234"
   },
   "GH": {
    "name_tr": "Gana",
@@ -6078,7 +6505,9 @@
     "wp-gh"
    ],
    "certainty": "orta",
-   "notes_tr": "Ocak 2009'dan beri biçim: iki harfli bölge kodu + dört rakam + iki rakamlı yıl (ör. AS 2567-12). Polis, itfaiye, ordu ve cezaevi için özel kodlar (GP, FS, GA, PS) vardır."
+   "notes_tr": "Ocak 2009'dan beri biçim: iki harfli bölge kodu + dört rakam + iki rakamlı yıl (ör. AS 2567-12). Polis, itfaiye, ordu ve cezaevi için özel kodlar (GP, FS, GA, PS) vardır.",
+   "region_code_certainty": "orta",
+   "serial_format": "AS 2567-12"
   },
   "MT": {
    "name_tr": "Malta",
@@ -6141,7 +6570,9 @@
     "wp-mt"
    ],
    "certainty": "yüksek",
-   "notes_tr": "1995'ten beri üç harf + üç rakam (ZZZ 999); FE-Schrift yazı tipi. Cumhurbaşkanı aracı plaka yerine Malta arması taşır."
+   "notes_tr": "1995'ten beri üç harf + üç rakam (ZZZ 999); FE-Schrift yazı tipi. Cumhurbaşkanı aracı plaka yerine Malta arması taşır.",
+   "region_code_certainty": "orta",
+   "serial_format": "ABC 123"
   },
   "CY": {
    "name_tr": "Kıbrıs",
@@ -6233,7 +6664,9 @@
     "wp-cy"
    ],
    "certainty": "orta",
-   "notes_tr": "Üç harf + üç rakam; 2013'ten sonra FE-Schrift. Yeni plakalarda aracın ilk kayıt ayı ve yılı da yazar. 1973–2004 arasında plakalar plastikti."
+   "notes_tr": "Üç harf + üç rakam; 2013'ten sonra FE-Schrift. Yeni plakalarda aracın ilk kayıt ayı ve yılı da yazar. 1973–2004 arasında plakalar plastikti.",
+   "region_code_certainty": "orta",
+   "serial_format": "ABC 123"
   },
   "CR": {
    "name_tr": "Kosta Rika",
@@ -6283,7 +6716,17 @@
     "front": "kısa",
     "rear": "kısa",
     "note_tr": "Metin Kuzey Amerika standardı 152×300 mm der; infobox 520×110 mm yazar (çelişkili).",
-    "certainty": "orta"
+    "certainty": "orta",
+    "dims": {
+     "front": [
+      300,
+      152
+     ],
+     "rear": [
+      300,
+      152
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -6294,7 +6737,9 @@
     "wp-cr"
    ],
    "certainty": "orta",
-   "notes_tr": "Biçim: ABC-123. Ölçü kaynak sayfada çelişkili; plaka düzeni ve şerit bilgisi verilmemiştir."
+   "notes_tr": "Biçim: ABC-123. Ölçü kaynak sayfada çelişkili; plaka düzeni ve şerit bilgisi verilmemiştir.",
+   "region_code_certainty": "düşük",
+   "serial_format": "ABC-123"
   },
   "VE": {
    "name_tr": "Venezuela",
@@ -6376,7 +6821,17 @@
     "front": "kısa",
     "rear": "kısa",
     "note_tr": "Kuzey Amerika standardı 300×150 mm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      300,
+      150
+     ],
+     "rear": [
+      300,
+      150
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -6387,7 +6842,9 @@
     "wp-ve"
    ],
    "certainty": "orta",
-   "notes_tr": "2008'den beri dört harf + üç rakam; son harf bölge kodudur. Kaynak sayfa renklerin hangi araç sınıflarına ait olduğunu açıklamıyor."
+   "notes_tr": "2008'den beri dört harf + üç rakam; son harf bölge kodudur. Kaynak sayfa renklerin hangi araç sınıflarına ait olduğunu açıklamıyor.",
+   "region_code_certainty": "yüksek",
+   "serial_format": "AB123CD"
   },
   "SK": {
    "name_tr": "Slovakya",
@@ -6463,7 +6920,9 @@
     "wp-sk"
    ],
    "certainty": "orta",
-   "notes_tr": "1997–2022 arasında plaka iki harfli ilçe (okres) koduyla başlıyordu; Ocak 2023'ten beri ülke çapında numaralandırma var ve ilk iki harf rastgele. Biçim: AB123CD."
+   "notes_tr": "1997–2022 arasında plaka iki harfli ilçe (okres) koduyla başlıyordu; Ocak 2023'ten beri ülke çapında numaralandırma var ve ilk iki harf rastgele. Biçim: AB123CD.",
+   "region_code_certainty": "orta",
+   "serial_format": "AB123CD"
   },
   "SI": {
    "name_tr": "Slovenya",
@@ -6518,16 +6977,30 @@
     "certainty": "orta"
    },
    "emblem": {
-    "kind": "yok",
+    "kind": "arma",
     "status": "always",
-    "certainty": "orta"
+    "certainty": "yüksek",
+    "places": [
+     "sol"
+    ],
+    "note_tr": "Bölge kodunun altında ilçenin arması."
    },
-   "region_code": "seride",
+   "region_code": "etiket",
    "shape": {
     "front": "uzun",
     "rear": "uzun",
     "note_tr": "520×120 mm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      520,
+      120
+     ],
+     "rear": [
+      520,
+      120
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -6538,7 +7011,16 @@
     "wp-si"
    ],
    "certainty": "yüksek",
-   "notes_tr": "Bölge kodu ilk satırda, üstte yer alır. 2008'de eski yazı tipi ve yeşil çerçeve geri getirildi; AB şeridi korundu. Motosikletlerde yalnız arka plaka bulunur."
+   "notes_tr": "Bölge kodu sol üstte, altında ilçe arması; seri iki harf + üç rakam. 2008'de eski yazı tipi ve yeşil çerçeve geri getirildi; AB şeridi korundu. Motosikletlerde yalnız arka plaka bulunur.",
+   "region_code_certainty": "yüksek",
+   "region_code_note_tr": "İki harfli bölge kodu sol üstte, ilçe armasının üstünde.",
+   "serial_format": "AB 123",
+   "side_code": {
+    "text": "LJ",
+    "status": "always",
+    "certainty": "yüksek",
+    "note_tr": "Sol üstte iki harfli bölge kodu (ör. LJ = Ljubljana)."
+   }
   },
   "HR": {
    "name_tr": "Hırvatistan",
@@ -6612,7 +7094,9 @@
     "wp-hr"
    ],
    "certainty": "yüksek",
-   "notes_tr": "İki harfli şehir kodu (ör. ZG = Zagreb), arma, üç-dört rakam ve bir-iki harf. 2016'dan beri AB şeritli yeni biçim."
+   "notes_tr": "İki harfli şehir kodu (ör. ZG = Zagreb), arma, üç-dört rakam ve bir-iki harf. 2016'dan beri AB şeritli yeni biçim.",
+   "region_code_certainty": "orta",
+   "serial_format": "ZG 123-AB"
   },
   "BG": {
    "name_tr": "Bulgaristan",
@@ -6682,7 +7166,10 @@
     "wp-bg"
    ],
    "certainty": "yüksek",
-   "notes_tr": "Biçim: XX NNNN YY (il kodu, seri numarası, seri harfleri). 1992'den beri yalnız Kiril ve Latin alfabelerinde ortak görünen harfler kullanılır."
+   "notes_tr": "Biçim: XX NNNN YY (il kodu, seri numarası, seri harfleri). 1992'den beri yalnız Kiril ve Latin alfabelerinde ortak görünen harfler kullanılır.",
+   "region_code_certainty": "orta",
+   "serial_format": "AB 1234 CD",
+   "serial_format_note_tr": "Tek harfli başlangıç (A 1234 BC) da görülür."
   },
   "LU": {
    "name_tr": "Lüksemburg",
@@ -6759,7 +7246,9 @@
     "wp-lu"
    ],
    "certainty": "yüksek",
-   "notes_tr": "En fazla altı karakter; güncel seri iki harf + dört rakam (XY 3456). Numaralar ulusal düzeyde verilir ve bölge bilgisi taşımaz. Hollanda ile birlikte sarı zeminli AB plakası kullanan iki ülkeden biridir."
+   "notes_tr": "En fazla altı karakter; güncel seri iki harf + dört rakam (XY 3456). Numaralar ulusal düzeyde verilir ve bölge bilgisi taşımaz. Hollanda ile birlikte sarı zeminli AB plakası kullanan iki ülkeden biridir.",
+   "region_code_certainty": "orta",
+   "serial_format": "AB 1234"
   },
   "EE": {
    "name_tr": "Estonya",
@@ -6830,7 +7319,9 @@
     "wp-ee"
    ],
    "certainty": "yüksek",
-   "notes_tr": "En yaygın tip A1: üç rakam + üç harf (123 ABC). 2013'ten önce ilk harf bölgeyi gösterirdi. Üçüncü rakam aracın muayene zamanını verir."
+   "notes_tr": "En yaygın tip A1: üç rakam + üç harf (123 ABC). 2013'ten önce ilk harf bölgeyi gösterirdi. Üçüncü rakam aracın muayene zamanını verir.",
+   "region_code_certainty": "orta",
+   "serial_format": "123 ABC"
   },
   "LV": {
    "name_tr": "Letonya",
@@ -6889,12 +7380,22 @@
     "status": "always",
     "certainty": "orta"
    },
-   "region_code": "bilinmiyor",
+   "region_code": "yok",
    "shape": {
     "front": "uzun",
     "rear": "uzun",
-    "note_tr": "520×110 mm.",
-    "certainty": "yüksek"
+    "note_tr": "Ön 520×111 mm; arka 520×110 mm.",
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      520,
+      111
+     ],
+     "rear": [
+      520,
+      110
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -6905,7 +7406,10 @@
     "wp-lv"
    ],
    "certainty": "orta",
-   "notes_tr": "İki harf, tire ve bir-dört rakam (ör. AB-1234). Römork plakaları tek harfle başlar. Kaynak sayfa bölge kodu ve şerit hakkında ayrıntı vermiyor."
+   "notes_tr": "İki harf, tire ve bir-dört rakam (ör. AB-1234). Römork plakaları tek harfle başlar. Kaynak sayfa bölge kodu ve şerit hakkında ayrıntı vermiyor.",
+   "region_code_certainty": "yüksek",
+   "region_code_note_tr": "Seri iki harf, tire ve rakamlardan oluşur; bölge kodu yoktur.",
+   "serial_format": "AB-1234"
   },
   "LT": {
    "name_tr": "Litvanya",
@@ -6989,7 +7493,9 @@
     "wp-lt"
    ],
    "certainty": "yüksek",
-   "notes_tr": "Üç harf + üç rakam, boşluksuz (ABC123). Bölge kodu kullanılmaz."
+   "notes_tr": "Üç harf + üç rakam, boşluksuz (ABC123). Bölge kodu kullanılmaz.",
+   "region_code_certainty": "yüksek",
+   "serial_format": "ABC 123"
   },
   "IS": {
    "name_tr": "İzlanda",
@@ -7061,7 +7567,9 @@
     "wp-is"
    ],
    "certainty": "yüksek",
-   "notes_tr": "2007'den beri üç harf + iki rakam (ABC12), Helvetica Neue; öncesinde AB 123. Plakalarda coğrafi kod yoktur. Ortada yıllık muayene etiketi bulunur. Plakalar Litla-Hraun cezaevinde üretilir."
+   "notes_tr": "2007'den beri üç harf + iki rakam (ABC12), Helvetica Neue; öncesinde AB 123. Plakalarda coğrafi kod yoktur. Ortada yıllık muayene etiketi bulunur. Plakalar Litla-Hraun cezaevinde üretilir.",
+   "region_code_certainty": "orta",
+   "serial_format": "ABC 12"
   },
   "BY": {
    "name_tr": "Belarus",
@@ -7125,7 +7633,9 @@
     "wp-by"
    ],
    "certainty": "orta",
-   "notes_tr": "Biçim: 1234 AB-5; son rakam bölge kodudur. Elektrikli araçlarda E ön eki vardır. Harfler Kiril alfabesinden seçilir ama Latin harfleriyle aynı görünür. Kaynak sayfadaki görsel başlığı yeşil harfli yeni bir seriye değinir; metin bunu açıklamıyor."
+   "notes_tr": "Biçim: 1234 AB-5; son rakam bölge kodudur. Elektrikli araçlarda E ön eki vardır. Harfler Kiril alfabesinden seçilir ama Latin harfleriyle aynı görünür. Kaynak sayfadaki görsel başlığı yeşil harfli yeni bir seriye değinir; metin bunu açıklamıyor.",
+   "region_code_certainty": "yüksek",
+   "serial_format": "1234 AB-5"
   },
   "RS": {
    "name_tr": "Sırbistan",
@@ -7168,9 +7678,13 @@
     "certainty": "orta"
    },
    "emblem": {
-    "kind": "yok",
+    "kind": "sembol",
     "status": "always",
-    "certainty": "orta"
+    "certainty": "yüksek",
+    "places": [
+     "orta"
+    ],
+    "note_tr": "Bölge kodu ile rakamlar arasında Sırp haçı kalkanı; altında bölgenin Kiril harfleri."
    },
    "region_code": "seride",
    "shape": {
@@ -7188,7 +7702,10 @@
     "wp-rs"
    ],
    "certainty": "yüksek",
-   "notes_tr": "1 Ocak 2011'den beri BG 123-AB biçimi; ilk iki harf bölgeyi gösterir (ör. BG = Belgrad)."
+   "notes_tr": "1 Ocak 2011'den beri BG 123-AB biçimi; ilk iki harf bölgeyi gösterir (ör. BG = Belgrad).",
+   "region_code_certainty": "yüksek",
+   "region_code_note_tr": "İki harfli bölge kodu seri başında; kalkanın altında bölgenin Kiril harfleri.",
+   "serial_format": "BG 123-AB"
   },
   "BA": {
    "name_tr": "Bosna-Hersek",
@@ -7251,7 +7768,9 @@
     "wp-ba"
    ],
    "certainty": "orta",
-   "notes_tr": "Biçim: X00-X-000; taksiler TA-000000. Plakalar ülke genelinde aynıdır ve kayıt yerini göstermez; arma içermez. Yalnız Latin ve Kiril alfabelerinde aynı görünen harfler (A, E, O, J, K, M, T) kullanılır. 1998 öncesi plakalarda bölge kodu vardı."
+   "notes_tr": "Biçim: X00-X-000; taksiler TA-000000. Plakalar ülke genelinde aynıdır ve kayıt yerini göstermez; arma içermez. Yalnız Latin ve Kiril alfabelerinde aynı görünen harfler (A, E, O, J, K, M, T) kullanılır. 1998 öncesi plakalarda bölge kodu vardı.",
+   "region_code_certainty": "orta",
+   "serial_format": "A12-B-345"
   },
   "MK": {
    "name_tr": "Kuzey Makedonya",
@@ -7304,7 +7823,10 @@
     "kind": "sembol",
     "status": "always",
     "note_tr": "Bölge kodu ile rakamlar arasında kırmızı-sarı rozet; üzerinde dört Latin harfinin Kiril karşılıkları.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "places": [
+     "orta"
+    ]
    },
    "region_code": "seride",
    "shape": {
@@ -7322,7 +7844,9 @@
     "wp-mk"
    ],
    "certainty": "yüksek",
-   "notes_tr": "İki harfli bölge kodu + dört rakam + iki harf (SK 1234 AB). Q, W, X ve Y harfleri Kiril karşılığı olmadığı için kullanılmaz."
+   "notes_tr": "İki harfli bölge kodu + dört rakam + iki harf (SK 1234 AB). Q, W, X ve Y harfleri Kiril karşılığı olmadığı için kullanılmaz.",
+   "region_code_certainty": "orta",
+   "serial_format": "SK 1234 AB"
   },
   "ME": {
    "name_tr": "Karadağ",
@@ -7365,11 +7889,15 @@
     "certainty": "orta"
    },
    "emblem": {
-    "kind": "yok",
+    "kind": "arma",
     "status": "always",
-    "certainty": "orta"
+    "certainty": "yüksek",
+    "places": [
+     "orta"
+    ],
+    "note_tr": "Belediye kodu ile seri arasında Karadağ arması."
    },
-   "region_code": "bilinmiyor",
+   "region_code": "seride",
    "shape": {
     "front": "uzun",
     "rear": "uzun",
@@ -7385,7 +7913,10 @@
     "wp-me"
    ],
    "certainty": "orta",
-   "notes_tr": "6 Haziran 2008'den beri AB biçiminde; eski Yugoslav biçimi kademeli olarak kaldırıldı. Motosiklet plakaları bu ölçüyü izlemez."
+   "notes_tr": "6 Haziran 2008'den beri AB biçiminde; eski Yugoslav biçimi kademeli olarak kaldırıldı. Motosiklet plakaları bu ölçüyü izlemez.",
+   "region_code_certainty": "yüksek",
+   "region_code_note_tr": "İki harfli belediye kodu seri içinde, armadan önce.",
+   "serial_format": "PG AB 123"
   },
   "AL": {
    "name_tr": "Arnavutluk",
@@ -7434,7 +7965,7 @@
     "certainty": "yüksek",
     "in_band": true
    },
-   "region_code": "bilinmiyor",
+   "region_code": "yok",
    "shape": {
     "front": "uzun",
     "rear": "uzun",
@@ -7450,7 +7981,18 @@
     "wp-al"
    ],
    "certainty": "orta",
-   "notes_tr": "2011'den beri AB 123 CD biçimi. Kaynak sayfanın girişi bölge kodu hakkında bilgi vermiyor."
+   "notes_tr": "2011'den beri AB 123 CD biçimi. Kaynak sayfanın girişi bölge kodu hakkında bilgi vermiyor.",
+   "region_code_certainty": "orta",
+   "region_code_status": "usually",
+   "region_code_note_tr": "2011'den beri yeni biçimde bölge kodu yoktur.",
+   "region_code_variants": [
+    {
+     "value": "seride",
+     "status": "sometimes",
+     "note_tr": "2011 öncesi plakalarda ilçe kısaltması seri içindeydi; bu plakalar hâlâ geçerli."
+    }
+   ],
+   "serial_format": "AB 123 CD"
   },
   "MD": {
    "name_tr": "Moldova",
@@ -7503,7 +8045,17 @@
     "front": "uzun",
     "rear": "uzun",
     "note_tr": "520×112 mm.",
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      520,
+      112
+     ],
+     "rear": [
+      520,
+      112
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -7514,7 +8066,9 @@
     "wp-md"
    ],
    "certainty": "yüksek",
-   "notes_tr": "2015'ten beri üç harf + üç rakam, FE-Schrift. 2015 öncesi plakalarda ilk iki harf bölgeyi gösterirdi ve solda Moldova arması ile MD kodu bulunurdu."
+   "notes_tr": "2015'ten beri üç harf + üç rakam, FE-Schrift. 2015 öncesi plakalarda ilk iki harf bölgeyi gösterirdi ve solda Moldova arması ile MD kodu bulunurdu.",
+   "region_code_certainty": "orta",
+   "serial_format": "ABC 123"
   },
   "JM": {
    "name_tr": "Jamaika",
@@ -7552,7 +8106,17 @@
     "front": "kısa",
     "rear": "kısa",
     "note_tr": "Kuzey Amerika standardı 152×300 mm.",
-    "certainty": "orta"
+    "certainty": "orta",
+    "dims": {
+     "front": [
+      300,
+      152
+     ],
+     "rear": [
+      300,
+      152
+     ]
+    }
    },
    "scripts": [],
    "special": [],
@@ -7561,7 +8125,8 @@
     "wp-jm"
    ],
    "certainty": "düşük",
-   "notes_tr": "Kaynak sayfa yalnız ölçüyü veriyor; renk, şerit ve düzen bilgisi yok."
+   "notes_tr": "Kaynak sayfa yalnız ölçüyü veriyor; renk, şerit ve düzen bilgisi yok.",
+   "region_code_certainty": "düşük"
   },
   "BB": {
    "name_tr": "Barbados",
@@ -7607,7 +8172,9 @@
     "wp-bb"
    ],
    "certainty": "düşük",
-   "notes_tr": "Kaynak sayfa plakanın bir veya iki harfli bölge koduyla başladığını söylüyor; renk ve ölçü bilgisi yok."
+   "notes_tr": "Kaynak sayfa plakanın bir veya iki harfli bölge koduyla başladığını söylüyor; renk ve ölçü bilgisi yok.",
+   "region_code_certainty": "orta",
+   "serial_format": "A1234"
   },
   "MU": {
    "name_tr": "Mauritius",
@@ -7653,7 +8220,8 @@
     "wp-mu"
    ],
    "certainty": "düşük",
-   "notes_tr": "Kaynak sayfa neredeyse boş; renk, ölçü ve düzen bilgisi yok."
+   "notes_tr": "Kaynak sayfa neredeyse boş; renk, ölçü ve düzen bilgisi yok.",
+   "region_code_certainty": "düşük"
   }
  },
  "schema_notes_tr": {

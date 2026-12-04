@@ -23,7 +23,7 @@ import {
 
 const GROUPS = [
   { label: 'Renk', traits: ['arka_zemin', 'arka_yazi', 'on_zemin', 'on_yazi', 'on_arka_farkli'] },
-  { label: 'Şerit ve yazılar', traits: ['serit', 'kod', 'ust_bant', 'ulke_adi', 'bolge_adi', 'arma'] },
+  { label: 'Şerit ve yazılar', traits: ['serit', 'kod', 'ust_bant', 'ulke_adi', 'bolge_adi', 'bolge_kodu', 'arma'] },
   { label: 'Biçim', traits: ['arka_sekil', 'on_sekil', 'on_plaka_yok'] },
   { label: 'Yazı', traits: ['yazi'] },
 ];

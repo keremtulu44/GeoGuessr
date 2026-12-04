@@ -8,7 +8,7 @@ eleme masası, rehber, alıştırma ve ilerleme. Arayüz Türkçedir; çıktı t
 ```
 npm install          # esbuild + jsdom
 npm run build        # app/dist/index.html (yaklaşık 0,9 MB, dış kaynak yok)
-npm test             # mantık testleri (16) + arayüz testleri (10, jsdom)
+npm test             # mantık testleri (19) + arayüz testleri (10, jsdom)
 npm run lookalikes   # data/plates/lookalikes.json dosyasını matristen yeniden türetir
 ```
 
@@ -18,11 +18,11 @@ npm run lookalikes   # data/plates/lookalikes.json dosyasını matristen yeniden
 ## Kapsam
 
 - 90 ülke profili: 50 çekirdek, 36 genişletme, 4 eksik veri (KP, JM, BB, MU — aday listesine katılmaz).
-- 15 ipucu: arka/ön zemin ve yazı, ön-arka farkı, sol şerit, ülke kodu, üst bant, ülke adı, bölge adı,
-  arma, arka/ön biçim, ön plaka yokluğu, yazı.
+- 16 ipucu: arka/ön zemin ve yazı, ön-arka farkı, sol şerit, ülke kodu, üst bant, ülke adı, bölge adı,
+  bölge kodu, arma, arka/ön biçim, ön plaka yokluğu, yazı.
 - 93 kaynak: Vikipedi sayfalarının belirli sürümleri (`oldid` kalıcı bağlantıları), erişim 2026-12-03.
 - 41 plaka gözlem kaydı ve bunların öğretim şemaları (fotoğraf değildir).
-- 773 karıştırılabilir ülke çifti; her biri için en az bir ayırt etme testi.
+- 968 karıştırılabilir ülke çifti; her biri için en az bir ayırt etme testi.
 
 ## Katmanlar
 
@@ -36,12 +36,14 @@ npm run lookalikes   # data/plates/lookalikes.json dosyasını matristen yeniden
 
 - `data/plates/profiles.json`: ülke başına `private` (ön/arka zemin ve yazı, `exhaustive`), `front_required`,
   `band` (tür, durum, kod, `variants`), `band_right`, `border`, `code_label`, `country_label`, `region_label`,
-  `emblem`, `region_code`, `shape`, `scripts`, `scripts_secondary`, `slogan`, `special`, `legacy`, `notes_tr`,
-  `sources`, `evidence`, `certainty`, `set`.
+  `emblem` (`places`: `sol`, `sag`, `orta`, `ust_sol`; `label`), `region_code` (`region_code_certainty`,
+  `region_code_status`, `region_code_note_tr`, `region_code_variants`), `side_code`, `serial_format`
+  (`serial_prefix`, `serial_format_note_tr`), `shape` (`dims`), `scripts`, `scripts_secondary`, `slogan`,
+  `special`, `legacy`, `notes_tr`, `sources`, `evidence`, `certainty`, `set`.
 - `data/plates/sources.json`: `{id, title, url, type, independent_source_group, accessed_on}`.
 - `data/plates/lookalike-notes.json`: elle yazılmış ayırt etme testleri (anahtar: `AR-BR`).
 - `data/plates/lookalikes.json`: matristen türetilmiş çiftler (`similarity`, `discriminators`, `direct_reads`,
-  `test_shown_tr`). Türetilmiş dosyadır; elle notlar ayrı dosyada durur ve yeniden üretimde korunur.
+  `serial_read`, `test_shown_tr`). Türetilmiş dosyadır; elle notlar ayrı dosyada durur ve yeniden üretimde korunur.
 
 ### Eleme kuralları
 
@@ -50,6 +52,8 @@ npm run lookalikes   # data/plates/lookalikes.json dosyasını matristen yeniden
 - `Bilinmiyor` hiçbir zaman eleme nedeni değildir.
 - Özel araçta `asla` olan ama ticari, taksi, eski plaka gibi başka bağlamda görülen değerler ülkeyi elemez;
   çelişki olarak gösterilir.
+- Bölge kodu ipucunda eski plaka bağlamı (ör. İspanya 2000 öncesi, Arnavutluk 2011 öncesi) "asla" hücresini
+  yumuşatır; ülke elenmez.
 - Gözlemler birlikte hiçbir ülkede görülmüyorsa çelişki uyarısı verilir ve çelişen çiftler gösterilir.
 
 ## Arayüz
@@ -74,7 +78,12 @@ npm run lookalikes   # data/plates/lookalikes.json dosyasını matristen yeniden
 ## Bilinen sınırlar
 
 - Tek kaynak grubu (Vikipedi); alan bazında güven değerlendirmesi proje yargısıdır.
-- Seri biçimi ve bölge kodu ayrı ipucu değildir; yalnızca karıştırılabilir çift notlarında kullanılır.
+- Bölge kodu 16. ipuçtur. Seri biçimi ipucu değildir: profilde `serial_format` alanında belgelenir, şemadaki
+  kurgusal seri bu biçimden üretilir ve karıştırılabilir çiftlerde ayırt etme testi olarak kullanılır.
+  Seri biçimi doğrulanmamış ülkeler (KP, UG, JM, MU) şemada "ABC 123" yer tutucusuyla çizilir.
 - Şemalar öğretim amaçlıdır; seri karakterleri kurgusaldır ve fotoğraf değildir.
-- Açık veri soruları: FI ölçüsü, PE ölçü çelişkisi, CR ölçü çelişkisi, AU ön plaka zorunluluğu, KR güncel ticari
-  renk, MY diplomatik renkleri, GT zemindeki yeşilimsi iz.
+- Bölge kodu güveni: kaynak metninde açıkça belirtilen ülkeler yüksek, diğerleri orta güvendir; orta güvenli
+  "asla" hücreleri eleme yapmaz, yalnızca "doğrulanmalı" işaretler.
+- Açık veri soruları: PE ölçü çelişkisi, CR ölçü çelişkisi, CO ölçü bilgisi, AU ön plaka zorunluluğu, KR güncel
+  ticari renk, MY diplomatik renkleri, NG yazı rengi (kaynaklar çelişiyor), GT zemindeki yeşilimsi iz,
+  UG seri biçimi.

@@ -109,6 +109,33 @@ test('matris: ülke kodu ipucu', () => {
   assert.equal(out('UG', 'kod', 'D'), 'bilinmiyor');
 });
 
+test('matris: bölge kodu ipucu', () => {
+  assert.equal(out('DE', 'bolge_kodu', 'seride'), 'destek');
+  // Orta güvenli "asla" hücresi eleymez, doğrulanmalı olarak işaretler.
+  assert.equal(out('DE', 'bolge_kodu', 'yok'), 'şüpheli');
+  assert.equal(out('SI', 'bolge_kodu', 'etiket'), 'destek');
+  assert.equal(out('SI', 'bolge_kodu', 'seride'), 'elenir');
+  assert.equal(out('ME', 'bolge_kodu', 'seride'), 'destek');
+  assert.equal(out('RU', 'bolge_kodu', 'etiket'), 'destek');
+  assert.equal(out('LT', 'bolge_kodu', 'yok'), 'destek');
+  assert.equal(out('LT', 'bolge_kodu', 'seride'), 'elenir');
+  // İspanya ve Arnavutluk: güncel plakada kod yok, eski plakalarda var.
+  assert.equal(out('ES', 'bolge_kodu', 'yok'), 'destek');
+  assert.equal(out('ES', 'bolge_kodu', 'seride'), 'olası');
+  assert.equal(out('AL', 'bolge_kodu', 'seride'), 'olası');
+  assert.equal(out('TZ', 'bolge_kodu', 'seride'), 'bilinmiyor');
+});
+
+test('veri: seri biçimi ve bölge kodu alanları', () => {
+  const known = Object.values(P).filter((p) => p.serial_format).length;
+  assert.ok(known >= 85, `seri biçimi bilinen ülke sayısı ${known}`);
+  const rc = new Set(['yok', 'seride', 'etiket', 'bilinmiyor']);
+  for (const [cc, p] of Object.entries(P)) {
+    assert.ok(rc.has(p.region_code), `${cc}: bölge kodu ${p.region_code}`);
+    assert.ok(['yüksek', 'orta', 'düşük'].includes(p.region_code_certainty), `${cc}: bölge kodu güveni`);
+  }
+});
+
 test('matris: bilinen renk ve şerit hücreleri', () => {
   assert.equal(out('NL', 'arka_zemin', 'sarı'), 'destek');
   assert.equal(out('GB', 'arka_zemin', 'sarı'), 'destek');
@@ -187,9 +214,9 @@ test('motor: çelişen gözlemler bildirilir', () => {
     { trait: 'arka_zemin', value: 'sarı' },
     { trait: 'ulke_adi', value: 'var' },
   ], { countries: CORE });
-  // Sarı arka zemin + ülke adı: çekirdek sette yalnız Sri Lanka kalır.
+  // Sarı arka zemin + ülke adı: çekirdek sette Kenya (yeni seride KENYA yazısı) ve Sri Lanka kalır.
   // Sri Lanka'nın ülke adı verisi "bilinmiyor" olduğu için elenmez ve çelişki bildirilmez.
-  assert.deepEqual(r.compatible.map((x) => x.cc), ['LK']);
+  assert.deepEqual(r.compatible.map((x) => x.cc), ['KE', 'LK']);
   assert.equal(r.contradiction.length, 0);
   assert.equal(out('LK', 'ulke_adi', 'var'), 'bilinmiyor');
   // Sarı arka zemin + Hangul: Güney Kore elenmez, çünkü ticari araç plakaları sarıdır.
@@ -262,4 +289,32 @@ test('plaka modeli: şerit, bant ve biçim', () => {
   const jp = describePlate(P.JP, 'arka');
   assert.equal(jp.shape, 'kısa');
   assert.equal(jp.twoLine, true);
+  // Yan kod + arma (Slovenya), seri içi arma (Karadağ), etiketli bayrak (Kenya), köşe bayrağı (Peru).
+  const si = describePlate(P.SI, 'arka');
+  assert.equal(si.sideCode.text, 'LJ');
+  assert.deepEqual(si.emblem.places, ['sol']);
+  const me = describePlate(P.ME, 'arka');
+  assert.equal(me.serialSplit, 2);
+  assert.deepEqual(me.emblem.places, ['orta']);
+  const ke = describePlate(P.KE, 'arka');
+  assert.equal(ke.emblem.label, 'KENYA');
+  const pe = describePlate(P.PE, 'arka');
+  assert.deepEqual(pe.emblem.places, ['ust_sol']);
+});
+
+test('plaka modeli: kurgusal seri belgelenmiş biçime uyar', () => {
+  const norm = (s) => [...s].map((ch) => (/\d/.test(ch) ? 'D' : /[A-Za-z\u0400-\u04FF]/.test(ch) ? 'L' : '')).join('');
+  for (const cc of matrix.active) {
+    const p = P[cc];
+    const m = describePlate(p, 'arka');
+    if (!p.serial_format) {
+      assert.equal(m.serial, 'ABC 123', `${cc}: biçimi doğrulanmamış ülke`);
+      continue;
+    }
+    assert.equal(norm(m.serial), norm(p.serial_format), `${cc}: ${m.serial} ≠ ${p.serial_format}`);
+    if (m.serialSplit != null) {
+      assert.ok(m.serialSplit > 0 && m.serialSplit < m.serial.length, `${cc}: arma konumu`);
+      assert.match(p.serial_format[m.serialSplit - 1], /[A-Za-z\u0400-\u04FF]/, `${cc}: arma harften sonra gelmeli`);
+    }
+  }
 });

@@ -250,6 +250,23 @@ function deriveCode(cells, profile, codeValues) {
   others(cert);
 }
 
+// Bölge kodu: seri içinde, ayrı etiket / kutu olarak ya da yok.
+// Profilde "bilinmiyor" ise bütün hücreler bilinmiyor kalır; eski plaka bağlamları "asla" hücresini yumuşatır.
+function deriveRegionCode(cells, profile, values) {
+  const t = (cells.bolge_kodu = {});
+  for (const v of values) t[v] = newCell('unknown', 'düşük');
+  const rc = profile.region_code;
+  if (!rc || rc === 'bilinmiyor' || !t[rc]) return;
+  const cert = profile.region_code_certainty || 'orta';
+  const status = profile.region_code_status || 'always';
+  raise(t[rc], status, cert, { kind: 'guncel', label_tr: 'güncel plaka', status, note_tr: profile.region_code_note_tr });
+  for (const v of values) if (v !== rc) raise(t[v], 'never', cert);
+  for (const v of profile.region_code_variants || []) {
+    if (!t[v.value]) continue;
+    raise(t[v.value], v.status, cert, { kind: 'variant', label_tr: 'diğer plakalar', status: v.status, note_tr: v.note_tr });
+  }
+}
+
 function deriveFrontPlate(cells, profile) {
   const cert = profile.certainty;
   const c = (cells.on_plaka_yok = { evet: newCell('unknown', 'düşük') });
@@ -300,6 +317,8 @@ export function deriveMatrix(dataset) {
     deriveCode(c, p, codeTrait ? codeTrait.values : []);
     derivePresence(c, 'ulke_adi', p.country_label.where, p.country_label.status, p.country_label.certainty, p.country_label.note_tr);
     derivePresence(c, 'bolge_adi', p.region_label.where, p.region_label.status, p.region_label.certainty, p.region_label.note_tr);
+    const regionTrait = dataset.traitById.get('bolge_kodu');
+    deriveRegionCode(c, p, regionTrait ? regionTrait.values : ['yok', 'seride', 'etiket']);
     derivePresence(c, 'arma', p.emblem.kind === 'yok' ? 'yok' : p.emblem.kind, p.emblem.status, p.emblem.certainty, p.emblem.note_tr);
     deriveShape(c, 'on_sekil', p.shape.front, p.shape.alt && p.shape.alt.front, p.shape.certainty);
     deriveShape(c, 'arka_sekil', p.shape.rear, p.shape.alt && p.shape.alt.rear, p.shape.certainty);

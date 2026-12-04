@@ -108,7 +108,8 @@ test('eleme masası: örnek vaka ve kendini dene (doğrulama)', () => {
 test('rehber: ipucu kartları, değer -> ülke tablosu ve ülke profili', () => {
   const { $$, $, byText } = open();
   byText('.tab', 'Rehber').click();
-  assert.equal($$('.trait-card').length, 15);
+  assert.equal($$('.trait-card').length, 16);
+  assert.ok($('.trait-card[data-trait="bolge_kodu"]'), 'bölge kodu ipucu rehberde yok');
   assert.ok($('.policy').textContent.includes('asla'));
   byText('.trait-card[data-trait="arka_zemin"] .btn', 'Ülkeleri gizle').click();
   assert.equal($$('.trait-card[data-trait="arka_zemin"] .trait-table').length, 0);

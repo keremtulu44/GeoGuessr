@@ -13,6 +13,7 @@ export const CLUE_ORDER = [
   'on_yazi',
   'ulke_adi',
   'bolge_adi',
+  'bolge_kodu',
   'arma',
   'arka_sekil',
   'ust_bant',

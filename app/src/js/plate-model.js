@@ -1,67 +1,46 @@
 // Şematik plaka modeli (DOM'dan bağımsız).
 // Bir ülke profili + taraf (on/arka) -> çizim için gereken tüm bilgi.
 // Çizim fotoğraf değildir; renk, şerit, biçim ve yazı düzenini gösteren bir şemadır.
-// Seri karakterleri kurgusaldır; yalnızca biçim ve düzen anlatılır.
+// Seri karakterleri kurgusaldır: ülkenin belgelenmiş seri biçimi (profile.serial_format) bir şablon olarak
+// kullanılır; harf ve rakam yuvaları ülkeye özgü sabit bir sırayla doldurulur, ayırıcılar korunur.
+const LATIN = 'ABCDEFGHJKLMNPRSTUVWXYZ';
+const CYRILLIC = 'АВЕКМНОРСТУХ';
+const DIGITS = '123456789';
+const FALLBACK_SERIAL = 'ABC 123';
 
-const SERIALS = {
-  AR: ['AB 123 CD'],
-  AT: ['S 123 AB'],
-  AU: ['ABC-123'],
-  BO: ['1234 ABC'],
-  BR: ['ABC1D23'],
-  BW: ['B 123 BCD'],
-  CA: ['ABC-123'],
-  CH: ['ZH 123456'],
-  CL: ['ABCD-12'],
-  CO: ['ABC 123'],
-  CR: ['ABC-123'],
-  DE: ['B MW 1234'],
-  DK: ['AB 12 345'],
-  DZ: ['02639-126-09'],
-  EC: ['ABC-1234'],
-  ES: ['1234 ABC'],
-  FI: ['ABC-123'],
-  FR: ['AA-123-AA'],
-  GB: ['AB12 CDE'],
-  GT: ['123ABC'],
-  HK: ['AB 1234'],
-  HR: ['ZG 123-AB'],
-  HU: ['AA AB-123'],
-  ID: ['B 1234 XYZ'],
-  IE: ['241-D-1234'],
-  IN: ['DL 01 AB 1234'],
-  IT: ['AB 123 CD'],
-  JP: ['さ 21-41'],
-  KE: ['KDA 123A'],
-  KH: ['2D-0888'],
-  KR: ['123가 4567'],
-  LK: ['ABC 1234'],
-  LU: ['AB 1234'],
-  MN: ['1234 УБА'],
-  MX: ['ABC-123-A'],
-  NG: ['ABC-123DE'],
-  MY: ['WXY 1234'],
-  NL: ['AB-123-C'],
-  NO: ['AB 12345'],
-  NZ: ['ABC-123'],
-  PE: ['ABC-123'],
-  PH: ['ABC 1234'],
-  PT: ['AA-00-AA'],
-  RU: ['А 123 ВС'],
-  SE: ['ABC 12A'],
-  SG: ['SGP 1234 A'],
-  TH: ['กข 1234'],
-  TR: ['34 ABC 123'],
-  TW: ['ABC-1234'],
-  UA: ['АА 1234 ВС'],
-  US: ['ABC-1234'],
-  UY: ['ABC 1234'],
-  VE: ['AB123CD'],
-  ZA: ['ABC 123'],
-};
+function seedOf(cc) {
+  let s = 0;
+  for (const ch of String(cc)) s = (s * 31 + ch.charCodeAt(0)) % 9973;
+  return s;
+}
 
-// Seri içinde arma bulunan ülkelerde armanın konumu (karakter dizini).
-const SERIAL_SPLIT = { AT: 1, HR: 2, HU: 5 };
+export function fictionalSerial(cc, format) {
+  // Doğrusal karıştırıcı: aynı ülke için her zaman aynı, ardışık yuvalarda tekrarlanmayan dizi.
+  let d = seedOf(cc) % DIGITS.length;
+  // Harf dizisi 23 modunda sabit noktası olan 5'e (F) düşmesin: FFF gibi tekrarlar oluşmasın.
+  let l = seedOf(cc) % (LATIN.length - 1);
+  if (l >= 5) l += 1;
+  let c = seedOf(cc) % CYRILLIC.length;
+  let out = '';
+  for (const ch of String(format)) {
+    if (ch >= '0' && ch <= '9') {
+      out += DIGITS[d];
+      d = (d * 4 + 5) % DIGITS.length;
+    } else if (/[A-Za-z]/.test(ch)) {
+      out += LATIN[l];
+      l = (l * 5 + 3) % LATIN.length;
+    } else if (/[\u0400-\u04FF]/.test(ch)) {
+      out += CYRILLIC[c];
+      c = (c * 5 + 1) % CYRILLIC.length;
+    } else {
+      out += ch;
+    }
+  }
+  return out;
+}
+
+// Seri içinde arma bulunan ülkelerde armanın konumu (şablon karakter dizini).
+const SERIAL_SPLIT = { AT: 1, HR: 2, HU: 5, ME: 2, MK: 2, RS: 2 };
 
 const DIMS = {
   uzun: { w: 520, h: 110 },
@@ -89,7 +68,11 @@ export function describePlate(profile, side) {
   const dims = exact ? { w: exact[0], h: exact[1] } : DIMS[shape] || DIMS.orta;
   const band = profile.band || {};
   const cc = profile.cc || profile.name_en;
-  const serialLines = SERIALS[cc] || ['ABC 123'];
+  const serialFormat = profile.serial_format || null;
+  // Bazı ülkelerde baştaki harf sabittir (ör. Guatemala: P = binek araç); şablonun geri kalanı kurgusal doldurulur.
+  const prefix = serialFormat && profile.serial_prefix ? String(profile.serial_prefix) : '';
+  const serial = serialFormat ? prefix + fictionalSerial(cc, serialFormat.slice(prefix.length)) : FALLBACK_SERIAL;
+  const serialLines = [serial];
   const serialSplit = SERIAL_SPLIT[cc] ?? null;
   const out = {
     cc,
@@ -115,6 +98,7 @@ export function describePlate(profile, side) {
     emblem: null,
     serial: serialLines[0],
     serialLines,
+    serialFormat,
     serialSplit,
     twoLine: serialLines.length > 1,
     trim: null,
@@ -167,7 +151,10 @@ export function describePlate(profile, side) {
       inBand,
       inBox,
       places: em.places || ['sol'],
+      label: em.label || null,
     };
   }
+  const sc = profile.side_code;
+  if (sc && sc.text) out.sideCode = { text: sc.text, status: sc.status };
   return out;
 }

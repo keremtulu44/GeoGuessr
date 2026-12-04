@@ -48,7 +48,8 @@
   "eliminate_tr": "Yalnızca 'asla' + yüksek güven hücreleri ülkeyi eler.",
   "flag_tr": "'Asla' + orta güven hücreleri ülkeyi elemez; 'doğrulanmalı' olarak işaretler.",
   "unknown_tr": "'Bilinmiyor' hücreleri hiçbir zaman elemez.",
-  "context_tr": "Özel araçta 'asla' olan ama ticari, taksi, eski plaka gibi başka bağlamda görülen değerler ülkeyi elemez; çelişki olarak gösterilir."
+  "context_tr": "Özel araçta 'asla' olan ama ticari, taksi, eski plaka gibi başka bağlamda görülen değerler ülkeyi elemez; çelişki olarak gösterilir.",
+  "region_code_tr": "Bölge kodu ipucunda \"asla\" hücreleri, kodun güncel plakalarda bulunmadığı anlamına gelir; eski plaka bağlamı varsa ülke elenmez, çelişki olarak gösterilir."
  },
  "colours": {
   "beyaz": "#f6f6f2",
@@ -131,7 +132,7 @@
     "yeşil",
     "renkli"
    ],
-   "guide_tr": "Zemin beyaz olduğunda yazı rengi ülkeyi daraltır: Belçika'da kırmızı, Bolivya, Kamboçya, İzlanda ve Nijerya'da mavi, Japonya'da yeşil yazı görülür. Beyaz yazı çoğunlukla siyah veya koyu zeminle birlikte gelir."
+   "guide_tr": "Zemin beyaz olduğunda yazı rengi ülkeyi daraltır: Belçika'da kırmızı, Bolivya, Kamboçya ve İzlanda'da mavi, Nijerya'da mavi ya da siyah (kaynaklar çelişiyor), Japonya'da yeşil yazı görülür. Beyaz yazı çoğunlukla siyah veya koyu zeminle birlikte gelir."
   },
   {
    "id": "on_zemin",
@@ -297,14 +298,32 @@
     "var",
     "yok"
    ],
-   "guide_tr": "Tayland, Kamboçya, Kolombiya, Ekvador, Bolivya ve Laos plakalarında il adı açıkça yazılır. Avrupa'da bölge çoğu zaman yalnızca harf koduyla gösterilir; bu ipucu 'bölge kodu' ile aynı değildir."
+   "guide_tr": "Tayland, Kamboçya, Kolombiya, Ekvador, Bolivya ve Laos plakalarında il adı açıkça yazılır. Avrupa'da bölge çoğu zaman yalnızca harf koduyla gösterilir; bu ipucu 'bölge kodu' ile aynı değildir. Bölge adı yerine yalnızca harf kodu taşıyan plakalar \"Bölge kodu\" ipucunda değerlendirilir."
+  },
+  {
+   "id": "bolge_kodu",
+   "label_tr": "Bölge kodu",
+   "question_tr": "Plakada il, eyalet veya bölge kodu var mı?",
+   "group": "düzen",
+   "priority": 11,
+   "values": [
+    "yok",
+    "seride",
+    "etiket"
+   ],
+   "value_labels_tr": {
+    "yok": "yok",
+    "seride": "seri içinde",
+    "etiket": "ayrı etiket veya kutu"
+   },
+   "guide_tr": "Bölge kodu çoğu Avrupa ülkesinde seri içindedir: Almanya, Avusturya, Polonya, Çekya, Slovakya, Hırvatistan, Sırbistan, Karadağ, Kuzey Makedonya, Bulgaristan, Yunanistan, Romanya, İrlanda, Birleşik Krallık, İsviçre ve Türkiye'de kod seri başında ya da sonundadır; Ukrayna ve Belarus'ta da seri içindedir. Asya'da Hindistan, Endonezya, Malezya, Filipinler, Vietnam, Çin ve Moğolistan, Afrika'da Cezayir, Gana ve Nijerya, Güney Amerika'da Kolombiya, Ekvador, Peru ve Venezuela seri içinde kod taşır. Ayrı etiket veya kutu düzeni Fransa ve İtalya'da sağ şeritte, Rusya'da sağ kutuda, Japonya'da üst satırda, Sri Lanka'da solda, Slovenya'da sol üstte, Bolivya'da üst kutuda, Myanmar'da üstte ve Güney Afrika'da seri sonunda görülür. İspanya ve Arnavutluk'ta güncel plakalarda kod yoktur; eski plakalar hâlâ geçerli olduğu için bu ülkeler elenmez."
   },
   {
    "id": "arma",
    "label_tr": "Arma, bayrak veya simge",
    "question_tr": "Plakada arma, bayrak veya ulusal simge var mı?",
    "group": "düzen",
-   "priority": 11,
+   "priority": 12,
    "values": [
     "var",
     "yok"
@@ -317,7 +336,7 @@
    "question_tr": "Arka plaka nasıl bir biçimde?",
    "group": "biçim",
    "side": "arka",
-   "priority": 12,
+   "priority": 13,
    "values": [
     "uzun",
     "orta",
@@ -336,7 +355,7 @@
    "question_tr": "Ön plaka nasıl bir biçimde?",
    "group": "biçim",
    "side": "on",
-   "priority": 13,
+   "priority": 14,
    "values": [
     "uzun",
     "orta",
@@ -354,7 +373,7 @@
    "label_tr": "Ön plaka görünmüyor",
    "question_tr": "Araçta ön plaka görünüyor mu?",
    "group": "biçim",
-   "priority": 14,
+   "priority": 15,
    "values": [
     "evet"
    ],
@@ -368,7 +387,7 @@
    "label_tr": "Plakadaki harfler",
    "question_tr": "Plakadaki harfler hangi yazıda?",
    "group": "yazı",
-   "priority": 15,
+   "priority": 16,
    "values": [
     "latin",
     "kanji",

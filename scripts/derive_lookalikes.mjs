@@ -140,7 +140,18 @@ function autoTest(p, rec) {
   }
   const strong = rec.direct_reads.find(strongRead) || rec.direct_reads[0];
   if (strong) return `${strong.question_tr} ${nameOf(p.a)}: ${strong.a}; ${nameOf(p.b)}: ${strong.b}.`;
-  return 'Bu ipucu kümesiyle ayırt edilemez; seri biçimine, yazı tipine ve bölge koduna bak.';
+  if (rec.serial_read) return `Seri biçimine bak: ${nameOf(p.a)} ${rec.serial_read.a}; ${nameOf(p.b)} ${rec.serial_read.b}.`;
+  return 'Bu ipucu kümesiyle ayırt edilemez; yazı tipine ve plakanın genel düzenine bak.';
+}
+
+// Seri biçimi bir ipucu değildir ama belgelenmiş bir ayırt etme özelliğidir: harf / rakam düzenine indirgenmiş hâli farklıysa çift ayırt edilebilir sayılır.
+const serialPattern = (fmt) =>
+  [...String(fmt || '')].map((ch) => (/\d/.test(ch) ? 'D' : /[A-Za-z\u0400-\u04FF]/.test(ch) ? 'L' : '')).join('');
+function serialRead(a, b) {
+  const fa = matrix.profiles[a].serial_format;
+  const fb = matrix.profiles[b].serial_format;
+  if (!fa || !fb || serialPattern(fa) === serialPattern(fb)) return null;
+  return { a: fa, b: fb };
 }
 
 const result = pairs.map((p) => {
@@ -165,7 +176,8 @@ const result = pairs.map((p) => {
       other_certainty: d.cell.certainty,
     })),
     direct_reads: p.direct,
-    distinguishable: p.diffs.length > 0 || p.direct.some(strongRead) || Boolean(notes[key]),
+    serial_read: serialRead(p.a, p.b),
+    distinguishable: p.diffs.length > 0 || p.direct.some(strongRead) || Boolean(serialRead(p.a, p.b)) || Boolean(notes[key]),
     test_tr: notes[key] || null,
   };
   rec.test_auto_tr = autoTest(p, rec);
@@ -177,7 +189,7 @@ const doc = {
   schema_version: 1,
   updated_on: '2026-12-03',
   about_tr:
-    'Matristen türetilmiş karıştırılabilir ülke çiftleri. similarity = aynı görünen ipucu sayısı / karşılaştırılan ipucu sayısı. discriminators = bir ülkenin tipik değerinin diğerini elediği veya işaretlediği ipuçları. direct_reads = plakada doğrudan okunan metinler (ülke kodu, ülke adı, bölge adı). test_tr elle yazılmış ayırt etme testidir (data/plates/lookalike-notes.json); test_auto_tr betik tarafından üretilir; test_shown_tr = test_tr || test_auto_tr.',
+    'Matristen türetilmiş karıştırılabilir ülke çiftleri. similarity = aynı görünen ipucu sayısı / karşılaştırılan ipucu sayısı. discriminators = bir ülkenin tipik değerinin diğerini elediği veya işaretlediği ipuçları. direct_reads = plakada doğrudan okunan metinler (ülke kodu, ülke adı, bölge adı). serial_read = seri biçimi farklı olan çiftlerde iki ülkenin belgelenmiş biçimi. test_tr elle yazılmış ayırt etme testidir (data/plates/lookalike-notes.json); test_auto_tr betik tarafından üretilir; test_shown_tr = test_tr || test_auto_tr.',
   method_tr:
     'Her ipucu için iki ülkenin en güçlü özel araç değeri karşılaştırılır. Aynı değer ya da iki ülke için de destek/olası sonuç veren değer "ortak" sayılır. En az 8 ipucuda iki ülkenin de bilinen değeri olan ve ortaklık oranı 0,80 üzeri olan çiftler listelenir. Bir ülkenin tipik değeri diğerinde "bilinmiyor" ise ayırt edici sayılmaz. relevance: 2 = iki ülke de çekirdek sette, 1 = biri çekirdek sette, 0 = ikisi de genişletme kümesinde.',
   pair_count: result.length,
