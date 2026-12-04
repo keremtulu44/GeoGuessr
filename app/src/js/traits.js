@@ -268,9 +268,10 @@ function deriveRegionCode(cells, profile, values) {
 }
 
 function deriveFrontPlate(cells, profile) {
-  const cert = profile.certainty;
+  // "usually": kaynak ülkenin yalnız bir bölümünü doğruluyor olabilir; güven ayrı alanda tutulur.
+  const cert = profile.front_required_certainty || profile.certainty;
   const c = (cells.on_plaka_yok = { evet: newCell('unknown', 'düşük') });
-  if (profile.front_required === 'always') {
+  if (profile.front_required === 'always' || profile.front_required === 'usually') {
     raise(c.evet, 'never', cert);
   } else if (profile.front_required === 'sometimes') {
     raise(c.evet, 'sometimes', cert, { kind: 'ozel', label_tr: 'ülkenin bir kısmında', status: 'sometimes' });

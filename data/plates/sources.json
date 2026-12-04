@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "updated_on": "2026-12-03",
- "about_tr": "Plaka profillerinde kullanılan kaynaklar. Hepsi Wikipedia'nın kalıcı sürüm bağlantılarıdır (oldid); bir kaynak Almanca Wikipedia'dır.",
+ "about_tr": "Plaka profillerinde kullanılan kaynaklar: Vikipedi sayfalarının kalıcı sürüm bağlantıları (oldid; biri Almanca Vikipedi) ve resmî kurum / mevzuat kaynakları. Her kaynak kendi yayıncısına ait bağımsız bir kaynak grubudur.",
  "sources": [
   {
    "id": "wp-jp",
@@ -745,6 +745,110 @@
    "url": "https://de.wikipedia.org/w/index.php?oldid=272290826",
    "type": "encyclopedia",
    "independent_source_group": "wikipedia",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "eu-2411-98",
+   "title": "Council Regulation (EC) No 2411/98 (distinguishing sign on registration plates) — EUR-Lex",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R2411",
+   "type": "legislation",
+   "independent_source_group": "eu-eurlex",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "lt-regitra",
+   "title": "Regitra — Of general use (vehicle registration number plates)",
+   "url": "https://www.regitra.lt/en/services/state-number-plates/types-of-vehicle-registration-number-license-plates/of-general-use/",
+   "type": "official",
+   "independent_source_group": "lt-regitra",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "hk-cap374e-sch4",
+   "title": "Road Traffic (Registration and Licensing of Vehicles) Regulations (Cap. 374E), Schedule 4 — Transport Department, HKSAR",
+   "url": "https://www.td.gov.hk/filemanager/common/cap%20374e%20schedule%204%20eng.pdf",
+   "type": "legislation",
+   "independent_source_group": "hk-td",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "gb-uksi-2001-561",
+   "title": "The Road Vehicles (Display of Registration Marks) Regulations 2001, Schedule 2 — legislation.gov.uk",
+   "url": "https://www.legislation.gov.uk/uksi/2001/561/schedule/2/made",
+   "type": "legislation",
+   "independent_source_group": "uk-legislation",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "es-boe-pci810-2018",
+   "title": "Orden PCI/810/2018, Anexo XVIII (placas de matrícula) — BOE",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-10856",
+   "type": "legislation",
+   "independent_source_group": "es-boe",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "fr-arrete-2009-02-09",
+   "title": "Arrêté du 9 février 2009 fixant les caractéristiques et le mode de pose des plaques d'immatriculation — Légifrance",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000020237128",
+   "type": "legislation",
+   "independent_source_group": "fr-legifrance",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "jp-mlit-plate-display",
+   "title": "ナンバープレートの表示及び視認性についての法的整理 — 国土交通省",
+   "url": "https://www.mlit.go.jp/common/000040182.pdf",
+   "type": "official",
+   "independent_source_group": "jp-mlit",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "in-cmvr-rule-50",
+   "title": "Central Motor Vehicles Rules 1989, Rule 50 — Odisha Transport Department",
+   "url": "https://odishatransport.gov.in/Application/uploadDocuments/Notification/Rules_1550644841.pdf",
+   "type": "official",
+   "independent_source_group": "in-odisha-transport",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "au-nsw-display",
+   "title": "Displaying number plates — NSW Government",
+   "url": "https://www.nsw.gov.au/driving-boating-and-transport/driving-nsw/vehicle-registration/vehicle-number-plates/displaying-number-plates",
+   "type": "official",
+   "independent_source_group": "au-nsw-gov",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "tr-rg-30318",
+   "title": "Araçların Satış, Devir ve Tescil Hizmetlerinin Yürütülmesi Hakkında Yönetmelik (Madde 31–35) — Resmî Gazete 30318",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2018/01/20180131-1.htm",
+   "type": "legislation",
+   "independent_source_group": "tr-resmi-gazete",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "co-ley-769-2002",
+   "title": "Ley 769 de 2002, artículos 43–45 (placas) — Secretaría General del Senado",
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr001.html",
+   "type": "legislation",
+   "independent_source_group": "co-senado",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "tr-rg-33067",
+   "title": "Karayolları Trafik Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik (Madde 4) — Resmî Gazete 33067",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2025/11/20251104-4.htm",
+   "type": "legislation",
+   "independent_source_group": "tr-resmi-gazete",
+   "accessed_on": "2026-12-03"
+  },
+  {
+   "id": "nz-nzta-number-plates",
+   "title": "Number plates — NZ Transport Agency Waka Kotahi",
+   "url": "https://www.nzta.govt.nz/vehicles/licensing-rego/number-plates",
+   "type": "official",
+   "independent_source_group": "nz-nzta",
    "accessed_on": "2026-12-03"
   }
  ]

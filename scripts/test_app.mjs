@@ -76,9 +76,35 @@ test('veri: genişletme kümesi, eksik kümesi ve kalıcı kaynaklar', () => {
   for (const cc of ['KP', 'JM', 'BB', 'MU']) assert.ok(!matrix.active.includes(cc), `${cc} aday listesine katılmamalı`);
   for (const [cc, p] of Object.entries(P)) {
     for (const s of dataset.sourceList(p.sources)) {
-      assert.match(s.url, /oldid=\d+$/, `${cc}: kalıcı sürüm bağlantısı değil`);
+      if (s.independent_source_group === 'wikipedia') assert.match(s.url, /oldid=\d+$/, `${cc}: kalıcı sürüm bağlantısı değil`);
+      else assert.match(s.url, /^https?:\/\/\S+$/, `${cc}: kaynak bağlantısı`);
     }
   }
+});
+
+test('veri: ikinci bağımsız kaynak grubu', () => {
+  const groups = (p) => new Set(dataset.sourceList(p.sources).map((s) => s.independent_source_group));
+  const two = Object.entries(P).filter(([, p]) => groups(p).size >= 2).map(([cc]) => cc);
+  assert.ok(two.length >= 35, `iki kaynak grubu olan ülke sayısı ${two.length}`);
+  for (const cc of ['LT', 'HK', 'GB', 'ES', 'FR', 'JP', 'IN', 'AU', 'TR', 'CO', 'NZ', 'DE', 'PL']) {
+    assert.ok(two.includes(cc), `${cc}: ikinci kaynak grubu yok`);
+  }
+  const fronts = new Set(['always', 'usually', 'sometimes', 'unknown']);
+  for (const [cc, p] of Object.entries(P)) {
+    assert.ok(fronts.has(p.front_required), `${cc}: ön plaka durumu ${p.front_required}`);
+    const notes = p.source_notes || {};
+    for (const id of Object.keys(notes)) assert.ok(p.sources.includes(id), `${cc}: notu olan kaynak profilde yok ${id}`);
+    for (const s of dataset.sourceList(p.sources)) {
+      if (s.independent_source_group !== 'wikipedia') assert.ok(notes[s.id], `${cc}: ${s.id} için doğrulama notu yok`);
+    }
+  }
+  // Resmî kaynakların düzelttiği alanlar.
+  assert.deepEqual(P.ES.shape.dims.rear, [520, 110]);
+  assert.deepEqual(P.TR.shape.dims.front, [520, 110]);
+  assert.deepEqual(P.LT.shape.dims.front, [520, 110]);
+  assert.equal(P.AU.front_required, 'usually');
+  assert.equal(P.NZ.front_required, 'always');
+  assert.equal(P.FR.band.status, 'always');
 });
 
 test('matris: genişletme ülkelerinden örnekler', () => {
@@ -90,9 +116,10 @@ test('matris: genişletme ülkelerinden örnekler', () => {
   assert.equal(out('PE', 'ulke_adi', 'var'), 'destek');
   assert.equal(out('IL', 'yazi', 'ibrani'), 'destek');
   assert.equal(out('DE', 'yazi', 'ibrani'), 'elenir');
-  // Kaynak metni renk vermeyen ülke elenmez; ön plaka zorunluluğu doğrulanamayan ülke de.
+  // Kaynak metni renk vermeyen ülke elenmez.
   assert.equal(out('CH', 'arka_zemin', 'siyah'), 'bilinmiyor');
-  assert.equal(out('AU', 'on_plaka_yok', 'evet'), 'bilinmiyor');
+  // Avustralya'da ön plaka zorunluluğu yalnız NSW resmî kaynağıyla doğrulandı: elenmez, doğrulanmalı işaretlenir.
+  assert.equal(out('AU', 'on_plaka_yok', 'evet'), 'şüpheli');
 });
 
 test('matris: ülke kodu ipucu', () => {

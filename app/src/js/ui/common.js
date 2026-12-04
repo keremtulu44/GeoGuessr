@@ -69,7 +69,28 @@ export const BAND_LABEL = {
   bilinmiyor: 'bilinmiyor',
 };
 export const EMBLEM_LABEL = { yok: 'yok', arma: 'arma', sembol: 'simge', bayrak: 'bayrak', bilinmiyor: 'bilinmiyor' };
-export const FRONT_LABEL = { always: 'zorunlu', sometimes: 'ülkenin bir kısmında yok', unknown: 'bilinmiyor' };
+export const FRONT_LABEL = { always: 'zorunlu', usually: 'genellikle zorunlu', sometimes: 'ülkenin bir kısmında yok', unknown: 'bilinmiyor' };
+export const SOURCE_TYPE_LABEL = { encyclopedia: 'Ansiklopedi', legislation: 'Mevzuat', official: 'Resmî kurum' };
+export const SOURCE_GROUP_LABEL = {
+  wikipedia: 'Vikipedi',
+  'eu-eurlex': 'AB mevzuatı (EUR-Lex)',
+  'lt-regitra': 'Regitra (Litvanya)',
+  'hk-td': 'Hong Kong Ulaştırma Dairesi',
+  'uk-legislation': 'legislation.gov.uk',
+  'es-boe': 'BOE (İspanya)',
+  'fr-legifrance': 'Légifrance',
+  'jp-mlit': 'Japonya Ulaştırma Bakanlığı',
+  'in-odisha-transport': 'Odisha Ulaştırma Dairesi',
+  'au-nsw-gov': 'NSW Hükümeti',
+  'tr-resmi-gazete': 'Resmî Gazete',
+  'co-senado': 'Kolombiya Senatosu',
+  'nz-nzta': 'NZ Transport Agency (Waka Kotahi)',
+};
+
+// Bir ülkenin kaynaklarının ait olduğu bağımsız kaynak grupları (ör. Vikipedi + mevzuat).
+export function sourceGroups(sources) {
+  return [...new Set((sources || []).map((s) => s.independent_source_group))];
+}
 export const REGION_CODE_LABEL = { yok: 'yok', seride: 'seri içinde', etiket: 'ayrı etiket', bilinmiyor: 'bilinmiyor' };
 
 export const MARKS = [

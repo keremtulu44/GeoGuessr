@@ -97,7 +97,8 @@
    "legacy": [],
    "notes_tr": "Üst satırda ruhsat bürosunun adı kanji ile, alt satırda hiragana karakteri ve dört haneli sayı bulunur (ör. 足立 500 さ 21-41). Latin harfi kullanılmaz.",
    "sources": [
-    "wp-jp"
+    "wp-jp",
+    "jp-mlit-plate-display"
    ],
    "certainty": "yüksek",
    "region_code": "etiket",
@@ -105,7 +106,10 @@
     "jp-003"
    ],
    "region_code_certainty": "orta",
-   "serial_format": "さ 21-41"
+   "serial_format": "さ 21-41",
+   "source_notes": {
+    "jp-mlit-plate-display": "Kayıtlı otomobillerde plaka önde ve arkada bulunur; üç tekerlekli, çekilen araç ve belirli büyük özel araçlarda ön plaka atlanabilir."
+   }
   },
   "KR": {
    "name_tr": "Güney Kore",
@@ -518,12 +522,16 @@
    "legacy": [],
    "notes_tr": "Plakalar devlet tarafından verilmez; garajlar tarafından siparişe göre üretilir. Standart biçim iki harf + üç-dört rakamdır (XX ###).",
    "sources": [
-    "wp-hk"
+    "wp-hk",
+    "hk-cap374e-sch4"
    ],
    "certainty": "orta",
    "region_code": "yok",
    "region_code_certainty": "yüksek",
-   "serial_format": "AB 1234"
+   "serial_format": "AB 1234",
+   "source_notes": {
+    "hk-cap374e-sch4": "Ön plakada beyaz zemin üzerinde siyah, arka plakada sarı zemin üzerinde siyah harf ve rakamlar; motosiklet ve römorkta ön plaka takılmaz."
+   }
   },
   "SG": {
    "name_tr": "Singapur",
@@ -681,12 +689,16 @@
    "special": [],
    "legacy": [],
    "sources": [
-    "wp-de"
+    "wp-de",
+    "eu-2411-98"
    ],
    "certainty": "yüksek",
    "notes_tr": "Plaka sonundaki E harfi elektrikli aracı gösterir; zemin rengi değişmez. Alan kodu plakanın başındadır.",
    "region_code_certainty": "orta",
-   "serial_format": "B MW 1234"
+   "serial_format": "B MW 1234",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "FR": {
    "name_tr": "Fransa",
@@ -713,15 +725,10 @@
    "front_required": "always",
    "band": {
     "kind": "ab",
-    "status": "usually",
+    "status": "always",
     "certainty": "yüksek",
-    "note_tr": "Soldaki mavi şeritte AB bayrağı ve ülke kodu bulunur.",
+    "note_tr": "Kesin numaralı plakalarda AB sembolü + F en solda mavi zeminde zorunludur.",
     "variants": [
-     {
-      "kind": "ulke_kodu",
-      "status": "sometimes",
-      "note_tr": "AB bayrağı isteğe bağlıdır; mavi şeritte yalnız ülke kodu bulunabilir."
-     },
      {
       "kind": "yok",
       "status": "sometimes",
@@ -812,7 +819,9 @@
     }
    ],
    "sources": [
-    "wp-fr"
+    "wp-fr",
+    "eu-2411-98",
+    "fr-arrete-2009-02-09"
    ],
    "certainty": "yüksek",
    "notes_tr": "2009'dan beri AA-123-AA biçimi; eski plakalarda departman kodu son gruptadır. Mavi şerit 1998'de getirildi, 2004'te yeni plakalarda zorunlu oldu. 2009 sonrası plakalarda sağ şerit departman numarasını ve bölge sembolünü taşır; plaka araç satılınca ya da sahibi başka bölgeye taşınınca değişmez.",
@@ -821,10 +830,14 @@
     "color": "mavi",
     "status": "usually",
     "text": "00",
-    "note_tr": "2009 sonrası plakalarda sağda mavi şerit: departman numarası ve bölge sembolü. Kaynak görselinde numara yer tutucusu olarak 00 kullanılır. Geçici plakalarda şerit son kullanma tarihini gösterir."
+    "note_tr": "Sağda mavi zeminde bölge logosu ve departman numarası (yönetmelik: sağ uçta). Şemada numara yer tutucusu olarak 00 kullanılır. Geçici plakalarda şerit son kullanma tarihini gösterir."
    },
    "region_code_certainty": "orta",
-   "serial_format": "AA-123-AA"
+   "serial_format": "AA-123-AA",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz.",
+    "fr-arrete-2009-02-09": "Kesin numaralı plakalarda siyah yazı, beyaz yansıtıcı zemin; AB sembolü + F en solda mavi zeminde zorunlu; sağda mavi zeminde bölge logosu ve departman numarası. Klasik araçlarda beyaz yazı, siyah zemin; geçici WW plakalarında siyah yazı, pembe zemin."
+   }
   },
   "IT": {
    "name_tr": "İtalya",
@@ -911,7 +924,8 @@
    "special": [],
    "legacy": [],
    "sources": [
-    "wp-it"
+    "wp-it",
+    "eu-2411-98"
    ],
    "certainty": "yüksek",
    "band_right": {
@@ -926,7 +940,10 @@
    ],
    "notes_tr": "Sol mavi AB şeridi ve sağ mavi şerit birlikte görülür.",
    "region_code_certainty": "orta",
-   "serial_format": "AB 123 CD"
+   "serial_format": "AB 123 CD",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "ES": {
    "name_tr": "İspanya",
@@ -989,15 +1006,15 @@
    "shape": {
     "front": "uzun",
     "rear": "uzun",
-    "note_tr": "500×110 mm.",
+    "note_tr": "520×110 mm (Anexo XVIII). Vikipedi infobox'ı 500×110 mm diyordu; resmî mevzuat esas alındı.",
     "certainty": "yüksek",
     "dims": {
      "front": [
-      500,
+      520,
       110
      ],
      "rear": [
-      500,
+      520,
       110
      ]
     }
@@ -1005,10 +1022,20 @@
    "scripts": [
     "latin"
    ],
-   "special": [],
+   "special": [
+    {
+     "class": "taksi",
+     "bg": "mavi",
+     "fg": "beyaz",
+     "status": "always",
+     "note_tr": "Dokuz koltuğa kadar taksi ve şoförlü kiralık araçların yalnız arka plakası mavi zemin, beyaz yazı; ön plaka beyaz kalır."
+    }
+   ],
    "legacy": [],
    "sources": [
-    "wp-es"
+    "wp-es",
+    "eu-2411-98",
+    "es-boe-pci810-2018"
    ],
    "certainty": "yüksek",
    "notes_tr": "2000'den beri 1234 ABC biçimi; coğrafi bağlantı yoktur.",
@@ -1025,7 +1052,11 @@
      "note_tr": "2000 öncesi plakalarda il kodu seri başındaydı; bu plakalar hâlâ geçerli."
     }
    ],
-   "serial_format": "1234 ABC"
+   "serial_format": "1234 ABC",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz.",
+    "es-boe-pci810-2018": "Beyaz yansıtıcı zemin, siyah mat yazı; 4 rakam + 3 harf (ünlüler, Ñ ve Q kullanılmaz); olağan uzun plaka 520×110 mm. Dokuz koltuğa kadar taksi ve şoförlü kiralık araçların arka plakası mavi zemin, beyaz yazı."
+   }
   },
   "NL": {
    "name_tr": "Hollanda",
@@ -1118,13 +1149,17 @@
     }
    ],
    "sources": [
-    "wp-nl"
+    "wp-nl",
+    "eu-2411-98"
    ],
    "certainty": "yüksek",
    "notes_tr": "Ön ve arka plaka sarıdır; AB'de bu ayrımı yapan ülkelerden biridir.",
    "region_code_certainty": "orta",
    "serial_format": "AB-123-C",
-   "serial_format_note_tr": "A-001-AA, 00-AAA-1, 9-XXX-99 gibi başka düzenler de var."
+   "serial_format_note_tr": "A-001-AA, 00-AAA-1, 9-XXX-99 gibi başka düzenler de var.",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "BE": {
    "name_tr": "Belçika",
@@ -1200,7 +1235,8 @@
     }
    ],
    "sources": [
-    "wp-be"
+    "wp-be",
+    "eu-2411-98"
    ],
    "certainty": "yüksek",
    "notes_tr": "Kırmızı yazı AB içinde benzersizdir. Arka plaka devlet, ön plaka araç sahibi tarafından üretilir.",
@@ -1208,7 +1244,10 @@
     "be-001"
    ],
    "region_code_certainty": "orta",
-   "serial_format": "1-AAA-345"
+   "serial_format": "1-AAA-345",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "AT": {
    "name_tr": "Avusturya",
@@ -1328,7 +1367,8 @@
     }
    ],
    "sources": [
-    "wp-at"
+    "wp-at",
+    "eu-2411-98"
    ],
    "certainty": "yüksek",
    "notes_tr": "Bir veya iki harfli ilçe kodu (ör. S = Salzburg, W = Viyana), eyalet arması, ardından üç-altı karakterli numara. Plakanın üst ve alt kenarında kırmızı-beyaz-kırmızı şeritler vardır. Motosikletler ve küçük alanlı araçlar için iki satırlı plakalar da vardır.",
@@ -1346,7 +1386,10 @@
     "note_tr": "Plakanın üst ve alt kenarında kırmızı-beyaz-kırmızı şeritler (Avusturya ulusal renkleri)."
    },
    "region_code_certainty": "orta",
-   "serial_format": "S 123 AB"
+   "serial_format": "S 123 AB",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "CH": {
    "name_tr": "İsviçre",
@@ -1517,7 +1560,8 @@
    ],
    "legacy": [],
    "sources": [
-    "wp-pl"
+    "wp-pl",
+    "eu-2411-98"
    ],
    "certainty": "yüksek",
    "notes_tr": "Bölge kodu plakanın başındadır.",
@@ -1525,7 +1569,10 @@
     "pl-001"
    ],
    "region_code_certainty": "orta",
-   "serial_format": "PZ 7Y934"
+   "serial_format": "PZ 7Y934",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "CZ": {
    "name_tr": "Çekya",
@@ -1597,12 +1644,16 @@
    "special": [],
    "legacy": [],
    "sources": [
-    "wp-cz"
+    "wp-cz",
+    "eu-2411-98"
    ],
    "certainty": "yüksek",
    "notes_tr": "EL ile başlayan plakalar elektrikli araçlara aittir; renk değişmez.",
    "region_code_certainty": "yüksek",
-   "serial_format": "1A2 3456"
+   "serial_format": "1A2 3456",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "HU": {
    "name_tr": "Macaristan",
@@ -1695,7 +1746,8 @@
    ],
    "legacy": [],
    "sources": [
-    "wp-hu"
+    "wp-hu",
+    "eu-2411-98"
    ],
    "certainty": "yüksek",
    "notes_tr": "2022'den beri dört harf + arma + üç sayı; coğrafi bağlantı yoktur.",
@@ -1703,7 +1755,10 @@
     "hu-003"
    ],
    "region_code_certainty": "orta",
-   "serial_format": "AA AB-123"
+   "serial_format": "AA AB-123",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "RO": {
    "name_tr": "Romanya",
@@ -1787,7 +1842,8 @@
     }
    ],
    "sources": [
-    "wp-ro"
+    "wp-ro",
+    "eu-2411-98"
    ],
    "certainty": "yüksek",
    "notes_tr": "İl kodu plakanın başındadır.",
@@ -1795,7 +1851,10 @@
     "ro-001"
    ],
    "region_code_certainty": "orta",
-   "serial_format": "AB 123 CDE"
+   "serial_format": "AB 123 CDE",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "GR": {
    "name_tr": "Yunanistan",
@@ -1885,7 +1944,8 @@
     }
    ],
    "sources": [
-    "wp-gr"
+    "wp-gr",
+    "eu-2411-98"
    ],
    "certainty": "yüksek",
    "notes_tr": "Harfler Yunanca gibi görünür ama Latin alfabesindendir (Α Β Ε Ζ Η Ι Κ Μ Ν Ο Ρ Τ Υ Χ). AB şeridi 2004'ten beri kullanılır; 2003 öncesi taksi plakalarında harfler kırmızıydı.",
@@ -1893,7 +1953,10 @@
     "gr-007"
    ],
    "region_code_certainty": "yüksek",
-   "serial_format": "ABC-1234"
+   "serial_format": "ABC-1234",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "PT": {
    "name_tr": "Portekiz",
@@ -1975,7 +2038,8 @@
     }
    ],
    "sources": [
-    "wp-pt"
+    "wp-pt",
+    "eu-2411-98"
    ],
    "certainty": "yüksek",
    "band_right": {
@@ -1989,7 +2053,10 @@
     "pt-001"
    ],
    "region_code_certainty": "orta",
-   "serial_format": "AA-00-AA"
+   "serial_format": "AA-00-AA",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "SE": {
    "name_tr": "İsveç",
@@ -2071,7 +2138,8 @@
    ],
    "legacy": [],
    "sources": [
-    "wp-se"
+    "wp-se",
+    "eu-2411-98"
    ],
    "certainty": "yüksek",
    "notes_tr": "Son rakam vergi ayını gösterir. Kuzey Amerika tipi kısa plakalar da görülebilir.",
@@ -2080,7 +2148,10 @@
    ],
    "region_code_certainty": "orta",
    "serial_format": "ABC 12A",
-   "serial_format_note_tr": "ABC 123 düzeni de var."
+   "serial_format_note_tr": "ABC 123 düzeni de var.",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "FI": {
    "name_tr": "Finlandiya",
@@ -2215,7 +2286,8 @@
    ],
    "legacy": [],
    "sources": [
-    "wp-fi"
+    "wp-fi",
+    "eu-2411-98"
    ],
    "certainty": "yüksek",
    "notes_tr": "1989'dan beri coğrafi bağlantı yoktur; Åland kendi plaka tipini kullanır. Standart plaka iki veya üç harf ile en çok üç rakamdan oluşur (ör. ABC-123); harf ve rakam arasında tire vardır.",
@@ -2223,7 +2295,10 @@
     "fi-007"
    ],
    "region_code_certainty": "orta",
-   "serial_format": "ABC-123"
+   "serial_format": "ABC-123",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "DK": {
    "name_tr": "Danimarka",
@@ -2314,7 +2389,8 @@
    ],
    "legacy": [],
    "sources": [
-    "wp-dk"
+    "wp-dk",
+    "eu-2411-98"
    ],
    "certainty": "orta",
    "notes_tr": "Coğrafi bağlantı yoktur. Kaynak sayfada kırmızı çerçeve bilgisi doğrulanamadı.",
@@ -2322,7 +2398,10 @@
     "dk-007"
    ],
    "region_code_certainty": "orta",
-   "serial_format": "AB 12 345"
+   "serial_format": "AB 12 345",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "IE": {
    "name_tr": "İrlanda",
@@ -2400,7 +2479,8 @@
    ],
    "legacy": [],
    "sources": [
-    "wp-ie"
+    "wp-ie",
+    "eu-2411-98"
    ],
    "certainty": "yüksek",
    "notes_tr": "İl/şehir kodu plakanın ortasındaki harf grubudur (ör. 123-WD-12345).",
@@ -2409,7 +2489,10 @@
    ],
    "region_code_certainty": "orta",
    "serial_format": "241-D-12345",
-   "serial_format_note_tr": "123-AB-12345 düzeni de var."
+   "serial_format_note_tr": "123-AB-12345 düzeni de var.",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "NO": {
    "name_tr": "Norveç",
@@ -2753,8 +2836,18 @@
    "shape": {
     "front": "uzun",
     "rear": "uzun",
-    "note_tr": "520×110 mm; arazi araçları, minibüs, kamyon ve otobüslerde arka 320×210 mm olabilir.",
-    "certainty": "yüksek"
+    "note_tr": "Ön 520×110 mm; arka 520×110 veya 320×210 mm; plaka yeri uymazsa 300×150 mm (Madde 33).",
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      520,
+      110
+     ],
+     "rear": [
+      520,
+      110
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -2775,7 +2868,9 @@
     }
    ],
    "sources": [
-    "wp-tr"
+    "wp-tr",
+    "tr-rg-30318",
+    "tr-rg-33067"
    ],
    "certainty": "yüksek",
    "notes_tr": "İlk iki rakam ili gösterir (ör. 34 İstanbul). Plakalar yetkili özel atölyelerde üretilir; standart yazı tipi yoktur.",
@@ -2783,7 +2878,11 @@
     "tr-003"
    ],
    "region_code_certainty": "orta",
-   "serial_format": "34 ABC 123"
+   "serial_format": "34 ABC 123",
+   "source_notes": {
+    "tr-rg-30318": "Resmî olmayan araçlarda beyaz zemin, siyah yazı; resmî araçlarda siyah zemin, beyaz yazı; geçici plakalarda sarı zemin, siyah yazı; emniyet araçlarında mavi zemin, beyaz yazı. Plaka il kodu + harf ve rakam grubundan oluşur (ör. 2 harf + 3 rakam, 3 harf + 3 rakam). Ön plaka 520×110 mm; arka 520×110 veya 320×210 mm; plaka yeri uymazsa 300×150 mm; motosiklet 240×150 mm. İl kodundan önce 40×100 mm mavi kutu içinde TR.",
+    "tr-rg-33067": "Karayolları Trafik Yönetmeliği'nin 54–59 ve 61'inci maddeleri (plaka ölçüsü, harf/rakam grubu, renk, özel tahsis ve geçici plaka hükümleri) 4 Kasım 2025'te yürürlükten kaldırıldı; plaka kuralları Satış, Devir ve Tescil Yönetmeliği'nde kalıyor."
+   }
   },
   "GB": {
    "name_tr": "Birleşik Krallık",
@@ -2872,23 +2971,27 @@
      "status": "rare"
     },
     {
-     "what_tr": "1980 öncesi araçlarda siyah zemin, beyaz/gümüş yazı",
+     "what_tr": "1973 öncesi araçlarda siyah zemin, beyaz/gümüş/açık gri yazı (hâlâ geçerli)",
      "bg": "siyah",
      "fg": "beyaz",
-     "status": "rare"
+     "status": "sometimes"
     }
    ],
    "notes_tr": "Bölge kodu plakanın başındadır. Brexit sonrası AB yıldızlı plaka verilmez.",
    "sources": [
     "wp-gb",
-    "wp-eu"
+    "wp-eu",
+    "gb-uksi-2001-561"
    ],
    "certainty": "yüksek",
    "evidence": [
     "gb-002"
    ],
    "region_code_certainty": "orta",
-   "serial_format": "AB12 CDE"
+   "serial_format": "AB12 CDE",
+   "source_notes": {
+    "gb-uksi-2001-561": "1 Eylül 2001'den sonra takılan plakalar: önde beyaz zemin üzerinde siyah, arkada sarı zemin üzerinde siyah yazı. 1973 öncesi araçlarda siyah zemin üzerinde beyaz, gümüş veya açık gri yazı da geçerlidir."
+   }
   },
   "AR": {
    "name_tr": "Arjantin",
@@ -3313,7 +3416,8 @@
     }
    ],
    "sources": [
-    "wp-co"
+    "wp-co",
+    "co-ley-769-2002"
    ],
    "certainty": "yüksek",
    "notes_tr": "ABC-123 biçimi; ön ve arka plaka zorunludur.",
@@ -3322,7 +3426,10 @@
    ],
    "region_code_certainty": "yüksek",
    "region_code_note_tr": "İlk harf tescil bölgesini gösterir; il veya şehir adı plakanın altında yazılıdır.",
-   "serial_format": "ABC 123"
+   "serial_format": "ABC 123",
+   "source_notes": {
+    "co-ley-769-2002": "Motorlu araçlar önde ve arkada birer özdeş plaka taşır; motosikletlerde yalnız arka plaka. Plakanın tasarım ve teknik özelliklerini Ulaştırma Bakanlığı belirler; renk bu kanunda yer almaz."
+   }
   },
   "EC": {
    "name_tr": "Ekvador",
@@ -4314,7 +4421,7 @@
    "shape": {
     "front": "orta",
     "rear": "orta",
-    "note_tr": "460×135 mm.",
+    "note_tr": "460×135 mm (Vikipedi). Endonezya polisinin TNKB sayfası 430×135 mm diyor; sayfa açılamadığı için doğrulanmadı.",
     "certainty": "yüksek",
     "dims": {
      "front": [
@@ -4577,7 +4684,8 @@
    ],
    "legacy": [],
    "sources": [
-    "wp-in"
+    "wp-in",
+    "in-cmvr-rule-50"
    ],
    "certainty": "yüksek",
    "code_label": {
@@ -4592,7 +4700,10 @@
     "in-002"
    ],
    "region_code_certainty": "orta",
-   "serial_format": "DL 01 AB 1234"
+   "serial_format": "DL 01 AB 1234",
+   "source_notes": {
+    "in-cmvr-rule-50": "Kayıt işareti önde ve arkada; özel araçta beyaz zemin üzerinde siyah, ticari araçta sarı zemin üzerinde siyah; hafif motorlu araç plakası 500×120 mm veya 340×200 mm; en solda mavi \"IND\" harfleri (HSRP)."
+   }
   },
   "LK": {
    "name_tr": "Sri Lanka",
@@ -4841,7 +4952,7 @@
     "note_tr": "Tek bir ulusal renk yoktur; her eyalet ve bölge kendi renk şemasını kullanır.",
     "certainty": "yüksek"
    },
-   "front_required": "unknown",
+   "front_required": "usually",
    "band": {
     "kind": "yok",
     "status": "always",
@@ -4893,13 +5004,18 @@
    ],
    "legacy": [],
    "sources": [
-    "wp-au"
+    "wp-au",
+    "au-nsw-display"
    ],
    "certainty": "orta",
-   "notes_tr": "Plakalar eyalet ve bölgelerce verilir. Ön plaka zorunluluğu kaynak sayfada belirtilmemiştir. Eyalet adı veya sloganı çoğu plakada altta kabartma, Batı Avustralya plakalarında üstte baskı olarak yer alır.",
+   "notes_tr": "Plakalar eyalet ve bölgelerce verilir. NSW resmî sayfasına göre araçlarda ön ve arka plaka zorunludur (motosiklet ve römorkta yalnız arka); diğer eyaletler için resmî kaynak doğrulanmadı. Eyalet adı veya sloganı çoğu plakada altta kabartma, Batı Avustralya plakalarında üstte baskı olarak yer alır.",
    "region_code_certainty": "orta",
    "serial_format": "ABC-123",
-   "serial_format_note_tr": "Eyalete göre değişir; örnek Victoria düzeni."
+   "serial_format_note_tr": "Eyalete göre değişir; örnek Victoria düzeni.",
+   "source_notes": {
+    "au-nsw-display": "NSW'de araçlarda bir ön, bir arka plaka zorunlu; motosiklet ve römorkta yalnız arka. Yardımcı plakalar siyah yazı, beyaz zemin. Yalnız NSW için geçerlidir; diğer eyaletler doğrulanmadı."
+   },
+   "front_required_certainty": "orta"
   },
   "CA": {
    "name_tr": "Kanada",
@@ -5098,7 +5214,7 @@
     "exhaustive": true,
     "certainty": "yüksek"
    },
-   "front_required": "sometimes",
+   "front_required": "always",
    "band": {
     "kind": "yok",
     "status": "always",
@@ -5157,7 +5273,8 @@
     }
    ],
    "sources": [
-    "wp-nz"
+    "wp-nz",
+    "nz-nzta-number-plates"
    ],
    "certainty": "orta",
    "notes_tr": "En çok altı karakter. Motosiklet, moped, traktör ve römorkta yalnız arka plaka zorunludur; diğer araçlarda ön ve arka plaka gerekir.",
@@ -5165,7 +5282,10 @@
     "nz-002"
    ],
    "region_code_certainty": "orta",
-   "serial_format": "ABC-123"
+   "serial_format": "ABC-123",
+   "source_notes": {
+    "nz-nzta-number-plates": "Olağan plakalar alüminyum, beyaz geri yansıtıcı zemin üzerinde siyah kabartma karakter. Motosiklet, moped, ATV, traktör, römork ve ticari plakalarda yalnız arka plaka; diğer araçlarda ön ve arka. Ticari plakalar sarı zemin üzerinde siyah; kişisel plakalar beyaz zeminde siyah/kırmızı/mavi ya da siyah zeminde beyaz/gümüş."
+   }
   },
   "US": {
    "name_tr": "ABD",
@@ -6567,12 +6687,16 @@
    "special": [],
    "legacy": [],
    "sources": [
-    "wp-mt"
+    "wp-mt",
+    "eu-2411-98"
    ],
    "certainty": "yüksek",
    "notes_tr": "1995'ten beri üç harf + üç rakam (ZZZ 999); FE-Schrift yazı tipi. Cumhurbaşkanı aracı plaka yerine Malta arması taşır.",
    "region_code_certainty": "orta",
-   "serial_format": "ABC 123"
+   "serial_format": "ABC 123",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "CY": {
    "name_tr": "Kıbrıs",
@@ -6661,12 +6785,16 @@
    ],
    "legacy": [],
    "sources": [
-    "wp-cy"
+    "wp-cy",
+    "eu-2411-98"
    ],
    "certainty": "orta",
    "notes_tr": "Üç harf + üç rakam; 2013'ten sonra FE-Schrift. Yeni plakalarda aracın ilk kayıt ayı ve yılı da yazar. 1973–2004 arasında plakalar plastikti.",
    "region_code_certainty": "orta",
-   "serial_format": "ABC 123"
+   "serial_format": "ABC 123",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "CR": {
    "name_tr": "Kosta Rika",
@@ -6917,12 +7045,16 @@
    "special": [],
    "legacy": [],
    "sources": [
-    "wp-sk"
+    "wp-sk",
+    "eu-2411-98"
    ],
    "certainty": "orta",
    "notes_tr": "1997–2022 arasında plaka iki harfli ilçe (okres) koduyla başlıyordu; Ocak 2023'ten beri ülke çapında numaralandırma var ve ilk iki harf rastgele. Biçim: AB123CD.",
    "region_code_certainty": "orta",
-   "serial_format": "AB123CD"
+   "serial_format": "AB123CD",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "SI": {
    "name_tr": "Slovenya",
@@ -7008,7 +7140,8 @@
    "special": [],
    "legacy": [],
    "sources": [
-    "wp-si"
+    "wp-si",
+    "eu-2411-98"
    ],
    "certainty": "yüksek",
    "notes_tr": "Bölge kodu sol üstte, altında ilçe arması; seri iki harf + üç rakam. 2008'de eski yazı tipi ve yeşil çerçeve geri getirildi; AB şeridi korundu. Motosikletlerde yalnız arka plaka bulunur.",
@@ -7020,6 +7153,9 @@
     "status": "always",
     "certainty": "yüksek",
     "note_tr": "Sol üstte iki harfli bölge kodu (ör. LJ = Ljubljana)."
+   },
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
    }
   },
   "HR": {
@@ -7091,12 +7227,16 @@
    "special": [],
    "legacy": [],
    "sources": [
-    "wp-hr"
+    "wp-hr",
+    "eu-2411-98"
    ],
    "certainty": "yüksek",
    "notes_tr": "İki harfli şehir kodu (ör. ZG = Zagreb), arma, üç-dört rakam ve bir-iki harf. 2016'dan beri AB şeritli yeni biçim.",
    "region_code_certainty": "orta",
-   "serial_format": "ZG 123-AB"
+   "serial_format": "ZG 123-AB",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "BG": {
    "name_tr": "Bulgaristan",
@@ -7163,13 +7303,17 @@
    "special": [],
    "legacy": [],
    "sources": [
-    "wp-bg"
+    "wp-bg",
+    "eu-2411-98"
    ],
    "certainty": "yüksek",
    "notes_tr": "Biçim: XX NNNN YY (il kodu, seri numarası, seri harfleri). 1992'den beri yalnız Kiril ve Latin alfabelerinde ortak görünen harfler kullanılır.",
    "region_code_certainty": "orta",
    "serial_format": "AB 1234 CD",
-   "serial_format_note_tr": "Tek harfli başlangıç (A 1234 BC) da görülür."
+   "serial_format_note_tr": "Tek harfli başlangıç (A 1234 BC) da görülür.",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "LU": {
    "name_tr": "Lüksemburg",
@@ -7243,12 +7387,16 @@
     }
    ],
    "sources": [
-    "wp-lu"
+    "wp-lu",
+    "eu-2411-98"
    ],
    "certainty": "yüksek",
    "notes_tr": "En fazla altı karakter; güncel seri iki harf + dört rakam (XY 3456). Numaralar ulusal düzeyde verilir ve bölge bilgisi taşımaz. Hollanda ile birlikte sarı zeminli AB plakası kullanan iki ülkeden biridir.",
    "region_code_certainty": "orta",
-   "serial_format": "AB 1234"
+   "serial_format": "AB 1234",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "EE": {
    "name_tr": "Estonya",
@@ -7316,12 +7464,16 @@
    "special": [],
    "legacy": [],
    "sources": [
-    "wp-ee"
+    "wp-ee",
+    "eu-2411-98"
    ],
    "certainty": "yüksek",
    "notes_tr": "En yaygın tip A1: üç rakam + üç harf (123 ABC). 2013'ten önce ilk harf bölgeyi gösterirdi. Üçüncü rakam aracın muayene zamanını verir.",
    "region_code_certainty": "orta",
-   "serial_format": "123 ABC"
+   "serial_format": "123 ABC",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "LV": {
    "name_tr": "Letonya",
@@ -7403,13 +7555,17 @@
    "special": [],
    "legacy": [],
    "sources": [
-    "wp-lv"
+    "wp-lv",
+    "eu-2411-98"
    ],
    "certainty": "orta",
    "notes_tr": "İki harf, tire ve bir-dört rakam (ör. AB-1234). Römork plakaları tek harfle başlar. Kaynak sayfa bölge kodu ve şerit hakkında ayrıntı vermiyor.",
    "region_code_certainty": "yüksek",
    "region_code_note_tr": "Seri iki harf, tire ve rakamlardan oluşur; bölge kodu yoktur.",
-   "serial_format": "AB-1234"
+   "serial_format": "AB-1234",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz."
+   }
   },
   "LT": {
    "name_tr": "Litvanya",
@@ -7473,7 +7629,7 @@
    "shape": {
     "front": "uzun",
     "rear": "uzun",
-    "note_tr": "520×110 mm; Amerikan ölçüsünde plakalar da vardır.",
+    "note_tr": "520×110 mm (Regitra); 300×150 mm'lik tip de vardır.",
     "alt": {
      "front": [
       "kısa"
@@ -7482,7 +7638,17 @@
       "kısa"
      ]
     },
-    "certainty": "yüksek"
+    "certainty": "yüksek",
+    "dims": {
+     "front": [
+      520,
+      110
+     ],
+     "rear": [
+      520,
+      110
+     ]
+    }
    },
    "scripts": [
     "latin"
@@ -7490,12 +7656,18 @@
    "special": [],
    "legacy": [],
    "sources": [
-    "wp-lt"
+    "wp-lt",
+    "eu-2411-98",
+    "lt-regitra"
    ],
    "certainty": "yüksek",
    "notes_tr": "Üç harf + üç rakam, boşluksuz (ABC123). Bölge kodu kullanılmaz.",
    "region_code_certainty": "yüksek",
-   "serial_format": "ABC 123"
+   "serial_format": "ABC 123",
+   "source_notes": {
+    "eu-2411-98": "Plakanın en solunda mavi bant; bantta 12 sarı yıldızlı AB bayrağı ve ülke kodu (1–3 Latin büyük harf). Renk, ölçü ve seri biçimini doğrulamaz.",
+    "lt-regitra": "Beyaz yansıtıcı zemin, siyah yazı ve kenarlık; solda mavi şeritte AB sembolü ve beyaz LT. Binek araç serisi 3 harf + 3 rakam; 520×110 mm (300×150 mm tip de var). Arma (Vytis) şeritte AB sembolünün üstünde."
+   }
   },
   "IS": {
    "name_tr": "İzlanda",

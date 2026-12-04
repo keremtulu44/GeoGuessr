@@ -536,7 +536,10 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
 .class-name { font-weight: 600; margin-right: 8px; }
 .class-colours { margin-right: 8px; font-size: 0.86rem; }
 .class-note { display: block; color: var(--muted); font-size: 0.86rem; }
-.source-list li { padding: 2px 0; }
+.source-list li { padding: 4px 0; }
+.source-type { display: inline-block; margin-right: 6px; padding: 0 6px; border: 1px solid var(--line); border-radius: 8px; font-size: 0.74rem; color: var(--muted); }
+.source-type.type-legislation, .source-type.type-official { border-color: var(--accent); color: var(--accent); }
+.source-note { display: block; margin: 2px 0 2px; color: var(--muted); font-size: 0.84rem; }
 .pair-head { display: flex; align-items: baseline; gap: 4px; flex-wrap: wrap; }
 .pair-list p { font-size: 0.9rem; margin: 2px 0 6px; }
 .pair-shared { color: var(--muted); font-size: 0.84rem !important; }

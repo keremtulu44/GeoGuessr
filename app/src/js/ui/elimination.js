@@ -16,6 +16,7 @@ import {
   outcomeBadge,
   plateFigure,
   rowOutcome,
+  sourceGroups,
   swatch,
   traceText,
   valueChip,
@@ -263,7 +264,8 @@ export function mountElimination(ctx) {
 
   function detailRow(row, span) {
     const p = matrix.profiles[row.cc];
-    const sources = dataset.sourceList(p.sources).map((s) => s.title).join(' · ');
+    const sourceList = dataset.sourceList(p.sources);
+    const sources = `${sourceList.map((s) => s.title).join(' · ')} · ${sourceGroups(sourceList).length} bağımsız kaynak grubu`;
     return h('tr', { class: 'detail-row' },
       h('td', { colSpan: span },
         h('div', { class: 'detail' },

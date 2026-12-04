@@ -131,6 +131,17 @@ test('rehber: ipucu kartları, değer -> ülke tablosu ve ülke profili', () => 
   assert.ok($$('.evidence-card .diagram-svg', detail).length >= 1, 'gözlem şeması görünmüyor');
   assert.ok($$('.source-list a', detail).length >= 1);
   assert.ok($$('.pair-list li', detail).length >= 1, 'karıştırılabilir ülke listesi yok');
+  // İkinci kaynak grubu: Litvanya profilinde resmî kaynak rozeti ve doğrulama notu görünür.
+  const search2 = $('.search'); // arayüz yeniden çizildiği için giriş alanı yeniden seçilir
+  search2.value = 'Litvanya';
+  search2.dispatchEvent(new search2.ownerDocument.defaultView.Event('input', { bubbles: true }));
+  assert.equal($$('.list-item').length, 1);
+  $$('.list-item')[0].click();
+  const lt = $('.country-detail');
+  assert.ok(lt.textContent.includes('Bağımsız kaynak grubu: 3 (Vikipedi, AB mevzuatı (EUR-Lex), Regitra (Litvanya))'));
+  assert.equal($$('.source-list .source-type', lt).length, 3);
+  assert.ok($$('.source-list .source-type.type-official', lt).length === 1);
+  assert.ok($$('.source-list .source-note', lt).length >= 1);
 });
 
 test('alıştırma: drill akışı ilerlemeyi kaydeder', () => {

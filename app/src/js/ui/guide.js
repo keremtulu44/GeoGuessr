@@ -9,12 +9,15 @@ import {
   FRONT_LABEL,
   REGION_CODE_LABEL,
   SET_LABEL,
+  SOURCE_GROUP_LABEL,
+  SOURCE_TYPE_LABEL,
   STATUS_LABEL,
   WHERE_LABEL,
   emptyNote,
   isColourTrait,
   legend,
   plateFigure,
+  sourceGroups,
   swatch,
   valueChip,
 } from './common.js';
@@ -158,7 +161,7 @@ export function mountGuide(ctx) {
     add('Seri biçimi', p.serial_format ? `${p.serial_format}${p.serial_format_note_tr ? ` — ${p.serial_format_note_tr}` : ''}` : 'doğrulanmadı');
     const em = p.emblem;
     add('Arma / simge', `${EMBLEM_LABEL[em.kind] || em.kind} · ${statusOf(em.status)}${em.note_tr ? ` — ${em.note_tr}` : ''}`);
-    add('Ön plaka', FRONT_LABEL[p.front_required] || p.front_required);
+    add('Ön plaka', `${FRONT_LABEL[p.front_required] || p.front_required}${p.front_required_certainty ? ` · ${p.front_required_certainty} güven` : ''}`);
     add('Biçim', `Ön ${p.shape.front}, arka ${p.shape.rear}${p.shape.note_tr ? ` — ${p.shape.note_tr}` : ''}`);
     const secondary = (p.scripts_secondary || []).map((x) => `${dataset.valueLabel('yazi', x.script)} (${statusOf(x.status)}${x.note_tr ? `, ${x.note_tr}` : ''})`);
     add('Yazı', [p.scripts.map((x) => dataset.valueLabel('yazi', x)).join(', '), ...secondary].join(' · '));
@@ -205,10 +208,18 @@ export function mountGuide(ctx) {
   }
 
   function sourceList(p) {
-    return h('ul', { class: 'source-list' }, dataset.sourceList(p.sources).map((s) => h('li', null,
-      h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, s.title),
-      h('span', { class: 'muted small' }, ` · erişim ${s.accessed_on}`),
-    )));
+    const list = dataset.sourceList(p.sources);
+    const groups = sourceGroups(list);
+    const notes = p.source_notes || {};
+    return h('div', { class: 'sources' },
+      h('p', { class: 'muted small' }, `Bağımsız kaynak grubu: ${groups.length} (${groups.map((g) => SOURCE_GROUP_LABEL[g] || g).join(', ')})`),
+      h('ul', { class: 'source-list' }, list.map((s) => h('li', null,
+        h('span', { class: `source-type type-${s.type}` }, SOURCE_TYPE_LABEL[s.type] || s.type),
+        h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, s.title),
+        h('span', { class: 'muted small' }, ` · erişim ${s.accessed_on}`),
+        notes[s.id] ? h('span', { class: 'source-note' }, `Doğrular: ${notes[s.id]}`) : null,
+      ))),
+    );
   }
 
   // İki ülkenin aynı görünen değerleri (neden karıştırılır?).

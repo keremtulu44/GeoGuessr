@@ -3,7 +3,7 @@
  "updated_on": "2026-12-03",
  "about_tr": "Matristen türetilmiş karıştırılabilir ülke çiftleri. similarity = aynı görünen ipucu sayısı / karşılaştırılan ipucu sayısı. discriminators = bir ülkenin tipik değerinin diğerini elediği veya işaretlediği ipuçları. direct_reads = plakada doğrudan okunan metinler (ülke kodu, ülke adı, bölge adı). serial_read = seri biçimi farklı olan çiftlerde iki ülkenin belgelenmiş biçimi. test_tr elle yazılmış ayırt etme testidir (data/plates/lookalike-notes.json); test_auto_tr betik tarafından üretilir; test_shown_tr = test_tr || test_auto_tr.",
  "method_tr": "Her ipucu için iki ülkenin en güçlü özel araç değeri karşılaştırılır. Aynı değer ya da iki ülke için de destek/olası sonuç veren değer \"ortak\" sayılır. En az 8 ipucuda iki ülkenin de bilinen değeri olan ve ortaklık oranı 0,80 üzeri olan çiftler listelenir. Bir ülkenin tipik değeri diğerinde \"bilinmiyor\" ise ayırt edici sayılmaz. relevance: 2 = iki ülke de çekirdek sette, 1 = biri çekirdek sette, 0 = ikisi de genişletme kümesinde.",
- "pair_count": 968,
+ "pair_count": 970,
  "indistinguishable_count": 0,
  "pairs": [
   {
@@ -113,6 +113,34 @@
    "test_tr": "Üst banttaki ülke adını oku: BRASIL ↔ URUGUAY.",
    "test_auto_tr": "Plakadaki ülke adını oku. Brezilya: BRASIL; Uruguay: URUGUAY.",
    "test_shown_tr": "Üst banttaki ülke adını oku: BRASIL ↔ URUGUAY."
+  },
+  {
+   "key": "CL-NZ",
+   "a": {
+    "cc": "CL",
+    "name_tr": "Şili",
+    "set": "core"
+   },
+   "b": {
+    "cc": "NZ",
+    "name_tr": "Yeni Zelanda",
+    "set": "core"
+   },
+   "relevance": 2,
+   "similarity": 1,
+   "compared_traits": 15,
+   "both_known_traits": 15,
+   "shared_count": 15,
+   "discriminators": [],
+   "direct_reads": [],
+   "serial_read": {
+    "a": "ABCD-12",
+    "b": "ABC-123"
+   },
+   "distinguishable": true,
+   "test_tr": null,
+   "test_auto_tr": "Seri biçimine bak: Şili ABCD-12; Yeni Zelanda ABC-123.",
+   "test_shown_tr": "Seri biçimine bak: Şili ABCD-12; Yeni Zelanda ABC-123."
   },
   {
    "key": "GT-TW",
@@ -236,45 +264,6 @@
    "test_tr": "Kanada'nın çoğu eyaletinde ön plaka yoktur; Meksika'da ön plaka zorunludur. Meksika plakalarında eyalet adı üstte veya altta yazılır.",
    "test_auto_tr": "Araçta ön plaka görünüyor mu? Kanada için \"ön plaka yok\"; Meksika için bu değer doğrulanmalı düzeyde bırakır.",
    "test_shown_tr": "Kanada'nın çoğu eyaletinde ön plaka yoktur; Meksika'da ön plaka zorunludur. Meksika plakalarında eyalet adı üstte veya altta yazılır."
-  },
-  {
-   "key": "CL-NZ",
-   "a": {
-    "cc": "CL",
-    "name_tr": "Şili",
-    "set": "core"
-   },
-   "b": {
-    "cc": "NZ",
-    "name_tr": "Yeni Zelanda",
-    "set": "core"
-   },
-   "relevance": 2,
-   "similarity": 0.94,
-   "compared_traits": 16,
-   "both_known_traits": 15,
-   "shared_count": 15,
-   "discriminators": [
-    {
-     "trait": "on_plaka_yok",
-     "observer": "NZ",
-     "value": "evet",
-     "value_label_tr": "ön plaka yok",
-     "other": "CL",
-     "other_outcome": "şüpheli",
-     "other_status": "never",
-     "other_certainty": "orta"
-    }
-   ],
-   "direct_reads": [],
-   "serial_read": {
-    "a": "ABCD-12",
-    "b": "ABC-123"
-   },
-   "distinguishable": true,
-   "test_tr": null,
-   "test_auto_tr": "Araçta ön plaka görünüyor mu? Yeni Zelanda için \"ön plaka yok\"; Şili için bu değer doğrulanmalı düzeyde bırakır.",
-   "test_shown_tr": "Araçta ön plaka görünüyor mu? Yeni Zelanda için \"ön plaka yok\"; Şili için bu değer doğrulanmalı düzeyde bırakır."
   },
   {
    "key": "MX-US",
@@ -1376,6 +1365,55 @@
    "test_shown_tr": "Şili plakaları 360×130 mm ve dört harf + iki rakam biçimindedir; Endonezya plakaları 460×135 mm, bölge harfleriyle başlar ve altında geçerlilik ayı/yılı yazar."
   },
   {
+   "key": "ID-NZ",
+   "a": {
+    "cc": "ID",
+    "name_tr": "Endonezya",
+    "set": "core"
+   },
+   "b": {
+    "cc": "NZ",
+    "name_tr": "Yeni Zelanda",
+    "set": "core"
+   },
+   "relevance": 2,
+   "similarity": 0.93,
+   "compared_traits": 15,
+   "both_known_traits": 15,
+   "shared_count": 14,
+   "discriminators": [
+    {
+     "trait": "bolge_kodu",
+     "observer": "ID",
+     "value": "seride",
+     "value_label_tr": "seri içinde",
+     "other": "NZ",
+     "other_outcome": "şüpheli",
+     "other_status": "never",
+     "other_certainty": "orta"
+    },
+    {
+     "trait": "bolge_kodu",
+     "observer": "NZ",
+     "value": "yok",
+     "value_label_tr": "yok",
+     "other": "ID",
+     "other_outcome": "şüpheli",
+     "other_status": "never",
+     "other_certainty": "orta"
+    }
+   ],
+   "direct_reads": [],
+   "serial_read": {
+    "a": "B 1234 XYZ",
+    "b": "ABC-123"
+   },
+   "distinguishable": true,
+   "test_tr": null,
+   "test_auto_tr": "Plakada il, eyalet veya bölge kodu var mı? Endonezya için \"seri içinde\"; Yeni Zelanda için bu değer doğrulanmalı düzeyde bırakır.",
+   "test_shown_tr": "Plakada il, eyalet veya bölge kodu var mı? Endonezya için \"seri içinde\"; Yeni Zelanda için bu değer doğrulanmalı düzeyde bırakır."
+  },
+  {
    "key": "GR-IE",
    "a": {
     "cc": "IE",
@@ -1646,6 +1684,55 @@
    "test_tr": "Şili plakaları dört harf + iki rakam biçimindedir; Filipinler ABC 1234 biçimindedir ve ilk harf bölgeyi gösterir.",
    "test_auto_tr": "Plakada il, eyalet veya bölge kodu var mı? Filipinler için \"seri içinde\"; Şili için bu değer doğrulanmalı düzeyde bırakır.",
    "test_shown_tr": "Şili plakaları dört harf + iki rakam biçimindedir; Filipinler ABC 1234 biçimindedir ve ilk harf bölgeyi gösterir."
+  },
+  {
+   "key": "NZ-PH",
+   "a": {
+    "cc": "PH",
+    "name_tr": "Filipinler",
+    "set": "core"
+   },
+   "b": {
+    "cc": "NZ",
+    "name_tr": "Yeni Zelanda",
+    "set": "core"
+   },
+   "relevance": 2,
+   "similarity": 0.93,
+   "compared_traits": 15,
+   "both_known_traits": 15,
+   "shared_count": 14,
+   "discriminators": [
+    {
+     "trait": "bolge_kodu",
+     "observer": "PH",
+     "value": "seride",
+     "value_label_tr": "seri içinde",
+     "other": "NZ",
+     "other_outcome": "şüpheli",
+     "other_status": "never",
+     "other_certainty": "orta"
+    },
+    {
+     "trait": "bolge_kodu",
+     "observer": "NZ",
+     "value": "yok",
+     "value_label_tr": "yok",
+     "other": "PH",
+     "other_outcome": "şüpheli",
+     "other_status": "never",
+     "other_certainty": "orta"
+    }
+   ],
+   "direct_reads": [],
+   "serial_read": {
+    "a": "ABC 1234",
+    "b": "ABC-123"
+   },
+   "distinguishable": true,
+   "test_tr": null,
+   "test_auto_tr": "Plakada il, eyalet veya bölge kodu var mı? Filipinler için \"seri içinde\"; Yeni Zelanda için bu değer doğrulanmalı düzeyde bırakır.",
+   "test_shown_tr": "Plakada il, eyalet veya bölge kodu var mı? Filipinler için \"seri içinde\"; Yeni Zelanda için bu değer doğrulanmalı düzeyde bırakır."
   },
   {
    "key": "GR-PL",
@@ -2111,141 +2198,6 @@
    "test_shown_tr": "Plakadaki harfler hangi yazıda? Meksika için \"Latin\"; Tayland için bu değer ülkeyi eler."
   },
   {
-   "key": "AU-CA",
-   "a": {
-    "cc": "AU",
-    "name_tr": "Avustralya",
-    "set": "core"
-   },
-   "b": {
-    "cc": "CA",
-    "name_tr": "Kanada",
-    "set": "core"
-   },
-   "relevance": 2,
-   "similarity": 0.88,
-   "compared_traits": 16,
-   "both_known_traits": 15,
-   "shared_count": 14,
-   "discriminators": [
-    {
-     "trait": "arka_sekil",
-     "observer": "AU",
-     "value": "orta",
-     "value_label_tr": "orta (350–479 mm)",
-     "other": "CA",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "arka_sekil",
-     "observer": "CA",
-     "value": "kısa",
-     "value_label_tr": "kısa (< 350 mm)",
-     "other": "AU",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "on_sekil",
-     "observer": "AU",
-     "value": "orta",
-     "value_label_tr": "orta (350–479 mm)",
-     "other": "CA",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "on_sekil",
-     "observer": "CA",
-     "value": "kısa",
-     "value_label_tr": "kısa (< 350 mm)",
-     "other": "AU",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    }
-   ],
-   "direct_reads": [],
-   "serial_read": null,
-   "distinguishable": true,
-   "test_tr": null,
-   "test_auto_tr": "Arka plaka nasıl bir biçimde? Avustralya için \"orta (350–479 mm)\"; Kanada için bu değer ülkeyi eler.",
-   "test_shown_tr": "Arka plaka nasıl bir biçimde? Avustralya için \"orta (350–479 mm)\"; Kanada için bu değer ülkeyi eler."
-  },
-  {
-   "key": "AU-US",
-   "a": {
-    "cc": "US",
-    "name_tr": "ABD",
-    "set": "core"
-   },
-   "b": {
-    "cc": "AU",
-    "name_tr": "Avustralya",
-    "set": "core"
-   },
-   "relevance": 2,
-   "similarity": 0.88,
-   "compared_traits": 16,
-   "both_known_traits": 15,
-   "shared_count": 14,
-   "discriminators": [
-    {
-     "trait": "arka_sekil",
-     "observer": "US",
-     "value": "kısa",
-     "value_label_tr": "kısa (< 350 mm)",
-     "other": "AU",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "arka_sekil",
-     "observer": "AU",
-     "value": "orta",
-     "value_label_tr": "orta (350–479 mm)",
-     "other": "US",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "on_sekil",
-     "observer": "US",
-     "value": "kısa",
-     "value_label_tr": "kısa (< 350 mm)",
-     "other": "AU",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "on_sekil",
-     "observer": "AU",
-     "value": "orta",
-     "value_label_tr": "orta (350–479 mm)",
-     "other": "US",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    }
-   ],
-   "direct_reads": [],
-   "serial_read": {
-    "a": "ABC-1234",
-    "b": "ABC-123"
-   },
-   "distinguishable": true,
-   "test_tr": null,
-   "test_auto_tr": "Arka plaka nasıl bir biçimde? ABD için \"kısa (< 350 mm)\"; Avustralya için bu değer ülkeyi eler.",
-   "test_shown_tr": "Arka plaka nasıl bir biçimde? ABD için \"kısa (< 350 mm)\"; Avustralya için bu değer ülkeyi eler."
-  },
-  {
    "key": "CA-TW",
    "a": {
     "cc": "CA",
@@ -2362,124 +2314,6 @@
    "test_tr": null,
    "test_auto_tr": "Plakada il, eyalet veya bölge adı yazıyor mu? Guatemala için \"yok\"; Kanada için bu değer ülkeyi eler.",
    "test_shown_tr": "Plakada il, eyalet veya bölge adı yazıyor mu? Guatemala için \"yok\"; Kanada için bu değer ülkeyi eler."
-  },
-  {
-   "key": "ID-NZ",
-   "a": {
-    "cc": "ID",
-    "name_tr": "Endonezya",
-    "set": "core"
-   },
-   "b": {
-    "cc": "NZ",
-    "name_tr": "Yeni Zelanda",
-    "set": "core"
-   },
-   "relevance": 2,
-   "similarity": 0.88,
-   "compared_traits": 16,
-   "both_known_traits": 15,
-   "shared_count": 14,
-   "discriminators": [
-    {
-     "trait": "on_plaka_yok",
-     "observer": "NZ",
-     "value": "evet",
-     "value_label_tr": "ön plaka yok",
-     "other": "ID",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "bolge_kodu",
-     "observer": "ID",
-     "value": "seride",
-     "value_label_tr": "seri içinde",
-     "other": "NZ",
-     "other_outcome": "şüpheli",
-     "other_status": "never",
-     "other_certainty": "orta"
-    },
-    {
-     "trait": "bolge_kodu",
-     "observer": "NZ",
-     "value": "yok",
-     "value_label_tr": "yok",
-     "other": "ID",
-     "other_outcome": "şüpheli",
-     "other_status": "never",
-     "other_certainty": "orta"
-    }
-   ],
-   "direct_reads": [],
-   "serial_read": {
-    "a": "B 1234 XYZ",
-    "b": "ABC-123"
-   },
-   "distinguishable": true,
-   "test_tr": null,
-   "test_auto_tr": "Araçta ön plaka görünüyor mu? Yeni Zelanda için \"ön plaka yok\"; Endonezya için bu değer ülkeyi eler.",
-   "test_shown_tr": "Araçta ön plaka görünüyor mu? Yeni Zelanda için \"ön plaka yok\"; Endonezya için bu değer ülkeyi eler."
-  },
-  {
-   "key": "NZ-PH",
-   "a": {
-    "cc": "PH",
-    "name_tr": "Filipinler",
-    "set": "core"
-   },
-   "b": {
-    "cc": "NZ",
-    "name_tr": "Yeni Zelanda",
-    "set": "core"
-   },
-   "relevance": 2,
-   "similarity": 0.88,
-   "compared_traits": 16,
-   "both_known_traits": 15,
-   "shared_count": 14,
-   "discriminators": [
-    {
-     "trait": "on_plaka_yok",
-     "observer": "NZ",
-     "value": "evet",
-     "value_label_tr": "ön plaka yok",
-     "other": "PH",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "bolge_kodu",
-     "observer": "PH",
-     "value": "seride",
-     "value_label_tr": "seri içinde",
-     "other": "NZ",
-     "other_outcome": "şüpheli",
-     "other_status": "never",
-     "other_certainty": "orta"
-    },
-    {
-     "trait": "bolge_kodu",
-     "observer": "NZ",
-     "value": "yok",
-     "value_label_tr": "yok",
-     "other": "PH",
-     "other_outcome": "şüpheli",
-     "other_status": "never",
-     "other_certainty": "orta"
-    }
-   ],
-   "direct_reads": [],
-   "serial_read": {
-    "a": "ABC 1234",
-    "b": "ABC-123"
-   },
-   "distinguishable": true,
-   "test_tr": null,
-   "test_auto_tr": "Araçta ön plaka görünüyor mu? Yeni Zelanda için \"ön plaka yok\"; Filipinler için bu değer ülkeyi eler.",
-   "test_shown_tr": "Araçta ön plaka görünüyor mu? Yeni Zelanda için \"ön plaka yok\"; Filipinler için bu değer ülkeyi eler."
   },
   {
    "key": "GT-US",
@@ -4192,6 +4026,75 @@
    "test_shown_tr": "Arka plaka nasıl bir biçimde? Danimarka için \"uzun (≥ 480 mm)\"; Guatemala için bu değer ülkeyi eler."
   },
   {
+   "key": "DK-NZ",
+   "a": {
+    "cc": "DK",
+    "name_tr": "Danimarka",
+    "set": "core"
+   },
+   "b": {
+    "cc": "NZ",
+    "name_tr": "Yeni Zelanda",
+    "set": "core"
+   },
+   "relevance": 2,
+   "similarity": 0.87,
+   "compared_traits": 15,
+   "both_known_traits": 15,
+   "shared_count": 13,
+   "discriminators": [
+    {
+     "trait": "arka_sekil",
+     "observer": "DK",
+     "value": "uzun",
+     "value_label_tr": "uzun (≥ 480 mm)",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "arka_sekil",
+     "observer": "NZ",
+     "value": "orta",
+     "value_label_tr": "orta (350–479 mm)",
+     "other": "DK",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "on_sekil",
+     "observer": "DK",
+     "value": "uzun",
+     "value_label_tr": "uzun (≥ 480 mm)",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "on_sekil",
+     "observer": "NZ",
+     "value": "orta",
+     "value_label_tr": "orta (350–479 mm)",
+     "other": "DK",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    }
+   ],
+   "direct_reads": [],
+   "serial_read": {
+    "a": "AB 12 345",
+    "b": "ABC-123"
+   },
+   "distinguishable": true,
+   "test_tr": null,
+   "test_auto_tr": "Arka plaka nasıl bir biçimde? Danimarka için \"uzun (≥ 480 mm)\"; Yeni Zelanda için bu değer ülkeyi eler.",
+   "test_shown_tr": "Arka plaka nasıl bir biçimde? Danimarka için \"uzun (≥ 480 mm)\"; Yeni Zelanda için bu değer ülkeyi eler."
+  },
+  {
    "key": "DK-RU",
    "a": {
     "cc": "DK",
@@ -4466,6 +4369,75 @@
    "test_tr": "Ekvador plakalarında üstte büyük harflerle ECUADOR yazısı vardır; Şili plakalarında ülke adı yoktur.",
    "test_auto_tr": "Plakada ülke adı yazıyor mu? Şili için \"yok\"; Ekvador için bu değer ülkeyi eler.",
    "test_shown_tr": "Ekvador plakalarında üstte büyük harflerle ECUADOR yazısı vardır; Şili plakalarında ülke adı yoktur."
+  },
+  {
+   "key": "EC-NZ",
+   "a": {
+    "cc": "EC",
+    "name_tr": "Ekvador",
+    "set": "core"
+   },
+   "b": {
+    "cc": "NZ",
+    "name_tr": "Yeni Zelanda",
+    "set": "core"
+   },
+   "relevance": 2,
+   "similarity": 0.87,
+   "compared_traits": 15,
+   "both_known_traits": 15,
+   "shared_count": 13,
+   "discriminators": [
+    {
+     "trait": "ulke_adi",
+     "observer": "NZ",
+     "value": "yok",
+     "value_label_tr": "yok",
+     "other": "EC",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "ulke_adi",
+     "observer": "EC",
+     "value": "var",
+     "value_label_tr": "var",
+     "other": "NZ",
+     "other_outcome": "şüpheli",
+     "other_status": "never",
+     "other_certainty": "orta"
+    },
+    {
+     "trait": "bolge_kodu",
+     "observer": "EC",
+     "value": "seride",
+     "value_label_tr": "seri içinde",
+     "other": "NZ",
+     "other_outcome": "şüpheli",
+     "other_status": "never",
+     "other_certainty": "orta"
+    },
+    {
+     "trait": "bolge_kodu",
+     "observer": "NZ",
+     "value": "yok",
+     "value_label_tr": "yok",
+     "other": "EC",
+     "other_outcome": "şüpheli",
+     "other_status": "never",
+     "other_certainty": "orta"
+    }
+   ],
+   "direct_reads": [],
+   "serial_read": {
+    "a": "ABC-1234",
+    "b": "ABC-123"
+   },
+   "distinguishable": true,
+   "test_tr": null,
+   "test_auto_tr": "Plakada ülke adı yazıyor mu? Yeni Zelanda için \"yok\"; Ekvador için bu değer ülkeyi eler.",
+   "test_shown_tr": "Plakada ülke adı yazıyor mu? Yeni Zelanda için \"yok\"; Ekvador için bu değer ülkeyi eler."
   },
   {
    "key": "ES-HU",
@@ -5141,6 +5113,75 @@
    "test_tr": null,
    "test_auto_tr": "Arka plaka nasıl bir biçimde? Guatemala için \"kısa (< 350 mm)\"; Şili için bu değer ülkeyi eler.",
    "test_shown_tr": "Arka plaka nasıl bir biçimde? Guatemala için \"kısa (< 350 mm)\"; Şili için bu değer ülkeyi eler."
+  },
+  {
+   "key": "GT-NZ",
+   "a": {
+    "cc": "GT",
+    "name_tr": "Guatemala",
+    "set": "core"
+   },
+   "b": {
+    "cc": "NZ",
+    "name_tr": "Yeni Zelanda",
+    "set": "core"
+   },
+   "relevance": 2,
+   "similarity": 0.87,
+   "compared_traits": 15,
+   "both_known_traits": 15,
+   "shared_count": 13,
+   "discriminators": [
+    {
+     "trait": "arka_sekil",
+     "observer": "GT",
+     "value": "kısa",
+     "value_label_tr": "kısa (< 350 mm)",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "arka_sekil",
+     "observer": "NZ",
+     "value": "orta",
+     "value_label_tr": "orta (350–479 mm)",
+     "other": "GT",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "on_sekil",
+     "observer": "GT",
+     "value": "kısa",
+     "value_label_tr": "kısa (< 350 mm)",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "on_sekil",
+     "observer": "NZ",
+     "value": "orta",
+     "value_label_tr": "orta (350–479 mm)",
+     "other": "GT",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    }
+   ],
+   "direct_reads": [],
+   "serial_read": {
+    "a": "P123ABC",
+    "b": "ABC-123"
+   },
+   "distinguishable": true,
+   "test_tr": null,
+   "test_auto_tr": "Arka plaka nasıl bir biçimde? Guatemala için \"kısa (< 350 mm)\"; Yeni Zelanda için bu değer ülkeyi eler.",
+   "test_shown_tr": "Arka plaka nasıl bir biçimde? Guatemala için \"kısa (< 350 mm)\"; Yeni Zelanda için bu değer ülkeyi eler."
   },
   {
    "key": "HU-PT",
@@ -6337,6 +6378,75 @@
    "test_shown_tr": "Plakada il, eyalet veya bölge adı yazıyor mu? Tayland için \"var\"; Tayvan için bu değer ülkeyi eler."
   },
   {
+   "key": "NZ-TW",
+   "a": {
+    "cc": "TW",
+    "name_tr": "Tayvan",
+    "set": "core"
+   },
+   "b": {
+    "cc": "NZ",
+    "name_tr": "Yeni Zelanda",
+    "set": "core"
+   },
+   "relevance": 2,
+   "similarity": 0.87,
+   "compared_traits": 15,
+   "both_known_traits": 15,
+   "shared_count": 13,
+   "discriminators": [
+    {
+     "trait": "arka_sekil",
+     "observer": "TW",
+     "value": "kısa",
+     "value_label_tr": "kısa (< 350 mm)",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "arka_sekil",
+     "observer": "NZ",
+     "value": "orta",
+     "value_label_tr": "orta (350–479 mm)",
+     "other": "TW",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "on_sekil",
+     "observer": "TW",
+     "value": "kısa",
+     "value_label_tr": "kısa (< 350 mm)",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "on_sekil",
+     "observer": "NZ",
+     "value": "orta",
+     "value_label_tr": "orta (350–479 mm)",
+     "other": "TW",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    }
+   ],
+   "direct_reads": [],
+   "serial_read": {
+    "a": "ABC-1234",
+    "b": "ABC-123"
+   },
+   "distinguishable": true,
+   "test_tr": null,
+   "test_auto_tr": "Arka plaka nasıl bir biçimde? Tayvan için \"kısa (< 350 mm)\"; Yeni Zelanda için bu değer ülkeyi eler.",
+   "test_shown_tr": "Arka plaka nasıl bir biçimde? Tayvan için \"kısa (< 350 mm)\"; Yeni Zelanda için bu değer ülkeyi eler."
+  },
+  {
    "key": "IN-ZA",
    "a": {
     "cc": "ZA",
@@ -6602,6 +6712,65 @@
    "test_shown_tr": "Ekvador plakalarında üstte ECUADOR yazısı vardır ama Mercosur bandı yoktur; Arjantin plakalarında üstte mavi Mercosur bandı ve ARGENTINA yazısı bulunur."
   },
   {
+   "key": "AR-NZ",
+   "a": {
+    "cc": "AR",
+    "name_tr": "Arjantin",
+    "set": "core"
+   },
+   "b": {
+    "cc": "NZ",
+    "name_tr": "Yeni Zelanda",
+    "set": "core"
+   },
+   "relevance": 2,
+   "similarity": 0.87,
+   "compared_traits": 15,
+   "both_known_traits": 15,
+   "shared_count": 13,
+   "discriminators": [
+    {
+     "trait": "ust_bant",
+     "observer": "AR",
+     "value": "mercosur",
+     "value_label_tr": "Mercosur bandı (ülke adı + bayrak)",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "ulke_adi",
+     "observer": "NZ",
+     "value": "yok",
+     "value_label_tr": "yok",
+     "other": "AR",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "ulke_adi",
+     "observer": "AR",
+     "value": "var",
+     "value_label_tr": "var",
+     "other": "NZ",
+     "other_outcome": "şüpheli",
+     "other_status": "never",
+     "other_certainty": "orta"
+    }
+   ],
+   "direct_reads": [],
+   "serial_read": {
+    "a": "AB 123 CD",
+    "b": "ABC-123"
+   },
+   "distinguishable": true,
+   "test_tr": null,
+   "test_auto_tr": "Plakanın üst kenarında mavi bant var mı? Arjantin için \"Mercosur bandı (ülke adı + bayrak)\"; Yeni Zelanda için bu değer ülkeyi eler.",
+   "test_shown_tr": "Plakanın üst kenarında mavi bant var mı? Arjantin için \"Mercosur bandı (ülke adı + bayrak)\"; Yeni Zelanda için bu değer ülkeyi eler."
+  },
+  {
    "key": "BR-CL",
    "a": {
     "cc": "BR",
@@ -6724,6 +6893,65 @@
    "test_tr": "Ekvador plakalarında üstte ECUADOR yazısı vardır ama Mercosur bandı yoktur; Brezilya plakalarında üstte mavi Mercosur bandı ve BRASIL yazısı bulunur.",
    "test_auto_tr": "Plakanın üst kenarında mavi bant var mı? Brezilya için \"Mercosur bandı (ülke adı + bayrak)\"; Ekvador için bu değer ülkeyi eler.",
    "test_shown_tr": "Ekvador plakalarında üstte ECUADOR yazısı vardır ama Mercosur bandı yoktur; Brezilya plakalarında üstte mavi Mercosur bandı ve BRASIL yazısı bulunur."
+  },
+  {
+   "key": "BR-NZ",
+   "a": {
+    "cc": "BR",
+    "name_tr": "Brezilya",
+    "set": "core"
+   },
+   "b": {
+    "cc": "NZ",
+    "name_tr": "Yeni Zelanda",
+    "set": "core"
+   },
+   "relevance": 2,
+   "similarity": 0.87,
+   "compared_traits": 15,
+   "both_known_traits": 15,
+   "shared_count": 13,
+   "discriminators": [
+    {
+     "trait": "ust_bant",
+     "observer": "BR",
+     "value": "mercosur",
+     "value_label_tr": "Mercosur bandı (ülke adı + bayrak)",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "ulke_adi",
+     "observer": "NZ",
+     "value": "yok",
+     "value_label_tr": "yok",
+     "other": "BR",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "ulke_adi",
+     "observer": "BR",
+     "value": "var",
+     "value_label_tr": "var",
+     "other": "NZ",
+     "other_outcome": "şüpheli",
+     "other_status": "never",
+     "other_certainty": "orta"
+    }
+   ],
+   "direct_reads": [],
+   "serial_read": {
+    "a": "ABC1234",
+    "b": "ABC-123"
+   },
+   "distinguishable": true,
+   "test_tr": null,
+   "test_auto_tr": "Plakanın üst kenarında mavi bant var mı? Brezilya için \"Mercosur bandı (ülke adı + bayrak)\"; Yeni Zelanda için bu değer ülkeyi eler.",
+   "test_shown_tr": "Plakanın üst kenarında mavi bant var mı? Brezilya için \"Mercosur bandı (ülke adı + bayrak)\"; Yeni Zelanda için bu değer ülkeyi eler."
   },
   {
    "key": "CL-UY",
@@ -8538,6 +8766,65 @@
    "test_shown_tr": "Plakanın sol kenarında şerit var mı? Yunanistan için \"AB bayrağı + ülke kodu\"; Türkiye için bu değer ülkeyi eler."
   },
   {
+   "key": "NZ-UY",
+   "a": {
+    "cc": "UY",
+    "name_tr": "Uruguay",
+    "set": "core"
+   },
+   "b": {
+    "cc": "NZ",
+    "name_tr": "Yeni Zelanda",
+    "set": "core"
+   },
+   "relevance": 2,
+   "similarity": 0.87,
+   "compared_traits": 15,
+   "both_known_traits": 15,
+   "shared_count": 13,
+   "discriminators": [
+    {
+     "trait": "ust_bant",
+     "observer": "UY",
+     "value": "mercosur",
+     "value_label_tr": "Mercosur bandı (ülke adı + bayrak)",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "ulke_adi",
+     "observer": "NZ",
+     "value": "yok",
+     "value_label_tr": "yok",
+     "other": "UY",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "ulke_adi",
+     "observer": "UY",
+     "value": "var",
+     "value_label_tr": "var",
+     "other": "NZ",
+     "other_outcome": "şüpheli",
+     "other_status": "never",
+     "other_certainty": "orta"
+    }
+   ],
+   "direct_reads": [],
+   "serial_read": {
+    "a": "ABC 1234",
+    "b": "ABC-123"
+   },
+   "distinguishable": true,
+   "test_tr": null,
+   "test_auto_tr": "Plakanın üst kenarında mavi bant var mı? Uruguay için \"Mercosur bandı (ülke adı + bayrak)\"; Yeni Zelanda için bu değer ülkeyi eler.",
+   "test_shown_tr": "Plakanın üst kenarında mavi bant var mı? Uruguay için \"Mercosur bandı (ülke adı + bayrak)\"; Yeni Zelanda için bu değer ülkeyi eler."
+  },
+  {
    "key": "KR-ZA",
    "a": {
     "cc": "ZA",
@@ -9003,495 +9290,15 @@
    "test_shown_tr": "Plakadaki ülke kodunu oku: Hindistan IND, Türkiye TR."
   },
   {
-   "key": "CA-NZ",
-   "a": {
-    "cc": "CA",
-    "name_tr": "Kanada",
-    "set": "core"
-   },
-   "b": {
-    "cc": "NZ",
-    "name_tr": "Yeni Zelanda",
-    "set": "core"
-   },
-   "relevance": 2,
-   "similarity": 0.81,
-   "compared_traits": 16,
-   "both_known_traits": 16,
-   "shared_count": 13,
-   "discriminators": [
-    {
-     "trait": "bolge_adi",
-     "observer": "CA",
-     "value": "var",
-     "value_label_tr": "var",
-     "other": "NZ",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "bolge_adi",
-     "observer": "NZ",
-     "value": "yok",
-     "value_label_tr": "yok",
-     "other": "CA",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "arka_sekil",
-     "observer": "CA",
-     "value": "kısa",
-     "value_label_tr": "kısa (< 350 mm)",
-     "other": "NZ",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "arka_sekil",
-     "observer": "NZ",
-     "value": "orta",
-     "value_label_tr": "orta (350–479 mm)",
-     "other": "CA",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    }
-   ],
-   "direct_reads": [],
-   "serial_read": null,
-   "distinguishable": true,
-   "test_tr": null,
-   "test_auto_tr": "Plakada il, eyalet veya bölge adı yazıyor mu? Kanada için \"var\"; Yeni Zelanda için bu değer ülkeyi eler.",
-   "test_shown_tr": "Plakada il, eyalet veya bölge adı yazıyor mu? Kanada için \"var\"; Yeni Zelanda için bu değer ülkeyi eler."
-  },
-  {
-   "key": "NZ-US",
-   "a": {
-    "cc": "US",
-    "name_tr": "ABD",
-    "set": "core"
-   },
-   "b": {
-    "cc": "NZ",
-    "name_tr": "Yeni Zelanda",
-    "set": "core"
-   },
-   "relevance": 2,
-   "similarity": 0.81,
-   "compared_traits": 16,
-   "both_known_traits": 16,
-   "shared_count": 13,
-   "discriminators": [
-    {
-     "trait": "bolge_adi",
-     "observer": "US",
-     "value": "var",
-     "value_label_tr": "var",
-     "other": "NZ",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "bolge_adi",
-     "observer": "NZ",
-     "value": "yok",
-     "value_label_tr": "yok",
-     "other": "US",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "arka_sekil",
-     "observer": "US",
-     "value": "kısa",
-     "value_label_tr": "kısa (< 350 mm)",
-     "other": "NZ",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "arka_sekil",
-     "observer": "NZ",
-     "value": "orta",
-     "value_label_tr": "orta (350–479 mm)",
-     "other": "US",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    }
-   ],
-   "direct_reads": [],
-   "serial_read": {
-    "a": "ABC-1234",
-    "b": "ABC-123"
-   },
-   "distinguishable": true,
-   "test_tr": null,
-   "test_auto_tr": "Plakada il, eyalet veya bölge adı yazıyor mu? ABD için \"var\"; Yeni Zelanda için bu değer ülkeyi eler.",
-   "test_shown_tr": "Plakada il, eyalet veya bölge adı yazıyor mu? ABD için \"var\"; Yeni Zelanda için bu değer ülkeyi eler."
-  },
-  {
-   "key": "DK-NZ",
-   "a": {
-    "cc": "DK",
-    "name_tr": "Danimarka",
-    "set": "core"
-   },
-   "b": {
-    "cc": "NZ",
-    "name_tr": "Yeni Zelanda",
-    "set": "core"
-   },
-   "relevance": 2,
-   "similarity": 0.81,
-   "compared_traits": 16,
-   "both_known_traits": 15,
-   "shared_count": 13,
-   "discriminators": [
-    {
-     "trait": "arka_sekil",
-     "observer": "DK",
-     "value": "uzun",
-     "value_label_tr": "uzun (≥ 480 mm)",
-     "other": "NZ",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "arka_sekil",
-     "observer": "NZ",
-     "value": "orta",
-     "value_label_tr": "orta (350–479 mm)",
-     "other": "DK",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "on_sekil",
-     "observer": "DK",
-     "value": "uzun",
-     "value_label_tr": "uzun (≥ 480 mm)",
-     "other": "NZ",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "on_sekil",
-     "observer": "NZ",
-     "value": "orta",
-     "value_label_tr": "orta (350–479 mm)",
-     "other": "DK",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    }
-   ],
-   "direct_reads": [],
-   "serial_read": {
-    "a": "AB 12 345",
-    "b": "ABC-123"
-   },
-   "distinguishable": true,
-   "test_tr": null,
-   "test_auto_tr": "Arka plaka nasıl bir biçimde? Danimarka için \"uzun (≥ 480 mm)\"; Yeni Zelanda için bu değer ülkeyi eler.",
-   "test_shown_tr": "Arka plaka nasıl bir biçimde? Danimarka için \"uzun (≥ 480 mm)\"; Yeni Zelanda için bu değer ülkeyi eler."
-  },
-  {
-   "key": "EC-NZ",
-   "a": {
-    "cc": "EC",
-    "name_tr": "Ekvador",
-    "set": "core"
-   },
-   "b": {
-    "cc": "NZ",
-    "name_tr": "Yeni Zelanda",
-    "set": "core"
-   },
-   "relevance": 2,
-   "similarity": 0.81,
-   "compared_traits": 16,
-   "both_known_traits": 15,
-   "shared_count": 13,
-   "discriminators": [
-    {
-     "trait": "ulke_adi",
-     "observer": "NZ",
-     "value": "yok",
-     "value_label_tr": "yok",
-     "other": "EC",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "on_plaka_yok",
-     "observer": "NZ",
-     "value": "evet",
-     "value_label_tr": "ön plaka yok",
-     "other": "EC",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "ulke_adi",
-     "observer": "EC",
-     "value": "var",
-     "value_label_tr": "var",
-     "other": "NZ",
-     "other_outcome": "şüpheli",
-     "other_status": "never",
-     "other_certainty": "orta"
-    },
-    {
-     "trait": "bolge_kodu",
-     "observer": "EC",
-     "value": "seride",
-     "value_label_tr": "seri içinde",
-     "other": "NZ",
-     "other_outcome": "şüpheli",
-     "other_status": "never",
-     "other_certainty": "orta"
-    }
-   ],
-   "direct_reads": [],
-   "serial_read": {
-    "a": "ABC-1234",
-    "b": "ABC-123"
-   },
-   "distinguishable": true,
-   "test_tr": null,
-   "test_auto_tr": "Plakada ülke adı yazıyor mu? Yeni Zelanda için \"yok\"; Ekvador için bu değer ülkeyi eler.",
-   "test_shown_tr": "Plakada ülke adı yazıyor mu? Yeni Zelanda için \"yok\"; Ekvador için bu değer ülkeyi eler."
-  },
-  {
-   "key": "GT-NZ",
-   "a": {
-    "cc": "GT",
-    "name_tr": "Guatemala",
-    "set": "core"
-   },
-   "b": {
-    "cc": "NZ",
-    "name_tr": "Yeni Zelanda",
-    "set": "core"
-   },
-   "relevance": 2,
-   "similarity": 0.81,
-   "compared_traits": 16,
-   "both_known_traits": 15,
-   "shared_count": 13,
-   "discriminators": [
-    {
-     "trait": "arka_sekil",
-     "observer": "GT",
-     "value": "kısa",
-     "value_label_tr": "kısa (< 350 mm)",
-     "other": "NZ",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "arka_sekil",
-     "observer": "NZ",
-     "value": "orta",
-     "value_label_tr": "orta (350–479 mm)",
-     "other": "GT",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "on_sekil",
-     "observer": "GT",
-     "value": "kısa",
-     "value_label_tr": "kısa (< 350 mm)",
-     "other": "NZ",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "on_sekil",
-     "observer": "NZ",
-     "value": "orta",
-     "value_label_tr": "orta (350–479 mm)",
-     "other": "GT",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    }
-   ],
-   "direct_reads": [],
-   "serial_read": {
-    "a": "P123ABC",
-    "b": "ABC-123"
-   },
-   "distinguishable": true,
-   "test_tr": null,
-   "test_auto_tr": "Arka plaka nasıl bir biçimde? Guatemala için \"kısa (< 350 mm)\"; Yeni Zelanda için bu değer ülkeyi eler.",
-   "test_shown_tr": "Arka plaka nasıl bir biçimde? Guatemala için \"kısa (< 350 mm)\"; Yeni Zelanda için bu değer ülkeyi eler."
-  },
-  {
-   "key": "NZ-TW",
-   "a": {
-    "cc": "TW",
-    "name_tr": "Tayvan",
-    "set": "core"
-   },
-   "b": {
-    "cc": "NZ",
-    "name_tr": "Yeni Zelanda",
-    "set": "core"
-   },
-   "relevance": 2,
-   "similarity": 0.81,
-   "compared_traits": 16,
-   "both_known_traits": 15,
-   "shared_count": 13,
-   "discriminators": [
-    {
-     "trait": "arka_sekil",
-     "observer": "TW",
-     "value": "kısa",
-     "value_label_tr": "kısa (< 350 mm)",
-     "other": "NZ",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "arka_sekil",
-     "observer": "NZ",
-     "value": "orta",
-     "value_label_tr": "orta (350–479 mm)",
-     "other": "TW",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "on_sekil",
-     "observer": "TW",
-     "value": "kısa",
-     "value_label_tr": "kısa (< 350 mm)",
-     "other": "NZ",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "on_sekil",
-     "observer": "NZ",
-     "value": "orta",
-     "value_label_tr": "orta (350–479 mm)",
-     "other": "TW",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    }
-   ],
-   "direct_reads": [],
-   "serial_read": {
-    "a": "ABC-1234",
-    "b": "ABC-123"
-   },
-   "distinguishable": true,
-   "test_tr": null,
-   "test_auto_tr": "Arka plaka nasıl bir biçimde? Tayvan için \"kısa (< 350 mm)\"; Yeni Zelanda için bu değer ülkeyi eler.",
-   "test_shown_tr": "Arka plaka nasıl bir biçimde? Tayvan için \"kısa (< 350 mm)\"; Yeni Zelanda için bu değer ülkeyi eler."
-  },
-  {
-   "key": "AR-NZ",
-   "a": {
-    "cc": "AR",
-    "name_tr": "Arjantin",
-    "set": "core"
-   },
-   "b": {
-    "cc": "NZ",
-    "name_tr": "Yeni Zelanda",
-    "set": "core"
-   },
-   "relevance": 2,
-   "similarity": 0.81,
-   "compared_traits": 16,
-   "both_known_traits": 15,
-   "shared_count": 13,
-   "discriminators": [
-    {
-     "trait": "ust_bant",
-     "observer": "AR",
-     "value": "mercosur",
-     "value_label_tr": "Mercosur bandı (ülke adı + bayrak)",
-     "other": "NZ",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "ulke_adi",
-     "observer": "NZ",
-     "value": "yok",
-     "value_label_tr": "yok",
-     "other": "AR",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "on_plaka_yok",
-     "observer": "NZ",
-     "value": "evet",
-     "value_label_tr": "ön plaka yok",
-     "other": "AR",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "ulke_adi",
-     "observer": "AR",
-     "value": "var",
-     "value_label_tr": "var",
-     "other": "NZ",
-     "other_outcome": "şüpheli",
-     "other_status": "never",
-     "other_certainty": "orta"
-    }
-   ],
-   "direct_reads": [],
-   "serial_read": {
-    "a": "AB 123 CD",
-    "b": "ABC-123"
-   },
-   "distinguishable": true,
-   "test_tr": null,
-   "test_auto_tr": "Plakanın üst kenarında mavi bant var mı? Arjantin için \"Mercosur bandı (ülke adı + bayrak)\"; Yeni Zelanda için bu değer ülkeyi eler.",
-   "test_shown_tr": "Plakanın üst kenarında mavi bant var mı? Arjantin için \"Mercosur bandı (ülke adı + bayrak)\"; Yeni Zelanda için bu değer ülkeyi eler."
-  },
-  {
-   "key": "AU-NZ",
+   "key": "AU-CA",
    "a": {
     "cc": "AU",
     "name_tr": "Avustralya",
     "set": "core"
    },
    "b": {
-    "cc": "NZ",
-    "name_tr": "Yeni Zelanda",
+    "cc": "CA",
+    "name_tr": "Kanada",
     "set": "core"
    },
    "relevance": 2,
@@ -9501,40 +9308,40 @@
    "shared_count": 13,
    "discriminators": [
     {
-     "trait": "arka_yazi",
+     "trait": "arka_sekil",
      "observer": "AU",
-     "value": "mavi",
-     "value_label_tr": "mavi",
-     "other": "NZ",
+     "value": "orta",
+     "value_label_tr": "orta (350–479 mm)",
+     "other": "CA",
      "other_outcome": "elenir",
      "other_status": "never",
      "other_certainty": "yüksek"
     },
     {
-     "trait": "on_yazi",
-     "observer": "AU",
-     "value": "mavi",
-     "value_label_tr": "mavi",
-     "other": "NZ",
+     "trait": "arka_sekil",
+     "observer": "CA",
+     "value": "kısa",
+     "value_label_tr": "kısa (< 350 mm)",
+     "other": "AU",
      "other_outcome": "elenir",
      "other_status": "never",
      "other_certainty": "yüksek"
     },
     {
-     "trait": "bolge_adi",
+     "trait": "on_sekil",
      "observer": "AU",
-     "value": "var",
-     "value_label_tr": "var",
-     "other": "NZ",
+     "value": "orta",
+     "value_label_tr": "orta (350–479 mm)",
+     "other": "CA",
      "other_outcome": "elenir",
      "other_status": "never",
      "other_certainty": "yüksek"
     },
     {
-     "trait": "bolge_adi",
-     "observer": "NZ",
-     "value": "yok",
-     "value_label_tr": "yok",
+     "trait": "on_sekil",
+     "observer": "CA",
+     "value": "kısa",
+     "value_label_tr": "kısa (< 350 mm)",
      "other": "AU",
      "other_outcome": "elenir",
      "other_status": "never",
@@ -9545,19 +9352,19 @@
    "serial_read": null,
    "distinguishable": true,
    "test_tr": null,
-   "test_auto_tr": "Arka plakanın yazı rengi ne? Avustralya için \"mavi\"; Yeni Zelanda için bu değer ülkeyi eler.",
-   "test_shown_tr": "Arka plakanın yazı rengi ne? Avustralya için \"mavi\"; Yeni Zelanda için bu değer ülkeyi eler."
+   "test_auto_tr": "Arka plaka nasıl bir biçimde? Avustralya için \"orta (350–479 mm)\"; Kanada için bu değer ülkeyi eler.",
+   "test_shown_tr": "Arka plaka nasıl bir biçimde? Avustralya için \"orta (350–479 mm)\"; Kanada için bu değer ülkeyi eler."
   },
   {
-   "key": "BR-NZ",
+   "key": "AU-US",
    "a": {
-    "cc": "BR",
-    "name_tr": "Brezilya",
+    "cc": "US",
+    "name_tr": "ABD",
     "set": "core"
    },
    "b": {
-    "cc": "NZ",
-    "name_tr": "Yeni Zelanda",
+    "cc": "AU",
+    "name_tr": "Avustralya",
     "set": "core"
    },
    "relevance": 2,
@@ -9567,124 +9374,55 @@
    "shared_count": 13,
    "discriminators": [
     {
-     "trait": "ust_bant",
-     "observer": "BR",
-     "value": "mercosur",
-     "value_label_tr": "Mercosur bandı (ülke adı + bayrak)",
-     "other": "NZ",
+     "trait": "arka_sekil",
+     "observer": "US",
+     "value": "kısa",
+     "value_label_tr": "kısa (< 350 mm)",
+     "other": "AU",
      "other_outcome": "elenir",
      "other_status": "never",
      "other_certainty": "yüksek"
     },
     {
-     "trait": "ulke_adi",
-     "observer": "NZ",
-     "value": "yok",
-     "value_label_tr": "yok",
-     "other": "BR",
+     "trait": "arka_sekil",
+     "observer": "AU",
+     "value": "orta",
+     "value_label_tr": "orta (350–479 mm)",
+     "other": "US",
      "other_outcome": "elenir",
      "other_status": "never",
      "other_certainty": "yüksek"
     },
     {
-     "trait": "on_plaka_yok",
-     "observer": "NZ",
-     "value": "evet",
-     "value_label_tr": "ön plaka yok",
-     "other": "BR",
+     "trait": "on_sekil",
+     "observer": "US",
+     "value": "kısa",
+     "value_label_tr": "kısa (< 350 mm)",
+     "other": "AU",
      "other_outcome": "elenir",
      "other_status": "never",
      "other_certainty": "yüksek"
     },
     {
-     "trait": "ulke_adi",
-     "observer": "BR",
-     "value": "var",
-     "value_label_tr": "var",
-     "other": "NZ",
-     "other_outcome": "şüpheli",
+     "trait": "on_sekil",
+     "observer": "AU",
+     "value": "orta",
+     "value_label_tr": "orta (350–479 mm)",
+     "other": "US",
+     "other_outcome": "elenir",
      "other_status": "never",
-     "other_certainty": "orta"
+     "other_certainty": "yüksek"
     }
    ],
    "direct_reads": [],
    "serial_read": {
-    "a": "ABC1234",
+    "a": "ABC-1234",
     "b": "ABC-123"
    },
    "distinguishable": true,
    "test_tr": null,
-   "test_auto_tr": "Plakanın üst kenarında mavi bant var mı? Brezilya için \"Mercosur bandı (ülke adı + bayrak)\"; Yeni Zelanda için bu değer ülkeyi eler.",
-   "test_shown_tr": "Plakanın üst kenarında mavi bant var mı? Brezilya için \"Mercosur bandı (ülke adı + bayrak)\"; Yeni Zelanda için bu değer ülkeyi eler."
-  },
-  {
-   "key": "NZ-UY",
-   "a": {
-    "cc": "UY",
-    "name_tr": "Uruguay",
-    "set": "core"
-   },
-   "b": {
-    "cc": "NZ",
-    "name_tr": "Yeni Zelanda",
-    "set": "core"
-   },
-   "relevance": 2,
-   "similarity": 0.81,
-   "compared_traits": 16,
-   "both_known_traits": 15,
-   "shared_count": 13,
-   "discriminators": [
-    {
-     "trait": "ust_bant",
-     "observer": "UY",
-     "value": "mercosur",
-     "value_label_tr": "Mercosur bandı (ülke adı + bayrak)",
-     "other": "NZ",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "ulke_adi",
-     "observer": "NZ",
-     "value": "yok",
-     "value_label_tr": "yok",
-     "other": "UY",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "ulke_adi",
-     "observer": "UY",
-     "value": "var",
-     "value_label_tr": "var",
-     "other": "NZ",
-     "other_outcome": "şüpheli",
-     "other_status": "never",
-     "other_certainty": "orta"
-    },
-    {
-     "trait": "on_plaka_yok",
-     "observer": "NZ",
-     "value": "evet",
-     "value_label_tr": "ön plaka yok",
-     "other": "UY",
-     "other_outcome": "şüpheli",
-     "other_status": "never",
-     "other_certainty": "orta"
-    }
-   ],
-   "direct_reads": [],
-   "serial_read": {
-    "a": "ABC 1234",
-    "b": "ABC-123"
-   },
-   "distinguishable": true,
-   "test_tr": null,
-   "test_auto_tr": "Plakanın üst kenarında mavi bant var mı? Uruguay için \"Mercosur bandı (ülke adı + bayrak)\"; Yeni Zelanda için bu değer ülkeyi eler.",
-   "test_shown_tr": "Plakanın üst kenarında mavi bant var mı? Uruguay için \"Mercosur bandı (ülke adı + bayrak)\"; Yeni Zelanda için bu değer ülkeyi eler."
+   "test_auto_tr": "Arka plaka nasıl bir biçimde? ABD için \"kısa (< 350 mm)\"; Avustralya için bu değer ülkeyi eler.",
+   "test_shown_tr": "Arka plaka nasıl bir biçimde? ABD için \"kısa (< 350 mm)\"; Avustralya için bu değer ülkeyi eler."
   },
   {
    "key": "AT-FI",
@@ -9830,7 +9568,7 @@
      "a": "A",
      "b": "F",
      "a_status": "usually",
-     "b_status": "usually"
+     "b_status": "always"
     }
    ],
    "serial_read": {
@@ -11611,7 +11349,7 @@
      "question_tr": "Plakadaki ülke kodunu oku.",
      "a": "F",
      "b": "H",
-     "a_status": "usually",
+     "a_status": "always",
      "b_status": "usually"
     }
    ],
@@ -12783,6 +12521,75 @@
    "test_shown_tr": "Plakadaki ülke kodunu oku: Hindistan IND, Moğolistan MNG."
   },
   {
+   "key": "IN-NZ",
+   "a": {
+    "cc": "IN",
+    "name_tr": "Hindistan",
+    "set": "core"
+   },
+   "b": {
+    "cc": "NZ",
+    "name_tr": "Yeni Zelanda",
+    "set": "core"
+   },
+   "relevance": 2,
+   "similarity": 0.8,
+   "compared_traits": 15,
+   "both_known_traits": 15,
+   "shared_count": 12,
+   "discriminators": [
+    {
+     "trait": "arka_sekil",
+     "observer": "IN",
+     "value": "uzun",
+     "value_label_tr": "uzun (≥ 480 mm)",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "arka_sekil",
+     "observer": "NZ",
+     "value": "orta",
+     "value_label_tr": "orta (350–479 mm)",
+     "other": "IN",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "on_sekil",
+     "observer": "IN",
+     "value": "uzun",
+     "value_label_tr": "uzun (≥ 480 mm)",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "on_sekil",
+     "observer": "NZ",
+     "value": "orta",
+     "value_label_tr": "orta (350–479 mm)",
+     "other": "IN",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    }
+   ],
+   "direct_reads": [],
+   "serial_read": {
+    "a": "DL 01 AB 1234",
+    "b": "ABC-123"
+   },
+   "distinguishable": true,
+   "test_tr": null,
+   "test_auto_tr": "Arka plaka nasıl bir biçimde? Hindistan için \"uzun (≥ 480 mm)\"; Yeni Zelanda için bu değer ülkeyi eler.",
+   "test_shown_tr": "Arka plaka nasıl bir biçimde? Hindistan için \"uzun (≥ 480 mm)\"; Yeni Zelanda için bu değer ülkeyi eler."
+  },
+  {
    "key": "IN-TW",
    "a": {
     "cc": "IN",
@@ -13378,6 +13185,75 @@
    "test_tr": null,
    "test_auto_tr": "Plakada il, eyalet veya bölge adı yazıyor mu? Meksika için \"var\"; Şili için bu değer ülkeyi eler.",
    "test_shown_tr": "Plakada il, eyalet veya bölge adı yazıyor mu? Meksika için \"var\"; Şili için bu değer ülkeyi eler."
+  },
+  {
+   "key": "MX-NZ",
+   "a": {
+    "cc": "MX",
+    "name_tr": "Meksika",
+    "set": "core"
+   },
+   "b": {
+    "cc": "NZ",
+    "name_tr": "Yeni Zelanda",
+    "set": "core"
+   },
+   "relevance": 2,
+   "similarity": 0.8,
+   "compared_traits": 15,
+   "both_known_traits": 15,
+   "shared_count": 12,
+   "discriminators": [
+    {
+     "trait": "bolge_adi",
+     "observer": "MX",
+     "value": "var",
+     "value_label_tr": "var",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "bolge_adi",
+     "observer": "NZ",
+     "value": "yok",
+     "value_label_tr": "yok",
+     "other": "MX",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "arka_sekil",
+     "observer": "MX",
+     "value": "kısa",
+     "value_label_tr": "kısa (< 350 mm)",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "arka_sekil",
+     "observer": "NZ",
+     "value": "orta",
+     "value_label_tr": "orta (350–479 mm)",
+     "other": "MX",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    }
+   ],
+   "direct_reads": [],
+   "serial_read": {
+    "a": "ABC-123-A",
+    "b": "ABC-123"
+   },
+   "distinguishable": true,
+   "test_tr": null,
+   "test_auto_tr": "Plakada il, eyalet veya bölge adı yazıyor mu? Meksika için \"var\"; Yeni Zelanda için bu değer ülkeyi eler.",
+   "test_shown_tr": "Plakada il, eyalet veya bölge adı yazıyor mu? Meksika için \"var\"; Yeni Zelanda için bu değer ülkeyi eler."
   },
   {
    "key": "ES-NL",
@@ -16837,6 +16713,72 @@
    "test_tr": null,
    "test_auto_tr": "Arka plakanın yazı rengi ne? Avustralya için \"mavi\"; Şili için bu değer ülkeyi eler.",
    "test_shown_tr": "Arka plakanın yazı rengi ne? Avustralya için \"mavi\"; Şili için bu değer ülkeyi eler."
+  },
+  {
+   "key": "AU-NZ",
+   "a": {
+    "cc": "AU",
+    "name_tr": "Avustralya",
+    "set": "core"
+   },
+   "b": {
+    "cc": "NZ",
+    "name_tr": "Yeni Zelanda",
+    "set": "core"
+   },
+   "relevance": 2,
+   "similarity": 0.8,
+   "compared_traits": 15,
+   "both_known_traits": 15,
+   "shared_count": 12,
+   "discriminators": [
+    {
+     "trait": "arka_yazi",
+     "observer": "AU",
+     "value": "mavi",
+     "value_label_tr": "mavi",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "on_yazi",
+     "observer": "AU",
+     "value": "mavi",
+     "value_label_tr": "mavi",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "bolge_adi",
+     "observer": "AU",
+     "value": "var",
+     "value_label_tr": "var",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "bolge_adi",
+     "observer": "NZ",
+     "value": "yok",
+     "value_label_tr": "yok",
+     "other": "AU",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    }
+   ],
+   "direct_reads": [],
+   "serial_read": null,
+   "distinguishable": true,
+   "test_tr": null,
+   "test_auto_tr": "Arka plakanın yazı rengi ne? Avustralya için \"mavi\"; Yeni Zelanda için bu değer ülkeyi eler.",
+   "test_shown_tr": "Arka plakanın yazı rengi ne? Avustralya için \"mavi\"; Yeni Zelanda için bu değer ülkeyi eler."
   },
   {
    "key": "AU-ZA",
@@ -20607,6 +20549,55 @@
    "test_shown_tr": "Plakadaki ülke kodunu oku: Doğu Timor TL / TLS, Şili ?."
   },
   {
+   "key": "NZ-TL",
+   "a": {
+    "cc": "TL",
+    "name_tr": "Doğu Timor",
+    "set": "expansion"
+   },
+   "b": {
+    "cc": "NZ",
+    "name_tr": "Yeni Zelanda",
+    "set": "core"
+   },
+   "relevance": 1,
+   "similarity": 0.93,
+   "compared_traits": 15,
+   "both_known_traits": 15,
+   "shared_count": 14,
+   "discriminators": [
+    {
+     "trait": "kod",
+     "observer": "TL",
+     "value": "TL",
+     "value_label_tr": "TL",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "kod",
+     "observer": "NZ",
+     "value": "yok",
+     "value_label_tr": "kod yok",
+     "other": "TL",
+     "other_outcome": "şüpheli",
+     "other_status": "never",
+     "other_certainty": "orta"
+    }
+   ],
+   "direct_reads": [],
+   "serial_read": {
+    "a": "12345",
+    "b": "ABC-123"
+   },
+   "distinguishable": true,
+   "test_tr": null,
+   "test_auto_tr": "Plakadaki ülke kodunu oku: Doğu Timor TL / TLS, Yeni Zelanda ?.",
+   "test_shown_tr": "Plakadaki ülke kodunu oku: Doğu Timor TL / TLS, Yeni Zelanda ?."
+  },
+  {
    "key": "TW-VE",
    "a": {
     "cc": "TW",
@@ -20935,65 +20926,6 @@
    "test_tr": null,
    "test_auto_tr": "Plakada il, eyalet veya bölge kodu var mı? Kanada için \"yok\"; Venezuela için bu değer ülkeyi eler.",
    "test_shown_tr": "Plakada il, eyalet veya bölge kodu var mı? Kanada için \"yok\"; Venezuela için bu değer ülkeyi eler."
-  },
-  {
-   "key": "NZ-TL",
-   "a": {
-    "cc": "TL",
-    "name_tr": "Doğu Timor",
-    "set": "expansion"
-   },
-   "b": {
-    "cc": "NZ",
-    "name_tr": "Yeni Zelanda",
-    "set": "core"
-   },
-   "relevance": 1,
-   "similarity": 0.88,
-   "compared_traits": 16,
-   "both_known_traits": 15,
-   "shared_count": 14,
-   "discriminators": [
-    {
-     "trait": "kod",
-     "observer": "TL",
-     "value": "TL",
-     "value_label_tr": "TL",
-     "other": "NZ",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "kod",
-     "observer": "NZ",
-     "value": "yok",
-     "value_label_tr": "kod yok",
-     "other": "TL",
-     "other_outcome": "şüpheli",
-     "other_status": "never",
-     "other_certainty": "orta"
-    },
-    {
-     "trait": "on_plaka_yok",
-     "observer": "NZ",
-     "value": "evet",
-     "value_label_tr": "ön plaka yok",
-     "other": "TL",
-     "other_outcome": "şüpheli",
-     "other_status": "never",
-     "other_certainty": "orta"
-    }
-   ],
-   "direct_reads": [],
-   "serial_read": {
-    "a": "12345",
-    "b": "ABC-123"
-   },
-   "distinguishable": true,
-   "test_tr": null,
-   "test_auto_tr": "Plakadaki ülke kodunu oku: Doğu Timor TL / TLS, Yeni Zelanda ?.",
-   "test_shown_tr": "Plakadaki ülke kodunu oku: Doğu Timor TL / TLS, Yeni Zelanda ?."
   },
   {
    "key": "US-VE",
@@ -22348,21 +22280,21 @@
     },
     {
      "trait": "on_arka_farkli",
-     "observer": "BW",
-     "value": "evet",
-     "value_label_tr": "evet",
-     "other": "ES",
+     "observer": "ES",
+     "value": "hayır",
+     "value_label_tr": "hayır",
+     "other": "BW",
      "other_outcome": "elenir",
      "other_status": "never",
      "other_certainty": "yüksek"
     },
     {
      "trait": "on_arka_farkli",
-     "observer": "ES",
-     "value": "hayır",
-     "value_label_tr": "hayır",
-     "other": "BW",
-     "other_outcome": "elenir",
+     "observer": "BW",
+     "value": "evet",
+     "value_label_tr": "evet",
+     "other": "ES",
+     "other_outcome": "çelişki",
      "other_status": "never",
      "other_certainty": "yüksek"
     }
@@ -22580,6 +22512,75 @@
    "test_tr": null,
    "test_auto_tr": "Ön plakanın zemin rengi ne? Botsvana için \"beyaz\"; Hollanda için bu değer ülkeyi eler.",
    "test_shown_tr": "Ön plakanın zemin rengi ne? Botsvana için \"beyaz\"; Hollanda için bu değer ülkeyi eler."
+  },
+  {
+   "key": "BW-NZ",
+   "a": {
+    "cc": "BW",
+    "name_tr": "Botsvana",
+    "set": "expansion"
+   },
+   "b": {
+    "cc": "NZ",
+    "name_tr": "Yeni Zelanda",
+    "set": "core"
+   },
+   "relevance": 1,
+   "similarity": 0.87,
+   "compared_traits": 15,
+   "both_known_traits": 13,
+   "shared_count": 13,
+   "discriminators": [
+    {
+     "trait": "arka_zemin",
+     "observer": "BW",
+     "value": "sarı",
+     "value_label_tr": "sarı",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "arka_zemin",
+     "observer": "NZ",
+     "value": "beyaz",
+     "value_label_tr": "beyaz",
+     "other": "BW",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "on_arka_farkli",
+     "observer": "NZ",
+     "value": "hayır",
+     "value_label_tr": "hayır",
+     "other": "BW",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "on_arka_farkli",
+     "observer": "BW",
+     "value": "evet",
+     "value_label_tr": "evet",
+     "other": "NZ",
+     "other_outcome": "çelişki",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    }
+   ],
+   "direct_reads": [],
+   "serial_read": {
+    "a": "B123BCD",
+    "b": "ABC-123"
+   },
+   "distinguishable": true,
+   "test_tr": null,
+   "test_auto_tr": "Arka plakanın zemin rengi ne? Botsvana için \"sarı\"; Yeni Zelanda için bu değer ülkeyi eler.",
+   "test_shown_tr": "Arka plakanın zemin rengi ne? Botsvana için \"sarı\"; Yeni Zelanda için bu değer ülkeyi eler."
   },
   {
    "key": "BW-PT",
@@ -23426,6 +23427,72 @@
    "test_tr": null,
    "test_auto_tr": "Arka plaka nasıl bir biçimde? Kosta Rika için \"kısa (< 350 mm)\"; Norveç için bu değer ülkeyi eler.",
    "test_shown_tr": "Arka plaka nasıl bir biçimde? Kosta Rika için \"kısa (< 350 mm)\"; Norveç için bu değer ülkeyi eler."
+  },
+  {
+   "key": "CR-NZ",
+   "a": {
+    "cc": "CR",
+    "name_tr": "Kosta Rika",
+    "set": "expansion"
+   },
+   "b": {
+    "cc": "NZ",
+    "name_tr": "Yeni Zelanda",
+    "set": "core"
+   },
+   "relevance": 1,
+   "similarity": 0.87,
+   "compared_traits": 15,
+   "both_known_traits": 8,
+   "shared_count": 13,
+   "discriminators": [
+    {
+     "trait": "arka_sekil",
+     "observer": "CR",
+     "value": "kısa",
+     "value_label_tr": "kısa (< 350 mm)",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "on_sekil",
+     "observer": "CR",
+     "value": "kısa",
+     "value_label_tr": "kısa (< 350 mm)",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "arka_sekil",
+     "observer": "NZ",
+     "value": "orta",
+     "value_label_tr": "orta (350–479 mm)",
+     "other": "CR",
+     "other_outcome": "şüpheli",
+     "other_status": "never",
+     "other_certainty": "orta"
+    },
+    {
+     "trait": "on_sekil",
+     "observer": "NZ",
+     "value": "orta",
+     "value_label_tr": "orta (350–479 mm)",
+     "other": "CR",
+     "other_outcome": "şüpheli",
+     "other_status": "never",
+     "other_certainty": "orta"
+    }
+   ],
+   "direct_reads": [],
+   "serial_read": null,
+   "distinguishable": true,
+   "test_tr": null,
+   "test_auto_tr": "Arka plaka nasıl bir biçimde? Kosta Rika için \"kısa (< 350 mm)\"; Yeni Zelanda için bu değer ülkeyi eler.",
+   "test_shown_tr": "Arka plaka nasıl bir biçimde? Kosta Rika için \"kısa (< 350 mm)\"; Yeni Zelanda için bu değer ülkeyi eler."
   },
   {
    "key": "CR-PL",
@@ -26453,7 +26520,7 @@
      "question_tr": "Plakadaki ülke kodunu oku.",
      "a": "F",
      "b": "SLO",
-     "a_status": "usually",
+     "a_status": "always",
      "b_status": "usually"
     }
    ],
@@ -33173,75 +33240,6 @@
    "test_shown_tr": "Plakanın sol kenarında şerit var mı? Yunanistan için \"AB bayrağı + ülke kodu\"; Vietnam için bu değer ülkeyi eler."
   },
   {
-   "key": "BW-NZ",
-   "a": {
-    "cc": "BW",
-    "name_tr": "Botsvana",
-    "set": "expansion"
-   },
-   "b": {
-    "cc": "NZ",
-    "name_tr": "Yeni Zelanda",
-    "set": "core"
-   },
-   "relevance": 1,
-   "similarity": 0.81,
-   "compared_traits": 16,
-   "both_known_traits": 13,
-   "shared_count": 13,
-   "discriminators": [
-    {
-     "trait": "arka_zemin",
-     "observer": "BW",
-     "value": "sarı",
-     "value_label_tr": "sarı",
-     "other": "NZ",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "arka_zemin",
-     "observer": "NZ",
-     "value": "beyaz",
-     "value_label_tr": "beyaz",
-     "other": "BW",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "on_arka_farkli",
-     "observer": "NZ",
-     "value": "hayır",
-     "value_label_tr": "hayır",
-     "other": "BW",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "on_plaka_yok",
-     "observer": "NZ",
-     "value": "evet",
-     "value_label_tr": "ön plaka yok",
-     "other": "BW",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    }
-   ],
-   "direct_reads": [],
-   "serial_read": {
-    "a": "B123BCD",
-    "b": "ABC-123"
-   },
-   "distinguishable": true,
-   "test_tr": null,
-   "test_auto_tr": "Arka plakanın zemin rengi ne? Botsvana için \"sarı\"; Yeni Zelanda için bu değer ülkeyi eler.",
-   "test_shown_tr": "Arka plakanın zemin rengi ne? Botsvana için \"sarı\"; Yeni Zelanda için bu değer ülkeyi eler."
-  },
-  {
    "key": "CA-ZW",
    "a": {
     "cc": "CA",
@@ -33309,72 +33307,6 @@
    "test_tr": null,
    "test_auto_tr": "Arka plaka nasıl bir biçimde? Zimbabve için \"uzun (≥ 480 mm)\"; Kanada için bu değer ülkeyi eler.",
    "test_shown_tr": "Arka plaka nasıl bir biçimde? Zimbabve için \"uzun (≥ 480 mm)\"; Kanada için bu değer ülkeyi eler."
-  },
-  {
-   "key": "CR-NZ",
-   "a": {
-    "cc": "CR",
-    "name_tr": "Kosta Rika",
-    "set": "expansion"
-   },
-   "b": {
-    "cc": "NZ",
-    "name_tr": "Yeni Zelanda",
-    "set": "core"
-   },
-   "relevance": 1,
-   "similarity": 0.81,
-   "compared_traits": 16,
-   "both_known_traits": 8,
-   "shared_count": 13,
-   "discriminators": [
-    {
-     "trait": "arka_sekil",
-     "observer": "CR",
-     "value": "kısa",
-     "value_label_tr": "kısa (< 350 mm)",
-     "other": "NZ",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "on_sekil",
-     "observer": "CR",
-     "value": "kısa",
-     "value_label_tr": "kısa (< 350 mm)",
-     "other": "NZ",
-     "other_outcome": "elenir",
-     "other_status": "never",
-     "other_certainty": "yüksek"
-    },
-    {
-     "trait": "arka_sekil",
-     "observer": "NZ",
-     "value": "orta",
-     "value_label_tr": "orta (350–479 mm)",
-     "other": "CR",
-     "other_outcome": "şüpheli",
-     "other_status": "never",
-     "other_certainty": "orta"
-    },
-    {
-     "trait": "on_sekil",
-     "observer": "NZ",
-     "value": "orta",
-     "value_label_tr": "orta (350–479 mm)",
-     "other": "CR",
-     "other_outcome": "şüpheli",
-     "other_status": "never",
-     "other_certainty": "orta"
-    }
-   ],
-   "direct_reads": [],
-   "serial_read": null,
-   "distinguishable": true,
-   "test_tr": null,
-   "test_auto_tr": "Arka plaka nasıl bir biçimde? Kosta Rika için \"kısa (< 350 mm)\"; Yeni Zelanda için bu değer ülkeyi eler.",
-   "test_shown_tr": "Arka plaka nasıl bir biçimde? Kosta Rika için \"kısa (< 350 mm)\"; Yeni Zelanda için bu değer ülkeyi eler."
   },
   {
    "key": "US-ZW",
@@ -37760,7 +37692,7 @@
      "value": "evet",
      "value_label_tr": "evet",
      "other": "ES",
-     "other_outcome": "elenir",
+     "other_outcome": "çelişki",
      "other_status": "never",
      "other_certainty": "yüksek"
     },
@@ -38310,7 +38242,7 @@
      "question_tr": "Plakadaki ülke kodunu oku.",
      "a": "F",
      "b": "HR",
-     "a_status": "usually",
+     "a_status": "always",
      "b_status": "usually"
     }
    ],
@@ -38385,7 +38317,7 @@
      "question_tr": "Plakadaki ülke kodunu oku.",
      "a": "F",
      "b": "LT",
-     "a_status": "usually",
+     "a_status": "always",
      "b_status": "usually"
     }
    ],
@@ -38463,7 +38395,7 @@
      "question_tr": "Plakadaki ülke kodunu oku.",
      "a": "F",
      "b": "SK",
-     "a_status": "usually",
+     "a_status": "always",
      "b_status": "usually"
     }
    ],
@@ -43110,6 +43042,144 @@
    "test_tr": null,
    "test_auto_tr": "Plakada il, eyalet veya bölge kodu var mı? Uruguay için \"yok\"; Venezuela için bu değer ülkeyi eler.",
    "test_shown_tr": "Plakada il, eyalet veya bölge kodu var mı? Uruguay için \"yok\"; Venezuela için bu değer ülkeyi eler."
+  },
+  {
+   "key": "NZ-VE",
+   "a": {
+    "cc": "VE",
+    "name_tr": "Venezuela",
+    "set": "expansion"
+   },
+   "b": {
+    "cc": "NZ",
+    "name_tr": "Yeni Zelanda",
+    "set": "core"
+   },
+   "relevance": 1,
+   "similarity": 0.8,
+   "compared_traits": 15,
+   "both_known_traits": 9,
+   "shared_count": 12,
+   "discriminators": [
+    {
+     "trait": "bolge_kodu",
+     "observer": "NZ",
+     "value": "yok",
+     "value_label_tr": "yok",
+     "other": "VE",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "arka_sekil",
+     "observer": "VE",
+     "value": "kısa",
+     "value_label_tr": "kısa (< 350 mm)",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "arka_sekil",
+     "observer": "NZ",
+     "value": "orta",
+     "value_label_tr": "orta (350–479 mm)",
+     "other": "VE",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "on_sekil",
+     "observer": "VE",
+     "value": "kısa",
+     "value_label_tr": "kısa (< 350 mm)",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    }
+   ],
+   "direct_reads": [],
+   "serial_read": {
+    "a": "AB123CD",
+    "b": "ABC-123"
+   },
+   "distinguishable": true,
+   "test_tr": null,
+   "test_auto_tr": "Plakada il, eyalet veya bölge kodu var mı? Yeni Zelanda için \"yok\"; Venezuela için bu değer ülkeyi eler.",
+   "test_shown_tr": "Plakada il, eyalet veya bölge kodu var mı? Yeni Zelanda için \"yok\"; Venezuela için bu değer ülkeyi eler."
+  },
+  {
+   "key": "NZ-VN",
+   "a": {
+    "cc": "VN",
+    "name_tr": "Vietnam",
+    "set": "expansion"
+   },
+   "b": {
+    "cc": "NZ",
+    "name_tr": "Yeni Zelanda",
+    "set": "core"
+   },
+   "relevance": 1,
+   "similarity": 0.8,
+   "compared_traits": 15,
+   "both_known_traits": 15,
+   "shared_count": 12,
+   "discriminators": [
+    {
+     "trait": "arka_sekil",
+     "observer": "VN",
+     "value": "uzun",
+     "value_label_tr": "uzun (≥ 480 mm)",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "on_sekil",
+     "observer": "VN",
+     "value": "uzun",
+     "value_label_tr": "uzun (≥ 480 mm)",
+     "other": "NZ",
+     "other_outcome": "elenir",
+     "other_status": "never",
+     "other_certainty": "yüksek"
+    },
+    {
+     "trait": "bolge_kodu",
+     "observer": "VN",
+     "value": "seride",
+     "value_label_tr": "seri içinde",
+     "other": "NZ",
+     "other_outcome": "şüpheli",
+     "other_status": "never",
+     "other_certainty": "orta"
+    },
+    {
+     "trait": "bolge_kodu",
+     "observer": "NZ",
+     "value": "yok",
+     "value_label_tr": "yok",
+     "other": "VN",
+     "other_outcome": "şüpheli",
+     "other_status": "never",
+     "other_certainty": "orta"
+    }
+   ],
+   "direct_reads": [],
+   "serial_read": {
+    "a": "30A-123.45",
+    "b": "ABC-123"
+   },
+   "distinguishable": true,
+   "test_tr": null,
+   "test_auto_tr": "Arka plaka nasıl bir biçimde? Vietnam için \"uzun (≥ 480 mm)\"; Yeni Zelanda için bu değer ülkeyi eler.",
+   "test_shown_tr": "Arka plaka nasıl bir biçimde? Vietnam için \"uzun (≥ 480 mm)\"; Yeni Zelanda için bu değer ülkeyi eler."
   },
   {
    "key": "VE-ZA",

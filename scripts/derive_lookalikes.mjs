@@ -205,7 +205,7 @@ if (process.argv.includes('--write')) {
   const show = (p) => {
     const d = p.discriminators[0];
     const t = d ? `${d.observer} ${d.trait}=${d.value} → ${d.other}:${d.other_outcome}` : p.direct_reads.length ? `OKU ${p.direct_reads[0].a} ↔ ${p.direct_reads[0].b}` : 'AYIRT EDİLEMEZ';
-    console.log(`${p.key.padEnd(6)} r${p.relevance} ${String(p.similarity).padEnd(5)} ortak ${String(p.shared.length).padStart(2)} | ${t}`);
+    console.log(`${p.key.padEnd(6)} r${p.relevance} ${String(p.similarity).padEnd(5)} ortak ${String(p.shared_count).padStart(2)} | ${t}`);
   };
   for (const p of result.filter((x) => !x.discriminators.length || x.discriminators[0].trait !== 'kod').slice(0, 80)) show(p);
 }

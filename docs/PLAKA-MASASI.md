@@ -7,8 +7,8 @@ eleme masası, rehber, alıştırma ve ilerleme. Arayüz Türkçedir; çıktı t
 
 ```
 npm install          # esbuild + jsdom
-npm run build        # app/dist/index.html (yaklaşık 0,9 MB, dış kaynak yok)
-npm test             # mantık testleri (19) + arayüz testleri (10, jsdom)
+npm run build        # app/dist/index.html (yaklaşık 1,1 MB, dış kaynak yok)
+npm test             # mantık testleri (20) + arayüz testleri (10, jsdom)
 npm run lookalikes   # data/plates/lookalikes.json dosyasını matristen yeniden türetir
 ```
 
@@ -20,9 +20,12 @@ npm run lookalikes   # data/plates/lookalikes.json dosyasını matristen yeniden
 - 90 ülke profili: 50 çekirdek, 36 genişletme, 4 eksik veri (KP, JM, BB, MU — aday listesine katılmaz).
 - 16 ipucu: arka/ön zemin ve yazı, ön-arka farkı, sol şerit, ülke kodu, üst bant, ülke adı, bölge adı,
   bölge kodu, arma, arka/ön biçim, ön plaka yokluğu, yazı.
-- 93 kaynak: Vikipedi sayfalarının belirli sürümleri (`oldid` kalıcı bağlantıları), erişim 2026-12-03.
+- 106 kaynak: 93 Vikipedi sayfasının belirli sürümü (`oldid` kalıcı bağlantıları) ve 13 resmî kurum / mevzuat
+  kaynağı (AB EUR-Lex, Litvanya Regitra, Hong Kong Ulaştırma Dairesi, legislation.gov.uk, İspanya BOE,
+  Légifrance, Japonya Ulaştırma Bakanlığı, Odisha Ulaştırma Dairesi, NSW Hükümeti, Resmî Gazete ×2,
+  Kolombiya Senatosu, NZ Transport Agency); erişim 2026-12-03. 35 ülkenin ikinci bir bağımsız kaynak grubu vardır.
 - 41 plaka gözlem kaydı ve bunların öğretim şemaları (fotoğraf değildir).
-- 968 karıştırılabilir ülke çifti; her biri için en az bir ayırt etme testi.
+- 970 karıştırılabilir ülke çifti; her biri için en az bir ayırt etme testi.
 
 ## Katmanlar
 
@@ -34,13 +37,16 @@ npm run lookalikes   # data/plates/lookalikes.json dosyasını matristen yeniden
 
 ### Veri modeli
 
-- `data/plates/profiles.json`: ülke başına `private` (ön/arka zemin ve yazı, `exhaustive`), `front_required`,
+- `data/plates/profiles.json`: ülke başına `private` (ön/arka zemin ve yazı, `exhaustive`), `front_required`
+  (`always`, `usually`, `sometimes`, `unknown`; `front_required_certainty`),
   `band` (tür, durum, kod, `variants`), `band_right`, `border`, `code_label`, `country_label`, `region_label`,
   `emblem` (`places`: `sol`, `sag`, `orta`, `ust_sol`; `label`), `region_code` (`region_code_certainty`,
   `region_code_status`, `region_code_note_tr`, `region_code_variants`), `side_code`, `serial_format`
   (`serial_prefix`, `serial_format_note_tr`), `shape` (`dims`), `scripts`, `scripts_secondary`, `slogan`,
-  `special`, `legacy`, `notes_tr`, `sources`, `evidence`, `certainty`, `set`.
-- `data/plates/sources.json`: `{id, title, url, type, independent_source_group, accessed_on}`.
+  `special`, `legacy`, `notes_tr`, `sources`, `source_notes` (kaynak başına neyi doğruladığı), `evidence`,
+  `certainty`, `set`.
+- `data/plates/sources.json`: `{id, title, url, type, independent_source_group, accessed_on}`; `type`:
+  `encyclopedia` (Vikipedi), `legislation` (mevzuat), `official` (resmî kurum sayfası).
 - `data/plates/lookalike-notes.json`: elle yazılmış ayırt etme testleri (anahtar: `AR-BR`).
 - `data/plates/lookalikes.json`: matristen türetilmiş çiftler (`similarity`, `discriminators`, `direct_reads`,
   `serial_read`, `test_shown_tr`). Türetilmiş dosyadır; elle notlar ayrı dosyada durur ve yeniden üretimde korunur.
@@ -77,13 +83,18 @@ npm run lookalikes   # data/plates/lookalikes.json dosyasını matristen yeniden
 
 ## Bilinen sınırlar
 
-- Tek kaynak grubu (Vikipedi); alan bazında güven değerlendirmesi proje yargısıdır.
+- İkinci kaynak grubu 35 ülkeyi kapsar: 27 AB ülkesinde EUR-Lex yalnız sol şeridi doğrular; renk, ölçü, ön plaka
+  ve seri için ülke bazında resmî kaynak LT, GB, ES, FR, HK, JP, IN, AU, TR, CO ve NZ profillerine bağlanmıştır.
+  Kalan 55 ülke yalnız Vikipedi'ye dayanır; alan bazında güven değerlendirmesi proje yargısıdır.
 - Bölge kodu 16. ipuçtur. Seri biçimi ipucu değildir: profilde `serial_format` alanında belgelenir, şemadaki
   kurgusal seri bu biçimden üretilir ve karıştırılabilir çiftlerde ayırt etme testi olarak kullanılır.
   Seri biçimi doğrulanmamış ülkeler (KP, UG, JM, MU) şemada "ABC 123" yer tutucusuyla çizilir.
 - Şemalar öğretim amaçlıdır; seri karakterleri kurgusaldır ve fotoğraf değildir.
 - Bölge kodu güveni: kaynak metninde açıkça belirtilen ülkeler yüksek, diğerleri orta güvendir; orta güvenli
   "asla" hücreleri eleme yapmaz, yalnızca "doğrulanmalı" işaretler.
-- Açık veri soruları: PE ölçü çelişkisi, CR ölçü çelişkisi, CO ölçü bilgisi, AU ön plaka zorunluluğu, KR güncel
-  ticari renk, MY diplomatik renkleri, NG yazı rengi (kaynaklar çelişiyor), GT zemindeki yeşilimsi iz,
-  UG seri biçimi.
+- Açık veri soruları: PE ölçü çelişkisi, CR ölçü çelişkisi, CO ölçü ve renk bilgisi (kanun rengi belirlemez),
+  AU ön plaka zorunluluğu (yalnız NSW doğrulandı), ID ölçü çelişkisi (460×135 mm Vikipedi; 430×135 mm polis
+  sayfası, sayfa açılamadı), TR 2025 sonrası plaka hükümleri (Karayolları Trafik Yönetmeliği'nin plaka
+  maddeleri yürürlükten kaldırıldı; renk ve ölçü 2018 tarihli Satış, Devir ve Tescil Yönetmeliği'nden alındı),
+  JP ve FR ölçüleri (resmî metinlerde bulunamadı), KR güncel ticari renk, MY diplomatik renkleri, NG yazı
+  rengi (kaynaklar çelişiyor), GT zemindeki yeşilimsi iz, UY 2016 öncesi zemin, ZW renkleri, UG seri biçimi.
