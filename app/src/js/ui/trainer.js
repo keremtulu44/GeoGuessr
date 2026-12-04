@@ -23,7 +23,7 @@ const pct = (x) => `${Math.max(0, Math.min(100, Math.round(x * 100)))}%`;
 const sideLabel = (side) => (side === 'on' ? 'Ön' : 'Arka');
 const trafficLabel = (side) => (side === 'sol' ? 'Trafik soldan akar' : 'Trafik sağdan akar');
 
-// Sahne kutuları: levha ve yazı Faz 2'de, direk ve yol çizgisi Faz 3'te dolar.
+// Sahne kutuları: levha ve yazı Faz 2'de, direk ve yol çizgisi Faz 3'te doldu.
 const EMPTY_BOXES = [['levha', 'Levha'], ['direk', 'Direk'], ['yol', 'Yol çizgisi'], ['yazi', 'Yazı']];
 
 export function mountTrainer(ctx) {
@@ -190,7 +190,7 @@ export function mountTrainer(ctx) {
         ` ${r.text_tr}`,
         r.caveat_tr ? h('span', { class: 'muted' }, ` Uyarı: ${r.caveat_tr}`) : null,
       ))),
-      h('p', { class: 'muted small' }, sc.note_tr),
+      h('p', { class: 'muted small' }, sc.common ? `${sc.note_tr} Bu düzen yaygındır; başka ülkelerde de görülebilir.` : sc.note_tr),
     )));
   }
 
@@ -800,7 +800,7 @@ export function mountTrainer(ctx) {
   // Ülke kartındaki sahne kayıtları: şema, gözlem metni, uyarı ve kaynak.
   function countrySceneList(cc) {
     const list = env.scene.featuresOf(cc);
-    if (!list.length) return h('p', { class: 'muted' }, 'Bu ülke için levha ya da yazı kaydı yok.');
+    if (!list.length) return h('p', { class: 'muted' }, 'Bu ülke için sahne kaydı yok.');
     return h('div', { class: 'tr-scene-list' }, list.map((f) => h('article', { class: 'tr-scene-item' },
       h('figure', { class: 'scene-figure' }, renderSceneFeature(sceneCue(f)), h('figcaption', null, f.value_tr)),
       h('div', { class: 'tr-scene-text' },
@@ -839,7 +839,7 @@ export function mountTrainer(ctx) {
       h('h3', null, 'Karıştırılan komşular'),
       h('div', { class: 'country-pills' }, others.map((x) => h('button', { class: 'country-pill', dataset: { cc: x }, onclick: () => openCountry(x) },
         env.nameOf(x), h('span', { class: 'pill-meta' }, x)))),
-      h('h3', null, 'Levha ve yazı ipuçları'),
+      h('h3', null, 'Sahne ipuçları'),
       countrySceneList(cc),
       h('div', { class: 'action-bar' },
         h('button', { class: 'btn primary', onclick: () => startWeakLesson(cc) }, 'Bu ülkeyi çalış'),

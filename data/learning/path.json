@@ -46,8 +46,8 @@
   },
   "sahne": {
     "id": "sahne",
-    "title_tr": "Levha ve yazı",
-    "subtitle_tr": "Levha yazıları, renk ve biçimler, harfler, sokak adları, yazı sistemleri",
+    "title_tr": "Sahne ipuçları",
+    "subtitle_tr": "Levha ve yazı, direkler, yol çizgileri: plakadan bağımsız ikinci ipucu",
     "lessons": [
       {
         "key": "levha-yazi",
@@ -73,6 +73,31 @@
         "key": "yazi-sistem",
         "title_tr": "Yazı sistemleri ve bölgeler",
         "level": 5
+      },
+      {
+        "key": "direk-govde",
+        "title_tr": "Direk gövdesi ve kesiti",
+        "level": 6
+      },
+      {
+        "key": "direk-boya",
+        "title_tr": "Direk boyası ve etiketi",
+        "level": 7
+      },
+      {
+        "key": "direk-baslik",
+        "title_tr": "Direk başlığı ve bölgeler",
+        "level": 8
+      },
+      {
+        "key": "yol-kenar",
+        "title_tr": "Kenar çizgileri",
+        "level": 9
+      },
+      {
+        "key": "yol-orta",
+        "title_tr": "Orta çizgi ve yol işaretleri",
+        "level": 10
       }
     ]
   },

@@ -102,18 +102,20 @@ function trainerOpen(seed = null) {
 test('eğitim: yol, zayıf ülke önerileri, arama ve ülke kartı', () => {
   const t = trainerOpen();
   assert.equal(t.$$('.tr-unit').length, 19);
-  assert.equal(t.$$('.tr-lesson').length, 112);
+  assert.equal(t.$$('.tr-lesson').length, 117);
   assert.equal(t.$('.tr-lesson[data-lesson="temeller:trafik"]').disabled, false);
   assert.equal(t.$('.tr-lesson[data-lesson="temeller:yazi"]').disabled, true);
   assert.equal(t.$('.tr-lesson[data-lesson="east-asia:nereye"]').disabled, true);
   // Sahne birimi: ilk dersi açık, ötekiler sıralı; küme birimlerini açmaz.
   assert.equal(t.$('.tr-lesson[data-lesson="sahne:levha-yazi"]').disabled, false);
   assert.equal(t.$('.tr-lesson[data-lesson="sahne:levha-renk"]').disabled, true);
-  assert.equal(t.$$('.tr-lesson.locked').length, 110);
+  assert.equal(t.$$('.tr-lesson.locked').length, 115);
   const sahneUnit = t.$('.tr-unit[data-unit="sahne"]');
   assert.ok(sahneUnit, 'sahne birimi yok');
   assert.ok(sahneUnit.textContent.includes('Her zaman açık'));
-  assert.equal(sahneUnit.querySelectorAll('.tr-lesson').length, 5);
+  assert.equal(sahneUnit.querySelectorAll('.tr-lesson').length, 10);
+  assert.equal(t.$('.tr-lesson[data-lesson="sahne:direk-govde"]').disabled, true);
+  assert.equal(t.$('.tr-lesson[data-lesson="sahne:yol-orta"]').disabled, true);
   assert.deepEqual(t.$$('.weak-card').map((w) => w.dataset.cc), ['JP', 'KR', 'TW']);
   const input = t.$('.tr-search-input');
   input.value = 'japon';
@@ -571,7 +573,7 @@ test('eğitim: plaka kartındaki sahne kutusu — şema, açıklama ve gerekçe;
   for (const cue of card.scenes) assert.ok(!card.cues.some((c) => c.id === cue.id || c.kind === 'sahne'), 'sahne ipucu ipucu listesinde');
 });
 
-test('eğitim: ülke kartında levha ve yazı kayıtları şemalarıyla listelenir', () => {
+test('eğitim: ülke kartında sahne kayıtları şemalarıyla listelenir', () => {
   const t = trainerOpen();
   const input = t.$('.tr-search-input');
   input.value = 'malezya';
@@ -582,20 +584,22 @@ test('eğitim: ülke kartında levha ve yazı kayıtları şemalarıyla listelen
   assert.ok(t.$$('.tr-scene-list .scene-svg').length >= 2);
   assert.ok(list.textContent.includes('BERHENTI'));
   assert.ok(t.$$('.tr-scene-list .source-list a[href^="http"]').length >= 1);
-  // Kaydı olmayan ülke: liste yerine açıklama.
+  // Filipinler: direk ve yol çizgisi kayıtları da kendi kutu şemalarıyla listelenir.
   t.byText('.tr-country .btn', 'Geri').click();
   const input2 = t.$('.tr-search-input');
   input2.value = 'filipinler';
   input2.dispatchEvent(new t.dom.window.Event('input', { bubbles: true }));
   t.$('.tr-search-results .country-pill').click();
-  assert.equal(t.$('.tr-country .tr-scene-list'), null);
-  assert.ok(t.$('.tr-country').textContent.includes('levha ya da yazı kaydı yok'));
-  // Yalnızca puanlanmayan kaydı olan ülke: kayıt görünür, puanlanan kartta kullanılmaz notuyla.
+  assert.equal(t.$$('.tr-country .tr-scene-list .tr-scene-item').length, 2);
+  assert.equal(t.$$('.tr-scene-list .scene-svg[aria-label="Direk şeması"]').length, 1);
+  assert.equal(t.$$('.tr-scene-list .scene-svg[aria-label="Yol çizgisi şeması"]').length, 1);
+  assert.ok(t.$('.tr-scene-list').textContent.includes('Sekizgen kesitli direk'));
+  // Puanlanmayan kayıt da görünür ve puanlanan kartta kullanılmaz notuyla açıklanır.
   t.byText('.tr-country .btn', 'Geri').click();
   const input3 = t.$('.tr-search-input');
   input3.value = 'arjantin';
   input3.dispatchEvent(new t.dom.window.Event('input', { bubbles: true }));
   t.$('.tr-search-results .country-pill').click();
-  assert.equal(t.$$('.tr-country .tr-scene-list .tr-scene-item').length, 1);
-  assert.ok(t.$('.tr-scene-item').textContent.includes('puanlanan kartta kullanılmaz'));
+  assert.equal(t.$$('.tr-country .tr-scene-list .tr-scene-item').length, 4);
+  assert.ok(t.$$('.tr-scene-item').some((el) => el.textContent.includes('puanlanan kartta kullanılmaz')));
 });

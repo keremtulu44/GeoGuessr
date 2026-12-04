@@ -136,7 +136,7 @@ function choiceExplain(env, c, options) {
   };
 }
 
-// ---------- sahne ipuçları (levha ve yazı; Faz 3'te direk ve yol çizgisi) ----------
+// ---------- sahne ipuçları (levha ve yazı, direk, yol çizgisi) ----------
 
 // Plaka kartına sahne kutusu ekler. Kutu yalnızca seçeneklerin hiçbirini ilgilendirmeyen bir
 // özellikse eklenir: özelliğin desteklediği, gösterebildiği ya da uyarıda farklı dediği ülkeler
@@ -158,6 +158,7 @@ function sceneExplain(env, cue) {
     box_tr: BOX_LABEL[cue.box],
     label_tr: cue.label_tr,
     value_tr: cue.value_tr,
+    common: Boolean(feature.common),
     records: sceneRecords(feature),
     note_tr: 'Bu ipucu ülkeyi destekler; elemez.',
   };
@@ -925,6 +926,94 @@ function ipucu(env, key) {
       ],
       scenes: [['ikidil-irlandaca', 'İrlanda: İngilizce + İrlandaca'], ['ikidil-yunanca', 'Yunanistan: Yunanca + Latin'], ['ikidil-malayca-cince', 'Malezya, Endonezya: Malayca + Çince'], ['in-maharashtra', 'Maharashtra: Marathi'], ['in-punjab', 'Punjab: Gurmukhi'], ['in-gujarat', 'Gujarat: Gujarati'], ['in-karnataka', 'Karnataka: Kannada'], ['in-tamil-nadu', 'Tamil Nadu: Tamil'], ['in-kerala', 'Kerala: Malayalam']],
     },
+    // ---- sahne birimi (direk ve yol çizgisi) ----
+    'direk-govde-1': {
+      title_tr: 'Beton direkte delikler ve oyuklar',
+      body_tr: [
+        'Beton direkler ülkeye göre farklı oyuk ve delik düzenleri taşır: basamak benzeri çıkıntı ve girintiler (Japonya, Fransa, Ekvador, Kamboçya; İspanya’da da yaygın), yanlarda sıralanmış küçük delikler (Tayland, Belçika, Kamboçya, Portekiz), alt yarısında içinden görülebilen büyük delikler (Sri Lanka, Romanya), alt bölümünde uzun dikdörtgen oyuklar (Brezilya), iki yanında uzun girinti (Şili), zemine kadar uzanan dar uzun delikler (Macaristan).',
+        'Aynı ailede birbirine benzeyen düzenler vardır: Romanya’nın büyük delikleriyle Macaristan’ın dar uzun delikleri, Ekvador’un çok sayıda küçük basamak oyuğuyla Brezilya’nın daha az sayıda uzun oyuğu karşılaştırılır.',
+        'Deliklerin biçimi destekler; görmemek ülkeyi elemez.',
+      ],
+      scenes: [['basamak', 'Japonya, Fransa, Ekvador, Kamboçya: basamak'], ['kucuk-delik', 'Tayland, Belçika, Kamboçya, Portekiz: küçük delik'], ['buyuk-delik', 'Sri Lanka, Romanya: büyük delik'], ['uzun-dikdortgen-oyuk', 'Brezilya: uzun dikdörtgen oyuk'], ['iki-yanda-uzun-girinti', 'Şili: iki yanda girinti'], ['dar-uzun-delik', 'Macaristan: dar uzun delik']],
+    },
+    'direk-govde-2': {
+      title_tr: 'Direk yapısı',
+      body_tr: [
+        'Direğin yapısı da bir ipucudur: merdiven ya da kafes biçimli metal direk (Türkiye), sekizgen kesitli direk (Meksika, Filipinler; Kolombiya, Ekvador ve Malezya’da da bulunur), yan yana çift beton direk (Arjantin, Çekya; Bolivya’da da görülür), ahşap A biçimli direk (Arjantin), doğal ağaç gövdesi gibi eğri ahşap direk (Bolivya), kare beton direk ve tabanında beton destek bloğu (Rusya; Ukrayna ile ortak), uzun koyu kahverengi ahşap direk (Yunanistan).',
+        'Kırsalda sokak tipi küçük direklerden çok iri yüksek gerilim hatları görülmesi Danimarka lehine olabilir.',
+        'Yuvarlak ahşap direk (Avusturya) ve yuvarlak beton direk (Romanya) komşu ülkelerde de bulunduğundan tek başına ayırt etmez; yalnızca tanıtılır, puanlanan kartta kullanılmaz.',
+      ],
+      scenes: [['kafes-metal', 'Türkiye: kafes metal direk'], ['sekizgen', 'Meksika, Filipinler: sekizgen kesit'], ['cift-beton', 'Arjantin, Çekya: çift beton direk'], ['a-bicimli-ahsap', 'Arjantin: A biçimli ahşap'], ['egri-ahsap', 'Bolivya: eğri ahşap'], ['kare-taban-blogu', 'Rusya: kare direk, taban bloğu'], ['koyu-kahve-ahsap', 'Yunanistan: koyu kahverengi ahşap'], ['buyuk-yuksek-gerilim', 'Danimarka: iri yüksek gerilim hatları']],
+    },
+    'direk-boya-1': {
+      title_tr: 'Direk boyası ve şeritleri',
+      body_tr: [
+        'Direk boyası: kısa sarı şeritler zemine ulaşmadan biter (Kore; Japonya’da kısa dikey ya da çapraz sarı şeritli reflektör), sarı-siyah çapraz şerit zemine kadar uzanır (Tayvan), kırmızı-beyaz boyama (Endonezya), siyah-sarı ya da siyah-turuncu bantlar (Kolombiya), direğin altı pembe, yeşil ya da iki renk birlikte (Guatemala), gövdenin alt kısmı beyaz (Romanya; Ukrayna ve Rusya’da da görülür).',
+        'Japonya, Kore ve Tayvan’ın sarı-siyah şeritleri en çok karıştırılan üçlüdür: önce şeridin zemine ulaşıp ulaşmadığına bak.',
+        'Boya ülke bayrağı renkleriyle uyumlu olabilir (Endonezya) ama tek başına kesin değildir.',
+      ],
+      scenes: [['sari-siyah-capraz-kisa', 'Kore, Japonya: kısa sarı şerit'], ['sari-siyah-capraz-zemine', 'Tayvan: zemine kadar şerit'], ['kirmizi-beyaz', 'Endonezya: kırmızı-beyaz'], ['siyah-sari-turuncu-bant', 'Kolombiya: siyah-sarı bant'], ['pembe-yesil-taban', 'Guatemala: pembe-yeşil taban'], ['beyaz-taban', 'Romanya: beyaz taban']],
+    },
+    'direk-boya-2': {
+      title_tr: 'Direk etiketleri',
+      body_tr: [
+        'Direk etiketleri: küçük mavi dikdörtgen metal etiket (Fransa), sarı uyarı etiketinde yıldırım ve çarpılan insan figürü (Birleşik Krallık), sarı uyarı etiketinde yalnızca yıldırım (İrlanda), çok büyük sarı etiketin ortasında yerleşim adı (Romanya), etikette kafatası ve tehlike uyarısı (Kenya), siyah kutuda üç harfli il kısaltması ve rakamlar (Tayland), siyah ya da beyaz küçük tanımlama etiketi (Malezya).',
+        'Birleşik Krallık ve İrlanda’nın sarı uyarı etiketleri birlikte görülür: insan figürü olup olmadığına bak.',
+        'Etiket rengi bölgeye ve görüntü nesline bağlıdır; etiket yokluğu ülkeyi elemez. Küçük beyaz etiket (İtalya, Almanya) başka ülkelerde de olduğundan puanlanan kartta kullanılmaz.',
+      ],
+      scenes: [['kucuk-mavi-dikdortgen', 'Fransa: küçük mavi etiket'], ['sari-yildirim-insan', 'Birleşik Krallık: yıldırım ve insan'], ['sari-yildirim-tek', 'İrlanda: yalnızca yıldırım'], ['buyuk-sari-yerlesim-adi', 'Romanya: büyük sarı etiket'], ['kafatasi-tehlike', 'Kenya: kafatası ve tehlike'], ['siyah-kutu-il-kisaltmasi', 'Tayland: siyah kutuda kısaltma'], ['kucuk-siyah-beyaz', 'Malezya: küçük siyah-beyaz etiket']],
+    },
+    'direk-baslik-1': {
+      title_tr: 'Direk başlığı ve kolları',
+      body_tr: [
+        'Direğin tepesi: üç çatallı başlık (Hindistan, İtalya, Uruguay, Çekya), L biçimli çapraz kol (Kenya), çapraz destek kolları (Ukrayna; Rusya ile ortak), tepeye yakın çift bağlantılı lamba kolu (Finlandiya, İsveç), ahşap direkte ince yatay tırmanma çubukları (Birleşik Krallık, İrlanda), ahşap direğin tepesinde küçük siyah metal başlık (İsveç; Nordik komşularla ortak), arpı andıran metal taşıyıcı ve yan yana beş dikey izolatör (Yunanistan), yatay traverslerde kuş sırası gibi ince beyaz izolatörler (Güney Afrika).',
+        'Çatal başlığı ve tırmanma çubukları tek başına ülke belirlemez; aynı ailedeki farklı başlıklarla karşılaştırılır.',
+      ],
+      scenes: [['uc-catal', 'Hindistan, İtalya, Uruguay, Çekya: üç çatal'], ['l-capraz-kol', 'Kenya: L biçimli kol'], ['capraz-destek-kol', 'Ukrayna: çapraz destek kolları'], ['lamba-kolu-cift-baglanti', 'Finlandiya, İsveç: çift bağlantılı lamba kolu'], ['tirmanma-cubugu', 'Birleşik Krallık, İrlanda: tırmanma çubukları'], ['siyah-metal-baslik', 'İsveç: siyah metal başlık'], ['arp-tasiyici', 'Yunanistan: arp taşıyıcı'], ['bes-dikey-izolator', 'Yunanistan: beş dikey izolatör'], ['kus-sirasi-izolator', 'Güney Afrika: kuş sırası izolatörler']],
+    },
+    'direk-baslik-2': {
+      title_tr: 'Bölgesel direkler',
+      body_tr: [
+        'Bazı direk özellikleri ülkeyi değil, ülke içindeki bölgeyi destekler: Endonezya’da Batı Java’da iki yanda girintili direkler, Orta Java’da üç çatallı başlıklar, Bali’de direk üzerinde yatay yazılı koyu mavi boyama, Nusa adalarında çok uzun destek kolları.',
+        'Japonya’da Chugoku’da en üst plakanın üzerinde turuncu ok, Shikoku’da turuncu-siyah bantlar, Kansai’de yaklaşık 120 derecelik açılı kol, Hokkaido’da artı biçimli taşıyıcı. Malezya’da Johor’da siyah etikette TEL TNB, Sarawak’ta beyaz etiketler, yarımadada aydınlatma kolunda iki küçük halka.',
+        'Aynı ülke içinde başka bölgelerin de kendi düzenleri vardır (ör. Kanto, Hokuriku, Chubu, Sabah); bölge kartlarında seçenek olarak karşına çıkar. Bölgesel ipucu, ülke doğrulanmadan ülke eleme kuralı yapılmaz.',
+      ],
+      scenes: [['id-bati-java-girinti', 'Batı Java: iki yanda girinti'], ['id-orta-java-uc-catal', 'Orta Java: üç çatal'], ['id-bali-yazi', 'Bali: koyu mavi yazı'], ['id-nusa-uzun-kol', 'Nusa adaları: uzun destek kolları'], ['jp-chugoku-ok', 'Chugoku: turuncu ok'], ['jp-shikoku-turuncu-siyah', 'Shikoku: turuncu-siyah bant'], ['jp-kansai-120', 'Kansai: 120 derecelik kol'], ['jp-hokkaido-arti', 'Hokkaido: artı taşıyıcı'], ['my-johor-tel-tnb', 'Johor: TEL TNB'], ['my-sarawak-beyaz-etiket', 'Sarawak: beyaz etiket'], ['my-yarimada-iki-halka', 'Yarımada: iki halka']],
+    },
+    'yol-kenar-1': {
+      title_tr: 'Kenar çizgisi',
+      body_tr: [
+        'Kenar çizgisi: kesik sarı (İrlanda; Yeni Zelanda’da da görülebilir), küçük beyaz kare parçalar (Danimarka; İsveç’te de benzeri var), küçük parçalara bölünmüş beyaz çizgi (İsveç; Danimarka’da da benzer desen), uzun ve aralıklı beyaz kesikler (Fransa), kısa ve dar aralıklı kesikler (Romanya), çoğunlukla sürekli beyaz (Finlandiya), park yasağını belirten kırmızı (Tayvan), kent içinde çift sarı (Birleşik Krallık, İrlanda).',
+        'Danimarka ve İsveç’in kenar desenleri birbirine benzer; parçaların biçimine bak: kare mi, küçük parça mı?',
+      ],
+      scenes: [['kesik-sari-kenar', 'İrlanda: kesik sarı kenar'], ['kucuk-kare-kenar', 'Danimarka: küçük kare parçalar'], ['kucuk-parca-kenar', 'İsveç: küçük parçalar'], ['uzun-kesik-kenar', 'Fransa: uzun kesikler'], ['kisa-dar-kesik-kenar', 'Romanya: kısa dar kesikler'], ['surekli-beyaz-kenar', 'Finlandiya: sürekli beyaz'], ['kirmizi-kenar', 'Tayvan: kırmızı kenar'], ['cift-sari-kenar', 'Birleşik Krallık, İrlanda: çift sarı']],
+    },
+    'yol-kenar-2': {
+      title_tr: 'Bisiklet şeritleri ve zayıf kenar ipuçları',
+      body_tr: [
+        'Belçika’da beyaz yol çizgilerine iki yanda bisiklet şeritleri eşlik edebilir; bisiklet yolunun dışında çok kısa beyaz kesikler de görülebilir.',
+        'Sarı dış kenar çizgileri ile beyaz orta çizgiler (Güney Afrika), kırsalda kesik dış kenar çizgileri (İspanya) ve yer yer kesik dış çizgiler (Hollanda) başka ülkelerle ortaktır; puanlanan kartta kullanılmaz.',
+        'Kenar çizgisinin yokluğu ülke hakkında bir şey söylemez.',
+      ],
+      scenes: [['bisiklet-seridi', 'Belçika: iki yanda bisiklet şeridi'], ['bisiklet-disinda-kisa-kesik', 'Belçika: dışta çok kısa kesikler'], ['sari-dis-kenar', 'Güney Afrika: sarı dış kenar'], ['kesik-dis-kenar', 'İspanya: kesik dış kenar'], ['beyaz-kesik-kenar', 'Hollanda: yer yer kesik dış çizgi']],
+    },
+    'yol-orta-1': {
+      title_tr: 'Orta çizgi',
+      body_tr: [
+        'Orta çizgi: iki sarı sürekli çizginin arasında kesik beyaz çizgi (Uruguay), iki sürekli beyaz çizgi arasında kesik beyaz (Güney Afrika), iki beyaz çizgi arasında sarı (Güney Afrika), orta çizgi yok ve iki beyaz kenar çizgisi (Sri Lanka, İtalya, Peru, Çekya), sarı ve beyaz orta çizgiler aynı yolda birlikte (Filipinler), uzun beyaz kesiklerin aralarında yol reflektörleri (Birleşik Krallık), belirgin kalın orta çizgi (Romanya), büyük yollarda turuncuya çalan sarı (Norveç; İsveç ve Finlandiya ile ayrımda yararlı), uzun kesikli sarı (İsviçre).',
+        'Çift beyaz orta çizgi, çift sarı orta çizgi, tek sarı orta çizgi ve tümüyle beyaz çizgiler çok sayıda ülkede görülür; yalnızca tanıtılır, puanlanan kartta kullanılmaz.',
+      ],
+      scenes: [['sari-cift-ara-kesik-beyaz', 'Uruguay: iki sarı arasında kesik beyaz'], ['beyaz-cift-ara-kesik-beyaz', 'Güney Afrika: iki beyaz arasında kesik beyaz'], ['beyaz-cift-ara-sari', 'Güney Afrika: iki beyaz arasında sarı'], ['orta-cizgi-yok', 'Sri Lanka, İtalya, Peru, Çekya: orta çizgi yok'], ['sari-beyaz-birlikte', 'Filipinler: sarı ve beyaz birlikte'], ['beyaz-kesik-reflektor', 'Birleşik Krallık: kesikler arasında reflektör'], ['kalin-orta', 'Romanya: kalın orta çizgi'], ['turuncu-sari-orta', 'Norveç: turuncuya çalan sarı'], ['uzun-kesik-sari', 'İsviçre: uzun kesikli sarı']],
+    },
+    'yol-orta-2': {
+      title_tr: 'Yol üzerindeki özel işaretler',
+      body_tr: [
+        'Yaya geçidi çizgileri sarı boyalı olabilir (İsviçre); yaya geçitlerinde beyaz ve sarı çizgiler dönüşümlü olabilir (Rusya).',
+        'Güney Kore’de yol yüzeyinde kırmızı blok boyamalar ve sarı-beyaz boyalı kasisler görülebilir; Macaristan’da bisiklet yolu çizgileri sarı olabilir.',
+        'Avusturya’nın Salzburg bölgesinde kilometre işareti yanında yol ortasına çizilmiş büyük beyaz kare görülebilir.',
+      ],
+      scenes: [['sari-yaya-gecidi', 'İsviçre: sarı yaya geçidi'], ['beyaz-sari-donusumlu-yaya', 'Rusya: beyaz-sarı dönüşümlü'], ['kirmizi-blok', 'Güney Kore: kırmızı bloklar'], ['sari-beyaz-kasis', 'Güney Kore: sarı-beyaz kasis'], ['sari-bisiklet-yolu', 'Macaristan: sarı bisiklet yolu'], ['at-salzburg-kare', 'Salzburg: yol ortasında beyaz kare']],
+    },
   };
   const c = cards[key];
   if (!c) throw new Error(`Öğretim kartı bulunamadı: ${key}`);
@@ -1145,6 +1234,11 @@ const SAHNE = {
   'yazi-harf': { ipucu: ['yazi-harf-1', 'yazi-harf-2'], cards: ['ulke', 'ulke', 'ulke', 'ulke', 'ulke', 'ulke', 'ulke', 'ulke'] },
   'yazi-sokak': { ipucu: ['yazi-sokak-1', 'yazi-sokak-2'], cards: ['ulke', 'ulke', 'bolge', 'ulke', 'ulke', 'bolge', 'ulke', 'ulke'] },
   'yazi-sistem': { ipucu: ['yazi-sistem-1', 'yazi-sistem-2'], cards: ['ulke', 'ulke', 'ulke', 'bolge', 'ulke', 'bolge', 'bolge', 'ulke'] },
+  'direk-govde': { ipucu: ['direk-govde-1', 'direk-govde-2'], cards: ['ulke', 'ulke', 'ulke', 'ulke', 'bolge', 'ulke', 'ulke', 'ulke'] },
+  'direk-boya': { ipucu: ['direk-boya-1', 'direk-boya-2'], cards: ['ulke', 'ulke', 'ulke', 'ulke', 'ulke', 'bolge', 'ulke', 'ulke'] },
+  'direk-baslik': { ipucu: ['direk-baslik-1', 'direk-baslik-2'], cards: ['ulke', 'ulke', 'bolge', 'ulke', 'ulke', 'bolge', 'ulke', 'bolge'] },
+  'yol-kenar': { ipucu: ['yol-kenar-1', 'yol-kenar-2'], cards: ['ulke', 'ulke', 'ulke', 'ulke', 'ulke', 'ulke', 'ulke', 'ulke'] },
+  'yol-orta': { ipucu: ['yol-orta-1', 'yol-orta-2'], cards: ['ulke', 'ulke', 'ulke', 'bolge', 'ulke', 'ulke', 'ulke', 'ulke'] },
 };
 
 // Sahne dersi: öğretim kartları, sonra ülke ve bölge kartları. Aynı özellik iki kez hedef olmaz;

@@ -35,8 +35,24 @@ vardır; bölge kartında ülke puanlanmaz; 15 özellik `usable: false` (ülke k
 kartta yok). `sahne-ipuclari.json` elle küratörlüdür; üretim betiği depoya alınmadı, tutarlılığı
 mantık testi denetler.
 
-Sıradaki: Faz 3 (direk ve yol çizgisi kutuları; `data/observations.json` içinde direk 102, yol_cizgisi 55
-kayıt), ardından Faz 4 (plaka varyantları, 90 ülke). Açık kalanlar: yayımlama hedefi, Faz 4'te 36
-genişletme ülkesinin yolu, kaynak bekleyen plaka ayrıntıları (URUN-TASARIMI §13).
+### Eğitim (Faz 3: direk ve yol çizgisi) — 4 Aralık 2026
+
+Kullanıcı Faz 2'yi bitirince Faz 3'e geçilmesini söyledi; Faz 3 tamamlandı ve commit edildi.
+`data/learning/sahne-ipuclari.json` şimdi 70 aile, 273 özellik (Faz 3: 24 aile, 117 özellik; 85 direk,
+32 yol çizgisi) ve 352 bağlı gözlem kaydı içeriyor. `scene-draw.js` içine `pole` ve `road` çizim
+türleri eklendi (toplam 17). `path.json` içindeki `sahne` birimi 10 ders oldu (seviye 6–10: direk
+gövdesi, direk boyası ve etiketi, direk başlığı ve bölgeler, kenar çizgileri, orta çizgi ve yol
+işaretleri). `npm test`: 31 mantık + 21 arayüz testi; `app/dist/index.html` 1,41 MB.
+Üretim doğrulaması: 117 ders × 3 tohum = 2.565 kart, 0 sorun; sahne dersleri × 40 tohum = 4.040 kart,
+0 sorun; 10 bulanıklık düşüşü (9 Kuzey Amerika, 1 Temeller renk dersi).
+
+Bilerek yapılan seçimler: kaydın kendi uyarısı "ortak" ya da "tek başına ayırt edici değil" diyorsa
+özellik `usable: false` oldu (13 özellik); uyarıda adı geçen ülkeler `also`/`contrasts` olarak işlendi;
+direk etiketlerindeki harf ve rakamlar örnektir, yalnızca TEL TNB ve Q olduğu gibi yazılır. Artık 50
+çekirdek ülkenin hepsinde puanlanabilir bir sahne özelliği var (Faz 2'de AR ve PH yoktu).
+`/tmp/faz3/gen_scene3.mjs` üretim betiği depoya alınmadı; dosya elle küratörlüdür.
+
+Sıradaki: Faz 4 (plaka varyantları, 90 ülke) — kullanıcı onayı bekliyor. Açık kalanlar: yayımlama hedefi,
+Faz 4'te 36 genişletme ülkesinin yolu, kaynak bekleyen plaka ayrıntıları (URUN-TASARIMI §13).
 Gerçek tarayıcıda görsel denetim yapılmadı (ortamda chromium yok); arayüz jsdom testleriyle doğrulandı,
-sahne şemaları resvg ile resme çevrilip gözle denetlendi.
+117 yeni sahne şeması resvg ile resme çevrilip gözle denetlendi.

@@ -36,7 +36,7 @@ function buildUnits(raw, core) {
       timeLimitSec: null,
     })),
   });
-  // Sahne birimi (levha ve yazı; Faz 3'te direk ve yol çizgisi) plaka yoluna bağlı değildir:
+  // Sahne birimi (levha ve yazı, direk, yol çizgisi) plaka yoluna bağlı değildir:
   // her zaman açıktır, ülke tacı vermez ve küme birimlerinin açılmasını geciktirmez.
   const sc = path.sahne;
   if (sc) {

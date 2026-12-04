@@ -1,8 +1,8 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "updated_on": "2026-12-04",
-  "about_tr": "Sahne ipuçları: levha ve yazı (Faz 2), ileride direk ve yol çizgisi (Faz 3). Her özellik bir ya da daha çok gözlem kaydına (data/observations.json) bağlıdır; gözlem metni ve uyarısı olduğu gibi kullanılır. Çizim tarifleri (draw) yalnızca kaynakta tanımlanan görünür özelliği şemalaştırır; fotoğraf ya da resmî standart çizimi değildir. Harf ve sözcük örnekleri yazı sistemini göstermek içindir, belirli bir tabela metni değildir.",
-  "policy_tr": "Sahne ipuçları ülkeyi elemez, destekler. \"supports\" gözlem kaydı olan ülkelerdir (her özelliğin clues kayıtlarından türetilir). \"also\" kayıt metninde, aynı ailedeki başka bir kaydın uyarısında ya da dil bağlamında adı geçen ve özelliği gösterebilen çekirdek ülkelerdir; seçenek olamaz. \"contrasts\" uyarıda farklı olduğu söylenen ama kendi kaydı olmayan ülkelerdir. \"common\" uyarıda yaygın olduğu söylenen özelliklerdir; yalnızca aynı ailede belgelenmiş farklı değerlerle birlikte sorulur. \"usable: false\" olanlar puanlanan kartta kullanılmaz (ülke kartında ve öğretimde görünür). Bölge ailelerinde \"region_group\" aynı bölgeyi gösteren kayıtları toplar; \"option: false\" bölge etiketi başka bir kayıtla örtüşenleri bölge kartı seçeneği olmaktan çıkarır.",
+  "about_tr": "Sahne ipuçları: levha ve yazı (Faz 2), direk ve yol çizgisi (Faz 3). Her özellik bir ya da daha çok gözlem kaydına (data/observations.json) bağlıdır; gözlem metni ve uyarısı olduğu gibi kullanılır. Çizim tarifleri (draw) yalnızca kaynakta tanımlanan görünür özelliği şemalaştırır; fotoğraf ya da resmî standart çizimi değildir. Harf ve sözcük örnekleri yazı sistemini göstermek içindir, belirli bir tabela metni değildir. Direk etiketlerindeki harf ve rakamlar (ör. ABC 12, 1234) örnektir; yalnızca kayıtta adı geçen yazılar (TEL TNB, Q) olduğu gibi yazılır.",
+  "policy_tr": "Sahne ipuçları ülkeyi elemez, destekler. \"supports\" gözlem kaydı olan ülkelerdir (her özelliğin clues kayıtlarından türetilir). \"also\" kayıt metninde, aynı ailedeki başka bir kaydın uyarısında ya da dil bağlamında adı geçen ve özelliği gösterebilen çekirdek ülkelerdir; seçenek olamaz. \"contrasts\" uyarıda farklı olduğu söylenen ama kendi kaydı olmayan ülkelerdir. \"common\" uyarıda yaygın olduğu söylenen özelliklerdir; yalnızca aynı ailede belgelenmiş farklı değerlerle birlikte sorulur. \"usable: false\" olanlar puanlanan kartta kullanılmaz (ülke kartında ve öğretimde görünür). Bölge ailelerinde \"region_group\" aynı bölgeyi gösteren kayıtları toplar; \"option: false\" bölge etiketi başka bir kayıtla örtüşenleri bölge kartı seçeneği olmaktan çıkarır. Direk ve yol çizgisi için ek kural: bir kaydın kendi uyarısı özelliğin başka ülkelerle ortak olduğunu ya da tek başına ayırt edici olmadığını söylüyorsa özellik \"usable: false\" olur (ülke kartında ve öğretimde görünür, puanlanan kartta kullanılmaz). \"common: true\" olanlar puanlanabilir ama geri bildirimde yaygın oldukları söylenir.",
   "families": [
     {
       "id": "dur",
@@ -279,6 +279,150 @@
       "kind": "bolge",
       "label_tr": "Bölgesel yazı (Kamboçya)",
       "lesson": "yazi-sistem"
+    },
+    {
+      "id": "beton-direk",
+      "kind": "ulke",
+      "label_tr": "Beton direk yüzeyi",
+      "lesson": "direk-govde"
+    },
+    {
+      "id": "direk-yapi",
+      "kind": "ulke",
+      "label_tr": "Direk yapısı ve kesiti",
+      "lesson": "direk-govde"
+    },
+    {
+      "id": "direk-serit",
+      "kind": "ulke",
+      "label_tr": "Direk boyası ve şeritleri",
+      "lesson": "direk-boya"
+    },
+    {
+      "id": "direk-etiket",
+      "kind": "ulke",
+      "label_tr": "Direk etiketi",
+      "lesson": "direk-boya"
+    },
+    {
+      "id": "direk-baslik",
+      "kind": "ulke",
+      "label_tr": "Direk başlığı ve kolları",
+      "lesson": "direk-baslik"
+    },
+    {
+      "id": "id-direk",
+      "kind": "bolge",
+      "label_tr": "Bölgesel direk (Endonezya)",
+      "lesson": "direk-baslik"
+    },
+    {
+      "id": "jp-direk",
+      "kind": "bolge",
+      "label_tr": "Bölgesel direk (Japonya)",
+      "lesson": "direk-baslik"
+    },
+    {
+      "id": "my-direk",
+      "kind": "bolge",
+      "label_tr": "Bölgesel direk (Malezya)",
+      "lesson": "direk-baslik"
+    },
+    {
+      "id": "mn-direk",
+      "kind": "bolge",
+      "label_tr": "Bölgesel sokak lambası (Moğolistan)",
+      "lesson": "direk-baslik"
+    },
+    {
+      "id": "co-direk",
+      "kind": "bolge",
+      "label_tr": "Bölgesel direk (Kolombiya)",
+      "lesson": "direk-baslik"
+    },
+    {
+      "id": "nl-direk",
+      "kind": "bolge",
+      "label_tr": "Bölgesel lamba etiketi (Hollanda)",
+      "lesson": "direk-baslik"
+    },
+    {
+      "id": "za-direk",
+      "kind": "bolge",
+      "label_tr": "Bölgesel direk başlığı (Güney Afrika)",
+      "lesson": "direk-baslik"
+    },
+    {
+      "id": "au-direk",
+      "kind": "bolge",
+      "label_tr": "Bölgesel direk (Avustralya)",
+      "lesson": "direk-baslik"
+    },
+    {
+      "id": "ca-direk",
+      "kind": "bolge",
+      "label_tr": "Bölgesel direk (Kanada)",
+      "lesson": "direk-baslik"
+    },
+    {
+      "id": "nz-direk",
+      "kind": "bolge",
+      "label_tr": "Bölgesel direk (Yeni Zelanda)",
+      "lesson": "direk-baslik"
+    },
+    {
+      "id": "in-direk",
+      "kind": "bolge",
+      "label_tr": "Bölgesel direk (Hindistan)",
+      "lesson": "direk-govde"
+    },
+    {
+      "id": "ec-direk",
+      "kind": "bolge",
+      "label_tr": "Bölgesel direk (Ekvador)",
+      "lesson": "direk-govde"
+    },
+    {
+      "id": "gt-direk",
+      "kind": "bolge",
+      "label_tr": "Bölgesel direk (Guatemala)",
+      "lesson": "direk-boya"
+    },
+    {
+      "id": "at-direk",
+      "kind": "bolge",
+      "label_tr": "Bölgesel direk (Avusturya)",
+      "lesson": "direk-boya"
+    },
+    {
+      "id": "ua-direk",
+      "kind": "bolge",
+      "label_tr": "Bölgesel direk (Ukrayna)",
+      "lesson": "direk-boya"
+    },
+    {
+      "id": "kenar-cizgisi",
+      "kind": "ulke",
+      "label_tr": "Kenar çizgisi",
+      "lesson": "yol-kenar"
+    },
+    {
+      "id": "orta-cizgi",
+      "kind": "ulke",
+      "label_tr": "Orta çizgi",
+      "lesson": "yol-orta"
+    },
+    {
+      "id": "yol-ozel",
+      "kind": "ulke",
+      "label_tr": "Özel yol işaretleri",
+      "lesson": "yol-orta"
+    },
+    {
+      "id": "at-yol",
+      "kind": "bolge",
+      "label_tr": "Bölgesel yol işareti (Avusturya)",
+      "lesson": "yol-orta"
     }
   ],
   "features": [
@@ -2788,6 +2932,2280 @@
       },
       "usable": false,
       "region_group": "preah-sihanouk"
+    },
+    {
+      "id": "basamak",
+      "family": "beton-direk",
+      "value_tr": "Basamak benzeri çıkıntı, girinti ya da oyuklar",
+      "clues": [
+        "jp-007",
+        "fr-001",
+        "ec-003",
+        "kh-003"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "detail": "steps"
+      },
+      "also": [
+        "ES"
+      ],
+      "contrasts": [
+        {
+          "cc": "BR",
+          "note_tr": "Brezilya’da daha az sayıda uzun oyuk bulunur (ec-003 uyarısı)."
+        }
+      ]
+    },
+    {
+      "id": "kucuk-delik",
+      "family": "beton-direk",
+      "value_tr": "Yanlarda sıralanmış küçük delikler",
+      "clues": [
+        "th-003",
+        "be-003",
+        "kh-003",
+        "pt-009"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "square",
+        "material": "beton",
+        "detail": "holes-small"
+      },
+      "also": [
+        "LK",
+        "FR"
+      ]
+    },
+    {
+      "id": "buyuk-delik",
+      "family": "beton-direk",
+      "value_tr": "Alt bölümünde içinden görülebilen büyük delikler",
+      "clues": [
+        "lk-003",
+        "ro-007"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "square",
+        "material": "beton",
+        "detail": "holes-large"
+      },
+      "contrasts": [
+        {
+          "cc": "HU",
+          "note_tr": "Macaristan’da delikler daha dar ve uzundur (ro-007 uyarısı)."
+        }
+      ]
+    },
+    {
+      "id": "uzun-dikdortgen-oyuk",
+      "family": "beton-direk",
+      "value_tr": "Alt bölümünde uzun dikdörtgen oyuklar",
+      "clues": [
+        "br-002"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "square",
+        "material": "beton",
+        "detail": "recess-long"
+      }
+    },
+    {
+      "id": "iki-yanda-uzun-girinti",
+      "family": "beton-direk",
+      "value_tr": "İki yanında uzun girinti bulunan kare beton direk",
+      "clues": [
+        "cl-002"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "square",
+        "material": "beton",
+        "detail": "grooves"
+      },
+      "contrasts": [
+        {
+          "cc": "BR",
+          "note_tr": "Brezilya’daki direklerde çok basamaklı oyuklar bulunur (cl-002 uyarısı)."
+        }
+      ]
+    },
+    {
+      "id": "dar-uzun-delik",
+      "family": "beton-direk",
+      "value_tr": "Zemine kadar uzanan dar uzun delikler",
+      "clues": [
+        "hu-007"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "square",
+        "material": "beton",
+        "detail": "holes-narrow"
+      }
+    },
+    {
+      "id": "ince-delik",
+      "family": "beton-direk",
+      "value_tr": "İnce beton direkte içi görünen delikler",
+      "clues": [
+        "pl-007"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "thin",
+        "material": "beton",
+        "detail": "holes-large"
+      },
+      "usable": false
+    },
+    {
+      "id": "kafes-metal",
+      "family": "direk-yapi",
+      "value_tr": "Merdiven ya da kafes biçimli metal direk",
+      "clues": [
+        "tr-004"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "lattice",
+        "material": "metal"
+      },
+      "common": true
+    },
+    {
+      "id": "sekizgen",
+      "family": "direk-yapi",
+      "value_tr": "Sekizgen kesitli direk",
+      "clues": [
+        "mx-001",
+        "ph-003"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "octagon",
+        "material": "beton"
+      },
+      "also": [
+        "CO",
+        "EC",
+        "MY"
+      ],
+      "common": true
+    },
+    {
+      "id": "cift-beton",
+      "family": "direk-yapi",
+      "value_tr": "Yan yana çift beton direk",
+      "clues": [
+        "ar-003",
+        "cz-003"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "twin",
+        "material": "beton"
+      },
+      "also": [
+        "BO"
+      ]
+    },
+    {
+      "id": "a-bicimli-ahsap",
+      "family": "direk-yapi",
+      "value_tr": "Ahşap A biçimli elektrik direği",
+      "clues": [
+        "ar-007"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "aframe",
+        "material": "ahsap"
+      }
+    },
+    {
+      "id": "egri-ahsap",
+      "family": "direk-yapi",
+      "value_tr": "Doğal ağaç gövdesi gibi belirgin eğri ahşap direk",
+      "clues": [
+        "bo-005"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "curved",
+        "material": "ahsap"
+      }
+    },
+    {
+      "id": "buyuk-yuksek-gerilim",
+      "family": "direk-yapi",
+      "value_tr": "Kırsalda iri yüksek gerilim hatları",
+      "clues": [
+        "dk-016"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "pylon",
+        "material": "metal"
+      },
+      "common": true
+    },
+    {
+      "id": "kare-taban-blogu",
+      "family": "direk-yapi",
+      "value_tr": "Kare beton direk ve tabanında beton destek bloğu",
+      "clues": [
+        "ru-003"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "square",
+        "material": "beton",
+        "base": "block"
+      },
+      "also": [
+        "UA"
+      ],
+      "common": true
+    },
+    {
+      "id": "koyu-kahve-ahsap",
+      "family": "direk-yapi",
+      "value_tr": "Uzun ve koyu kahverengi ahşap direk",
+      "clues": [
+        "gr-008"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "koyu ahsap"
+      },
+      "common": true
+    },
+    {
+      "id": "yuvarlak-ahsap",
+      "family": "direk-yapi",
+      "value_tr": "Yuvarlak ahşap elektrik direği",
+      "clues": [
+        "at-007"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "ahsap"
+      },
+      "usable": false
+    },
+    {
+      "id": "yuvarlak-beton",
+      "family": "direk-yapi",
+      "value_tr": "Yuvarlak beton direk",
+      "clues": [
+        "ro-008"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton"
+      },
+      "usable": false
+    },
+    {
+      "id": "ahsap-taban-blogu",
+      "family": "direk-yapi",
+      "value_tr": "Ahşap direğin tabanında beton destek bloğu",
+      "clues": [
+        "ua-003"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "base": "blocks-wood"
+      },
+      "also": [
+        "RU"
+      ],
+      "usable": false
+    },
+    {
+      "id": "sari-siyah-capraz-kisa",
+      "family": "direk-serit",
+      "value_tr": "Kısa sarı şeritler (çapraz ya da dikey reflektör), zemine ulaşmaz",
+      "clues": [
+        "jp-004",
+        "kr-003"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "paint": {
+          "kind": "stripes",
+          "colors": [
+            "sarı",
+            "siyah"
+          ],
+          "reach": "short"
+        }
+      },
+      "contrasts": [
+        {
+          "cc": "TW",
+          "note_tr": "Tayvan’da sarı-siyah çapraz şerit zemine kadar uzanır (kr-003 uyarısı)."
+        }
+      ]
+    },
+    {
+      "id": "sari-siyah-capraz-zemine",
+      "family": "direk-serit",
+      "value_tr": "Sarı-siyah çapraz şerit, zemine kadar uzanır",
+      "clues": [
+        "tw-002"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "paint": {
+          "kind": "stripes",
+          "colors": [
+            "sarı",
+            "siyah"
+          ],
+          "reach": "ground"
+        }
+      },
+      "contrasts": [
+        {
+          "cc": "KR",
+          "note_tr": "Kore’de sarı-siyah çapraz şerit zemine ulaşmadan biter (tw-002 uyarısı)."
+        }
+      ]
+    },
+    {
+      "id": "kirmizi-beyaz",
+      "family": "direk-serit",
+      "value_tr": "Kırmızı-beyaz boyama",
+      "clues": [
+        "id-005"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "paint": {
+          "kind": "bands",
+          "colors": [
+            "kırmızı",
+            "beyaz"
+          ],
+          "from": 62,
+          "to": 120
+        }
+      },
+      "common": true
+    },
+    {
+      "id": "siyah-sari-turuncu-bant",
+      "family": "direk-serit",
+      "value_tr": "Siyah-sarı ya da siyah-turuncu boyalı bantlar",
+      "clues": [
+        "co-004"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "paint": {
+          "kind": "bands",
+          "colors": [
+            "siyah",
+            "sarı"
+          ],
+          "from": 68,
+          "to": 100
+        }
+      },
+      "common": true
+    },
+    {
+      "id": "pembe-yesil-taban",
+      "family": "direk-serit",
+      "value_tr": "Direğin altı pembe, yeşil ya da iki renk birlikte boyalı",
+      "clues": [
+        "gt-004"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "paint": {
+          "kind": "base",
+          "colors": [
+            "pembe",
+            "yeşil"
+          ]
+        }
+      }
+    },
+    {
+      "id": "beyaz-taban",
+      "family": "direk-serit",
+      "value_tr": "Gövdenin alt kısmı beyaza boyalı",
+      "clues": [
+        "ro-009"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "paint": {
+          "kind": "base",
+          "colors": [
+            "beyaz"
+          ]
+        }
+      },
+      "also": [
+        "UA",
+        "RU"
+      ],
+      "common": true
+    },
+    {
+      "id": "kucuk-siyah-beyaz",
+      "family": "direk-etiket",
+      "value_tr": "Siyah ya da beyaz küçük tanımlama etiketi",
+      "clues": [
+        "my-005"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "label": {
+          "kind": "pair",
+          "colors": [
+            "siyah",
+            "beyaz"
+          ]
+        }
+      },
+      "common": true
+    },
+    {
+      "id": "kucuk-mavi-dikdortgen",
+      "family": "direk-etiket",
+      "value_tr": "Küçük mavi dikdörtgen metal etiket",
+      "clues": [
+        "fr-002"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "label": {
+          "kind": "rect",
+          "color": "mavi",
+          "w": 10,
+          "h": 6
+        }
+      }
+    },
+    {
+      "id": "sari-yildirim-insan",
+      "family": "direk-etiket",
+      "value_tr": "Sarı uyarı etiketinde yıldırım ve çarpılan insan figürü",
+      "clues": [
+        "gb-012"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "label": {
+          "kind": "warning",
+          "color": "sarı",
+          "symbol": "lightning-person"
+        }
+      },
+      "common": true,
+      "contrasts": [
+        {
+          "cc": "IE",
+          "note_tr": "İrlanda’nın etiketi yalnız yıldırım taşır (gb-012 uyarısı)."
+        }
+      ]
+    },
+    {
+      "id": "sari-yildirim-tek",
+      "family": "direk-etiket",
+      "value_tr": "Sarı uyarı etiketinde yalnızca yıldırım",
+      "clues": [
+        "ie-009"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "label": {
+          "kind": "warning",
+          "color": "sarı",
+          "symbol": "lightning"
+        }
+      },
+      "common": true,
+      "contrasts": [
+        {
+          "cc": "GB",
+          "note_tr": "Birleşik Krallık etiketinde çarpılan insan figürü de bulunur (ie-009 uyarısı)."
+        }
+      ]
+    },
+    {
+      "id": "buyuk-sari-yerlesim-adi",
+      "family": "direk-etiket",
+      "value_tr": "Çok büyük sarı etiketin ortasında yerleşim adı",
+      "clues": [
+        "ro-010"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "label": {
+          "kind": "rect",
+          "color": "sarı",
+          "w": 32,
+          "h": 18,
+          "text": "name"
+        }
+      },
+      "common": true
+    },
+    {
+      "id": "kafatasi-tehlike",
+      "family": "direk-etiket",
+      "value_tr": "Etikette kafatası ve tehlike uyarısı",
+      "clues": [
+        "ke-010"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "label": {
+          "kind": "warning",
+          "color": "sarı",
+          "symbol": "skull"
+        }
+      },
+      "common": true
+    },
+    {
+      "id": "siyah-kutu-il-kisaltmasi",
+      "family": "direk-etiket",
+      "value_tr": "Siyah kutuda üç harfli il kısaltması ve rakamlar",
+      "clues": [
+        "th-010"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "square",
+        "material": "beton",
+        "label": {
+          "kind": "rect",
+          "color": "siyah",
+          "w": 40,
+          "h": 14,
+          "text": "ABC 12"
+        }
+      },
+      "common": true
+    },
+    {
+      "id": "kucuk-beyaz",
+      "family": "direk-etiket",
+      "value_tr": "Ahşap direkte küçük beyaz etiket",
+      "clues": [
+        "it-011",
+        "de-015"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "label": {
+          "kind": "rect",
+          "color": "beyaz",
+          "w": 7,
+          "h": 9
+        }
+      },
+      "usable": false
+    },
+    {
+      "id": "uc-catal",
+      "family": "direk-baslik",
+      "value_tr": "Üç çatallı direk başlığı",
+      "clues": [
+        "in-005",
+        "it-002",
+        "uy-003",
+        "cz-009"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "top": "prong3"
+      },
+      "common": true
+    },
+    {
+      "id": "l-capraz-kol",
+      "family": "direk-baslik",
+      "value_tr": "L biçimli çapraz kol",
+      "clues": [
+        "ke-005"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "top": "l-arm"
+      }
+    },
+    {
+      "id": "capraz-destek-kol",
+      "family": "direk-baslik",
+      "value_tr": "Çapraz destek kolları",
+      "clues": [
+        "ua-002"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "square",
+        "material": "beton",
+        "top": "brace-arms"
+      },
+      "also": [
+        "RU"
+      ],
+      "common": true
+    },
+    {
+      "id": "lamba-kolu-cift-baglanti",
+      "family": "direk-baslik",
+      "value_tr": "Tepeye yakın çift bağlantılı lamba kolu",
+      "clues": [
+        "fi-011",
+        "se-011"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "top": "lamp-2"
+      }
+    },
+    {
+      "id": "tirmanma-cubugu",
+      "family": "direk-baslik",
+      "value_tr": "Ahşap direkte ince yatay tırmanma çubukları",
+      "clues": [
+        "gb-010",
+        "ie-013"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "detail": "rungs"
+      },
+      "common": true
+    },
+    {
+      "id": "siyah-metal-baslik",
+      "family": "direk-baslik",
+      "value_tr": "Ahşap direğin tepesinde küçük siyah metal başlık",
+      "clues": [
+        "se-010"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "top": "cap"
+      },
+      "also": [
+        "FI",
+        "NO",
+        "DK"
+      ],
+      "common": true
+    },
+    {
+      "id": "arp-tasiyici",
+      "family": "direk-baslik",
+      "value_tr": "Arpı andıran metal direk üstü taşıyıcısı",
+      "clues": [
+        "gr-009"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "top": "harp"
+      },
+      "common": true
+    },
+    {
+      "id": "bes-dikey-izolator",
+      "family": "direk-baslik",
+      "value_tr": "Yan yana beş dikey izolatör",
+      "clues": [
+        "gr-010"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "top": "five-vertical"
+      },
+      "common": true
+    },
+    {
+      "id": "kus-sirasi-izolator",
+      "family": "direk-baslik",
+      "value_tr": "Yatay traverslerde kuş sırası gibi ince beyaz izolatörler",
+      "clues": [
+        "za-009"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "top": "birds"
+      },
+      "common": true
+    },
+    {
+      "id": "ters-ucgen-destek",
+      "family": "direk-baslik",
+      "value_tr": "Üst traversi alttan tutan iki çapraz çubuk",
+      "clues": [
+        "cz-008"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "top": "inverted-triangle"
+      },
+      "usable": false
+    },
+    {
+      "id": "id-bati-java-girinti",
+      "family": "id-direk",
+      "value_tr": "İki yanda girintili direkler",
+      "clues": [
+        "id-007"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "square",
+        "material": "beton",
+        "detail": "grooves"
+      },
+      "region_group": "bati-java",
+      "common": true
+    },
+    {
+      "id": "id-orta-java-uc-catal",
+      "family": "id-direk",
+      "value_tr": "Üç çatallı direk başlıkları",
+      "clues": [
+        "id-008"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "top": "prong3"
+      },
+      "region_group": "orta-java",
+      "common": true
+    },
+    {
+      "id": "id-bali-yazi",
+      "family": "id-direk",
+      "value_tr": "Direk üzerinde yatay yazılı koyu mavi boyama",
+      "clues": [
+        "id-009"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "paint": {
+          "kind": "writing",
+          "color": "koyu mavi"
+        }
+      },
+      "region_group": "bali",
+      "common": true
+    },
+    {
+      "id": "id-nusa-uzun-kol",
+      "family": "id-direk",
+      "value_tr": "Direk başlığının altında çok uzun destek kolları",
+      "clues": [
+        "id-015"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "top": "long-arms"
+      },
+      "region_group": "nusa",
+      "common": true
+    },
+    {
+      "id": "id-kuzey-sumatra-1-2",
+      "family": "id-direk",
+      "value_tr": "Simetrik yatay kolda bir yanda bir, diğer yanda iki izolatör",
+      "clues": [
+        "id-016"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "top": "insulators-1-2"
+      },
+      "region_group": "kuzey-sumatra",
+      "common": true
+    },
+    {
+      "id": "id-bali-ek-parca",
+      "family": "id-direk",
+      "value_tr": "Yatay kolun altında dikdörtgen ek parça",
+      "clues": [
+        "id-020"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "top": "rect-attachment"
+      },
+      "region_group": "bali",
+      "common": true
+    },
+    {
+      "id": "jp-chugoku-ok",
+      "family": "jp-direk",
+      "value_tr": "En üst plakanın üzerinde turuncu ok",
+      "clues": [
+        "jp-013"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "top": "arrow-plate"
+      },
+      "region_group": "chugoku",
+      "common": true
+    },
+    {
+      "id": "jp-shikoku-turuncu-siyah",
+      "family": "jp-direk",
+      "value_tr": "Turuncu-siyah direk bantları",
+      "clues": [
+        "jp-014"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "paint": {
+          "kind": "bands",
+          "colors": [
+            "turuncu",
+            "siyah"
+          ],
+          "from": 60,
+          "to": 100
+        }
+      },
+      "region_group": "shikoku",
+      "common": true
+    },
+    {
+      "id": "jp-kansai-120",
+      "family": "jp-direk",
+      "value_tr": "Yaklaşık 120 derecelik açılı bağlantı kolu",
+      "clues": [
+        "jp-015"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "top": "angle-120"
+      },
+      "region_group": "kansai",
+      "common": true
+    },
+    {
+      "id": "jp-shikoku-dik-aci",
+      "family": "jp-direk",
+      "value_tr": "Küçük, dik açılı direk bağlantıları",
+      "clues": [
+        "jp-016"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "top": "right-angle"
+      },
+      "region_group": "shikoku",
+      "common": true
+    },
+    {
+      "id": "jp-hokkaido-arti",
+      "family": "jp-direk",
+      "value_tr": "Direğin yanındaki artı biçimli taşıyıcı",
+      "clues": [
+        "jp-017"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "top": "plus"
+      },
+      "region_group": "hokkaido",
+      "common": true
+    },
+    {
+      "id": "jp-kanto-ahsap-plaka",
+      "family": "jp-direk",
+      "value_tr": "Trafoyu taşıyan ahşap plaka",
+      "clues": [
+        "jp-018"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "top": "plate"
+      },
+      "region_group": "kanto",
+      "common": true
+    },
+    {
+      "id": "jp-hokuriku-lamba-izolator",
+      "family": "jp-direk",
+      "value_tr": "Küçük lamba biçimli izolatörler",
+      "clues": [
+        "jp-019"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "top": "lamp-insulators"
+      },
+      "region_group": "hokuriku",
+      "common": true
+    },
+    {
+      "id": "jp-chubu-sari-numara",
+      "family": "jp-direk",
+      "value_tr": "Trafo üzerinde sarı numaralar ve siyah bağlantılar",
+      "clues": [
+        "jp-020"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "top": "transformer-numbers"
+      },
+      "region_group": "chubu",
+      "common": true
+    },
+    {
+      "id": "my-johor-tel-tnb",
+      "family": "my-direk",
+      "value_tr": "Siyah direk etiketinde TEL TNB yazısı",
+      "clues": [
+        "my-008"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "label": {
+          "kind": "rect",
+          "color": "siyah",
+          "w": 46,
+          "h": 13,
+          "text": "TEL TNB"
+        }
+      },
+      "region_group": "johor",
+      "common": true
+    },
+    {
+      "id": "my-sarawak-beyaz-etiket",
+      "family": "my-direk",
+      "value_tr": "Beyaz elektrik direği etiketleri",
+      "clues": [
+        "my-009"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "label": {
+          "kind": "rect",
+          "color": "beyaz",
+          "w": 8,
+          "h": 11
+        }
+      },
+      "region_group": "sarawak",
+      "common": true
+    },
+    {
+      "id": "my-yarimada-iki-halka",
+      "family": "my-direk",
+      "value_tr": "Aydınlatma kolundaki iki küçük halka",
+      "clues": [
+        "my-010"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "metal",
+        "material": "metal",
+        "top": "lamp-rings"
+      },
+      "region_group": "yarimada",
+      "common": true
+    },
+    {
+      "id": "my-yarimada-ucgen-destek",
+      "family": "my-direk",
+      "value_tr": "Aydınlatma kolundaki üçgen metal destek",
+      "clues": [
+        "my-011"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "metal",
+        "material": "metal",
+        "top": "lamp-triangle"
+      },
+      "region_group": "yarimada",
+      "common": true
+    },
+    {
+      "id": "my-sarawak-2-1-capraz",
+      "family": "my-direk",
+      "value_tr": "2+1 izolatör düzeni ve uzun çapraz ahşap destek",
+      "clues": [
+        "my-012"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "top": "insulators-2-1-brace"
+      },
+      "region_group": "sarawak",
+      "common": true
+    },
+    {
+      "id": "my-sabah-cift-travers",
+      "family": "my-direk",
+      "value_tr": "İki paralel üst traversli ince metal direkler",
+      "clues": [
+        "my-013"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "metal",
+        "material": "metal",
+        "top": "parallel-crossarms"
+      },
+      "region_group": "sabah",
+      "common": true
+    },
+    {
+      "id": "my-sarawak-bumerang",
+      "family": "my-direk",
+      "value_tr": "Bumerangı andıran sac taşıyıcılı sokak lambası",
+      "clues": [
+        "my-014"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "metal",
+        "material": "metal",
+        "top": "lamp-boomerang"
+      },
+      "region_group": "sarawak",
+      "common": true
+    },
+    {
+      "id": "mn-zamiin-uud-yelken",
+      "family": "mn-direk",
+      "value_tr": "Yelkenli biçimli sokak lambaları",
+      "clues": [
+        "mn-015"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "metal",
+        "material": "metal",
+        "top": "lamp-sail"
+      },
+      "region_group": "zamiin-uud",
+      "common": true
+    },
+    {
+      "id": "mn-tosontsengel-dalga",
+      "family": "mn-direk",
+      "value_tr": "Dalga biçimli sokak lambaları",
+      "clues": [
+        "mn-018"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "metal",
+        "material": "metal",
+        "top": "lamp-wave"
+      },
+      "region_group": "tosontsengel",
+      "common": true
+    },
+    {
+      "id": "co-antioquia-sari-bant",
+      "family": "co-direk",
+      "value_tr": "Uzun sarı bölümün üst-altında kısa siyah bantlar",
+      "clues": [
+        "co-014"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "paint": {
+          "kind": "long-band",
+          "color": "sarı",
+          "edge": "siyah"
+        }
+      },
+      "region_group": "antioquia",
+      "common": true
+    },
+    {
+      "id": "co-providencia-trapez",
+      "family": "co-direk",
+      "value_tr": "Yeşil lambadaki trapez sac destek",
+      "clues": [
+        "co-020"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "metal",
+        "material": "metal",
+        "top": "lamp-trapezoid"
+      },
+      "region_group": "providencia",
+      "common": true
+    },
+    {
+      "id": "nl-limburg-dikey-etiket",
+      "family": "nl-direk",
+      "value_tr": "Lambadaki dikey beyaz ve üç-dört rakamlı uzun etiket",
+      "clues": [
+        "nl-010"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "metal",
+        "material": "metal",
+        "top": "lamp",
+        "label": {
+          "kind": "lamp",
+          "color": "beyaz",
+          "w": 12,
+          "h": 30,
+          "text": "1234",
+          "vertical": true
+        }
+      },
+      "region_group": "limburg",
+      "common": true
+    },
+    {
+      "id": "nl-noord-brabant-yatay-etiket",
+      "family": "nl-direk",
+      "value_tr": "Lambadaki yatay beyaz ve bir-iki rakamlı etiket",
+      "clues": [
+        "nl-011"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "metal",
+        "material": "metal",
+        "top": "lamp",
+        "label": {
+          "kind": "lamp",
+          "color": "beyaz",
+          "w": 24,
+          "h": 12,
+          "text": "12"
+        }
+      },
+      "region_group": "noord-brabant",
+      "common": true
+    },
+    {
+      "id": "za-western-cape-a-tasiyici",
+      "family": "za-direk",
+      "value_tr": "A biçimli üst taşıyıcıda alt izolatörler ayrı yatay çubuğun uçlarında",
+      "clues": [
+        "za-014"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "top": "a-frame-bar"
+      },
+      "region_group": "western-cape",
+      "common": true
+    },
+    {
+      "id": "za-kzn-uc-catal",
+      "family": "za-direk",
+      "value_tr": "Üç çatallı direk üstleri",
+      "clues": [
+        "za-015"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "top": "prong3"
+      },
+      "region_group": "kwazulu-natal",
+      "common": true
+    },
+    {
+      "id": "za-kuzey-donusumlu",
+      "family": "za-direk",
+      "value_tr": "Tepedeki üç yatay izolatörün sağ-sol dönüşümlü dizilmesi",
+      "clues": [
+        "za-016"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "top": "alt-three"
+      },
+      "region_group": "kuzey",
+      "common": true
+    },
+    {
+      "id": "au-guney-avustralya-stobie",
+      "family": "au-direk",
+      "value_tr": "Çelik yan parçalar ve beton dolgunun birleştiği Stobie direği",
+      "clues": [
+        "au-017"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "square",
+        "material": "beton",
+        "base": "stobie"
+      },
+      "region_group": "south-australia",
+      "common": true
+    },
+    {
+      "id": "au-kuzey-topraklari-pasli",
+      "family": "au-direk",
+      "value_tr": "Paslı ve delikli metal direkler",
+      "clues": [
+        "au-018"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "metal",
+        "material": "pasli",
+        "detail": "perforated"
+      },
+      "region_group": "northern-territory",
+      "common": true
+    },
+    {
+      "id": "au-queensland-yukari-kol",
+      "family": "au-direk",
+      "value_tr": "Üst traversin yanlarındaki yukarı açılı bobin/izolatör kolları",
+      "clues": [
+        "au-019"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "top": "up-angled-arms"
+      },
+      "region_group": "queensland",
+      "common": true
+    },
+    {
+      "id": "au-queensland-mavi-etiket",
+      "family": "au-direk",
+      "value_tr": "Yuvarlak mavi direk etiketi",
+      "clues": [
+        "au-020"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "label": {
+          "kind": "round",
+          "color": "mavi",
+          "r": 6
+        }
+      },
+      "region_group": "queensland",
+      "common": true
+    },
+    {
+      "id": "ca-saskatchewan-donusum",
+      "family": "ca-direk",
+      "value_tr": "Ardışık direklerde 1+2 ve 2+1 izolatör düzeninin dönüşmesi",
+      "clues": [
+        "ca-018"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "top": "insulators-1-2",
+        "second": {
+          "top": "insulators-2-1"
+        }
+      },
+      "region_group": "saskatchewan",
+      "common": true
+    },
+    {
+      "id": "ca-manitoba-sarkik",
+      "family": "ca-direk",
+      "value_tr": "İki sarkık izolatörlü direk üstleri",
+      "clues": [
+        "ca-019"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "top": "hanging-2"
+      },
+      "region_group": "manitoba",
+      "common": true
+    },
+    {
+      "id": "ca-quebec-q",
+      "family": "ca-direk",
+      "value_tr": "Siyah-sarı dikey etiketteki küçük Q harfi",
+      "clues": [
+        "ca-020"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "label": {
+          "kind": "q",
+          "color": "sarı"
+        }
+      },
+      "region_group": "quebec",
+      "common": true
+    },
+    {
+      "id": "in-gujarat-buyuk-delik",
+      "family": "in-direk",
+      "value_tr": "Büyük delikli beton direkler",
+      "clues": [
+        "in-020"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "square",
+        "material": "beton",
+        "detail": "holes-large"
+      },
+      "region_group": "gujarat",
+      "common": true
+    },
+    {
+      "id": "ec-loja-oval",
+      "family": "ec-direk",
+      "value_tr": "Oval, içi görünen delikli beton direkler",
+      "clues": [
+        "ec-018"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "oval",
+        "material": "beton",
+        "detail": "holes-large"
+      },
+      "region_group": "loja",
+      "common": true
+    },
+    {
+      "id": "gt-guneydogu-yesil",
+      "family": "gt-direk",
+      "value_tr": "Bütünüyle yeşil boyalı elektrik direkleri",
+      "clues": [
+        "gt-011"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "paint": {
+          "kind": "full",
+          "color": "yeşil"
+        }
+      },
+      "region_group": "guneydogu",
+      "common": true
+    },
+    {
+      "id": "at-vorarlberg-sari-beyaz",
+      "family": "at-direk",
+      "value_tr": "Direk ve levha ayaklarındaki sarı-beyaz bantlar",
+      "clues": [
+        "at-015"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "round",
+        "material": "beton",
+        "paint": {
+          "kind": "bands",
+          "colors": [
+            "sarı",
+            "beyaz"
+          ],
+          "from": 62,
+          "to": 114
+        }
+      },
+      "region_group": "vorarlberg",
+      "common": true
+    },
+    {
+      "id": "ua-kryvyi-rih-kirmizi-bant",
+      "family": "ua-direk",
+      "value_tr": "Direkteki belirgin kırmızı bant",
+      "clues": [
+        "ua-019"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "square",
+        "material": "beton",
+        "paint": {
+          "kind": "bands",
+          "colors": [
+            "kırmızı"
+          ],
+          "from": 60,
+          "to": 74
+        }
+      },
+      "region_group": "kryvyi-rih",
+      "common": true
+    },
+    {
+      "id": "nz-marlborough-kilif",
+      "family": "nz-direk",
+      "value_tr": "Uzun kare kesitli zeytin-kahverengi possum koruyucu kılıf",
+      "clues": [
+        "nz-020"
+      ],
+      "draw": {
+        "kind": "pole",
+        "shaft": "wood",
+        "material": "ahsap",
+        "base": "sleeve"
+      },
+      "region_group": "marlborough",
+      "common": true
+    },
+    {
+      "id": "kesik-sari-kenar",
+      "family": "kenar-cizgisi",
+      "value_tr": "Yol kenarında kesik sarı çizgiler",
+      "clues": [
+        "ie-003"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "sarı",
+          "pattern": "dashed"
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        }
+      },
+      "also": [
+        "NZ"
+      ]
+    },
+    {
+      "id": "kucuk-kare-kenar",
+      "family": "kenar-cizgisi",
+      "value_tr": "Dış kenar çizgileri küçük beyaz kare parçalar",
+      "clues": [
+        "dk-002"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "squares"
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        }
+      },
+      "also": [
+        "SE"
+      ]
+    },
+    {
+      "id": "kucuk-parca-kenar",
+      "family": "kenar-cizgisi",
+      "value_tr": "Dış beyaz çizgi küçük parçalara bölünmüş",
+      "clues": [
+        "se-001"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "pieces"
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        }
+      },
+      "also": [
+        "DK"
+      ]
+    },
+    {
+      "id": "uzun-kesik-kenar",
+      "family": "kenar-cizgisi",
+      "value_tr": "Kenar çizgileri uzun ve aralıklı beyaz kesikler",
+      "clues": [
+        "fr-006"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "long"
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        }
+      }
+    },
+    {
+      "id": "kisa-dar-kesik-kenar",
+      "family": "kenar-cizgisi",
+      "value_tr": "Kısa ve dar aralıklı kesik kenar çizgileri",
+      "clues": [
+        "ro-003"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "short"
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        }
+      }
+    },
+    {
+      "id": "surekli-beyaz-kenar",
+      "family": "kenar-cizgisi",
+      "value_tr": "Kenar çizgileri çoğunlukla sürekli beyaz",
+      "clues": [
+        "fi-008"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid"
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        }
+      }
+    },
+    {
+      "id": "kirmizi-kenar",
+      "family": "kenar-cizgisi",
+      "value_tr": "Park yasağını belirten kırmızı kenar çizgileri",
+      "clues": [
+        "tw-005"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "kırmızı",
+          "pattern": "solid"
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        }
+      }
+    },
+    {
+      "id": "cift-sari-kenar",
+      "family": "kenar-cizgisi",
+      "value_tr": "Kent içi yol kenarında çift sarı çizgi",
+      "clues": [
+        "gb-007",
+        "ie-014"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "sarı",
+          "pattern": "double"
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        }
+      },
+      "common": true
+    },
+    {
+      "id": "bisiklet-seridi",
+      "family": "kenar-cizgisi",
+      "value_tr": "Beyaz yol çizgilerine iki yanda bisiklet şeritleri",
+      "clues": [
+        "be-010"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid"
+        },
+        "bike": {
+          "color": "beyaz"
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        }
+      },
+      "common": true
+    },
+    {
+      "id": "bisiklet-disinda-kisa-kesik",
+      "family": "kenar-cizgisi",
+      "value_tr": "Bisiklet yolunun dışında çok kısa beyaz kesikler",
+      "clues": [
+        "be-015"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid"
+        },
+        "bike": {
+          "color": "beyaz"
+        },
+        "outer": {
+          "color": "beyaz",
+          "pattern": "dots"
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        }
+      },
+      "common": true
+    },
+    {
+      "id": "sari-dis-kenar",
+      "family": "kenar-cizgisi",
+      "value_tr": "Sarı dış kenar çizgileri ile beyaz orta çizgiler",
+      "clues": [
+        "za-008"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "sarı",
+          "pattern": "solid"
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "solid"
+        }
+      },
+      "usable": false
+    },
+    {
+      "id": "kesik-dis-kenar",
+      "family": "kenar-cizgisi",
+      "value_tr": "Kırsal yollarda kesik dış kenar çizgileri",
+      "clues": [
+        "es-005"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "dashed"
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        }
+      },
+      "usable": false
+    },
+    {
+      "id": "beyaz-kesik-kenar",
+      "family": "kenar-cizgisi",
+      "value_tr": "Beyaz yol çizgileri ve yer yer kesik dış çizgiler",
+      "clues": [
+        "nl-002"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "dashed"
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        }
+      },
+      "usable": false
+    },
+    {
+      "id": "sari-cift-ara-kesik-beyaz",
+      "family": "orta-cizgi",
+      "value_tr": "İki sarı sürekli çizginin arasında kesik beyaz çizgi",
+      "clues": [
+        "uy-008"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        },
+        "centre": {
+          "kind": "triple",
+          "outer": "sarı",
+          "inner": "beyaz",
+          "innerPattern": "dashed"
+        }
+      },
+      "common": true
+    },
+    {
+      "id": "beyaz-cift-ara-kesik-beyaz",
+      "family": "orta-cizgi",
+      "value_tr": "İki sürekli beyaz çizgi arasında kesik beyaz çizgi",
+      "clues": [
+        "za-001"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        },
+        "centre": {
+          "kind": "triple",
+          "outer": "beyaz",
+          "inner": "beyaz",
+          "innerPattern": "dashed"
+        }
+      },
+      "common": true
+    },
+    {
+      "id": "beyaz-cift-ara-sari",
+      "family": "orta-cizgi",
+      "value_tr": "İki beyaz çizgi arasında sarı çizgi",
+      "clues": [
+        "za-002"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        },
+        "centre": {
+          "kind": "triple",
+          "outer": "beyaz",
+          "inner": "sarı",
+          "innerPattern": "solid"
+        }
+      },
+      "common": true
+    },
+    {
+      "id": "orta-cizgi-yok",
+      "family": "orta-cizgi",
+      "value_tr": "Orta çizgi yok, iki beyaz kenar çizgisi",
+      "clues": [
+        "lk-008",
+        "it-008",
+        "pe-003",
+        "cz-017"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid"
+        },
+        "centre": null
+      },
+      "also": [
+        "DE"
+      ],
+      "common": true
+    },
+    {
+      "id": "sari-beyaz-birlikte",
+      "family": "orta-cizgi",
+      "value_tr": "Sarı ve beyaz orta çizgiler aynı yol üzerinde birlikte",
+      "clues": [
+        "ph-005"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        },
+        "centre": {
+          "kind": "pair",
+          "colors": [
+            "sarı",
+            "beyaz"
+          ]
+        }
+      },
+      "common": true
+    },
+    {
+      "id": "beyaz-kesik-reflektor",
+      "family": "orta-cizgi",
+      "value_tr": "Uzun beyaz kesiklerin aralarında yol reflektörleri",
+      "clues": [
+        "gb-008"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "long",
+          "reflectors": true
+        }
+      },
+      "common": true
+    },
+    {
+      "id": "kalin-orta",
+      "family": "orta-cizgi",
+      "value_tr": "Belirgin kalın orta çizgi",
+      "clues": [
+        "ro-012"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "thick": true
+        }
+      },
+      "common": true
+    },
+    {
+      "id": "turuncu-sari-orta",
+      "family": "orta-cizgi",
+      "value_tr": "Büyük yollarda turuncuya çalan sarı orta çizgiler",
+      "clues": [
+        "no-008"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        },
+        "centre": {
+          "color": "turuncu-sarı",
+          "pattern": "solid"
+        }
+      },
+      "also": [
+        "SE",
+        "FI"
+      ]
+    },
+    {
+      "id": "uzun-kesik-sari",
+      "family": "orta-cizgi",
+      "value_tr": "Uzun kesikli sarı çizgiler",
+      "clues": [
+        "ch-007"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        },
+        "centre": {
+          "color": "sarı",
+          "pattern": "long"
+        }
+      },
+      "common": true
+    },
+    {
+      "id": "beyaz-cift-orta",
+      "family": "orta-cizgi",
+      "value_tr": "Beyaz çift orta çizgi",
+      "clues": [
+        "my-002",
+        "dk-001",
+        "pl-003",
+        "gr-002"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid"
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "double"
+        }
+      },
+      "usable": false
+    },
+    {
+      "id": "sari-cift-orta",
+      "family": "orta-cizgi",
+      "value_tr": "Çift sarı orta çizgi ile beyaz kenar çizgileri",
+      "clues": [
+        "tw-004",
+        "us-005",
+        "ca-003",
+        "br-005",
+        "nz-003",
+        "ar-005"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid"
+        },
+        "centre": {
+          "color": "sarı",
+          "pattern": "double"
+        }
+      },
+      "usable": false
+    },
+    {
+      "id": "sari-tek-orta",
+      "family": "orta-cizgi",
+      "value_tr": "Sarı orta çizgi, beyaz kenar çizgileri",
+      "clues": [
+        "kr-007",
+        "jp-006",
+        "id-003",
+        "mx-003",
+        "gt-003",
+        "kh-005",
+        "ke-004",
+        "th-004",
+        "fi-006",
+        "tr-007"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid"
+        },
+        "centre": {
+          "color": "sarı",
+          "pattern": "dashed"
+        }
+      },
+      "usable": false
+    },
+    {
+      "id": "tumu-beyaz",
+      "family": "orta-cizgi",
+      "value_tr": "Yol çizgileri tümüyle beyaz",
+      "clues": [
+        "cl-001",
+        "au-002"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid"
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "dashed"
+        }
+      },
+      "usable": false
+    },
+    {
+      "id": "sari-yaya-gecidi",
+      "family": "yol-ozel",
+      "value_tr": "Yaya geçidi çizgileri sarı boyalı",
+      "clues": [
+        "ch-003"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "dashed",
+          "faint": true
+        },
+        "crossing": {
+          "color": "sarı"
+        }
+      }
+    },
+    {
+      "id": "beyaz-sari-donusumlu-yaya",
+      "family": "yol-ozel",
+      "value_tr": "Yaya geçitlerinde beyaz ve sarı çizgiler dönüşümlü",
+      "clues": [
+        "ru-005"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "dashed",
+          "faint": true
+        },
+        "crossing": {
+          "color": "beyaz",
+          "alt": "sarı"
+        }
+      },
+      "common": true
+    },
+    {
+      "id": "kirmizi-blok",
+      "family": "yol-ozel",
+      "value_tr": "Yol yüzeyinde kırmızı blok boyamalar",
+      "clues": [
+        "kr-010"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "dashed",
+          "faint": true
+        },
+        "blocks": {
+          "color": "kırmızı"
+        }
+      },
+      "common": true
+    },
+    {
+      "id": "sari-beyaz-kasis",
+      "family": "yol-ozel",
+      "value_tr": "Kasisler sarı-beyaz boyalı",
+      "clues": [
+        "kr-013"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "dashed",
+          "faint": true
+        },
+        "bump": {
+          "colors": [
+            "sarı",
+            "beyaz"
+          ]
+        }
+      },
+      "common": true
+    },
+    {
+      "id": "sari-bisiklet-yolu",
+      "family": "yol-ozel",
+      "value_tr": "Bisiklet yolu çizgileri sarı",
+      "clues": [
+        "hu-014"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        },
+        "centre": {
+          "color": "beyaz",
+          "pattern": "dashed",
+          "faint": true
+        },
+        "bike": {
+          "color": "sarı"
+        }
+      },
+      "common": true
+    },
+    {
+      "id": "at-salzburg-kare",
+      "family": "at-yol",
+      "value_tr": "Kilometre işareti yanında yol ortasına çizilmiş büyük beyaz kare",
+      "clues": [
+        "at-016"
+      ],
+      "draw": {
+        "kind": "road",
+        "edge": {
+          "color": "beyaz",
+          "pattern": "solid",
+          "faint": true
+        },
+        "centre": null,
+        "square": {
+          "color": "beyaz"
+        },
+        "km": true
+      },
+      "region_group": "salzburg",
+      "common": true
     }
   ],
   "unused_clues": {
@@ -2800,6 +5218,9 @@
     "hu-012": "Yön levhasındaki ikinci kenar payı; ince ayrıntı.",
     "in-003": "Birçok yazı sistemi ve İngilizce; tek bir görünür özellik değil.",
     "ph-004": "İngilizce tabelalar; ülkeye özgü değil.",
-    "pt-010": "Avcılık işaretleri; aile yok."
+    "pt-010": "Avcılık işaretleri; aile yok.",
+    "ca-016": "Trafo kutusunun yola dönük oluşu plan görünümü ister; şemayla gösterilmez.",
+    "ca-017": "Trafoların yola açısı plan görünümü ister; şemayla gösterilmez.",
+    "gr-012": "Sarı çizgi görülmesi genel bir gözlem; aile değeri değil."
   }
 }

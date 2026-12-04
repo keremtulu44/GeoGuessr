@@ -1,4 +1,4 @@
-// Sahne ipuçları: levha ve yazı (Faz 2), ileride direk ve yol çizgisi (Faz 3). DOM'dan bağımsız.
+// Sahne ipuçları: levha ve yazı (Faz 2), direk ve yol çizgisi (Faz 3). DOM'dan bağımsız.
 //
 // Kural: sahne ipucu ülkeyi elemez, destekler. Bütün gözlem kayıtları "destek adayı"dır ve tek
 // kaynaklıdır; kaydı olmayan ülke için "bu özellik yok" denemez. Bu yüzden sahne ipuçları
