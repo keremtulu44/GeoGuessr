@@ -12,11 +12,15 @@ import { build } from './build_app.mjs';
 const info = await build();
 const html = readFileSync(info.out, 'utf8');
 
-function open() {
+// seed: sayfa yüklenmeden önce localStorage'a yazılacak başlangıç kaydı (isteğe bağlı).
+function open(seed = null) {
   const dom = new JSDOM(html, {
     runScripts: 'dangerously',
     url: 'https://example.test/plaka.html?tohum=7',
     pretendToBeVisual: true,
+    beforeParse(window) {
+      if (seed) window.localStorage.setItem('plaka-masasi-v1', JSON.stringify(seed));
+    },
   });
   const doc = dom.window.document;
   const $ = (sel, root = doc) => root.querySelector(sel);
@@ -36,17 +40,261 @@ test('tek dosya: dış kaynak yok, veri ve betik gömülü', () => {
   assert.equal(info.counts.diagrams, 41);
 });
 
-test('kabuk: dört sekme, kapsam notu ve görünüm seçici', () => {
+test('kabuk: beş sekme, eğitim varsayılan, kapsam notu ve görünüm seçici', () => {
   const { $$, $, byText } = open();
   assert.equal($('.fatal'), null);
-  assert.equal($$('.tab').length, 4);
-  assert.equal($$('.face').length, 4);
+  assert.equal($$('.tab').length, 5);
+  assert.equal($$('.face').length, 5);
   assert.ok($('.app-foot').textContent.includes('86 ülke'));
+  assert.equal($('.face-egitim').hidden, false);
+  assert.equal($('.face-masa').hidden, true);
+  byText('.tab', 'Eleme masası').click();
   assert.equal($('.face-masa').hidden, false);
-  assert.equal($('.face-rehber').hidden, true);
+  assert.equal($('.face-egitim').hidden, true);
   byText('.tab', 'Rehber').click();
   assert.equal($('.face-rehber').hidden, false);
   assert.equal($('.face-masa').hidden, true);
+});
+
+// Eğitim sekmesi: doğru yanıtı durumdan okuyup tıklayan yardımcılar.
+function trainerOpen(seed = null) {
+  const page = open(seed);
+  const api = page.dom.window.__plaka.faces.egitim.api;
+  const kindOf = (c) => (c.type === 'hiz' ? String(c.variant).split(':')[0] : c.type);
+  const entry = () => {
+    const L = api.debug().state.lesson;
+    return L ? L.queue[L.pos] : null;
+  };
+  const current = () => (entry() ? entry().card : null);
+  const solve = (wrong = false) => {
+    const card = current();
+    if (!card.scored) {
+      page.byText('.tr-teach .btn', 'Devam').click();
+      return card;
+    }
+    if (kindOf(card) === 'ele') {
+      for (const o of card.options) {
+        const want = wrong ? (card.marks[o.cc] === 'kalir' ? 'elenir' : 'kalir') : card.marks[o.cc];
+        page.$(`.mark-btn[data-cc="${o.cc}"][data-mark="${want}"]`).click();
+      }
+      page.$('.ele-submit').click();
+    } else {
+      const want = wrong ? card.options.find((o) => o.id !== card.answer).id : card.answer;
+      page.$(`.tr-opt[data-option="${want}"]`).click();
+    }
+    return card;
+  };
+  const advance = () => (page.byText('.action-bar .btn', 'Devam') || page.byText('.action-bar .btn', 'Bitir')).click();
+  // Dersi sonuna kadar çözer; wrongAt sıradaki çözüm adımında bilerek yanlış cevap verir.
+  const finishLesson = (wrongAt = -1) => {
+    let i = 0;
+    while (api.debug().state.view === 'lesson') {
+      solve(i === wrongAt);
+      if (api.debug().state.view === 'lesson') advance();
+      i += 1;
+    }
+    return i;
+  };
+  const saved = () => JSON.parse(page.dom.window.localStorage.getItem('plaka-masasi-v1')).trainer;
+  return { ...page, api, kindOf, entry, current, solve, advance, finishLesson, saved };
+}
+
+test('eğitim: yol, zayıf ülke önerileri, arama ve ülke kartı', () => {
+  const t = trainerOpen();
+  assert.equal(t.$$('.tr-unit').length, 18);
+  assert.equal(t.$$('.tr-lesson').length, 107);
+  assert.equal(t.$('.tr-lesson[data-lesson="temeller:trafik"]').disabled, false);
+  assert.equal(t.$('.tr-lesson[data-lesson="temeller:yazi"]').disabled, true);
+  assert.equal(t.$('.tr-lesson[data-lesson="east-asia:nereye"]').disabled, true);
+  assert.equal(t.$$('.tr-lesson.locked').length, 106);
+  assert.deepEqual(t.$$('.weak-card').map((w) => w.dataset.cc), ['JP', 'KR', 'TW']);
+  const input = t.$('.tr-search-input');
+  input.value = 'japon';
+  input.dispatchEvent(new t.dom.window.Event('input', { bubbles: true }));
+  assert.deepEqual(t.$$('.tr-search-results .country-pill').map((b) => b.dataset.cc), ['JP']);
+  t.$('.tr-search-results .country-pill').click();
+  assert.ok(t.$('.tr-country').textContent.includes('Japonya'));
+  assert.ok(t.$$('.tr-country .plate-svg').length >= 1);
+  assert.ok(t.$$('.tr-country .country-pill').length >= 2, 'karıştırılan komşular');
+  // Ülke kartından zayıf ülke dersi başlar: 8 kart.
+  t.byText('.tr-country .btn', 'Bu ülkeyi çalış').click();
+  assert.equal(t.api.debug().state.lesson.queue.length, 8);
+  assert.equal(t.api.debug().state.lesson.meta.title_tr, 'Japonya çalışması');
+});
+
+test('eğitim: ders akışı — sahne kartı, geri bildirim, tekrar sorusu, özet ve kayıt', () => {
+  const t = trainerOpen();
+  t.$('.tr-lesson[data-lesson="temeller:trafik"]').click();
+  // Öğretim kartı: puanlanmaz, iki araç şeması gösterir.
+  assert.ok(t.$('.tr-teach'));
+  assert.equal(t.$$('.tr-teach .vehicle-svg').length, 2);
+  assert.equal(t.$('.feedback'), null);
+  t.byText('.tr-teach .btn', 'Devam').click();
+  assert.ok(t.$('.tr-teach'));
+  t.byText('.tr-teach .btn', 'Devam').click();
+  assert.equal(t.$('.tr-teach'), null);
+  // İlk puanlanan kart: kutu başlıkları gizli, seçenekler açık.
+  const card = t.current();
+  assert.equal(card.scored, true);
+  assert.ok(t.$$('.scene-box').length >= 2);
+  assert.ok(t.$$('.scene-title-hidden').length >= 2, 'kutu başlıkları cevaptan önce gizli');
+  assert.equal(t.$$('.tr-opt').length, card.options.length);
+  t.solve(false);
+  // Geri bildirim: sonuç, nereye bak, kaynak bağlantısı; kutu başlıkları açılır.
+  assert.ok(t.$('.feedback.ok'));
+  assert.ok(t.$('.fb-look').textContent.includes('Nereye bak'));
+  assert.ok(t.$$('.fb-sources a[href^="http"]').length >= 1);
+  assert.equal(t.$$('.scene-title-hidden').length, 0);
+  assert.equal(t.$$('.tr-opt[disabled]').length, card.options.length);
+  t.advance();
+  // Bilerek yanlış cevap: doğru yanıt gösterilir, soru dersin sonunda tekrarlanır.
+  const before = t.api.debug().state.lesson.queue.length;
+  t.solve(true);
+  assert.ok(t.$('.feedback.bad').textContent.includes('Doğru yanıt'));
+  assert.equal(t.api.debug().state.lesson.queue.length, before + 1);
+  t.advance();
+  let sawRepeat = false;
+  while (t.api.debug().state.view === 'lesson') {
+    const repeated = !t.entry().first;
+    t.solve(false);
+    if (repeated) {
+      sawRepeat = true;
+      assert.ok(t.$('.feedback').textContent.includes('tekrar sorusu'));
+    }
+    if (t.api.debug().state.view === 'lesson') t.advance();
+  }
+  assert.ok(sawRepeat, 'yanlış soru dersin sonunda tekrarlanmalı');
+  const summary = t.$('.tr-summary');
+  assert.ok(summary.textContent.includes('Ders geçildi'));
+  assert.ok(summary.textContent.includes('5 / 6'), summary.textContent);
+  const saved = t.saved();
+  assert.equal(saved.lessons['temeller:trafik'].passed, true);
+  assert.equal(saved.lessons['temeller:trafik'].best, 5);
+  assert.equal(saved.xp, 70);
+  assert.equal(saved.streak.count, 1);
+  t.byText('.action-bar .btn', 'Yola dön').click();
+  assert.equal(t.$('.tr-lesson[data-lesson="temeller:trafik"]').classList.contains('passed'), true);
+  assert.equal(t.$('.tr-lesson[data-lesson="temeller:yazi"]').disabled, false);
+  assert.equal(t.$('.tr-lesson[data-lesson="east-asia:nereye"]').disabled, false);
+  assert.equal(t.$('.tr-lesson[data-lesson="east-asia:tani"]').disabled, true);
+});
+
+test('eğitim: eleme kartı — her ülke işaretlenir, kontrol ve satır geri bildirimi', () => {
+  const t = trainerOpen();
+  t.byText('.weak-card .btn', 'Bu ülkeyi çalış').click();
+  let guard = 0;
+  while (t.kindOf(t.current()) !== 'ele' && guard++ < 20) {
+    t.solve(false);
+    t.advance();
+  }
+  const card = t.current();
+  assert.equal(t.kindOf(card), 'ele');
+  assert.equal(t.$$('.tr-ele-row').length, card.options.length);
+  assert.equal(t.$('.ele-submit').disabled, true);
+  // İlk ülkeyi işaretle: düğme hâlâ kapalı.
+  const [first, second] = card.options;
+  t.$(`.mark-btn[data-cc="${first.cc}"][data-mark="kalir"]`).click();
+  assert.equal(t.$('.ele-submit').disabled, true);
+  // İkinci ülkeyi bilerek yanlış işaretle, kalanları doğru.
+  for (const o of card.options.slice(1)) {
+    const want = o.cc === second.cc ? (card.marks[o.cc] === 'kalir' ? 'elenir' : 'kalir') : card.marks[o.cc];
+    t.$(`.mark-btn[data-cc="${o.cc}"][data-mark="${want}"]`).click();
+  }
+  assert.equal(t.$('.ele-submit').disabled, false);
+  t.$('.ele-submit').click();
+  assert.ok(t.$('.feedback.bad'));
+  assert.equal(t.$$('.tr-ele-row.bad').length, 1);
+  assert.equal(t.$$('.tr-ele-row.ok').length, card.options.length - 1);
+  assert.ok(t.$('.fb-table'), 'gerekçe tablosu');
+  assert.equal(t.$$('.fb-table tbody tr.is-answer').length, 1);
+  t.advance();
+});
+
+test('eğitim: seviye belirleme testi birimleri açar, taç vermez', () => {
+  const t = trainerOpen();
+  t.byText('.btn', 'Testi başlat').click();
+  const n = t.finishLesson();
+  assert.equal(n, 24);
+  const result = t.$('.tr-summary');
+  assert.ok(result.textContent.includes('Seviye belirleme tamamlandı'));
+  assert.ok(result.textContent.includes('24 soruda 24 doğru'));
+  t.byText('.action-bar .btn', 'Yola dön').click();
+  assert.equal(t.$$('.tr-lesson.locked').length, 0);
+  const saved = t.saved();
+  assert.equal(saved.placement.index, 18);
+  assert.deepEqual(saved.countries, {});
+  assert.equal(saved.xp, 0);
+});
+
+test('eğitim: süreli derste süre dolunca soru yanlış sayılır', () => {
+  const t = trainerOpen({ trainer: { placement: { at: Date.now(), index: 18, unitId: null } } });
+  const w = t.dom.window;
+  const realNow = w.Date.now;
+  const realInterval = w.setInterval;
+  let tick = null;
+  let fake = realNow();
+  w.Date.now = () => fake;
+  w.setInterval = (fn) => {
+    tick = fn;
+    return 0;
+  };
+  try {
+    t.$('.tr-lesson[data-lesson="east-asia:hiz"]').click();
+    assert.equal(t.current().timeLimitSec, 12);
+    assert.ok(t.$('.tr-timer'));
+    t.solve(false); // ilk soru zamanında doğru
+    assert.ok(t.$('.feedback.ok').textContent.includes('+15 XP'));
+    t.advance();
+    fake += 20000; // ikinci soruda süre dolar
+    tick();
+    assert.ok(t.$('.feedback.bad').textContent.includes('Süre doldu'));
+    assert.ok(t.$('.feedback').textContent.includes('Doğru yanıt'));
+    t.advance();
+  } finally {
+    w.Date.now = realNow;
+    w.setInterval = realInterval;
+  }
+});
+
+test('eğitim: tekrar kuyruğu — zamanı gelen ülkelerden ders üretilir', () => {
+  const now = Date.now();
+  const row = (strength, hoursAgo) => ({ strength, dueAt: now - 1000, lastAt: now - hoursAgo * 3600000, seen: 4, correct: 2, wrong: 2 });
+  const t = trainerOpen({
+    trainer: {
+      countries: { JP: row(0.1, 30), KR: row(0.5, 80) },
+      traits: { yazi: { strength: 0.3, dueAt: now - 1, lastAt: now - 9 * 3600000, seen: 2, correct: 1, wrong: 1 } },
+    },
+  });
+  const banner = t.$('.banner-info');
+  assert.ok(banner.textContent.includes('Tekrar zamanı'));
+  assert.ok(banner.textContent.includes('2 ülke, 0 çift, 1 ipucu'));
+  t.byText('.btn', 'Tekrar dersi').click();
+  assert.equal(t.api.debug().state.lesson.meta.kind, 'review');
+  assert.ok(t.api.debug().state.lesson.queue.length >= 3);
+  t.finishLesson();
+  assert.ok(t.$('.tr-summary').textContent.includes('Ders geçildi'));
+  assert.equal(t.saved().reviews, 1);
+});
+
+test('eğitim: tekrar kuyruğu — içerik yetersizse ders açılmaz ve nedeni söylenir', () => {
+  const now = Date.now();
+  const t = trainerOpen({
+    trainer: { traits: { yazi: { strength: 0.3, dueAt: now - 1, lastAt: now - 9 * 3600000, seen: 2, correct: 1, wrong: 1 } } },
+  });
+  assert.ok(t.$('.banner-info').textContent.includes('0 ülke, 0 çift, 1 ipucu'));
+  t.byText('.btn', 'Tekrar dersi').click();
+  assert.equal(t.api.debug().state.view, 'home');
+  assert.ok(t.$('.banner-warn').textContent.includes('yeterli içerik yok'));
+});
+
+test('eğitim: dersten çıkış iki adımda onaylanır', () => {
+  const t = trainerOpen();
+  t.$('.tr-lesson[data-lesson="temeller:trafik"]').click();
+  t.byText('.tr-lesson-head .btn', 'Çık').click();
+  assert.equal(t.api.debug().state.view, 'lesson');
+  t.byText('.tr-lesson-head .btn', 'Bırakmayı onayla').click();
+  assert.equal(t.api.debug().state.view, 'home');
+  assert.equal(t.$('.tr-lesson-head'), null);
 });
 
 test('eleme masası: ipucu seçimi tabloyu günceller; satır ayrıntısında şema ve gerekçe izi', () => {
@@ -54,7 +302,7 @@ test('eleme masası: ipucu seçimi tabloyu günceller; satır ayrıntısında ş
   assert.equal($$('.elim-table').length, 0, 'ipucu yokken tablo görünmemeli');
   byText('.trait-row[data-trait="arka_zemin"] .chip', 'sarı').click();
   assert.equal($$('.elim-table tbody tr.row').length, 50);
-  const stats = $$('.stat').map((el) => el.textContent);
+  const stats = $$('.face-masa .stat').map((el) => el.textContent);
   const aday = Number(stats[0].replace(/\D/g, ''));
   const elenen = Number(stats[1].replace(/\D/g, ''));
   assert.equal(aday + elenen, 50);

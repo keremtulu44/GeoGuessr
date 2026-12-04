@@ -10,6 +10,8 @@ function blank() {
     traits: {},
     countries: {},
     pairStats: {},
+    // Eğitim (yol) ilerlemesi: app/src/js/trainer/progress.js durum nesnesi.
+    trainer: null,
     settings: { scope: 'core', theme: 'auto' },
   };
 }
@@ -46,6 +48,7 @@ export function createStore() {
       traits: state.traits || {},
       countries: state.countries || {},
       pairStats: state.pairStats || {},
+      trainer: state.trainer && typeof state.trainer === 'object' ? state.trainer : null,
       settings: { ...base.settings, ...(state.settings || {}) },
     };
   }
@@ -90,6 +93,16 @@ export function createStore() {
         if (r.solved) bump(state.countries, cc, 'solved');
         if (r.missed) bump(state.countries, cc, 'missed');
       }
+      write(state);
+    },
+
+    getTrainer() {
+      return read().trainer;
+    },
+
+    setTrainer(progress) {
+      const state = read();
+      state.trainer = progress;
       write(state);
     },
 

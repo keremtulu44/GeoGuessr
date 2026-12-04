@@ -2,6 +2,10 @@
 
 Türkçe, internetsiz çalışan öğrenme dosyası ve kaynak bağlantılı veri seti. 2 Aralık 2026.
 
+> **Yeni: Plaka eğitimi.** Sıfırdan başlayan, Duolingo benzeri ülke tahmin eğitimi `app/dist/index.html`
+> dosyasındadır (kısa dersler, gerekçeli geri bildirim, ustalığa göre tekrar, zayıf ülke modu). Tasarım ve
+> faz durumu: `docs/URUN-TASARIMI.md`; çalıştırma: `docs/PLAKA-MASASI.md`.
+
 ## Aç
 
 `index.html` dosyasına çift tıkla. Kurulum, API anahtarı, veritabanı veya sunucu gerekmez. Veri ve görseller HTML içine gömülüdür; tek HTML dosyası da çevrimdışı çalışır. Kaynak sitelere gitmek için internet gerekir.

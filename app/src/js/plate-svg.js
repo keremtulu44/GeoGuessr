@@ -1,7 +1,16 @@
 // Şematik plaka çizimi (SVG). plate-model.js çıktısını alır, çizer.
 // Çizim fotoğraf değildir: renk, şerit, biçim ve yazı düzenini gösteren bir şemadır.
+//
+// options.blur:
+//   'net'  : her şey okunur
+//   'yari' : seri bulanık; renk, şerit, ülke kodu, ülke/bölge adı, arma ve biçim okunur
+//   'tam'  : bütün yazılar bulanık; renk, şerit varlığı, arma silueti ve biçim okunur
+// options.mask: gizlenen doğrudan okumalar ('kod', 'ulke_adi'). Şerit, bant ve etiket alanı kalır;
+// yalnızca cevabı doğrudan söyleyen metin çizilmez.
 
 import { s } from './dom.js';
+
+let uid = 0;
 
 const INK = '#222b30';
 const BAND_BLUE = '#1f4fa3';
@@ -68,7 +77,9 @@ function emblemNode(kind, cx, cy, size, colour) {
     : shield(cx, cy, size, colour);
 }
 
-export function renderPlate(model, palette) {
+export function renderPlate(model, palette, options = {}) {
+  const blur = options.blur || 'net';
+  const mask = new Set(options.mask || []);
   const pad = 14;
   const w = model.widthMm;
   const hgt = model.heightMm;
@@ -83,12 +94,54 @@ export function renderPlate(model, palette) {
     'aria-label': `${model.side === 'on' ? 'Ön' : 'Arka'} plaka şeması: ${model.bg} zemin, ${model.fg} yazı, ${model.sizeLabel}`,
   });
   const defs = s('defs');
-  const gradId = `gökkuşağı-${model.side}-${model.cc || 'x'}`;
+  // Kimlikler ülke kodunu taşımaz: egzersizde cevap DOM'dan okunmasın.
+  const gradId = `gökkuşağı-${model.side}-${(uid += 1)}`;
   if (model.bg === 'renkli') {
     defs.append(s('linearGradient', { id: gradId, x1: 0, x2: 1, y1: 0, y2: 0 },
       ...RAINBOW.map((c, i) => s('stop', { offset: (i / (RAINBOW.length - 1)).toFixed(2), 'stop-color': c })),
     ));
   }
+  // Bulanıklık metin rolüne göre uygulanır: 'serial' yarı bulanıkta, diğer yazılar tam bulanıkta.
+  function blurWrap(node, role, size, place) {
+    node.setAttribute('data-role', role);
+    if (place) node.setAttribute('data-place', place);
+    if (blur === 'net') return node;
+    if (blur === 'yari' && role !== 'serial') return node;
+    const std = Math.max(1.5, size * (role === 'serial' ? 0.32 : 0.42));
+    const id = `plaka-bulanik-${(uid += 1)}`;
+    defs.append(s('filter', { id, x: -0.3, y: -0.6, width: 1.6, height: 2.2 },
+      s('feGaussianBlur', { stdDeviation: std.toFixed(2) })));
+    const g = s('g', { filter: `url(#${id})`, 'data-blur': role });
+    g.append(node);
+    return g;
+  }
+
+  // Arma ve bayraklar tam bulanıkta hafif yumuşatılır; siluet seçilir.
+  function emblemWrap(node) {
+    if (blur !== 'tam') return node;
+    const id = `plaka-bulanik-${(uid += 1)}`;
+    defs.append(s('filter', { id, x: -0.3, y: -0.3, width: 1.6, height: 1.6 },
+      s('feGaussianBlur', { stdDeviation: Math.max(0.8, hgt * 0.022).toFixed(2) })));
+    const g = s('g', { filter: `url(#${id})`, 'data-blur': 'arma' });
+    g.append(node);
+    return g;
+  }
+
+  // Yazı ve arma sarmalayıcıları: rol ve yer etiketleri testlerde ve üreticilerde kullanılır.
+  // Maskelenen metin çizilmez (add(null) hiçbir şey eklemez).
+  function text(attrs, content, role, place) {
+    if (mask.has(role)) return null;
+    return blurWrap(s('text', attrs, content), role, Number(attrs['font-size']) || hgt * 0.15, place);
+  }
+
+  function add(node) {
+    if (node) svg.append(node);
+  }
+
+  function emblemGroup(opacity, node) {
+    return emblemWrap(s('g', { opacity }, node));
+  }
+
   svg.append(defs);
   svg.append(s('rect', {
     x: x0,
@@ -132,31 +185,31 @@ export function renderPlate(model, palette) {
         svg.append(s('circle', { cx: cx + Math.cos(a) * ring, cy: y0 + hgt * 0.27 + Math.sin(a) * ring, r: Math.max(1.1, hgt * 0.016), fill: '#f6d743' }));
       }
     } else if (bandEmblem && bandEmblem.kind === 'bayrak') {
-      svg.append(s('g', { opacity: strongOpacity(bandEmblem.status) },
+      svg.append(emblemGroup(strongOpacity(bandEmblem.status),
         flag(cx - hgt * 0.13, y0 + hgt * 0.12, hgt * 0.26, hgt * 0.3, '#ffffff', '#ffffff', BAND_BLUE)));
     } else if (bandEmblem) {
-      svg.append(s('g', { opacity: strongOpacity(bandEmblem.status) }, shield(cx, y0 + hgt * 0.24, hgt * 0.24, '#ffffff')));
+      svg.append(emblemGroup(strongOpacity(bandEmblem.status), shield(cx, y0 + hgt * 0.24, hgt * 0.24, '#ffffff')));
     }
     if (model.band.code) {
-      svg.append(s('text', {
+      add(text({
         x: cx,
         y: y0 + hgt * (model.band.kind === 'ab' || bandEmblem ? 0.76 : 0.62),
         'text-anchor': 'middle',
         'font-size': fitFont(model.band.code, bandW - 6, hgt * (model.band.kind === 'ab' || bandEmblem ? 0.22 : 0.27)),
         'font-weight': 700,
         fill: '#ffffff',
-      }, model.band.code));
+      }, model.band.code, 'kod', 'band'));
     }
     if (model.countryText && model.countryWhere === 'sol') {
       const parts = model.countryText.split('/').map((t) => t.trim()).filter(Boolean);
       parts.forEach((t, i) => {
-        svg.append(s('text', {
+        add(text({
           x: cx,
           y: y0 + hgt * (0.86 + i * 0.1),
           'text-anchor': 'middle',
           'font-size': fitFont(t, bandW - 4, hgt * 0.085, 5),
           fill: '#ffffff',
-        }, t));
+        }, t, 'ulke_adi', 'band'));
       });
     }
     left = x0 + bandW + 6;
@@ -181,7 +234,7 @@ export function renderPlate(model, palette) {
         opacity,
       }));
       if (br.text) {
-        svg.append(s('text', {
+        add(text({
           x: cx,
           y: y0 + hgt * 0.48,
           'text-anchor': 'middle',
@@ -189,10 +242,10 @@ export function renderPlate(model, palette) {
           'font-weight': 700,
           fill: INK,
           opacity,
-        }, br.text));
+        }, br.text, 'etiket', 'box'));
       }
       if (br.code) {
-        svg.append(s('text', {
+        add(text({
           x: cx,
           y: y0 + hgt * 0.74,
           'text-anchor': 'middle',
@@ -200,10 +253,10 @@ export function renderPlate(model, palette) {
           'font-weight': 700,
           fill: INK,
           opacity,
-        }, br.code));
+        }, br.code, 'etiket', 'box'));
       }
       if (boxEmblem) {
-        svg.append(s('g', { opacity: strongOpacity(boxEmblem.status) },
+        svg.append(emblemGroup(strongOpacity(boxEmblem.status),
           flag(cx - hgt * 0.09, y0 + hgt * 0.79, hgt * 0.18, hgt * 0.15, INK)));
       }
     } else {
@@ -218,10 +271,10 @@ export function renderPlate(model, palette) {
       }));
       const label = br.text || (br.kind === 'tarih' ? 'YIL' : 'İL');
       if (boxEmblem) {
-        svg.append(s('g', { opacity: strongOpacity(boxEmblem.status) },
+        svg.append(emblemGroup(strongOpacity(boxEmblem.status),
           emblemNode(boxEmblem.kind, cx, y0 + hgt * 0.27, hgt * 0.22, '#ffffff')));
       }
-      svg.append(s('text', {
+      add(text({
         x: cx,
         y: y0 + hgt * (boxEmblem ? 0.76 : 0.62),
         'text-anchor': 'middle',
@@ -229,7 +282,7 @@ export function renderPlate(model, palette) {
         'font-weight': 700,
         fill: '#ffffff',
         opacity,
-      }, label));
+      }, label, 'etiket', 'box'));
     }
     right = bx - 5;
   }
@@ -252,8 +305,8 @@ export function renderPlate(model, palette) {
   if (model.topBand) {
     const th = hgt * 0.27;
     svg.append(s('rect', { x: x0 + 1.5, y: y0 + 1.5, width: w - 3, height: th, rx: 5, fill: BAND_BLUE, opacity: strongOpacity(model.topBand.status) }));
-    svg.append(flag(x0 + 12, y0 + th * 0.2, th * 0.6, th * 0.62, '#ffffff', '#ffffff', BAND_BLUE));
-    svg.append(s('text', {
+    svg.append(emblemWrap(flag(x0 + 12, y0 + th * 0.2, th * 0.6, th * 0.62, '#ffffff', '#ffffff', BAND_BLUE)));
+    add(text({
       x: x0 + w / 2,
       y: y0 + th * 0.72,
       'text-anchor': 'middle',
@@ -261,14 +314,14 @@ export function renderPlate(model, palette) {
       'font-weight': 700,
       'letter-spacing': 1.5,
       fill: '#ffffff',
-    }, model.topBand.text));
+    }, model.topBand.text, 'ulke_adi', 'topband'));
     top = y0 + th + 6;
   }
 
   // Ülke adı (üst / alt)
   if (model.countryText && ['ust', 'ust_alt', 'alt'].includes(model.countryWhere) && !model.topBand) {
     const atTop = model.countryWhere !== 'alt';
-    svg.append(s('text', {
+    add(text({
       x: (left + right) / 2,
       y: atTop ? top + hgt * 0.15 : bottom - hgt * 0.05,
       'text-anchor': 'middle',
@@ -276,9 +329,11 @@ export function renderPlate(model, palette) {
       'font-weight': 700,
       'letter-spacing': 1,
       fill: fg,
-    }, model.countryText));
-    if (atTop) top += hgt * 0.2;
-    else bottom -= hgt * 0.2;
+    }, model.countryText, 'ulke_adi', 'country'));
+    if (!mask.has('ulke_adi')) {
+      if (atTop) top += hgt * 0.2;
+      else bottom -= hgt * 0.2;
+    }
   }
 
   // Bölge adı: güçlü (her zaman / genellikle) ya da değişken ise çizilir; seyrek görülenler profilde kalır.
@@ -288,11 +343,11 @@ export function renderPlate(model, palette) {
   if (drawRegion && !sideRegion) {
     const small = fitFont(model.regionText, (right - left) * 0.5 - cornerPad * 0.5, hgt * 0.15, 6);
     if (model.regionWhere === 'ust' || model.regionWhere === 'ust_alt') {
-      svg.append(s('text', { x: (left + right) / 2, y: top + small, 'text-anchor': 'middle', 'font-size': small, fill: fg }, model.regionText));
+      add(text({ x: (left + right) / 2, y: top + small, 'text-anchor': 'middle', 'font-size': small, fill: fg }, model.regionText, 'etiket', 'region'));
       top += small + 4;
     }
     if (model.regionWhere === 'alt' || model.regionWhere === 'ust_alt') {
-      svg.append(s('text', { x: (left + right) / 2, y: bottom - 2, 'text-anchor': 'middle', 'font-size': small, fill: fg }, model.regionText));
+      add(text({ x: (left + right) / 2, y: bottom - 2, 'text-anchor': 'middle', 'font-size': small, fill: fg }, model.regionText, 'etiket', 'region'));
       bottom -= small + 4;
     }
   }
@@ -300,7 +355,7 @@ export function renderPlate(model, palette) {
   // Slogan
   if (model.slogan) {
     const fs = fitFont(model.slogan, (right - left) * 0.6, hgt * 0.13, 6);
-    svg.append(s('text', { x: (left + right) / 2, y: bottom - 2, 'text-anchor': 'middle', 'font-size': fs, 'font-style': 'italic', fill: fg }, model.slogan));
+    add(text({ x: (left + right) / 2, y: bottom - 2, 'text-anchor': 'middle', 'font-size': fs, 'font-style': 'italic', fill: fg }, model.slogan, 'etiket', 'slogan'));
     bottom -= fs + 3;
   }
 
@@ -333,15 +388,18 @@ export function renderPlate(model, palette) {
     const node = block.emblem.kind === 'bayrak'
       ? flag(cx - size * 0.4, yTop + emOff, size * 0.8, size * 0.9, fg)
       : shield(cx, yTop + size / 2 + emOff, size, fg);
-    svg.append(s('g', { opacity: strongOpacity(block.emblem.status) }, node));
-    svg.append(s('text', {
+    svg.append(emblemGroup(strongOpacity(block.emblem.status), node));
+    const blockRole = block.emblem.label && block.text === block.emblem.label
+      ? (block.text.length <= 3 ? 'kod' : 'ulke_adi')
+      : 'etiket';
+    add(text({
       x: cx,
       y: block.codeAbove ? yTop + rfs * 0.8 : yTop + emH + 3 + rfs * 0.8,
       'text-anchor': 'middle',
       'font-size': rfs,
       'font-weight': 600,
       fill: fg,
-    }, block.text));
+    }, block.text, blockRole, 'block'));
     if (block.where === 'sag') serialRight -= blockW + 6;
     else serialLeft += blockW + 6;
   }
@@ -356,11 +414,11 @@ export function renderPlate(model, palette) {
         // Köşe arması: seriyi daraltmaz, plakanın üst köşesine küçük çizilir.
         const cs = hgt * 0.2;
         const ccx = place === 'ust_sag' ? right - cs * 0.7 : left + cs * 0.7;
-        svg.append(s('g', { opacity }, emblemNode(freeEmblem.kind, ccx, y0 + cs * 0.8, cs, fg)));
+        svg.append(emblemGroup(opacity, emblemNode(freeEmblem.kind, ccx, y0 + cs * 0.8, cs, fg)));
         continue;
       }
       const cx = place === 'sag' ? right - size * 0.75 : left + size * 0.75;
-      svg.append(s('g', { opacity }, emblemNode(freeEmblem.kind, cx, cy, size, fg)));
+      svg.append(emblemGroup(opacity, emblemNode(freeEmblem.kind, cx, cy, size, fg)));
       if (place === 'sag') serialRight -= size * 1.6;
       else serialLeft += size * 1.6;
     }
@@ -368,7 +426,7 @@ export function renderPlate(model, palette) {
   if (midEmblem && model.serialSplit == null) {
     // Seri içi arma konumu tanımlı değilse sol başa çizilir.
     const size = hgt * 0.3;
-    svg.append(s('g', { opacity: strongOpacity(midEmblem.status) }, emblemNode(midEmblem.kind, left + size * 0.75, (top + bottom) / 2 - size * 0.2, size, fg)));
+    svg.append(emblemGroup(strongOpacity(midEmblem.status), emblemNode(midEmblem.kind, left + size * 0.75, (top + bottom) / 2 - size * 0.2, size, fg)));
     serialLeft += size * 1.6;
   }
 
@@ -380,37 +438,30 @@ export function renderPlate(model, palette) {
   const midW = midEmblem && model.serialSplit != null ? hgt * 0.36 : 0;
   lines.forEach((line, i) => {
     const last = i === lines.length - 1;
-    const tail = last && sideTail ? ` ${sideTail}` : '';
-    const fs = fitFont(line + tail, areaW * 0.9 - midW, Math.min(lineH * 0.78, hgt * (lines.length > 1 ? 0.62 : 0.5)));
+    const tail = last && sideTail ? sideTail : '';
+    const fs = fitFont(line + (tail ? ` ${tail}` : ''), areaW * 0.9 - midW, Math.min(lineH * 0.78, hgt * (lines.length > 1 ? 0.62 : 0.5)));
     const cyLine = top + lineH * i + lineH / 2;
+    const yText = cyLine + fs * 0.36;
+    // Seri sonundaki bölge etiketi ayrı çizilir: yarı bulanıkta okunur, tam bulanıkta bulanıklaşır.
+    const tailNode = (x) => text({ x, y: yText, 'text-anchor': 'start', 'font-size': fs * 0.78, 'font-weight': 600, fill: fg }, tail, 'etiket', 'region');
     if (midEmblem && last && model.serialSplit != null && model.serialSplit > 0 && model.serialSplit < line.length) {
       // Seri içi arma: baş kısım, arma, kalan kısım.
       const head = line.slice(0, model.serialSplit);
-      const rest = line.slice(model.serialSplit).trimStart() + tail;
+      const rest = line.slice(model.serialSplit).trimStart();
       const size = Math.min(fs * 0.95, lineH * 0.62);
       const gap = size * 0.55;
       const totalW = (textEm(head) + textEm(rest)) * fs + size + gap * 2;
       const xStart = (serialLeft + serialRight) / 2 - totalW / 2;
       const headW = textEm(head) * fs;
-      const yText = cyLine + fs * 0.36;
-      svg.append(s('text', { x: xStart + headW, y: yText, 'text-anchor': 'end', 'font-size': fs, 'font-weight': 700, 'letter-spacing': fs * 0.04, fill: fg }, head));
-      svg.append(s('g', { opacity: strongOpacity(midEmblem.status) }, emblemNode(midEmblem.kind, xStart + headW + gap + size / 2, cyLine - size * 0.15, size, fg)));
-      svg.append(s('text', { x: xStart + headW + gap * 2 + size, y: yText, 'text-anchor': 'start', 'font-size': fs, 'font-weight': 700, 'letter-spacing': fs * 0.04, fill: fg }, rest));
+      add(text({ x: xStart + headW, y: yText, 'text-anchor': 'end', 'font-size': fs, 'font-weight': 700, 'letter-spacing': fs * 0.04, fill: fg }, head, 'serial', 'serial'));
+      svg.append(emblemGroup(strongOpacity(midEmblem.status), emblemNode(midEmblem.kind, xStart + headW + gap + size / 2, cyLine - size * 0.15, size, fg)));
+      add(text({ x: xStart + headW + gap * 2 + size, y: yText, 'text-anchor': 'start', 'font-size': fs, 'font-weight': 700, 'letter-spacing': fs * 0.04, fill: fg }, rest, 'serial', 'serial'));
+      if (tail) svg.append(tailNode(xStart + totalW + fs * 0.3));
       return;
     }
-    const text = s('text', {
-      x: (serialLeft + serialRight) / 2,
-      y: top + lineH * i + lineH / 2 + fs * 0.36,
-      'text-anchor': 'middle',
-      'font-size': fs,
-      'font-weight': 700,
-      'letter-spacing': fs * 0.04,
-      fill: fg,
-    }, line);
-    if (tail) {
-      text.append(s('tspan', { 'font-size': fs * 0.78, 'font-weight': 600 }, tail));
-    }
-    svg.append(text);
+    const cx = (serialLeft + serialRight) / 2;
+    add(text({ x: cx, y: yText, 'text-anchor': 'middle', 'font-size': fs, 'font-weight': 700, 'letter-spacing': fs * 0.04, fill: fg }, line, 'serial', 'serial'));
+    if (tail) svg.append(tailNode(cx + (textEm(line) * fs * 1.04) / 2 + fs * 0.3));
   });
 
   return svg;

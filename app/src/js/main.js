@@ -8,8 +8,10 @@ import { mountElimination } from './ui/elimination.js';
 import { mountGuide } from './ui/guide.js';
 import { mountPractice } from './ui/practice.js';
 import { mountProgress } from './ui/progress.js';
+import { mountTrainer } from './ui/trainer.js';
 
 const TABS = [
+  { id: 'egitim', label: 'Eğitim', mount: mountTrainer },
   { id: 'masa', label: 'Eleme masası', mount: mountElimination },
   { id: 'rehber', label: 'Rehber', mount: mountGuide },
   { id: 'alistirma', label: 'Alıştırma', mount: mountPractice },
@@ -140,7 +142,7 @@ function boot() {
   }
 
   const wanted = window.location.hash.replace('#', '');
-  go(TABS.some((t) => t.id === wanted) ? wanted : 'masa');
+  go(TABS.some((t) => t.id === wanted) ? wanted : 'egitim');
 
   window.__plaka = { ctx, faces, go };
 }

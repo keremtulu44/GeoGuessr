@@ -102,6 +102,7 @@ export function describePlate(profile, side) {
     serialSplit,
     twoLine: serialLines.length > 1,
     trim: null,
+    scripts: profile.scripts || [],
   };
   const trim = profile.trim;
   if (trim && trim.where === 'ust_alt' && Array.isArray(trim.colors) && trim.colors.length) {
@@ -156,5 +157,40 @@ export function describePlate(profile, side) {
   }
   const sc = profile.side_code;
   if (sc && sc.text) out.sideCode = { text: sc.text, status: sc.status };
+
+  // Çizimde gerçekten görünen etiketlerin özeti. renderPlate ile aynı koşullardan türetilir;
+  // egzersiz üreticileri "ayrı bir bölge etiketi var mı?" sorusunu bununla yanıtlar.
+  const labelWhere = profile.region_label ? profile.region_label.where : null;
+  const freeEmblem = out.emblem && !out.emblem.inBand && !out.emblem.inBox ? out.emblem : null;
+  const regionDrawn = Boolean(out.regionText) && (out.regionStrong || out.regionVariable);
+  let regionMode = 'none';
+  if (regionDrawn) {
+    if (out.bandRight) regionMode = 'band';
+    else if (labelWhere !== 'sol' && labelWhere !== 'sag') regionMode = 'separate';
+    else if (freeEmblem && freeEmblem.places.includes(labelWhere)) regionMode = 'block';
+    else regionMode = 'tail';
+  }
+  const emblemLabel = freeEmblem && freeEmblem.label && freeEmblem.places.includes('sol') ? freeEmblem.label : null;
+  let countryMode = 'none';
+  if (out.topBand) countryMode = 'topband';
+  else if (out.countryText && ['ust', 'ust_alt', 'alt'].includes(out.countryWhere)) countryMode = 'separate';
+  else if (out.countryText && out.countryWhere === 'sol' && out.band.kind !== 'yok') countryMode = 'band';
+  else if (out.countryText && out.countryWhere === 'sol' && emblemLabel) countryMode = 'block';
+  // Doğrudan okunan metinler: şeritteki ülke kodu ve plakada yazan ülke adı.
+  const reads = [];
+  if (out.band.code) reads.push({ kind: 'kod', text: out.band.code, place: 'band' });
+  if (out.topBand && out.topBand.text) reads.push({ kind: 'ulke_adi', text: out.topBand.text, place: 'topband' });
+  else if (countryMode === 'separate' || countryMode === 'band') reads.push({ kind: 'ulke_adi', text: out.countryText, place: countryMode === 'band' ? 'band' : 'country' });
+  else if (countryMode === 'block') reads.push({ kind: 'ulke_adi', text: out.countryText, place: 'block' });
+  else if (emblemLabel) reads.push({ kind: emblemLabel.length <= 3 ? 'kod' : 'ulke_adi', text: emblemLabel, place: 'block' });
+  out.labels = {
+    region: regionMode,
+    country: countryMode,
+    countryDrawn: countryMode !== 'none',
+    emblemLabel,
+    slogan: Boolean(out.slogan),
+    bandRight: out.bandRight ? out.bandRight.kind : null,
+  };
+  out.reads = reads;
   return out;
 }

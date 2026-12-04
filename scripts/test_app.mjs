@@ -11,6 +11,11 @@ import { deriveMatrix, getCell } from '../app/src/js/traits.js';
 import { evaluate, evaluateCountry, judgeMark, verdictFor } from '../app/src/js/engine.js';
 import { buildCase, mulberry32 } from '../app/src/js/drill-core.js';
 import { describePlate } from '../app/src/js/plate-model.js';
+import { createTrainerEnv } from '../app/src/js/trainer/env.js';
+import { generateLesson, generateWeakLesson, generateReviewLesson, checkCard } from '../app/src/js/trainer/generate.js';
+import { targetCues, visualScript } from '../app/src/js/trainer/cues.js';
+import * as trainer from '../app/src/js/trainer/progress.js';
+import { createPlacement, PLACEMENT_TOTAL, smoothedMiss } from '../app/src/js/trainer/placement.js';
 
 // Uygulamanın derlediği veri yükünün aynısı (betikler ve şemalar dahil).
 const raw = loadRaw();
@@ -344,4 +349,247 @@ test('plaka modeli: kurgusal seri belgelenmiş biçime uyar', () => {
       assert.match(p.serial_format[m.serialSplit - 1], /[A-Za-z\u0400-\u04FF]/, `${cc}: arma harften sonra gelmeli`);
     }
   }
+});
+
+// ---------- eğitim (trainer) ----------
+
+const env = createTrainerEnv(raw, dataset, matrix, raw.lookalikes);
+const T0 = Date.UTC(2026, 11, 4, 12);
+
+test('eğitim: yol 18 birim ve 107 ders içerir; 50 ülkenin hepsi bir birimde', () => {
+  assert.equal(env.units.length, 18);
+  assert.equal(env.units[0].kind, 'temeller');
+  assert.equal(env.units.reduce((n, u) => n + u.lessons.length, 0), 107);
+  assert.equal(env.core.length, 50);
+  const inUnits = new Set(env.units.filter((u) => u.kind === 'cluster').flatMap((u) => u.countries));
+  assert.equal(inUnits.size, 50);
+  // Trafik yönü: 12 ülke soldan, 38 ülke sağdan.
+  const left = env.core.filter((cc) => env.traffic.get(cc).side === 'sol').sort();
+  assert.deepEqual(left, 'AU GB ID IE IN JP KE LK MY NZ TH ZA'.split(' '));
+  for (const cc of env.core) assert.ok(env.traffic.get(cc).source_ids.length >= 1, `${cc}: trafik kaynağı yok`);
+});
+
+test('eğitim: bütün dersler tek doğru yanıtlı ve kaynak bağlantılı kart üretir', () => {
+  const problems = [];
+  let cards = 0;
+  let scored = 0;
+  for (const unit of env.units) {
+    for (const lesson of unit.lessons) {
+      for (const seed of [1, 2, 3]) {
+        const gen = generateLesson(env, lesson.id, seed);
+        if (gen.scored !== lesson.count) problems.push(`${lesson.id}: puanlanan ${gen.scored} ≠ ${lesson.count}`);
+        for (const card of gen.cards) {
+          cards += 1;
+          if (card.scored) scored += 1;
+          for (const p of checkCard(env, card)) problems.push(`${lesson.id}#${seed} ${card.type}/${card.variant}: ${p}`);
+          for (const s of card.sources || []) {
+            if (!/^https?:\/\/\S+$/.test(s.url || '')) problems.push(`${lesson.id}#${seed}: kaynak bağlantısı ${s.url}`);
+          }
+        }
+      }
+    }
+  }
+  for (const cc of env.core) {
+    for (const seed of [1, 2]) {
+      const gen = generateWeakLesson(env, cc, seed);
+      if (gen.cards.length !== 8) problems.push(`zayıf ${cc}: ${gen.cards.length} kart`);
+      for (const card of gen.cards) for (const p of checkCard(env, card)) problems.push(`zayıf ${cc}#${seed}: ${p}`);
+    }
+  }
+  const review = generateReviewLesson(env, { countries: ['JP', 'KR'], pairs: ['JP-KR'], traits: ['yazi'] }, 1);
+  assert.ok(review && review.cards.length >= 3, 'tekrar dersi üretilemedi');
+  for (const card of review.cards) for (const p of checkCard(env, card)) problems.push(`tekrar: ${p}`);
+  assert.deepEqual(problems, []);
+  assert.ok(cards > 2000 && scored > 2000, `${cards} kart, ${scored} puanlanan`);
+});
+
+test('eğitim: bulanıklık düzeyine göre görünen ipuçları', () => {
+  const base = ['arka_zemin', 'arka_yazi', 'on_zemin', 'on_yazi', 'arka_sekil', 'on_sekil', 'on_arka_farkli', 'serit', 'ust_bant', 'arma'];
+  const allowed = {
+    net: new Set([...base, 'kod', 'ulke_adi', 'bolge_adi', 'yazi']),
+    yari: new Set([...base, 'kod', 'ulke_adi', 'bolge_adi']),
+    tam: new Set(base),
+  };
+  for (const cc of env.core) {
+    const sides = env.sidesFor(cc);
+    for (const blur of ['net', 'yari', 'tam']) {
+      const cues = targetCues(env, cc, { sides, blur });
+      for (const c of cues) {
+        assert.ok(allowed[blur].has(c.trait), `${cc} ${blur}: ${c.trait} bu düzeyde görünmemeli`);
+        assert.ok(!['bolge_kodu', 'on_plaka_yok'].includes(c.trait), `${cc}: görsel olarak seçilemeyen ipucu ${c.trait}`);
+        if (blur === 'tam') assert.ok(!c.direct, `${cc} ${blur}: doğrudan okuma ${c.id}`);
+      }
+      const band = cues.find((c) => c.trait === 'serit');
+      if (blur === 'tam' && band && band.value !== 'yok') {
+        assert.equal(band.value_tr, 'mavi şerit', `${cc}: tam bulanıkta şerit`);
+        assert.deepEqual(band.values, ['ab', 'ulke_kodu']);
+      }
+      if (blur === 'net') {
+        const script = cues.find((c) => c.trait === 'yazi');
+        assert.equal(script ? script.value : null, visualScript(env.plateModel(cc, 'arka')), `${cc}: yazı ipucu`);
+      }
+    }
+    // Maskelenen ülke adı çizilmez; "ülke adı etiketi var" ipucu da kullanılmaz.
+    const masked = targetCues(env, cc, { sides, blur: 'net', mask: ['kod', 'ulke_adi'] });
+    assert.ok(!masked.some((c) => c.trait === 'ulke_adi'), `${cc}: maskeli kartta ülke adı ipucu kaldı`);
+    assert.ok(!masked.some((c) => c.direct && c.trait === 'kod'), `${cc}: maskeli kartta ülke kodu kaldı`);
+  }
+});
+
+test('eğitim: açılma kuralı ve geçme ölçütü', () => {
+  const s = trainer.blankProgress();
+  const L = (id) => env.lessonById.get(id);
+  const st = (id) => trainer.lessonStatus(s, env, L(id));
+  const pass = (id) => trainer.recordLesson(s, { lessonId: id, kind: 'unit', scored: L(id).count, firstTryCorrect: L(id).count }, T0);
+  assert.equal(st('temeller:trafik'), 'open');
+  assert.equal(st('temeller:yazi'), 'locked');
+  assert.equal(st('east-asia:nereye'), 'locked');
+  pass('temeller:trafik');
+  assert.equal(st('temeller:trafik'), 'passed');
+  assert.equal(st('temeller:yazi'), 'open');
+  assert.equal(st('east-asia:nereye'), 'open');
+  assert.equal(st('east-asia:tani'), 'locked');
+  assert.equal(st('se-asia:nereye'), 'locked');
+  // Birim, bir önceki birimin 1. seviyesi (Tanı) geçilince açılır.
+  pass('east-asia:nereye');
+  assert.equal(st('east-asia:tani'), 'open');
+  assert.equal(st('se-asia:nereye'), 'locked');
+  pass('east-asia:tani');
+  assert.equal(st('se-asia:nereye'), 'open');
+  // Geçme ölçütü: round(0,7 × soru sayısı).
+  assert.equal(trainer.passNeed(6), 4);
+  assert.equal(trainer.passNeed(7), 5);
+  assert.equal(trainer.passNeed(8), 6);
+  const failed = trainer.recordLesson(s, { lessonId: 'east-asia:ayirt', kind: 'unit', scored: 7, firstTryCorrect: 4 }, T0);
+  assert.equal(failed.passed, false);
+  assert.equal(st('east-asia:ayirt'), 'open');
+  // Seviye belirleme: yerleştirilen birimden önceki bütün dersler açılır.
+  s.placement = { at: T0, index: 5, unitId: 'oceania' };
+  assert.equal(st('africa:hiz'), 'open');
+  assert.equal(st('oceania:nereye'), 'open');
+  assert.equal(st('oceania:tani'), 'locked');
+  assert.equal(st('islands-english:nereye'), 'locked');
+  // Birim tacı: geçilen seviyeler (0–5); giriş dersi (seviye 0) sayılmaz.
+  assert.equal(trainer.unitCrowns(s, env.unitById.get('east-asia')), 1);
+  assert.equal(trainer.unitCrowns(s, env.unitById.get('temeller')), 1);
+});
+
+test('eğitim: ustalık — güç, tekrar aralığı, taç, çatlak ve XP', () => {
+  const s = trainer.blankProgress();
+  const ans = (cc, correct, firstTry = true, level = 1, at = T0) => trainer.recordAnswer(
+    s, { cc, traits: ['yazi'], level, correct, firstTry, timed: false, inTime: true }, at,
+  );
+  assert.equal(ans('JP', true).xp, 10);
+  assert.equal(s.countries.JP.strength, 0.55);
+  assert.equal(ans('JP', true).crown, 1, 'ikinci doğru cevap seviye 1 tacını verir');
+  assert.equal(s.countries.JP.strength, 0.8);
+  assert.equal(ans('JP', false).xp, 0);
+  assert.equal(s.countries.JP.strength, 0.45);
+  const crack = ans('JP', false);
+  assert.equal(s.countries.JP.strength, 0.1);
+  assert.equal(crack.cracked, true, 'güç 0,35 altına düşünce taç çatlar');
+  // Tekrar aralıkları: 6 saat, 1, 3, 7, 14, 30 gün.
+  assert.deepEqual([0.1, 0.3, 0.5, 0.7, 0.9, 1].map((x) => trainer.intervalMs(x) / 3600000), [6, 24, 72, 168, 336, 720]);
+  assert.equal(s.countries.JP.dueAt, T0 + 6 * 3600000);
+  // Onarım: güç 0,6'ya çıkınca çatlak kapanır.
+  ans('JP', true, false);
+  assert.equal(s.countries.JP.strength, 0.35);
+  assert.equal(s.countries.JP.cracked, true);
+  const fixed = ans('JP', true, false);
+  assert.equal(s.countries.JP.strength, 0.6);
+  assert.equal(fixed.repaired, true);
+  // Seviye 0 (Nereye bakmalı?) ve Temeller (seviye yok) taç vermez.
+  assert.equal(ans('KR', true, true, 0).crown, null);
+  assert.equal(ans('KR', true, true, null).crown, null);
+  // XP: ilk denemede +10, tekrarda +5, süreli derste zamanında +5.
+  assert.equal(ans('TW', true, false).xp, 5);
+  const timed = trainer.recordAnswer(s, { cc: 'TW', traits: [], level: 5, correct: true, firstTry: true, timed: true, inTime: true }, T0);
+  assert.equal(timed.xp, 15);
+  // Ders tamamlama +15, kusursuz ders +10.
+  const before = s.xp;
+  const done = trainer.recordLesson(s, { lessonId: 'east-asia:tani', kind: 'unit', scored: 7, firstTryCorrect: 7 }, T0);
+  assert.equal(done.passed, true);
+  assert.equal(done.perfect, true);
+  assert.equal(s.xp - before, 25);
+  // Günlük seri: ardışık günler; araya gün girince sıfırlanır.
+  const d = (day) => Date.UTC(2026, 11, day, 12);
+  const s2 = trainer.blankProgress();
+  trainer.addXp(s2, 10, d(4));
+  trainer.addXp(s2, 10, d(4));
+  trainer.addXp(s2, 10, d(5));
+  assert.equal(s2.streak.count, 2);
+  trainer.addXp(s2, 10, d(7));
+  assert.equal(s2.streak.count, 1);
+  assert.equal(s2.streak.best, 2);
+  // Haftalık toplam pazartesi başlar: 4–6 Aralık aynı hafta, 7 Aralık sonraki hafta.
+  assert.equal(trainer.weekXp(s2, d(5)), 30);
+  assert.equal(trainer.weekXp(s2, d(7)), 10);
+});
+
+test('eğitim: puan hedefleri — ülke, çift ve eleyen ipuçları', () => {
+  const trafik = generateLesson(env, 'temeller:trafik', 1).cards;
+  const yon = trafik.find((c) => c.variant === 'trafik-yon');
+  let t = trainer.answerTargets(env, yon);
+  assert.equal(t.cc, null, 'trafik yönü kartında ülke görünmez');
+  assert.deepEqual(t.traits, ['trafik_yonu']);
+  const ulke = trafik.find((c) => c.variant === 'trafik-ulke');
+  assert.equal(trainer.answerTargets(env, ulke).cc, ulke.cc);
+  const tani = generateLesson(env, 'east-asia:tani', 1).cards.find((c) => c.type === 'tani');
+  t = trainer.answerTargets(env, tani);
+  assert.equal(t.cc, tani.cc);
+  assert.ok(t.traits.length >= 1 && t.traits.length <= tani.cues.length);
+  for (const id of t.traits) assert.ok(tani.cues.some((c) => c.id === id), `${id} kartın ipuçları arasında yok`);
+  const ayirt = generateLesson(env, 'east-asia:ayirt', 1).cards.find((c) => c.type === 'ayirt');
+  t = trainer.answerTargets(env, ayirt);
+  assert.equal(t.cc, ayirt.cc);
+  assert.equal(t.pairKey, ayirt.pairKey);
+  const nereye = generateLesson(env, 'east-asia:nereye', 1).cards.find((c) => c.type === 'nereye');
+  const wrong = nereye.options.find((o) => o.id !== nereye.answer).id;
+  t = trainer.answerTargets(env, nereye, wrong);
+  assert.equal(t.cc, nereye.cc);
+  assert.ok(t.traits.includes(nereye.answer) && t.traits.includes(wrong), 'doğru ve seçilen ipucu puanlanır');
+});
+
+test('eğitim: seviye belirleme testi 24 soru, uyarlamalı ve taçsız', () => {
+  assert.equal(PLACEMENT_TOTAL, 24);
+  assert.equal(smoothedMiss(0, 1), 0.25);
+  assert.equal(smoothedMiss(1, 1), 0.75);
+  const run = (pCorrect, seed) => {
+    const pl = createPlacement(env, mulberry32(seed));
+    const rng = mulberry32(seed * 31 + 7);
+    let n = 0;
+    while (pl.state.index < pl.total) {
+      const card = pl.next();
+      assert.deepEqual(checkCard(env, card), []);
+      assert.ok(['tani', 'ayirt', 'nereye'].includes(card.type), `tür ${card.type}`);
+      pl.answer(card, rng() < pCorrect);
+      n += 1;
+    }
+    assert.equal(pl.next(), null);
+    return { ...pl.result(), n };
+  };
+  const all = run(1, 5);
+  assert.equal(all.n, 24);
+  assert.equal(all.placedUnitId, null, 'hepsi doğru: yolun sonu');
+  const none = run(0, 5);
+  assert.equal(none.placedUnitId, 'east-asia');
+  const s = trainer.blankProgress();
+  s.placement = { at: T0, index: all.placedIndex, unitId: all.placedUnitId };
+  for (const unit of env.units.filter((u) => u.kind === 'cluster')) {
+    for (const lesson of unit.lessons) assert.equal(trainer.lessonStatus(s, env, lesson), 'open');
+  }
+});
+
+test('eğitim: zayıf ülke listesi ve tekrar kuyruğu', () => {
+  const s = trainer.blankProgress();
+  assert.deepEqual(trainer.weakList(s, env, T0).map((w) => w.cc), ['JP', 'KR', 'TW']);
+  for (let i = 0; i < 3; i += 1) trainer.recordAnswer(s, { cc: 'DE', traits: [], level: 1, correct: false, firstTry: true }, T0);
+  trainer.recordAnswer(s, { cc: 'FR', traits: [], level: 1, correct: true, firstTry: true }, T0);
+  const weak = trainer.weakList(s, env, T0);
+  assert.equal(weak[0].cc, 'DE');
+  assert.equal(weak[0].errorRate, 1);
+  assert.equal(weak[1].cc, 'FR');
+  assert.deepEqual(trainer.dueItems(s, env, T0).countries, []);
+  assert.deepEqual(trainer.dueItems(s, env, T0 + 6 * 3600000 + 1).countries, ['DE']);
+  assert.deepEqual(trainer.dueItems(s, env, T0 + 72 * 3600000 + 1).countries.sort(), ['DE', 'FR']);
 });

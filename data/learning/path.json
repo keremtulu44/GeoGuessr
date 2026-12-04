@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "updated_on": "2026-12-04",
+  "about_tr": "Öğrenme yolunun sırası ve ders iskeleti. Birim içeriği (ülkeler, ipuçları, alıştırmalar) buradan değil; data/learning/clusters.json, data/plates/profiles.json ve data/learning/trafik-yonu.json dosyalarından üretilir. Sıra, çekirdek 50 ülke içinde plaka benzerliği en düşük kümelerden en yüksek olanlara doğrudur.",
+  "temeller": {
+    "id": "temeller",
+    "title_tr": "Temeller",
+    "subtitle_tr": "Trafik yönü, yazı, renk, şerit ve eleme mantığı",
+    "lessons": [
+      { "key": "trafik", "title_tr": "Trafik yönü", "level": 1, "focus": "trafik_yonu", "blur": "net" },
+      { "key": "yazi", "title_tr": "Plakada yazı", "level": 2, "focus": "yazi", "blur": "net" },
+      { "key": "renk", "title_tr": "Plaka rengi", "level": 3, "focus": "renk", "blur": "tam" },
+      { "key": "serit", "title_tr": "Şerit ve bant", "level": 4, "focus": "duzen", "blur": "yari" },
+      { "key": "eleme", "title_tr": "Eleme mantığı", "level": 5, "focus": "eleme", "blur": "tam" }
+    ]
+  },
+  "order": [
+    "east-asia",
+    "se-asia",
+    "south-asia",
+    "africa",
+    "oceania",
+    "islands-english",
+    "western-europe",
+    "andean",
+    "southern-cone",
+    "brazil",
+    "central-america",
+    "north-america",
+    "mediterranean",
+    "german-alpine",
+    "nordics",
+    "central-east",
+    "cyrillic"
+  ],
+  "ladder": [
+    { "key": "nereye", "title_tr": "Nereye bakmalı?", "level": 0, "blur": "net", "count": 8 },
+    { "key": "tani", "title_tr": "Tanı", "level": 1, "blur": "net", "count": 7 },
+    { "key": "ayirt", "title_tr": "Ayırt et", "level": 2, "blur": "yari", "count": 7 },
+    { "key": "ele", "title_tr": "Ele", "level": 3, "blur": "tam", "count": 6 },
+    { "key": "bolgesel", "title_tr": "Bölgesel ipucu", "level": 4, "blur": "tam", "count": 6 },
+    { "key": "hiz", "title_tr": "Hız ve karma", "level": 5, "blur": "karma", "count": 8, "time_limit_sec": 12 }
+  ]
+}

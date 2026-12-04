@@ -1,0 +1,226 @@
+# Atlas — Ürün Tasarımı
+
+GeoGuessr'da ülke tahminini sıfırdan öğreten, Duolingo benzeri bir eğitim ürünü.
+Bu belge 4 Aralık 2026'da yapılan dört tasarım turunda verilen kararları ve Faz 1'in
+nasıl kurulduğunu kaydeder. Uygulama `app/` altındadır; veri `data/` altında kalır.
+
+## 1. Amaç
+
+- Sıfırdan başlayan bir kullanıcıyı kısa derslerle ilerletmek.
+- Zayıf ya da hiç bilinmeyen ülkelere doğrudan çalışma açmak.
+- Plakayı yalnızca net göstermek değil; bulanıklaştırarak ve başka ipuçlarıyla
+  çeşitlendirerek çalıştırmak.
+- "Hangi ülke?" cevabını vermekle kalmayıp **nereye bakılacağını** öğretmek.
+- Veriyi kaynak bağlantılı tutmak; uydurma zaman damgası, ekran görüntüsü ve
+  lisanssız görsel kullanmamak.
+
+## 2. Karar özeti
+
+| Konu | Karar |
+|---|---|
+| Yol | Bölüm 0 "Temeller" + 17 bölge kümesi birimi; ileri seviye sonraya |
+| Ders | 6–8 kart, 3–5 dakika; birim içi merdiven: tanı → ayırt et → ele → bölgesel ipucu → hız ve karma |
+| Ustalık | Birim ve ülke başına 0–5 taç; çatlak; ülke, çift ve ipucu için güç + sonraki tekrar zamanı |
+| Veri sırası | Önce tipik olan; nadir, eski ve özel plakalar ileri seviyeye ve tuzak seçeneklere |
+| Zayıf ülke | Ana ekranda 3 öneri + ülke kartı + "Bu ülkeyi çalış" + ülke arama |
+| Seviye belirleme | Herkes yolun başından başlar; isteğe bağlı 24 soruluk uyarlamalı test |
+| Görsel | Daha gerçekçi vektör plakalar, ülkeye özgü varyantlar; fotoğraf yok |
+| Bulanıklık | Seviye 1 net, 2 yarı bulanık, 3–4 tam bulanık, 5 karma; rehber her zaman net |
+| Sahne kartı | Kutu ızgarası: plaka, levha, direk, yol çizgisi, yazı, araç; başlıklar cevaptan sonra açılır |
+| Geri bildirim | Gerekçe izi + "nereye bak" notu + kaynak bağlantısı; yanlış soru ders sonunda tekrarlanır |
+| Oyunlaştırma | XP, günlük seri, haftalık hedef, birim taçları; can ve lig yok |
+| Süreç | Faz kapılı; her faz yayımlanabilir bir bütün; sonunda kısa inceleme ve onay |
+| Veri fazları | Faz 1: 50 ülkenin plakaları + Temeller · Faz 2: yazı ve levhalar · Faz 3: direk, yol çizgisi, levha biçimi · Faz 4: plaka varyantları ve 90 ülke |
+| Yayımlama | Henüz seçilmedi (GitHub Pages, Vercel, dosya açık) |
+| Supabase | Şimdilik gerekli değil; hesap ve eşitleme sonraya |
+
+## 3. Öğrenme yolu
+
+### Bölüm 0 — Temeller (5 ders)
+
+| Ders | Seviye | İçerik |
+|---|---:|---|
+| Trafik yönü | 1 | Soldan/sağdan trafik, direksiyon yönü tuzağı, tek ipucunun yetersizliği |
+| Plakada yazı | 2 | Plakada görünen yazılar (Latin, kanji + hiragana, Hangul, Tay), Latin gibi görünen Kiril |
+| Plaka rengi | 3 | Arka zemin ve yazı rengi; sarı arka plaka |
+| Şerit ve bant | 4 | AB şeridi, bayrak + kod şeridi, Mercosur üst bandı, şeritsiz plakalar |
+| Eleme mantığı | 5 | Yalnızca "asla + yüksek güven" eler; bilinmiyor elemez; özel/eski plaka çelişkidir |
+
+### Bölge kümeleri (17 birim)
+
+Sıra, plaka karışabilirliğine göre kolaydan zora dizildi: önce dışarıdan en az
+benzeyen kümeler, sonra Avrupa'nın birbirine benzeyen plakaları. Her küme 6 derslik
+bir merdiven izler:
+
+| Sıra | Birim | Ülkeler |
+|---:|---|---|
+| 1 | Doğu Asya | JP KR TW |
+| 2 | Güneydoğu Asya | TH KH MY ID PH |
+| 3 | Güney Asya | IN LK |
+| 4 | Afrika seti | ZA KE |
+| 5 | Okyanusya | AU NZ |
+| 6 | Avrupa soldan trafik çifti | GB IE |
+| 7 | Batı Avrupa | FR BE NL |
+| 8 | And ülkeleri | CO EC PE BO CL |
+| 9 | Güney Amerika güneyi | AR UY CL |
+| 10 | Brezilya | BR |
+| 11 | Orta Amerika | MX GT |
+| 12 | Kuzey Amerika | US CA |
+| 13 | Akdeniz | ES PT IT GR TR |
+| 14 | Almanca/Alpler | DE AT CH |
+| 15 | Kuzey Avrupa | DK NO SE FI |
+| 16 | Orta/doğu Avrupa | PL CZ RO HU |
+| 17 | Kiril | RU UA MN |
+
+Kümeler öğrenme birimidir, coğrafi sınır değildir; bir ülke birden çok kümede
+bulunabilir (ör. Şili). `role: learning_cluster_not_exclusive_filter`.
+
+### Açılma kuralı
+
+- Temeller her zaman açıktır.
+- Bir birim, bir önceki birimin 1. seviyesi geçilince açılır.
+- Birim içinde bir ders, bir önceki ders geçilince açılır.
+- Seviye belirleme testi, yerleştirilen birime kadar olan birimlerin tüm derslerini açar.
+- Geçme ölçütü: ilk denemede doğru sayısı `round(0,7 × soru sayısı)`.
+
+## 4. Egzersiz türleri
+
+| Tür | Kart | Ne yaptırır |
+|---|---|---|
+| `ipucu` | Öğretim kartı | Kısa açıklama ve örnek plaka; puanlanmaz |
+| `tani` | Plaka + 4 ülke | Ülkeyi tanı |
+| `ayirt` | Plaka + 2 ülke | Karışabilir çifti ayır |
+| `ayirt-test` | 4 ipucu seçeneği | İki ülkeyi hangi ipucunun ayırdığını seç |
+| `ele` | İpucu çipleri + 6–8 ülke | Her ülkeyi "Kalır" ya da "Elenir" işaretle |
+| `bolgesel` | Tam bulanık plaka | Bölgeyi ya da bölgesel ipucunun ülkesini bul |
+| `nereye` | Plaka + aday listesi | "İlk nereye bakarsın?" |
+| `yeterli` | Tek ipucu ya da bulanık plaka | "Bu ipucu yeterli mi?" |
+| `hiz` | Karma, süreli | Hız ve karma (seviye 5) |
+
+Her çoktan seçmeli kartın **tek doğru yanıtı vardır**: üretici, hedef ülkenin o
+bulanıklık düzeyinde görünen ipuçlarıyla seçenekler arasında yalnızca hedefin
+uyumlu kaldığını doğrular. Seçenekler, hedefle en çok ipucuyu paylaşan ama en az
+bir ipucuda ayrılan ülkelerden seçilir; böylece soru hem adil hem de öğreticidir.
+
+### Görünen ipuçları
+
+| Bulanıklık | Okunabilenler |
+|---|---|
+| Net | Zemin ve yazı rengi, sol şerit, ülke kodu, üst bant, ülke adı, bölge adı, arma, biçim, yazı |
+| Yarı bulanık | Zemin ve yazı rengi, sol şerit, ülke kodu, üst bant, ülke adı, bölge adı, arma, biçim |
+| Tam bulanık | Zemin ve yazı rengi, sol şerit (mavi şerit), üst bant, arma, biçim |
+
+Seri yalnızca net plakada okunur. Seri içindeki bölge kodu ve "ön plaka yok"
+ipucu görsel olarak seçilemediği için üretilen kartlarda kullanılmaz. Yazı ipucu
+yalnızca plaka çiziminde Latin dışı harf gerçekten görünüyorsa kullanılır.
+
+## 5. Sahne kartı
+
+- Izgara: plaka kutusu üstte tam genişlik; altında levha, direk, yol çizgisi, yazı, araç.
+- Kutuların başlıkları cevap verilene kadar gizlidir; cevaptan sonra açılır.
+- Faz 1'de plaka ve araç (trafik yönü) kutuları doludur. Diğer kutular "bu derste yok"
+  olarak soluk görünür; "Nereye bakmalı?" dersinde tam ızgara gösterilir.
+- Plaka kutusu seviyenin bulanıklığını taşır. Araç kutusu direksiyon yönünü ve
+  şeridi gösteren bir şemadır; ülke kodu içermez.
+- Gerçek turda aynı anda birden çok ipucu görünür; kartlar bunu kutu ızgarasıyla
+  hatırlatır.
+
+## 6. Geri bildirim
+
+Her cevaptan sonra:
+
+1. **Sonuç**: doğru, yanlış ya da süre doldu.
+2. **Gerekçe izi**: seçenekler × görünen ipuçları tablosu (destekler / elenir / doğrulanmalı).
+3. **Nereye bak**: bu kartta ilk ve ikinci bakılacak ipucu.
+4. **Kaynak**: ülke profilinin kaynak bağlantıları ve tür rozeti.
+5. Yanlış cevapta doğru yanıt gösterilir ve soru dersin sonunda tekrarlanır.
+
+## 7. Ustalık
+
+- **Güç** 0–1 arasıdır. Doğru cevap +0,25, yanlış cevap −0,35.
+- **Sonraki tekrar**: güce göre 6 saat, 1, 3, 7, 14 ya da 30 gün.
+- **Ülke tacı**: bir seviyede o ülke hakkında en az 2 doğru cevap verilince o seviyenin tacı.
+- **Birim tacı**: geçilen merdiven seviyelerinin sayısı (0–5).
+- **Çatlak**: taçlı bir ülkenin gücü 0,35'in altına düşerse ya da tekrarı gecikirse taç çatlar;
+  güç 0,6'ya çıkınca onarılır. Çatlak ülke tekrar kuyruğuna girer.
+- **Tekrar kuyruğu**: zamanı gelen ülke, çift ve ipuçlarından bir tekrar dersi üretilir.
+
+## 8. Oyunlaştırma
+
+- İlk denemede doğru +10 XP, tekrarda doğru +5 XP, ders tamamlama +15 XP, kusursuz ders +10 XP,
+  süreli derste zamanında doğru +5 XP.
+- Günlük seri: XP kazanılan ardışık günler.
+- Haftalık hedef: 100 / 200 / 300 / 500 XP (varsayılan 200).
+- Can, lig ve mağaza yok.
+
+## 9. Seviye belirleme testi
+
+- İsteğe bağlı, 24 soru, uyarlamalı: doğru cevap birimi bir yukarı, yanlış bir aşağı taşır.
+- Sorular tanı, ayırt et ve "ilk nereye bakarsın" türlerinden gelir; bulanıklık zorlaştıkça artar.
+- Sonuç: yol sırasına göre, yumuşatılmış yanılma oranı %30'u aşan ilk birime yerleştirilir.
+- Yerleştirilen birimden önceki birimlerin dersleri açılır; taç verilmez.
+
+## 10. Zayıf ülke modu
+
+- Ana ekran, gücü ve hata oranına göre en zayıf üç ülkeyi önerir.
+- Ülke kartı: taç, hata oranı, son çalışma zamanı, karıştırılan komşular.
+- "Bu ülkeyi çalış": hedef ülke ve komşularından 8 kartlık özel ders üretir.
+- Ülke arama: ad ya da kodla 50 ülkeden herhangi biri seçilip çalışılabilir.
+
+## 11. Veri ve fazlar
+
+| Faz | Kapsam | Durum |
+|---|---|---|
+| 1 | 50 ülkenin plakaları + Temeller (trafik yönü dahil) | bu faz |
+| 2 | Yazı ve levhalar (yer adı örnekleri) | sırada |
+| 3 | Direkler, yol çizgileri, levha biçimleri | sırada |
+| 4 | Plaka varyantları ve 90 ülke | sırada |
+
+Faz 1'de üretilen içerik tamamen mevcut veriden türetilir:
+`data/plates/profiles.json`, `data/traits/plaka.json`, `data/plates/lookalikes.json`,
+`data/relations/confusion-neighbours.json`, `data/relations/comparisons.json`,
+`data/learning/clusters.json`, `data/learning/country-routes.json` ve yeni
+`data/learning/trafik-yonu.json` (50 ülkenin trafik yönü, Vikipedi tablosunun
+belirli sürümüne bağlı).
+
+## 12. Çalışma yöntemi
+
+1. Her fazın sonunda `npm run build` ve `npm test` çalışır; testler yeşil olmadan faz kapanmaz.
+2. Her faz commit edilir; push ve yayımlama kararı kullanıcıda kalır.
+3. Faz sonunda kısa inceleme yazılır; bir sonraki faza kullanıcı onayıyla geçilir.
+4. Üretilen her kart için tek doğru yanıt ve kaynak bağlantısı test edilir.
+5. Veri iddiaları kaynak notlarıyla birlikte tutulur; açık sorular kapatılmadan kesinleştirilmez.
+
+## 13. Açık sorular
+
+- Yayımlama hedefi seçilmedi.
+- Faz 2'de levha ve yazı kutularının içeriği (yer adı örnekleri) henüz tasarlanmadı.
+- Faz 4'te 90 ülkeye çıkarken genişletme kümesindeki 36 ülkenin yolu henüz planlanmadı.
+- Kaynak bekleyen plaka ayrıntıları: Endonezya ölçüleri, Kolombiya renkleri, FR ve JP resmî
+  ölçüleri, TR 2025 sonrası yeni yönetmelik, KR ticari renk, MY diplomatik renkler, NG yazı rengi,
+  GT tonu, UY 2016 öncesi zemin, ZW renkleri, UG seri biçimi.
+
+## 14. Faz 1 uygulama notları (4 Aralık 2026)
+
+Tasarım kararlarının uygulanırken netleşen ya da daraltılan noktaları:
+
+- **Taç sayımı.** Birim ve ülke taçları 0–5'tir. Merdivenin 0. seviyesi ("Nereye bakmalı?") giriş dersidir;
+  geçilmesi sıradaki dersi açar ama taç sayılmaz. Ülke tacı 1–5. seviyelerde, o seviyede ülke hakkında
+  ilk denemede iki doğru cevapla kazanılır.
+- **Görünen ipuçları.** Tam bulanıkta ülke ve bölge etiketinin varlığı ipucu değildir (tasarım tablosuyla aynı);
+  etiket yalnızca net ve yarı bulanıkta okunur. Ülke kodu ya da ülke adı maskelenen kartta "ülke adı etiketi var"
+  ipucu da kullanılmaz, çünkü etiket çizilmez.
+- **Ülke puanı.** Ülke gücü; plakası gösterilen ya da cevabı ülke olan kartlarda güncellenir. Trafik yönü
+  kartında ülke görünmediği için yalnızca ipucu puanlanır.
+- **İpucu puanı.** Bir kartta yalnızca adaylardan en az birini eleyen ipuçları puanlanır; "nereye bakarsın?" ve
+  "hangi ipucu ayırır?" kartlarında doğru ipucu ve seçilen ipucu puanlanır.
+- **Seviye belirleme.** Yerleştirilen birimden önceki birimlerin bütün dersleri açılır; yerleştirilen birimin
+  ilk dersi açıktır, kalanları sırayla açılır. Test puan, XP ve taç yazmaz.
+- **Bulanıklık düşüşü.** Hedef ülke dersin bulanıklığında ayırt edilemiyorsa üretici bir alt düzeye iner
+  (tam → yarı → net). 107 ders × 3 tohumda üretilen 2.262 kartın 9'unda bu düşüş olur; hepsi Kuzey Amerika
+  birimindedir: tam bulanıkta ABD ve Kanada, havuzdaki öteki ülkelerden (Meksika, Guatemala, Tayvan) plaka ve
+  trafik yönüyle ayrılmaz.
+- **Kayıt.** Eğitim ilerlemesi `localStorage` içindeki `plaka-masasi-v1` kaydının `trainer` alanında durur.
+- **Doğrulama.** `npm test`: 28 mantık testi (bütün dersler için tek doğru yanıt ve kaynak bağlantısı, bulanıklık
+  ipucu tablosu, açılma kuralı, ustalık, seviye belirleme) ve 18 arayüz testi (yol, ders akışı, eleme kartı,
+  süre dolması, tekrar kuyruğu).

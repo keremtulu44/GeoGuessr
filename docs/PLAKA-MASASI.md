@@ -7,8 +7,8 @@ eleme masası, rehber, alıştırma ve ilerleme. Arayüz Türkçedir; çıktı t
 
 ```
 npm install          # esbuild + jsdom
-npm run build        # app/dist/index.html (yaklaşık 1,1 MB, dış kaynak yok)
-npm test             # mantık testleri (20) + arayüz testleri (10, jsdom)
+npm run build        # app/dist/index.html (yaklaşık 1,2 MB, dış kaynak yok)
+npm test             # mantık testleri (28) + arayüz testleri (18, jsdom)
 npm run lookalikes   # data/plates/lookalikes.json dosyasını matristen yeniden türetir
 ```
 
@@ -64,13 +64,30 @@ npm run lookalikes   # data/plates/lookalikes.json dosyasını matristen yeniden
 
 ## Arayüz
 
-1. **Eleme masası**: ipucu seçici, gözlem listesi, aday/elenen sayıları, çelişki uyarısı, sıradaki en ayırt edici
+1. **Eğitim** (varsayılan sekme): öğrenme yolu (Temeller + 17 bölge kümesi birimi, 107 ders), ders akışı
+   (sahne kartı, gerekçeli geri bildirim, yanlış sorunun ders sonunda tekrarlanması), ustalık (güç, taç, çatlak,
+   tekrar kuyruğu), zayıf ülke modu ve isteğe bağlı seviye belirleme testi. Tasarım: `docs/URUN-TASARIMI.md`.
+2. **Eleme masası**: ipucu seçici, gözlem listesi, aday/elenen sayıları, çelişki uyarısı, sıradaki en ayırt edici
    ipucu önerisi, eleme tablosu (hücre başına gerekçe izi), satır ayrıntısında plaka şemaları, "Örnek vaka yükle"
    ve "Kendini dene" (doğrulama) modu.
-2. **Rehber**: ipucu kartları (değer → ülkeler) ve ülke profilleri (plaka şeması, düzen, özel sınıflar, eski
+3. **Rehber**: ipucu kartları (değer → ülkeler) ve ülke profilleri (plaka şeması, düzen, özel sınıflar, eski
    plakalar, gözlem kayıtları, kaynaklar, karıştırılabilir ülkeler).
-3. **Alıştırma**: eleme drill'i (ızgara ülkelerini ipucu ipucu işaretleme, motor puanlar) ve ikili ayırt etme.
-4. **İlerleme**: vaka sayısı, seri, ipucu bazında doğruluk, ülke ve çift istatistikleri; dışa/içe aktarma, sıfırlama.
+4. **Alıştırma**: eleme drill'i (ızgara ülkelerini ipucu ipucu işaretleme, motor puanlar) ve ikili ayırt etme.
+5. **İlerleme**: vaka sayısı, seri, ipucu bazında doğruluk, ülke ve çift istatistikleri; dışa/içe aktarma, sıfırlama.
+
+### Eğitim modülleri
+
+| Dosya | İçerik |
+| --- | --- |
+| `app/src/js/trainer/core.js` | Tohumlu rastgelelik, karıştırma, Türkçe küçük harf |
+| `app/src/js/trainer/env.js` | Veri erişimi: birimler, dersler, komşular, çiftler, plaka modelleri, trafik yönü |
+| `app/src/js/trainer/cues.js` | Bulanıklık ve maskeye göre görünen ipuçları, eleme sonucu, gerekçe tablosu |
+| `app/src/js/trainer/vehicle.js` | Araç kutusu şeması (trafik yönü; ülkeye özgü işaret içermez) |
+| `app/src/js/trainer/generate.js` | Kart ve ders üretimi, doğrulama (`solveCard`, `checkCard`) |
+| `app/src/js/trainer/progress.js` | Ustalık, XP, günlük seri, haftalık hedef, açılma kuralı, tekrar kuyruğu |
+| `app/src/js/trainer/placement.js` | 24 soruluk uyarlamalı seviye belirleme testi |
+| `app/src/js/ui/trainer.js` | Eğitim sekmesinin arayüzü |
+| `data/learning/` | Yol (`path.json`), kümeler, rotalar, trafik yönü (`trafik-yonu.json`) |
 
 ## Fazlar
 

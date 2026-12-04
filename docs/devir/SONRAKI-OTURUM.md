@@ -7,3 +7,19 @@ Veri düzenleme sonrası scripts/build_viewer.py ile HTML yenilenir; scripts/tes
 ## Plaka Öğrenme Masası (yeni)
 
 Plaka dikey kesiti `docs/PLAKA-MASASI.md` içinde anlatılıyor. Kaynak: `app/src/` (şablon, CSS, JS modülleri), veri: `data/plates/`, `data/traits/plaka.json`. `npm run build` tek dosyalık `app/dist/index.html` üretir; `npm test` mantık (20) ve arayüz (10, jsdom) testlerini çalıştırır. İpucu sayısı 16'dır (bölge kodu eklendi); seri biçimi ipucu değil, profil alanıdır. `data/plates/lookalikes.json` türetilmiş dosyadır: `npm run lookalikes` ile yeniden üretilir, elle yazılan ayırt etme testleri `data/plates/lookalike-notes.json` içinde durur. Adım 3 (ikinci bağımsız kaynak grubu) tamam: `data/plates/sources.json` içinde 93 Vikipedi + 13 resmî/mevzuat kaynağı var; 35 ülkede iki bağımsız kaynak grubu bulunuyor. Profillerde `source_notes` ve `front_required_certainty` alanları eklendi. Resmî kaynaklarla düzeltilenler: ES 520×110 mm ve taksi arka plakası (mavi/beyaz), LT ve TR ölçüleri, FR sol şerit durumu (`always`), GB 1973 öncesi siyah plakalar, AU ön plaka (NSW; `usually`, orta güven), NZ ön plaka (`always`, NZTA). Çift sayısı 970. İlerleme localStorage'dadır; Supabase'e yazım yoktur. Eski görüntüleyiciye (scripts/build_viewer.py, scripts/test_release.py) dokunulmadı.
+
+### Eğitim (Faz 1) — 4 Aralık 2026
+
+`docs/URUN-TASARIMI.md` dört tasarım turunun kararlarını, §14 uygulama notlarını içerir. Faz 1 kodda tamam:
+`app/src/js/trainer/` (core, env, cues, vehicle, generate, progress, placement), `app/src/js/ui/trainer.js`,
+`data/learning/path.json` ve `data/learning/trafik-yonu.json`. `npm test` şimdi 28 mantık + 18 arayüz testidir;
+`app/dist/index.html` 1,15 MB. Eğitim ilerlemesi `plaka-masasi-v1` kaydının `trainer` alanındadır.
+
+Bilerek yapılan seçimler: tam bulanıkta ülke/bölge etiketi ipucu değildir; maskeli kartta "ülke adı var" ipucu
+kullanılmaz; trafik yönü kartında ülke puanlanmaz; seviye 0 taç sayılmaz; seviye belirleme testi puan yazmaz.
+Üretim doğrulaması: 107 ders × 3 tohum = 2.262 kart, 0 sorun, 9 bulanıklık düşüşü (hepsi Kuzey Amerika;
+ABD/Kanada tam bulanıkta havuzdan ayrılmıyor). Zayıf ülke dersleri 50 ülke × 2 tohum, 0 sorun.
+
+Faz 2'ye geçmeden önce kullanıcı onayı gerekir. Açık kalanlar: yayımlama hedefi, Faz 2'de levha ve yazı
+kutularının içeriği, Faz 4'te 36 genişletme ülkesinin yolu, kaynak bekleyen plaka ayrıntıları (URUN-TASARIMI §13).
+Gerçek tarayıcıda görsel denetim yapılmadı (ortamda chromium yok); arayüz jsdom testleriyle doğrulandı.

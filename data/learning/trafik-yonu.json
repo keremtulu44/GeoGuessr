@@ -1,0 +1,438 @@
+{
+  "schema_version": 1,
+  "updated_on": "2026-12-04",
+  "about_tr": "50 çekirdek ülke için trafik yönü. \"sol\" = trafik soldan akar, \"sag\" = sağdan akar. Temeller bölümünün trafik yönü dersi ve sahne kartındaki araç kutusu bu dosyayı kullanır. Ülke genelindeki yönü gösterir; yol, araç ve bölge düzeyindeki istisnalar not alanında tutulur. Vikipedi tablosu 195 ülkeden 141'inin sağdan, 54'ünün soldan trafik kullandığını söyler; bu dosya yalnızca çekirdek 50 ülkeyi kapsar.",
+  "sources": [
+    {
+      "id": "wp-lht-1386816282",
+      "title": "Left- and right-hand traffic — Wikipedia (Worldwide distribution by country tablosu)",
+      "url": "https://en.wikipedia.org/w/index.php?title=Left-_and_right-hand_traffic&oldid=1386816282",
+      "type": "encyclopedia",
+      "independent_source_group": "wikipedia",
+      "accessed_on": "2026-12-04"
+    },
+    {
+      "id": "src-au",
+      "title": "Plonk It — australia",
+      "url": "https://www.plonkit.net/australia",
+      "type": "text_guide",
+      "independent_source_group": "plonkit",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "id": "src-gb",
+      "title": "Plonk It — united-kingdom",
+      "url": "https://www.plonkit.net/united-kingdom",
+      "type": "text_guide",
+      "independent_source_group": "plonkit",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "id": "src-id",
+      "title": "Plonk It — indonesia",
+      "url": "https://www.plonkit.net/indonesia",
+      "type": "text_guide",
+      "independent_source_group": "plonkit",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "id": "src-ie",
+      "title": "Plonk It — ireland",
+      "url": "https://www.plonkit.net/ireland",
+      "type": "text_guide",
+      "independent_source_group": "plonkit",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "id": "src-in",
+      "title": "Plonk It — india",
+      "url": "https://www.plonkit.net/india",
+      "type": "text_guide",
+      "independent_source_group": "plonkit",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "id": "src-jp",
+      "title": "Plonk It — japan",
+      "url": "https://www.plonkit.net/japan",
+      "type": "text_guide",
+      "independent_source_group": "plonkit",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "id": "src-kh",
+      "title": "Plonk It — cambodia",
+      "url": "https://www.plonkit.net/cambodia",
+      "type": "text_guide",
+      "independent_source_group": "plonkit",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "id": "src-kr",
+      "title": "Plonk It — south-korea",
+      "url": "https://www.plonkit.net/south-korea",
+      "type": "text_guide",
+      "independent_source_group": "plonkit",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "id": "src-ph",
+      "title": "Plonk It — philippines",
+      "url": "https://www.plonkit.net/philippines",
+      "type": "text_guide",
+      "independent_source_group": "plonkit",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "id": "src-th",
+      "title": "Plonk It — thailand",
+      "url": "https://www.plonkit.net/thailand",
+      "type": "text_guide",
+      "independent_source_group": "plonkit",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "id": "src-tw",
+      "title": "Plonk It — taiwan",
+      "url": "https://www.plonkit.net/taiwan",
+      "type": "text_guide",
+      "independent_source_group": "plonkit",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "id": "src-za",
+      "title": "Plonk It — south-africa",
+      "url": "https://www.plonkit.net/south-africa",
+      "type": "text_guide",
+      "independent_source_group": "plonkit",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "countries": {
+    "AR": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "AT": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "AU": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282",
+        "src-au"
+      ]
+    },
+    "BE": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "BO": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "Yungas Yolu soldan trafik kullanır."
+    },
+    "BR": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "CA": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "Tüm eyalet ve bölgeler sağdan trafik kullanır."
+    },
+    "CH": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "CL": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "CO": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "CZ": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "DE": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "DK": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "EC": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "ES": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "FI": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "FR": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "GB": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282",
+        "src-gb"
+      ],
+      "note_tr": "Cebelitarık sağdan trafik kullanır."
+    },
+    "GR": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "GT": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "HU": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "ID": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282",
+        "src-id"
+      ],
+      "note_tr": "Şehir içi raylı sistemler sağdan çalışır."
+    },
+    "IE": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282",
+        "src-ie"
+      ]
+    },
+    "IN": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282",
+        "src-in"
+      ]
+    },
+    "IT": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "JP": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282",
+        "src-jp"
+      ],
+      "note_tr": "Okinawa 1945–1978 arasında sağdan trafik kullanıyordu."
+    },
+    "KE": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "KH": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282",
+        "src-kh"
+      ]
+    },
+    "KR": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282",
+        "src-kr"
+      ],
+      "note_tr": "1946'da sağa geçti."
+    },
+    "LK": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "MN": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "MX": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "MY": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "NL": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "NO": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "NZ": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "PE": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "PH": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282",
+        "src-ph"
+      ],
+      "note_tr": "1946'da sağa geçti; sağdan direksiyonlu araçlar 1980'lerin sonuna kadar kullanıldı."
+    },
+    "PL": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "PT": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "RO": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "RU": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "Uzak Doğu'da sağdan direksiyonlu Japon araçları yaygın."
+    },
+    "SE": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "3 Eylül 1967'de sağa geçti (Dagen H)."
+    },
+    "TH": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282",
+        "src-th"
+      ],
+      "note_tr": "Sağdan trafik kullanan Myanmar, Laos ve Kamboçya ile uzun kara sınırı var."
+    },
+    "TR": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "İstanbul Metrobüs hattı genellikle soldan akar."
+    },
+    "TW": {
+      "side": "sag",
+      "source_ids": [
+        "src-tw"
+      ],
+      "note_tr": "Vikipedi tablosunda Tayvan satırı yok; ülke gözlemi tw-003 kullanıldı."
+    },
+    "UA": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "US": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "ABD Virjin Adaları soldan trafik kullanır."
+    },
+    "UY": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "1945'te sağa geçti."
+    },
+    "ZA": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282",
+        "src-za"
+      ]
+    }
+  }
+}

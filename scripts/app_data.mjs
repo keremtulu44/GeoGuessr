@@ -54,6 +54,21 @@ export function loadRaw() {
     }));
   const neighbours = readJson('data/relations/confusion-neighbours.json');
   const lookalikes = readJson('data/plates/lookalikes.json').pairs.map(slimPair);
+  // Eğitim yolu ve ders iskeleti (ürün tasarımı: docs/URUN-TASARIMI.md).
+  const path = readJson('data/learning/path.json');
+  const traffic = readJson('data/learning/trafik-yonu.json');
+  const clusters = readJson('data/learning/clusters.json');
+  // Trafik yönü gözlemleri ders metinleri için ayrı tutulur; plaka gözlemleriyle karışmaz.
+  const trafficObservations = readJson('data/observations.json')
+    .filter((o) => o.category === 'trafik_yonu')
+    .map((o) => ({
+      id: o.id,
+      country_code: o.country_code,
+      observation_tr: o.observation_tr,
+      caveat_tr: o.caveat_tr,
+      strength: o.strength,
+      source_ids: o.source_ids,
+    }));
   const diagrams = {};
   for (const o of observations) {
     if (o.image && existsSync(join(ROOT, o.image))) diagrams[o.id] = readFileSync(join(ROOT, o.image), 'utf8');
@@ -66,6 +81,10 @@ export function loadRaw() {
     observations,
     neighbours,
     lookalikes,
+    path,
+    traffic,
+    clusters,
+    trafficObservations,
     diagrams,
     meta: {
       accessed_on: accessed[accessed.length - 1] || '',
