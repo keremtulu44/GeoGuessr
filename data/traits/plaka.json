@@ -93,7 +93,17 @@
   "tarim": "tarım ve belediye aracı",
   "ozel": "özel tür plaka",
   "sinir_otesi": "sınır ötesi plaka",
-  "yurt_disi": "yurt dışı seyahat plakası"
+  "yurt_disi": "yurt dışı seyahat plakası",
+  "galeri": "galeri plakası",
+  "yabanci_romork": "yabancı römork",
+  "moped": "moped",
+  "aland": "Åland plakası",
+  "muze": "müze aracı",
+  "traktor": "traktör",
+  "test": "test plakası",
+  "birlesmis_milletler": "Birleşmiş Milletler aracı",
+  "uluslararasi": "uluslararası kuruluş aracı",
+  "tur": "tur aracı"
  },
  "traits": [
   {

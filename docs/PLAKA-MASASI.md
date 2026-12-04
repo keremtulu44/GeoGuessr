@@ -8,7 +8,7 @@ eleme masası, rehber, alıştırma ve ilerleme. Arayüz Türkçedir; çıktı t
 ```
 npm install          # esbuild + jsdom
 npm run build        # app/dist/index.html (yaklaşık 1,2 MB, dış kaynak yok)
-npm test             # mantık testleri (28) + arayüz testleri (18, jsdom)
+npm test             # mantık testleri (32) + arayüz testleri (22, jsdom)
 npm run lookalikes   # data/plates/lookalikes.json dosyasını matristen yeniden türetir
 ```
 
@@ -64,7 +64,7 @@ npm run lookalikes   # data/plates/lookalikes.json dosyasını matristen yeniden
 
 ## Arayüz
 
-1. **Eğitim** (varsayılan sekme): öğrenme yolu (Temeller + 17 bölge kümesi birimi, 107 ders), ders akışı
+1. **Eğitim** (varsayılan sekme): öğrenme yolu (29 birim / 174 ders: Temeller, sahne, 17 çekirdek küme, varyantlar, 9 genişletme kümesi), ders akışı
    (sahne kartı, gerekçeli geri bildirim, yanlış sorunun ders sonunda tekrarlanması), ustalık (güç, taç, çatlak,
    tekrar kuyruğu), zayıf ülke modu ve isteğe bağlı seviye belirleme testi. Tasarım: `docs/URUN-TASARIMI.md`.
 2. **Eleme masası**: ipucu seçici, gözlem listesi, aday/elenen sayıları, çelişki uyarısı, sıradaki en ayırt edici
@@ -97,6 +97,17 @@ npm run lookalikes   # data/plates/lookalikes.json dosyasını matristen yeniden
 | 1 | Eleme masası: seçici, tablo, gerekçe izi, çelişki, sonraki ipucu, kapsam seçimi | Tamam |
 | 2 | Rehber ve alıştırma: ipucu kartları, ülke profilleri, plaka şemaları, iki drill türü | Tamam |
 | 3 | Doğrulama, ilerleme ve tek dosya: kendini dene, localStorage, dışa/içe aktarma, çevrimdışı derleme, jsdom testleri | Tamam |
+| 4 | Varyant öğretimi, 86 etkin ülke, 36 genişletme ülkesi ve dokuz genişletme kümesi | Uygulandı ve test edildi |
+
+## Eğitim Faz 4
+
+Öğrenme yolu 29 birim ve 174 derstir. Seviye belirleme testi 17 çekirdek kümeyle sınırlıdır;
+9 genişletme kümesi son çekirdek kapısına bağlıdır. Varyant biriminin ilk dersi her zaman
+açıktır ve küme birimlerini kapılamaz. Etkin havuz 86 ülke (50 çekirdek + 36 genişletme);
+4 eksik profili aday havuzuna girmez. Ticari/taksi, eski, elektrikli ve özel plaka varyantları
+ülke kartında çizilir. Nadir varyantlar gösterilir ancak puanlanan kartta kullanılmaz; varyant
+renkleri tek başına eleme ipucu değildir. Öğrenme ve UI ilerlemesi localStorage'dadır;
+Supabase eşitlemesi yapılmaz. Ayrıntılar `docs/URUN-TASARIMI.md` §3 ve §17'dedir.
 
 ## Bilinen sınırlar
 

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated_on": "2026-12-04",
-  "about_tr": "Öğrenme yolunun sırası ve ders iskeleti. Birim içeriği (ülkeler, ipuçları, alıştırmalar) buradan değil; data/learning/clusters.json, data/plates/profiles.json ve data/learning/trafik-yonu.json dosyalarından üretilir. Sıra, çekirdek 50 ülke içinde plaka benzerliği en düşük kümelerden en yüksek olanlara doğrudur. \"sahne\" birimi plaka yoluna bağlı değildir: her zaman açıktır, ülke tacı vermez ve küme birimlerinin açılmasını geciktirmez.",
+  "about_tr": "Öğrenme yolunun sırası ve ders iskeleti. Birim içeriği (ülkeler, ipuçları, alıştırmalar) buradan değil; data/learning/clusters.json, data/learning/expansion-clusters.json, data/plates/profiles.json ve data/learning/trafik-yonu.json dosyalarından üretilir. Sıra, çekirdek 50 ülke içinde plaka benzerliği en düşük kümelerden en yüksek olanlara doğrudur. \"sahne\" ve \"varyant\" birimleri plaka yoluna bağlı değildir: her zaman açıktır, ülke tacı vermez ve küme birimlerinin açılmasını geciktirmez. \"expansion\" altındaki dokuz birim genişletme kümesindeki 36 ülkeyi taşır; çekirdek 17 kümeden sonra gelir.",
   "temeller": {
     "id": "temeller",
     "title_tr": "Temeller",
@@ -101,6 +101,28 @@
       }
     ]
   },
+  "varyant": {
+    "id": "varyant",
+    "title_tr": "Plaka varyantları",
+    "subtitle_tr": "Ticari, taksi, eski ve özel plakalar: renk tuzağı",
+    "lessons": [
+      {
+        "key": "varyant-ticari",
+        "title_tr": "Ticari ve taksi plakaları",
+        "level": 1
+      },
+      {
+        "key": "varyant-eski",
+        "title_tr": "Eski plakalar",
+        "level": 2
+      },
+      {
+        "key": "varyant-ozel",
+        "title_tr": "Elektrikli ve özel sınıflar",
+        "level": 3
+      }
+    ]
+  },
   "order": [
     "east-asia",
     "se-asia",
@@ -120,6 +142,21 @@
     "central-east",
     "cyrillic"
   ],
+  "expansion": {
+    "title_tr": "Genişletme: 36 ülke",
+    "subtitle_tr": "Çekirdek 50 ülkenin dışındaki karıştırılabilir ülkeler. Çekirdek yolun son kümesi geçilince açılır.",
+    "order": [
+      "gen-dogu-asya",
+      "gen-guneydogu-asya",
+      "gen-afrika",
+      "gen-latam",
+      "gen-akdeniz",
+      "gen-kuzey",
+      "gen-orta-avrupa",
+      "gen-dogu-avrupa",
+      "gen-balkanlar"
+    ]
+  },
   "ladder": [
     {
       "key": "nereye",

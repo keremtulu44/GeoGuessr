@@ -11,12 +11,12 @@ import { createDataset } from '../app/src/js/data.js';
 import { deriveMatrix, getCell } from '../app/src/js/traits.js';
 import { evaluate, evaluateCountry, judgeMark, verdictFor } from '../app/src/js/engine.js';
 import { buildCase, mulberry32 } from '../app/src/js/drill-core.js';
-import { describePlate } from '../app/src/js/plate-model.js';
+import { describePlate, plateVariants, profileHasColours } from '../app/src/js/plate-model.js';
 import { createTrainerEnv } from '../app/src/js/trainer/env.js';
 import {
   generateLesson, generateWeakLesson, generateReviewLesson, checkCard, solveCard,
 } from '../app/src/js/trainer/generate.js';
-import { targetCues, visualScript } from '../app/src/js/trainer/cues.js';
+import { cueOutcome, targetCues, visualScript } from '../app/src/js/trainer/cues.js';
 import { sceneCue, sceneOutcome } from '../app/src/js/trainer/scene.js';
 import { SCENE_DRAW_KINDS, SCENE_COLOURS } from '../app/src/js/trainer/scene-draw.js';
 import * as trainer from '../app/src/js/trainer/progress.js';
@@ -339,6 +339,32 @@ test('plaka modeli: şerit, bant ve biçim', () => {
   assert.deepEqual(pe.emblem.places, ['ust_sol']);
 });
 
+test('plaka varyantları: bağlam rengi, nadirlik, bant ve yumuşak ipucu kuralları', () => {
+  const variants = (cc) => plateVariants(P[cc]);
+  const huCommercial = variants('HU').find((v) => v.group === 'ticari');
+  assert.ok(huCommercial);
+  assert.equal(profileHasColours(P.HU, 'arka', huCommercial.bg, huCommercial.fg), true);
+  const frLegacy = variants('FR').find((v) => v.kind === 'legacy' && v.band === 'yok');
+  assert.ok(frLegacy);
+  assert.equal(describePlate(P.FR, 'arka', frLegacy).band.kind, 'yok');
+  const ilForeign = variants('IL').find((v) => v.band === 'yok');
+  assert.ok(ilForeign);
+  assert.equal(describePlate(P.IL, 'arka', ilForeign).band.kind, 'yok');
+  const visible = env.allVariants().filter((v) => v.scored && env.variantVisible(v));
+  assert.equal(visible.length, 42);
+  for (const key of ['ticari', 'eski', 'ozel']) {
+    const g = generateLesson(env, `varyant:varyant-${key}`, 7);
+    assert.equal(g.cards.length, 6);
+    assert.equal(g.scored, 6);
+    for (const c of g.cards) {
+      assert.ok(c.plateVariant, `${key}: varyant eksik`);
+      assert.ok(c.cues.some((cue) => cue.soft), `${key}: yumuşak renk ipucu yok`);
+      assert.ok(c.cues.filter((cue) => cue.soft).every((cue) => !cueOutcome(env, c.cc, cue).includes('elenir')));
+      assert.deepEqual(checkCard(env, c), []);
+    }
+  }
+});
+
 test('plaka modeli: kurgusal seri belgelenmiş biçime uyar', () => {
   const norm = (s) => [...s].map((ch) => (/\d/.test(ch) ? 'D' : /[A-Za-z\u0400-\u04FF]/.test(ch) ? 'L' : '')).join('');
   for (const cc of matrix.active) {
@@ -361,21 +387,31 @@ test('plaka modeli: kurgusal seri belgelenmiş biçime uyar', () => {
 const env = createTrainerEnv(raw, dataset, matrix, raw.lookalikes);
 const T0 = Date.UTC(2026, 11, 4, 12);
 
-test('eğitim: yol 19 birim ve 117 ders içerir; 50 ülkenin hepsi bir birimde', () => {
-  assert.equal(env.units.length, 19);
+test('eğitim: yol 29 birim ve 174 ders içerir; çekirdek ve genişletme kümeleri kapsanır', () => {
+  assert.equal(env.units.length, 29);
+  assert.equal(env.lessonById.size, 174);
   assert.equal(env.units[0].kind, 'temeller');
   // Sahne birimi (levha ve yazı, direk, yol çizgisi) Temeller'den sonra gelir; kümelerin açılmasını geciktirmez.
   assert.equal(env.units[1].kind, 'sahne');
   assert.equal(env.units[1].lessons.length, 10);
-  assert.equal(env.units.filter((u) => u.kind === 'cluster').length, 17);
-  assert.equal(env.units.reduce((n, u) => n + u.lessons.length, 0), 117);
+  assert.equal(env.units.filter((u) => u.kind === 'cluster' && u.set === 'core').length, 17);
+  assert.equal(env.units.filter((u) => u.kind === 'cluster' && u.set === 'expansion').length, 9);
+  assert.equal(env.units.filter((u) => u.kind === 'varyant').length, 1);
+  assert.equal(env.units.reduce((n, u) => n + u.lessons.length, 0), 174);
   assert.equal(env.core.length, 50);
-  const inUnits = new Set(env.units.filter((u) => u.kind === 'cluster').flatMap((u) => u.countries));
-  assert.equal(inUnits.size, 50);
+  assert.equal(env.expansion.length, 36);
+  const coreInUnits = new Set(env.units.filter((u) => u.kind === 'cluster' && u.set === 'core').flatMap((u) => u.countries));
+  const expansionInUnits = new Set(env.units.filter((u) => u.kind === 'cluster' && u.set === 'expansion').flatMap((u) => u.countries));
+  assert.equal(coreInUnits.size, 50);
+  assert.equal(expansionInUnits.size, 36);
+  assert.equal(env.units.find((u) => u.kind === 'varyant').index, 19);
   // Trafik yönü: 12 ülke soldan, 38 ülke sağdan.
   const left = env.core.filter((cc) => env.traffic.get(cc).side === 'sol').sort();
   assert.deepEqual(left, 'AU GB ID IE IN JP KE LK MY NZ TH ZA'.split(' '));
-  for (const cc of env.core) assert.ok(env.traffic.get(cc).source_ids.length >= 1, `${cc}: trafik kaynağı yok`);
+  const activeLeft = env.active.filter((cc) => env.traffic.get(cc)?.side === 'sol');
+  assert.equal(activeLeft.length, 22);
+  assert.equal(env.active.filter((cc) => env.traffic.get(cc)?.side === 'sag').length, 64);
+  for (const cc of env.active) assert.ok(env.traffic.get(cc)?.source_ids.length >= 1, `${cc}: trafik kaynağı yok`);
 });
 
 test('eğitim: bütün dersler tek doğru yanıtlı ve kaynak bağlantılı kart üretir', () => {
@@ -463,6 +499,8 @@ test('eğitim: açılma kuralı ve geçme ölçütü', () => {
   assert.equal(st('sahne:levha-yazi'), 'open');
   assert.equal(st('sahne:levha-renk'), 'locked');
   assert.equal(st('east-asia:nereye'), 'locked', 'sahne birimi kümeleri açmaz');
+  pass('varyant:varyant-ticari');
+  assert.equal(st('east-asia:nereye'), 'locked', 'varyant birimi küme kapısı değildir');
   pass('sahne:levha-yazi');
   assert.equal(st('sahne:levha-renk'), 'open');
   assert.equal(st('east-asia:nereye'), 'locked');
@@ -598,9 +636,17 @@ test('eğitim: seviye belirleme testi 24 soru, uyarlamalı ve taçsız', () => {
   assert.equal(none.placedUnitId, 'east-asia');
   const s = trainer.blankProgress();
   s.placement = { at: T0, index: all.placedIndex, unitId: all.placedUnitId };
-  for (const unit of env.units.filter((u) => u.kind === 'cluster')) {
+  for (const unit of env.units.filter((u) => u.kind === 'cluster' && u.set === 'core')) {
     for (const lesson of unit.lessons) assert.equal(trainer.lessonStatus(s, env, lesson), 'open');
   }
+  assert.equal(trainer.lessonStatus(s, env, env.unitById.get('varyant').lessons[0]), 'open');
+  assert.equal(trainer.lessonStatus(s, env, env.unitById.get('varyant').lessons[1]), 'locked');
+  const expansion = env.units.find((u) => u.set === 'expansion');
+  assert.equal(trainer.lessonStatus(s, env, expansion.lessons[0]), 'locked');
+  const finalCore = [...env.units].reverse().find((u) => u.set === 'core' && u.kind === 'cluster');
+  trainer.recordLesson(s, { lessonId: finalCore.lessons[1].id, kind: 'unit', scored: 8, firstTryCorrect: 8 }, T0);
+  assert.equal(trainer.lessonStatus(s, env, expansion.lessons[0]), 'open', 'son çekirdek birimin 1. seviyesi genişletmeyi açar');
+  assert.equal(trainer.lessonStatus(s, env, expansion.lessons[1]), 'locked');
 });
 
 test('eğitim: zayıf ülke listesi ve tekrar kuyruğu', () => {

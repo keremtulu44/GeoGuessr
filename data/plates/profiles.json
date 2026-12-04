@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_on": "2026-12-03",
+ "updated_on": "2026-12-04",
  "profiles": {
   "JP": {
    "name_tr": "Japonya",
@@ -815,7 +815,8 @@
      "what_tr": "Klasik araçlarda siyah zemin, gümüş/beyaz yazı, mavi şeritsiz",
      "bg": "siyah",
      "fg": "beyaz",
-     "status": "rare"
+     "status": "rare",
+     "band": "yok"
     }
    ],
    "sources": [
@@ -6042,6 +6043,7 @@
      "bg": "beyaz",
      "fg": "siyah",
      "status": "rare",
+     "band": "yok",
      "note_tr": "Yurt dışına çıkan araçlarda bazen mavi şeritsiz, beyaz zeminli 'kamuflaj' plaka kullanılır; kaynak sayfa bu bilgiyi doğrulanmamış olarak işaretliyor."
     }
    ],
@@ -8405,6 +8407,7 @@
   "status": "always / usually / sometimes / rare (never ve unknown türetilmiş matriste kullanılır).",
   "special": "Özel araç dışındaki sınıflar (ticari, taksi, elektrikli, diplomatik vb.). kind=\"serit\" ise bg/fg plaka zemini değil, şerit veya etiket rengidir.",
   "legacy": "Artık üretilmeyen ama görülebilen plakalar. side: on / arka / ikisi (varsayılan).",
+  "variant.band": "special ya da legacy girdisinde band=\"yok\" ise o varyantın çiziminde sol şerit ve sağ şerit çizilmez; yalnızca not metni \"şeritsiz\" diyorsa kullanılır. Matrisi ve eleme sonucunu etkilemez.",
   "set": "core = 50 ülkelik öğrenme çekirdeği; expansion = çekirdeğin dışındaki karıştırılabilir ülkeler; eksik = plaka verisi yetersiz, aday listesine katılmaz.",
   "scripts_secondary": "Ana seri dışındaki yazılar (ör. şeritteki ülke adı): [{ script, status, note_tr }]. Ana yazı 'scripts' alanındadır.",
   "region_code": "Bölge kodunun yeri: yok / seride (seri harfleri veya rakamları bölgeyi gösterir) / etiket (ayrı etiket veya kutu) / bilinmiyor. 'bolge_adi' ipucundan farklıdır: kod bölge adının kısaltmasıdır.",

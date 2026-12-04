@@ -3,6 +3,7 @@
 
 import { rankCues } from './cues.js';
 import { kindOf } from './generate.js';
+import { OPEN_UNIT_KINDS } from './env.js';
 
 export const REVIEW_STEPS_HOURS = [6, 24, 72, 168, 336, 720];
 export const XP = { first: 10, repeat: 5, lesson: 15, perfect: 10, timed: 5 };
@@ -215,17 +216,18 @@ const isPassed = (state, lesson) => Boolean(state.lessons[lesson.id] && state.le
 
 // Açılma: Temeller'in ilk dersi her zaman açık; bir ders bir önceki ders geçilince açılır;
 // bir birim, bir önceki birimin 1. seviyesi geçilince açılır; seviye belirleme testi
-// yerleştirilen birime kadar olan birimlerin bütün derslerini açar. Sahne birimi (levha ve yazı)
+// yerleştirilen birime kadar olan birimlerin bütün derslerini açar. Sahne ve varyant birimleri
 // her zaman açıktır ve kapı değildir: küme birimleri bir önceki kümeye ya da Temeller'e bağlıdır.
+// Genişletme kümeleri çekirdek yolun son kümesine bağlıdır.
 export function isUnlocked(state, env, lesson) {
   const unit = env.unitById.get(lesson.unitId);
   const placed = state.placement ? state.placement.index : null;
   if (placed != null && unit.index < placed) return true;
   const idx = unit.lessons.findIndex((l) => l.id === lesson.id);
   if (idx > 0) return isPassed(state, unit.lessons[idx - 1]);
-  if (unit.index === 0 || unit.kind === 'sahne') return true;
+  if (unit.index === 0 || OPEN_UNIT_KINDS.has(unit.kind)) return true;
   if (placed != null && unit.index === placed) return true;
-  const prev = [...env.units.slice(0, unit.index)].reverse().find((u) => u.kind !== 'sahne');
+  const prev = [...env.units.slice(0, unit.index)].reverse().find((u) => !OPEN_UNIT_KINDS.has(u.kind));
   const gate = prev.lessons.find((l) => l.level === 1) || prev.lessons[0];
   return isPassed(state, gate);
 }
@@ -244,7 +246,7 @@ export function unitCrowns(state, unit) {
 export function dueItems(state, env, now = Date.now()) {
   const due = (r) => r.dueAt != null && r.dueAt <= now;
   const countries = Object.entries(state.countries)
-    .filter(([cc, r]) => env.coreSet.has(cc) && (due(r) || r.cracked))
+    .filter(([cc, r]) => env.activeSet.has(cc) && (due(r) || r.cracked))
     .sort((a, b) => (a[1].dueAt || 0) - (b[1].dueAt || 0))
     .map(([cc]) => cc);
   const pairs = Object.entries(state.pairs).filter(([, r]) => due(r)).map(([key]) => key);
@@ -257,7 +259,7 @@ export function dueItems(state, env, now = Date.now()) {
 export function weakList(state, env, now = Date.now(), n = 3) {
   const seen = [];
   const unseen = [];
-  for (const cc of env.core) {
+  for (const cc of env.active) {
     const r = state.countries[cc];
     if (!r || !r.seen) {
       unseen.push({ cc, seen: false, strength: null, errorRate: null, lastAt: null, crowns: 0, cracked: false, overdue: false, weakness: 0 });
@@ -281,7 +283,7 @@ export function weakList(state, env, now = Date.now(), n = 3) {
   // Hiç çalışılmamış ülkeler yol sırasına göre gelir: önce açık birimlerin ülkeleri.
   const pathOrder = env.units.filter((u) => u.kind === 'cluster').flatMap((u) => u.countries);
   const order = new Map();
-  [...pathOrder, ...env.core].forEach((cc, i) => { if (!order.has(cc)) order.set(cc, i); });
+  [...pathOrder, ...env.active].forEach((cc, i) => { if (!order.has(cc)) order.set(cc, i); });
   unseen.sort((a, b) => order.get(a.cc) - order.get(b.cc));
   return [...seen, ...unseen].slice(0, n);
 }

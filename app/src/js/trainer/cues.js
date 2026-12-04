@@ -76,12 +76,13 @@ function matrixCue(env, trait, value, side, values = [value], valueTr = null) {
 // Hedef ülkenin o taraflarda, o bulanıklıkta ve o maskede görünen ipuçları (veri önceliğine göre sıralı).
 // sides: ['arka'] ya da ['arka', 'on'] (ön plaka yalnızca arkadan farklıysa çizilir).
 // mask: gizlenen doğrudan okumalar ('kod', 'ulke_adi').
+// variant: plaka varyantı (özel sınıf ya da eski plaka). Varyantın renkleri "yumuşak" ipuçtur: ülkeyi elemez.
 export function targetCues(env, cc, options = {}) {
-  const { sides = ['arka'], blur = 'net', mask = [] } = options;
+  const { sides = ['arka'], blur = 'net', mask = [], variant = null } = options;
   const masked = new Set(mask);
   const profile = env.dataset.profiles[cc];
-  const rear = env.plateModel(cc, 'arka');
-  const front = sides.includes('on') ? env.plateModel(cc, 'on') : null;
+  const rear = env.plateModel(cc, 'arka', variant);
+  const front = sides.includes('on') ? env.plateModel(cc, 'on', variant) : null;
   const cues = [];
 
   if (blur !== 'tam') {
@@ -113,12 +114,15 @@ export function targetCues(env, cc, options = {}) {
   for (const [side, model] of [['arka', rear], ['on', front]]) {
     if (!model) continue;
     const pre = side === 'arka' ? 'arka' : 'on';
-    cues.push(matrixCue(env, `${pre}_zemin`, model.bg, side));
-    cues.push(matrixCue(env, `${pre}_yazi`, model.fg, side));
+    // Varyant plakanın renkleri yumuşak ipuçtur: adayı elemez, yalnızca "olası" destek verir.
+    const soft = model.variant ? { soft: true, context: model.variant } : {};
+    cues.push({ ...matrixCue(env, `${pre}_zemin`, model.bg, side), ...soft });
+    cues.push({ ...matrixCue(env, `${pre}_yazi`, model.fg, side), ...soft });
     const shape = profile.shape[side === 'arka' ? 'rear' : 'front'];
     if (shape !== 'bilinmiyor') cues.push(matrixCue(env, `${pre}_sekil`, shape, side));
   }
-  if (front) cues.push(matrixCue(env, 'on_arka_farkli', 'evet', null));
+  // Ön ve arka plakanın farklı olması da varyanttan kaynaklanıyorsa yumuşaktır.
+  if (front) cues.push({ ...matrixCue(env, 'on_arka_farkli', 'evet', null), ...(rear.variant || front.variant ? { soft: true } : {}) });
 
   // Tam bulanıkta yıldız çemberi ile bayrak ayırt edilemez; ikisi de "mavi şerit"tir.
   if (blur === 'tam' && rear.band.kind !== 'yok') {
@@ -164,6 +168,19 @@ function directOutcome(env, cc, cue) {
   return read && read.text === cue.value ? 'destek' : 'elenir';
 }
 
+// Varyant plakanın renk ipucu (yumuşak): hiçbir adayı elemez ve çelişki doğurmaz.
+// Adayın olağan plakası ya da başka bir varyant bağlamı bu rengi taşıyorsa "olası", veride yoksa "bilinmiyor".
+function softOutcome(env, cc, cue) {
+  let best = 'bilinmiyor';
+  for (const v of cue.values) {
+    const cell = getCell(env.matrix, cc, cue.trait, v);
+    const o = verdictFor(cell).outcome;
+    if (o === 'destek' || o === 'olası') return 'olası';
+    if ((cell.contexts || []).some((c) => CONTEXT_KINDS.has(c.kind))) best = 'olası';
+  }
+  return best;
+}
+
 // Bir adayın bu ipucu karşısındaki sonucu: destek | olası | bilinmiyor | şüpheli | çelişki | zayıf_çelişki | elenir.
 export function cueOutcome(env, cc, cue) {
   if (cue.kind === 'trafik') {
@@ -172,6 +189,7 @@ export function cueOutcome(env, cc, cue) {
     return t.side === cue.value ? 'destek' : 'elenir';
   }
   if (cue.direct) return directOutcome(env, cc, cue);
+  if (cue.soft) return softOutcome(env, cc, cue);
   let best = null;
   for (const v of cue.values) {
     const o = verdictFor(getCell(env.matrix, cc, cue.trait, v)).outcome;
@@ -219,15 +237,21 @@ export function pruneCues(env, cues, candidates) {
   return useful.length ? useful : cues;
 }
 
-function cellNote(env, cc, cue, outcome) {
-  if (outcome === 'şüpheli') return 'Orta güven: doğrulanmalı, elenmez.';
-  if (outcome !== 'çelişki' && outcome !== 'zayıf_çelişki') return null;
+function contextNote(env, cc, cue) {
   for (const v of cue.values) {
     const cell = getCell(env.matrix, cc, cue.trait, v);
     const ctx = (cell.contexts || []).filter((c) => CONTEXT_KINDS.has(c.kind)).slice(-1)[0];
     if (ctx) return `Bağlam: ${ctx.label_tr}${ctx.note_tr ? ` — ${ctx.note_tr}` : ''}`;
   }
-  return 'Çelişki: yeniden kontrol et.';
+  return null;
+}
+
+function cellNote(env, cc, cue, outcome) {
+  if (outcome === 'şüpheli') return 'Orta güven: doğrulanmalı, elenmez.';
+  // Yumuşak ipucu: aday bu rengi başka bir varyant bağlamında taşıyorsa bağlamı gösterilir.
+  if (cue.soft) return outcome === 'olası' ? contextNote(env, cc, cue) : null;
+  if (outcome !== 'çelişki' && outcome !== 'zayıf_çelişki') return null;
+  return contextNote(env, cc, cue) || 'Çelişki: yeniden kontrol et.';
 }
 
 export const FINAL_LABEL = { kalir: 'kalır', elenir: 'elenir', celiski: 'doğrulanmalı' };

@@ -60,13 +60,85 @@ function pickPrivate(entries) {
 
 const STRONG = new Set(['always', 'usually']);
 
-export function describePlate(profile, side) {
+// ---------- varyant plakalar (özel araç sınıfları ve eski plakalar) ----------
+
+export const VARIANT_STATUS_TR = { always: 'her zaman', usually: 'genellikle', sometimes: 'bazen', rare: 'nadir' };
+const COMMERCIAL_CLASSES = new Set(['ticari', 'taksi', 'taksi_otobus', 'kamyon_otobus', 'minibus', 'kiralik']);
+
+function sideMatches(entrySide, side) {
+  return !entrySide || entrySide === 'ikisi' || entrySide === side;
+}
+
+// Profildeki, zemini ve yazı rengi ayrı verilmiş varyantlar. Şerit/etiket rengi veren (kind="serit")
+// ya da renk vermeyen girdiler çizilemez; listelenmez. classLabel verilmezse sınıf adı olduğu gibi kullanılır.
+export function plateVariants(profile, classLabel = (c) => c) {
+  const out = [];
+  const add = (v) => out.push({
+    cc: profile.cc,
+    band: null,
+    evidence: [],
+    ...v,
+    // "Nadir" varyantlar yalnızca öğretimde gösterilir; puanlanan kartta kullanılmaz.
+    scored: v.status !== 'rare',
+    group: v.kind === 'legacy' ? 'eski' : COMMERCIAL_CLASSES.has(v.class) ? 'ticari' : 'ozel',
+  });
+  (profile.special || []).forEach((s, i) => {
+    if (s.kind === 'serit' || !s.bg || !s.fg) return;
+    add({
+      id: `special:${i}`,
+      kind: 'special',
+      class: s.class,
+      label_tr: classLabel(s.class),
+      bg: s.bg,
+      fg: s.fg,
+      status: s.status,
+      side: s.side || 'ikisi',
+      note_tr: s.note_tr || null,
+      band: s.band || null,
+      evidence: s.evidence || [],
+    });
+  });
+  (profile.legacy || []).forEach((l, i) => {
+    if (!l.bg || !l.fg) return;
+    add({
+      id: `legacy:${i}`,
+      kind: 'legacy',
+      class: null,
+      label_tr: l.what_tr,
+      bg: l.bg,
+      fg: l.fg,
+      status: l.status,
+      side: l.side || 'ikisi',
+      note_tr: l.what_tr,
+      band: l.band || null,
+      evidence: l.evidence || [],
+    });
+  });
+  return out;
+}
+
+// Bu ülkenin bir tarafında, verilen zemin/yazı rengi özel araçta ya da bir varyant bağlamında görülüyor mu?
+export function profileHasColours(profile, side, bg, fg) {
   const key = side === 'on' ? 'front' : 'rear';
-  const priv = pickPrivate(profile.private[key]);
+  if ((profile.private[key] || []).some((e) => e.bg === bg && e.fg === fg)) return true;
+  const list = [...(profile.special || []).filter((s) => s.kind !== 'serit'), ...(profile.legacy || [])];
+  return list.some((e) => e.bg === bg && e.fg === fg && sideMatches(e.side, side));
+}
+
+// variant: plateVariants() çıktısındaki bir kayıt (ya da null). Varyant o tarafa uygulanmıyorsa
+// (ör. yalnız arka plakaya ait eski plaka, ön plakada) o tarafın olağan modeli döner.
+export function describePlate(profile, side, variant = null) {
+  const key = side === 'on' ? 'front' : 'rear';
+  const vApplies = Boolean(variant) && sideMatches(variant.side, side);
+  const priv = vApplies
+    ? { bg: variant.bg, fg: variant.fg, status: variant.status, note_tr: variant.note_tr }
+    : pickPrivate(profile.private[key]);
   const shape = profile.shape[key] === 'bilinmiyor' ? 'orta' : profile.shape[key];
   const exact = profile.shape.dims && profile.shape.dims[key];
   const dims = exact ? { w: exact[0], h: exact[1] } : DIMS[shape] || DIMS.orta;
-  const band = profile.band || {};
+  // Notu "şeritsiz" diyen varyantta sol şerit ve sağ şerit çizilmez.
+  const noBand = vApplies && variant.band === 'yok';
+  const band = noBand ? {} : profile.band || {};
   const cc = profile.cc || profile.name_en;
   const serialFormat = profile.serial_format || null;
   // Bazı ülkelerde baştaki harf sabittir (ör. Guatemala: P = binek araç); şablonun geri kalanı kurgusal doldurulur.
@@ -111,7 +183,7 @@ export function describePlate(profile, side) {
   if (band.kind === 'ab' || band.kind === 'ulke_kodu') {
     out.band = { kind: band.kind, code: band.code || null, status: band.status };
   }
-  const br = profile.band_right;
+  const br = noBand ? null : profile.band_right;
   if (br && br.kind && br.kind !== 'yok') {
     out.bandRight = {
       kind: br.kind,
@@ -157,6 +229,10 @@ export function describePlate(profile, side) {
   }
   const sc = profile.side_code;
   if (sc && sc.text) out.sideCode = { text: sc.text, status: sc.status };
+  // Varyant bağlamı: çizimde görünen renklerin hangi sınıfa/eski plakaya ait olduğu.
+  out.variant = vApplies
+    ? { id: variant.id, kind: variant.kind, label_tr: variant.label_tr, status: variant.status, note_tr: variant.note_tr || null, side: variant.side }
+    : null;
 
   // Çizimde gerçekten görünen etiketlerin özeti. renderPlate ile aynı koşullardan türetilir;
   // egzersiz üreticileri "ayrı bir bölge etiketi var mı?" sorusunu bununla yanıtlar.

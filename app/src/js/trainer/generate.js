@@ -6,6 +6,7 @@
 // Seçenekler, hedefle en çok ipucuyu paylaşan ama en az bir ipucuda ayrılan ülkelerdir.
 
 import { mulberry32, hashString, shuffle, sample, pick, uniq } from './core.js';
+import { VARIANT_STATUS_TR } from '../plate-model.js';
 import {
   blurFallbacks, targetCues, trafficCue, cueOutcome, eliminatedBy, compatibleWith,
   rankCues, pruneCues, explainTable, cueLines, lookText, visualScript,
@@ -38,12 +39,14 @@ const SIDE_OPTION = { sol: 'Soldan akar', sag: 'Sağdan akar' };
 
 // ---------- bağlam ve benzerlik ----------
 
-export function makeContext(env, cc, { blur, mask = [], vehicle = true }) {
-  const sides = env.sidesFor(cc);
-  const cues = targetCues(env, cc, { sides, blur, mask });
+// Kart bağlamı. set: 'core' (çekirdek yol) ya da 'active' (genişletme yolu, zayıf ülke ve tekrar dersleri).
+// variant: plaka varyantı; renk ipuçları yumuşak olur (bkz. cues.js).
+export function makeContext(env, cc, { blur, mask = [], vehicle = true, variant = null, set = 'core' }) {
+  const sides = env.sidesFor(cc, variant);
+  const cues = targetCues(env, cc, { sides, blur, mask, variant });
   const traffic = vehicle ? trafficCue(env, cc) : null;
   if (traffic) cues.push(traffic);
-  return { cc, sides, blur, mask, cues, vehicle };
+  return { cc, sides, blur, mask, cues, vehicle, variant, set };
 }
 
 export function similarity(env, ctx, other) {
@@ -141,9 +144,9 @@ function choiceExplain(env, c, options) {
 // Plaka kartına sahne kutusu ekler. Kutu yalnızca seçeneklerin hiçbirini ilgilendirmeyen bir
 // özellikse eklenir: özelliğin desteklediği, gösterebildiği ya da uyarıda farklı dediği ülkeler
 // seçenek olamaz. Sahne ipucu eleme tablosuna girmez; yalnızca hedefi destekler.
-export function attachScene(env, card, others, rng) {
+export function attachScene(env, card, others, rng, enabled = true) {
   const scene = env.scene;
-  if (!scene || !card.cc || !card.plate) return card;
+  if (!enabled || !scene || !card.cc || !card.plate) return card;
   const involved = new Set(others);
   const list = scene.featuresFor(card.cc).filter((f) => scene.related(f).every((cc) => !involved.has(cc)));
   const cues = uniq(list.map((f) => f.box)).map((box) => sceneCue(pick(list.filter((f) => f.box === box), rng))).filter(Boolean);
@@ -170,9 +173,32 @@ function buildExplain(env, c) {
   return ex;
 }
 
+// Varyant kartının notu: renk düzeninin hangi bağlama ait olduğu ve rengin eleme yapmadığı.
+function variantNote(v) {
+  const status = VARIANT_STATUS_TR[v.status] || v.status;
+  const head = `${v.kind === 'legacy' ? 'Eski plaka' : 'Özel araç sınıfı'}: ${v.label_tr} (${status}).`;
+  // Eski plakalarda açıklama zaten etikettir; özel sınıflarda kaynak notu ayrıca gösterilir.
+  const detail = v.kind === 'legacy' || !v.note_tr ? '' : ` ${v.note_tr}`;
+  return `${head}${detail} Bu kartta renk ülkeyi elemez; şerit, biçim, arma, etiket ve trafik yönüne bak.`;
+}
+
 function buildExplainBase(env, c) {
   const kind = kindOf(c);
   const sub = subOf(c);
+  // Varyant plaka: renk sütunları yumuşaktır; eleyen ipuçlar ve renk birlikte gösterilir.
+  if (c.plateVariant && kind !== 'nereye') {
+    const options = c.options.map((o) => o.cc);
+    const hard = c.cues.filter((x) => !x.soft);
+    const soft = c.cues.filter((x) => x.soft);
+    const cols = [...pruneCues(env, hard, options), ...soft];
+    return {
+      kind: 'table',
+      table: explainTable(env, cols, options),
+      lines: cueLines(env, cols, options),
+      look: lookText(env, hard, options),
+      note: variantNote(c.plateVariant),
+    };
+  }
   if (c.variant === 'sahne' || c.variant === 'sahne-bolge') {
     const cue = c.scenes[0];
     const feature = env.scene.featureById.get(cue.featureId);
@@ -211,6 +237,7 @@ function buildExplainBase(env, c) {
         note = `Bu kartta ${top.cue.label_tr.toLocaleLowerCase('tr')} gizliydi. Gizli olmasaydı ilk bakılacak yer o olurdu (${top.power} adayı eler).`;
       }
     }
+    if (c.plateVariant) note = `${variantNote(c.plateVariant)}${note ? ` ${note}` : ''}`;
     return { kind: 'ranking', ranking, lines: [], look: lookText(env, c.cues, c.candidates), note };
   }
   if (kind === 'ayirt-test') {
@@ -260,7 +287,7 @@ function buildExplainBase(env, c) {
     };
   }
   if (c.variant === 'trafik-yon') {
-    const same = env.core.filter((x) => env.traffic.get(x).side === c.answer);
+    const same = env.active.filter((x) => env.traffic.get(x).side === c.answer);
     return {
       kind: 'trafik',
       lines: [`Trafik yönü: ${c.cues[0].value_tr}`],
@@ -290,7 +317,8 @@ function finalize(env, c) {
   c.sources = c.sources || env.sourcesFor(c.cc);
   c.explain = buildExplain(env, c);
   const sceneKey = c.scenes && c.scenes.length ? `:${c.scenes.map((x) => x.featureId).join(',')}` : '';
-  c.key = `${c.type}:${c.variant || ''}:${c.cc}:${c.options.map((o) => o.id).sort().join(',')}${sceneKey}`;
+  const variantKey = c.plateVariant ? `:${c.plateVariant.id}` : '';
+  c.key = `${c.type}:${c.variant || ''}:${c.cc}:${c.options.map((o) => o.id).sort().join(',')}${sceneKey}${variantKey}`;
   return c;
 }
 
@@ -298,7 +326,7 @@ function finalize(env, c) {
 
 export function makeTani(env, cc, pool, blur, rng, o = {}) {
   for (const b of blurFallbacks(blur)) {
-    const ctx = makeContext(env, cc, { blur: b, mask: o.mask || [], vehicle: o.vehicle !== false });
+    const ctx = makeContext(env, cc, { blur: b, mask: o.mask || [], vehicle: o.vehicle !== false, set: o.set });
     const ds = rankedDistractors(env, ctx, pool, rng, o.filter).slice(0, 3);
     if (ds.length < 3) continue;
     const options = shuffle([cc, ...ds], rng).map((x) => countryOption(env, x));
@@ -317,8 +345,8 @@ export function makeTani(env, cc, pool, blur, rng, o = {}) {
 
 // Eş seçimi: önce plaka ipucusuyla ayrılanlar, sonra belgelenmiş karışabilir çiftler, sonra öğrenme komşuları.
 function partnerOrder(env, ctx, cands) {
-  const nb = new Set(env.neighboursOf(ctx.cc));
-  const pr = new Set(env.pairsFor(ctx.cc).map((p) => env.otherOf(p, ctx.cc)));
+  const nb = new Set(env.neighboursOf(ctx.cc, ctx.set));
+  const pr = new Set(env.pairsFor(ctx.cc, ctx.set).map((p) => env.otherOf(p, ctx.cc)));
   const plateSep = (x) => ctx.cues.some((cue) => cue.kind === 'plaka' && cueOutcome(env, x, cue) === 'elenir');
   const score = (x) => (plateSep(x) ? 4 : 0) + (pr.has(x) ? 2 : 0) + (nb.has(x) ? 1 : 0);
   return [...cands].sort((a, b) => score(b) - score(a));
@@ -328,7 +356,7 @@ export function makeAyirt(env, cc, pool, blur, rng, o = {}) {
   const masks = o.mask ? [o.mask, []] : [[]];
   for (const b of blurFallbacks(blur)) {
     for (const mask of masks) {
-      const ctx = makeContext(env, cc, { blur: b, mask, vehicle: o.vehicle !== false });
+      const ctx = makeContext(env, cc, { blur: b, mask, vehicle: o.vehicle !== false, set: o.set });
       const cands = partnerOrder(env, ctx, rankedDistractors(env, ctx, pool, rng, o.filter));
       if (!cands.length) continue;
       const other = cands[0];
@@ -353,14 +381,14 @@ export function makeAyirtTest(env, cc, pool, blur, rng, o = {}) {
   const masks = o.mask ? [o.mask, []] : [[]];
   for (const b of blurFallbacks(blur)) {
     for (const mask of masks) {
-    const ctx = makeContext(env, cc, { blur: b, mask, vehicle: o.vehicle !== false });
+    const ctx = makeContext(env, cc, { blur: b, mask, vehicle: o.vehicle !== false, set: o.set });
     const cands = partnerOrder(env, ctx, rankedDistractors(env, ctx, pool, rng, o.filter));
     for (const other of cands.slice(0, 4)) {
       const sep = ctx.cues.filter((c) => cueOutcome(env, other, c) === 'elenir');
       const non = ctx.cues.filter((c) => cueOutcome(env, other, c) !== 'elenir');
       if (!sep.length || non.length < 3) continue;
       // En ayırt edici ipucu: çekirdek ülkelerin en azında uyumlu olan.
-      const reach = (cue) => env.core.filter((x) => compatibleWith(env, x, [cue])).length;
+      const reach = (cue) => (o.wide || env.core).filter((x) => compatibleWith(env, x, [cue])).length;
       sep.sort((a, b) => reach(a) - reach(b));
       const right = sep[0];
       const options = shuffle([right, ...sample(non, 3, rng)], rng).map(cueOption);
@@ -381,11 +409,11 @@ export function makeAyirtTest(env, cc, pool, blur, rng, o = {}) {
 
 export function makeEle(env, cc, pool, blur, rng, o = {}) {
   for (const b of blurFallbacks(blur)) {
-    const ctx = makeContext(env, cc, { blur: b, mask: o.mask || [], vehicle: o.vehicle !== false });
+    const ctx = makeContext(env, cc, { blur: b, mask: o.mask || [], vehicle: o.vehicle !== false, set: o.set });
     // Seçeneklerin hepsi elenir; kalan tek ülke hedeftir. "Doğrulanmalı" hücreleri yalnızca gerekçe tablosunda görünür.
     let cands = rankedDistractors(env, ctx, pool, rng);
     if (cands.length < 5) {
-      const extra = rankedDistractors(env, ctx, env.core, rng, (x) => !pool.includes(x) && !cands.includes(x));
+      const extra = rankedDistractors(env, ctx, o.wide || env.core, rng, (x) => !pool.includes(x) && !cands.includes(x));
       cands = [...cands, ...extra];
     }
     if (cands.length < 5) continue;
@@ -411,7 +439,7 @@ function regionSurvivors(env, ctx, unit) {
 
 export function makeBolgesel(env, cc, pool, blur, rng, o = {}) {
   for (const b of blurFallbacks(blur)) {
-    const ctx = makeContext(env, cc, { blur: b, mask: o.mask || [], vehicle: o.vehicle !== false });
+    const ctx = makeContext(env, cc, { blur: b, mask: o.mask || [], vehicle: o.vehicle !== false, set: o.set });
     // Ülke varyantı: seçenekleri ayıran en güçlü ipucu şerit ya da üst bant olmalı.
     const all = rankedDistractors(env, ctx, pool, rng);
     const near = all.slice(0, Math.min(all.length, 8));
@@ -464,7 +492,7 @@ export function makeNereye(env, cc, pool, blur, rng, o = {}) {
   const masks = o.mask ? [o.mask, []] : [[]];
   for (const b of blurFallbacks(blur)) {
     for (const mask of masks) {
-      const ctx = makeContext(env, cc, { blur: b, mask, vehicle: o.vehicle !== false });
+      const ctx = makeContext(env, cc, { blur: b, mask, vehicle: o.vehicle !== false, variant: o.variant, set: o.set });
       const others = rankedDistractors(env, ctx, pool, rng, o.filter);
       if (others.length < 3) continue;
       const near = others.slice(0, Math.min(others.length, 10));
@@ -479,17 +507,20 @@ export function makeNereye(env, cc, pool, blur, rng, o = {}) {
         if (o.preferAny && !o.preferAny.includes(ranked[0].cue.id)) continue;
         const rest = ctx.cues.filter((c) => c.id !== ranked[0].cue.id);
         if (rest.length < 3) continue;
-        const wrong = uniq([ranked[1] ? ranked[1].cue : null, ...sample(rest, 4, rng)].filter(Boolean)).slice(0, 3);
+        const forced = o.include ? rest.filter((c) => o.include.includes(c.id)) : [];
+        const wrong = uniq([ranked[1] ? ranked[1].cue : null, ...forced, ...sample(rest, 4, rng)].filter(Boolean)).slice(0, 3);
         if (wrong.length < 3) continue;
         const options = shuffle([ranked[0].cue, ...wrong], rng).map(cueOption);
         return finalize(env, attachScene(env, baseCard('nereye', ctx, {
+          variant: o.variant ? 'varyant' : null,
+          plateVariant: o.variant || null,
           question_tr: 'Adaylar arasında ilk nereye bakarsın?',
           candidates: shuffle(cand, rng),
           options,
           answer: ranked[0].cue.id,
           level: o.level ?? null,
           grid: o.grid || 'tam',
-        }), cand, rng));
+        }), cand, rng, o.scene !== false));
       }
     }
   }
@@ -505,7 +536,7 @@ export function makeYeterli(env, cc, pool, blur, rng, o = {}) {
     // Trafik yönü tek başına bir ipucudur: araç kutusu gösterilir, plaka kutusu boştur.
     const ctx = o.cueId === 'trafik_yonu'
       ? { cc, sides: [], blur: 'net', mask: [], cues: [trafficCue(env, cc)], vehicle: true }
-      : makeContext(env, cc, { blur: b, mask: o.mask || [], vehicle: false });
+      : makeContext(env, cc, { blur: b, mask: o.mask || [], vehicle: false, set: o.set });
     // Plaka varyantı bütün ipuçlarını kullanır; ipucu varyantı tek ipucuyu. Tek ipucu önce aynı
     // bulanıklıkta (karıştırılmış sırayla) denenir; hiçbiri uymazsa bir alt düzeye inilir.
     const tries = [];
@@ -518,7 +549,7 @@ export function makeYeterli(env, cc, pool, blur, rng, o = {}) {
       for (const cue of shuffle(ctx.cues, rng)) tries.push(['ipucu', [cue]]);
     }
     for (const [variant, cues] of tries) {
-      const wide = o.extend === false ? pool : uniq([...pool, ...env.core]);
+      const wide = o.extend === false ? pool : uniq([...pool, ...(o.wide || env.core)]);
       const others = wide.filter((x) => x !== cc);
       const n = Math.min(5, others.length);
       if (n < 3) continue;
@@ -605,6 +636,48 @@ export function makeYazi(env, cc, rng) {
     answer: script,
     traits: ['yazi'],
   }));
+}
+
+// ---------- plaka varyantları (özel araç sınıfları ve eski plakalar) ----------
+
+const VARYANT_MASK = ['kod', 'ulke_adi'];
+
+// Varyant kartı: plaka, ülkenin özel bir sınıf ya da eski plaka düzeniyle çizilir. Renk ipuçları
+// yumuşaktır (ülkeyi elemez); doğru yanıtı şerit, biçim, arma, etiket ve trafik yönü belirler.
+// Yanlış seçenekler önce aynı renk düzenini başka bir bağlamda taşıyan (tuzak) ülkelerden seçilir.
+export function makeVaryant(env, variant, pool, rng, o = {}) {
+  if (!variant || !variant.scored || !env.variantVisible(variant)) return null;
+  for (const b of blurFallbacks(o.blur || 'yari')) {
+    const ctx = makeContext(env, variant.cc, { blur: b, mask: o.mask || VARYANT_MASK, vehicle: true, variant, set: 'active' });
+    const all = rankedDistractors(env, ctx, pool, rng);
+    const traps = all.filter((x) => env.sharesColour(x, variant));
+    const ds = uniq([...traps, ...all]).slice(0, 3);
+    if (ds.length < 3) continue;
+    const options = shuffle([variant.cc, ...ds], rng).map((x) => countryOption(env, x));
+    return finalize(env, baseCard('tani', ctx, {
+      variant: 'varyant',
+      plateVariant: variant,
+      options,
+      answer: variant.cc,
+      question_tr: 'Bu plaka hangi ülkeye ait?',
+      level: o.level ?? null,
+      grid: 'faz1',
+    }));
+  }
+  return null;
+}
+
+// Varyant plakada "ilk nereye bakarsın?": renk ipucu yanlış seçenekler arasındadır (tuzak);
+// doğru yanıt, adayları eleyen ilk ipucudur.
+export function makeVaryantNereye(env, variant, pool, rng, o = {}) {
+  if (!variant || !variant.scored || !env.variantVisible(variant)) return null;
+  return makeNereye(env, variant.cc, pool, o.blur || 'yari', rng, {
+    mask: o.mask || VARYANT_MASK,
+    variant,
+    set: 'active',
+    scene: false,
+    include: ['arka_zemin', 'arka_yazi'],
+  });
 }
 
 // Sahne kartı: kutu gösterilir, plaka ve araç kutusu boştur. Doğru yanıt, bu değerin kayıtlı
@@ -713,6 +786,7 @@ function ipucu(env, key) {
       body_tr: [
         'İlk bakılacak şeylerden biri: araçlar yolun solundan mı, sağından mı akıyor?',
         `Çekirdek 50 ülkenin ${lht.length} tanesinde trafik soldan akar: ${names(env, lht)}. Diğer ${rht.length} ülkede sağdan akar.`,
+        `Genişletme kümesindeki ${env.expansion.length} ülkenin ${env.expansion.filter((cc) => env.traffic.get(cc).side === 'sol').length} tanesinde daha trafik soldan akar.`,
         'Araç kutusundaki şemada aracın bulunduğu şeride bak. Direksiyon sağdaysa trafik soldan, soldaysa sağdan akar; "sağdan direksiyon" ile "sağdan trafik" karıştırılır.',
       ],
       examples: [],
@@ -1072,10 +1146,14 @@ const FALLBACK_TYPES = ['tani', 'ayirt', 'nereye', 'bolgesel', 'yeterli', 'ele']
 
 function makeUnitCard(env, type, cc, pool, lesson, rng) {
   const blur = lesson.blur === 'karma' ? pick(['net', 'yari', 'tam'], rng) : lesson.blur;
+  // Genişletme birimleri, zayıf ülke ve tekrar dersleri bütün etkin ülkeleri (86) aday havuzuna katar.
+  const set = lesson.set === 'expansion' || lesson.set === 'active' ? 'active' : 'core';
   const o = {
     level: lesson.crownLevel,
     timeLimitSec: lesson.timeLimitSec,
     grid: lesson.key === 'nereye' ? 'tam' : 'faz1',
+    set,
+    wide: set === 'active' ? env.active : env.core,
     // "Nereye bakmalı?" ve "Ayırt et" derslerinde kod ve ülke adı önce gizlenir; aksi halde yanıt hep
     // "ülke kodu" olur. Kod olmadan çift ayrılamıyorsa üretici kodu açık gösterir.
     mask: lesson.key === 'nereye' || lesson.key === 'ayirt' ? ['kod', 'ulke_adi'] : [],
@@ -1281,6 +1359,47 @@ function sahneCards(env, lesson, rng) {
   return out;
 }
 
+// Varyant dersi: iki öğretim kartı (renk düzeni + ilk bakılacak yer), sonra dört tanıma kartı.
+// Ders başına ülke başına en çok iki varyant; her ders farklı ülkelerden başlar.
+function varyantCards(env, lesson, rng) {
+  const groups = { 'varyant-ticari': ['ticari'], 'varyant-eski': ['eski'], 'varyant-ozel': ['ozel'] }[lesson.key] || ['ticari'];
+  const pool = env.active;
+  const all = shuffle(env.allVariants().filter((v) => v.scored && groups.includes(v.group) && env.variantVisible(v)), rng);
+  const perCc = new Map();
+  const picked = [];
+  for (const v of all) {
+    const n = perCc.get(v.cc) || 0;
+    if (n >= 2) continue;
+    perCc.set(v.cc, n + 1);
+    picked.push(v);
+    if (picked.length >= 3) break;
+  }
+  const out = [];
+  const seen = new Set();
+  // Bir dersin kartları farklı ülkelerden gelir; varyantlar sırayla kullanılır.
+  for (const v of picked) {
+    if (seen.has(v.cc)) continue;
+    seen.add(v.cc);
+    const teach = makeVaryantNereye(env, v, pool, rng, { blur: lesson.blur });
+    if (teach) out.push(teach);
+    // Varyant birimi ülke tacı vermez: kartın seviyesi yoktur.
+    const quiz = makeVaryant(env, v, pool, rng, { blur: lesson.blur });
+    if (quiz) out.push(quiz);
+  }
+  // Eksik kalan yerleri, henüz bu derste görünmeyen ülkelerin varyantlarıyla doldur.
+  for (const v of all) {
+    if (out.length >= lesson.count) break;
+    if (seen.has(v.cc)) continue;
+    // Varyant birimi ülke tacı vermez: kartın seviyesi yoktur.
+    const quiz = makeVaryant(env, v, pool, rng, { blur: lesson.blur });
+    if (!quiz) continue;
+    seen.add(v.cc);
+    out.push(quiz);
+  }
+  if (out.length < lesson.count) throw new Error(`${lesson.id}: varyant kartı üretilemedi (${out.length}/${lesson.count})`);
+  return out.slice(0, lesson.count);
+}
+
 export function generateLesson(env, lessonId, seed = 1) {
   const lesson = env.lessonById.get(lessonId);
   if (!lesson) throw new Error(`Ders bulunamadı: ${lessonId}`);
@@ -1289,6 +1408,8 @@ export function generateLesson(env, lessonId, seed = 1) {
   let cards;
   if (unit.kind === 'sahne') {
     cards = sahneCards(env, lesson, rng);
+  } else if (unit.kind === 'varyant') {
+    cards = varyantCards(env, lesson, rng);
   } else if (unit.kind === 'temeller') {
     cards = temellerCards(env, lesson, rng);
   } else {
@@ -1309,14 +1430,14 @@ export function generateLesson(env, lessonId, seed = 1) {
 // Zayıf ülke dersi: hedef ülke ve öğrenme komşuları; 8 kart, net → yarı → tam.
 export function generateWeakLesson(env, cc, seed = 1) {
   const rng = mulberry32(hashString(`zayif:${cc}`) ^ (seed >>> 0));
-  const ring = env.compareSet(cc);
+  const ring = env.compareSet(cc, 'active');
   const neighbours = ring.filter((x) => x !== cc);
-  const pool = ring.length >= 4 ? ring : env.core;
+  const pool = ring.length >= 4 ? ring : env.active;
   const slots = [
     ['tani', 'net', cc], ['ayirt', 'net', cc], ['nereye', 'net', cc], ['tani', 'yari', neighbours[0] || cc],
     ['ayirt-test', 'yari', cc], ['ele', 'tam', cc], ['bolgesel', 'tam', neighbours[1] || cc], ['tani', 'tam', cc],
   ];
-  const lesson = { id: `zayif:${cc}`, blur: 'net', crownLevel: null, timeLimitSec: null, key: 'zayif' };
+  const lesson = { id: `zayif:${cc}`, blur: 'net', crownLevel: null, timeLimitSec: null, key: 'zayif', set: 'active' };
   const used = new Set();
   const cards = [];
   for (const [type, blur, target] of slots) {
@@ -1353,17 +1474,17 @@ export function generateReviewLesson(env, due, seed = 1) {
   }
   for (const key of due.pairs.slice(0, 3)) {
     const [a, b] = key.split('-');
-    if (env.coreSet.has(a) && env.coreSet.has(b)) slots.push(['ayirt', 'yari', rng() < 0.5 ? a : b]);
+    if (env.activeSet.has(a) && env.activeSet.has(b)) slots.push(['ayirt', 'yari', rng() < 0.5 ? a : b]);
   }
   for (const trait of due.traits.slice(0, 3)) {
     if (trait.startsWith(SCENE_TRAIT_PREFIX)) {
       slots.push(['sahne', null, trait.slice(SCENE_TRAIT_PREFIX.length)]);
       continue;
     }
-    const cc = pick(env.core.filter((x) => env.hardValue(x, trait)), rng);
+    const cc = pick(env.active.filter((x) => env.hardValue(x, trait)), rng);
     if (cc) slots.push(['yeterli', 'net', cc, trait]);
   }
-  const lesson = { id: 'tekrar', blur: 'net', crownLevel: null, timeLimitSec: null, key: 'tekrar' };
+  const lesson = { id: 'tekrar', blur: 'net', crownLevel: null, timeLimitSec: null, key: 'tekrar', set: 'active' };
   const used = new Set();
   const cards = [];
   for (const [type, blur, target, cueId] of slots.slice(0, 10)) {
@@ -1374,8 +1495,8 @@ export function generateReviewLesson(env, due, seed = 1) {
     } else {
       for (const t of [type, 'tani']) {
         const fn = t === 'yeterli'
-          ? () => makeYeterli(env, target, env.core, blur, rng, { cueId })
-          : () => makeUnitCard(env, t, target, env.compareSet(target), { ...lesson, blur }, rng);
+          ? () => makeYeterli(env, target, env.active, blur, rng, { cueId, wide: env.active })
+          : () => makeUnitCard(env, t, target, env.compareSet(target, 'active'), { ...lesson, blur }, rng);
         made = fn();
         if (made && !used.has(made.key)) break;
         made = null;
@@ -1478,6 +1599,22 @@ export function checkCard(env, card) {
   }
   if (!card.sources || !card.sources.length) problems.push('kaynak bağlantısı yok');
   else if (card.sources.some((s) => !s || !s.url)) problems.push('kaynak bağlantısı eksik');
+  if (card.variant === 'varyant') {
+    // Varyant kaydı profilde olmalı, nadir olmamalı ve çizimde gerçekten fark yaratmalı.
+    const v = card.plateVariant;
+    const known = v && env.variantsFor(card.cc).find((x) => x.id === v.id);
+    if (!known) problems.push('varyant kaydı profilde yok');
+    else {
+      if (known.status === 'rare') problems.push('nadir varyant puanlanan kartta kullanılamaz');
+      if (!env.variantVisible(known)) problems.push('varyant çizimde fark yaratmıyor');
+    }
+    const softTraits = new Set(['arka_zemin', 'arka_yazi', 'on_zemin', 'on_yazi', 'on_arka_farkli']);
+    const soft = card.cues.filter((c) => c.soft);
+    if (!soft.length) problems.push('varyant kartında yumuşak renk ipucu yok');
+    for (const c of soft) if (!softTraits.has(c.trait)) problems.push(`yumuşak olmaması gereken ipucu ${c.trait}`);
+    for (const c of card.cues) if (!c.soft && softTraits.has(c.trait)) problems.push(`varyant kartında renk ipucu sert kalmış: ${c.trait}`);
+    if (!card.mask.includes('kod')) problems.push('varyant kartında ülke kodu gizli olmalı');
+  }
   if (!card.question_tr) problems.push('soru metni yok');
   return problems;
 }

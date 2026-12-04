@@ -101,15 +101,17 @@ function trainerOpen(seed = null) {
 
 test('eğitim: yol, zayıf ülke önerileri, arama ve ülke kartı', () => {
   const t = trainerOpen();
-  assert.equal(t.$$('.tr-unit').length, 19);
-  assert.equal(t.$$('.tr-lesson').length, 117);
+  assert.equal(t.$$('.tr-unit').length, 29);
+  assert.equal(t.$$('.tr-lesson').length, 174);
   assert.equal(t.$('.tr-lesson[data-lesson="temeller:trafik"]').disabled, false);
   assert.equal(t.$('.tr-lesson[data-lesson="temeller:yazi"]').disabled, true);
   assert.equal(t.$('.tr-lesson[data-lesson="east-asia:nereye"]').disabled, true);
+  assert.equal(t.$('.tr-lesson[data-lesson="varyant:varyant-ticari"]').disabled, false);
+  assert.equal(t.$('.tr-lesson[data-lesson="gen-dogu-asya:nereye"]').disabled, true);
   // Sahne birimi: ilk dersi açık, ötekiler sıralı; küme birimlerini açmaz.
   assert.equal(t.$('.tr-lesson[data-lesson="sahne:levha-yazi"]').disabled, false);
   assert.equal(t.$('.tr-lesson[data-lesson="sahne:levha-renk"]').disabled, true);
-  assert.equal(t.$$('.tr-lesson.locked').length, 115);
+  assert.equal(t.$$('.tr-lesson.locked').length, 171);
   const sahneUnit = t.$('.tr-unit[data-unit="sahne"]');
   assert.ok(sahneUnit, 'sahne birimi yok');
   assert.ok(sahneUnit.textContent.includes('Her zaman açık'));
@@ -129,6 +131,30 @@ test('eğitim: yol, zayıf ülke önerileri, arama ve ülke kartı', () => {
   t.byText('.tr-country .btn', 'Bu ülkeyi çalış').click();
   assert.equal(t.api.debug().state.lesson.queue.length, 8);
   assert.equal(t.api.debug().state.lesson.meta.title_tr, 'Japonya çalışması');
+});
+
+test('eğitim: genişletme ülke araması ve ülke kartı varyantları', () => {
+  const t = trainerOpen();
+  const input = t.$('.tr-search-input');
+  input.value = 'hong kong';
+  input.dispatchEvent(new t.dom.window.Event('input', { bubbles: true }));
+  assert.deepEqual(t.$$('.tr-search-results .country-pill').map((b) => b.dataset.cc), ['HK']);
+  t.$('.tr-search-results .country-pill').click();
+  const country = t.$('.tr-country');
+  assert.ok(country.textContent.includes('Hong Kong'));
+  assert.ok(country.textContent.includes('genişletme kümesi'));
+  assert.ok(country.textContent.includes('Plaka varyantları'));
+  assert.ok(country.querySelectorAll('.tr-variant .plate-svg').length > 0);
+});
+
+test('eğitim: varyant dersi varyant plakayı ve yumuşak ipucunu gösterir', () => {
+  const t = trainerOpen();
+  t.$('.tr-lesson[data-lesson="varyant:varyant-ticari"]').click();
+  const card = t.api.debug().state.lesson.queue[0].card;
+  assert.ok(card.plateVariant, 'varyant bağlamı karta eklenmedi');
+  assert.ok(t.$('.tr-type').textContent.includes('Varyant'));
+  assert.ok(t.$$('.tr-card .plate-svg').length > 0, 'varyant plaka çizilmedi');
+  assert.ok(card.cues.some((cue) => cue.soft), 'yumuşak renk ipucu yok');
 });
 
 test('eğitim: ders akışı — sahne kartı, geri bildirim, tekrar sorusu, özet ve kayıt', () => {
@@ -230,7 +256,7 @@ test('eğitim: seviye belirleme testi birimleri açar, taç vermez', () => {
   assert.ok(result.textContent.includes('Seviye belirleme tamamlandı'));
   assert.ok(result.textContent.includes('24 soruda 24 doğru'));
   t.byText('.action-bar .btn', 'Yola dön').click();
-  assert.equal(t.$$('.tr-lesson.locked').length, 0);
+  assert.equal(t.$$('.tr-lesson.locked').length, 56);
   const saved = t.saved();
   assert.equal(saved.placement.index, 19);
   assert.deepEqual(saved.countries, {});

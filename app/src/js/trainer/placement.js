@@ -20,7 +20,8 @@ export function blurForPointer(pointer) {
 }
 
 export function createPlacement(env, rng) {
-  const clusters = env.units.filter((u) => u.kind === 'cluster');
+  // Seviye belirleme çekirdek yolu ölçer: 17 çekirdek küme. Genişletme kümeleri yerleştirmeye girmez.
+  const clusters = env.units.filter((u) => u.kind === 'cluster' && u.set === 'core');
   const state = { index: 0, pointer: 1, stats: {}, history: [] };
 
   function next() {

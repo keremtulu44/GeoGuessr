@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated_on": "2026-12-04",
-  "about_tr": "50 çekirdek ülke için trafik yönü. \"sol\" = trafik soldan akar, \"sag\" = sağdan akar. Temeller bölümünün trafik yönü dersi ve sahne kartındaki araç kutusu bu dosyayı kullanır. Ülke genelindeki yönü gösterir; yol, araç ve bölge düzeyindeki istisnalar not alanında tutulur. Vikipedi tablosu 195 ülkeden 141'inin sağdan, 54'ünün soldan trafik kullandığını söyler; bu dosya yalnızca çekirdek 50 ülkeyi kapsar.",
+  "about_tr": "86 ülke (50 çekirdek + 36 genişletme) için trafik yönü. \"sol\" = trafik soldan akar, \"sag\" = sağdan akar. Temeller bölümünün trafik yönü dersi, sahne kartındaki araç kutusu ve genişletme birimlerinin plaka kartları bu dosyayı kullanır. Ülke genelindeki yönü gösterir; yol, araç ve bölge düzeyindeki istisnalar not alanında tutulur. Vikipedi tablosu 195 ülkeden 141’inin sağdan, 54’ünün soldan trafik kullandığını söyler; bu dosya çekirdek 50 ülkeyi ve genişletme kümesindeki 36 ülkeyi kapsar. Tayvan satırı tabloda yoktur; ülke gözlemi tw-003 kullanılır.",
   "sources": [
     {
       "id": "wp-lht-1386816282",
@@ -432,6 +432,246 @@
       "source_ids": [
         "wp-lht-1386816282",
         "src-za"
+      ]
+    },
+    "AL": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "DZ": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "1900’de sağa geçti; 1962’ye kadar Fransa’nın parçasıydı."
+    },
+    "BY": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "1966’da sağa geçti."
+    },
+    "BA": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "1918’de, Avusturya-Macaristan’ın dağılmasından sonra yön değiştirdi."
+    },
+    "BW": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "1966’ya kadar Britanya himayesindeydi."
+    },
+    "BN": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "1984’e kadar Britanya himayesindeydi."
+    },
+    "BG": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "CN": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "Ana kara 1 Ocak 1946’da sağa geçti; Hong Kong ve Makao soldan trafik kullanır."
+    },
+    "HK": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "1841–1941 ve 1945–1997 arasında Britanya sömürgesiydi."
+    },
+    "TL": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "1975’e kadar Portekiz sömürgesiydi; 1928’de Portekiz’le birlikte sağa geçti, 1976’da Endonezya’ya katılınca sola döndü."
+    },
+    "GH": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "1957’ye kadar Britanya sömürgesiydi; 4 Ağustos 1974’te sağa geçti."
+    },
+    "HR": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "1926’da sağa geçti; o dönemde Sırp, Hırvat ve Sloven Krallığı’nın parçasıydı."
+    },
+    "CY": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "1960 öncesinde Birleşik Krallık yönetimindeydi; adanın bütün kesimleri soldan trafik kullanır."
+    },
+    "CR": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "IS": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "26 Mayıs 1968’de sağa geçti."
+    },
+    "IL": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "LA": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "İlk Tayland–Laos Dostluk Köprüsü, Tayland’la bağlantı için soldan trafik kullanır."
+    },
+    "LV": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "LT": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "LU": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "MT": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "1964’e kadar Britanya sömürgesiydi."
+    },
+    "MD": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "MM": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "1948’e kadar Britanya sömürgesiydi; 6 Aralık 1970’te sağa geçti."
+    },
+    "NG": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "1960’a kadar Britanya sömürgesiydi; çevresindeki eski Fransız sömürgeleri sağdan trafik kullandığı için 2 Nisan 1972’de sağa geçti."
+    },
+    "RS": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "1926’da sağa geçti (Sırp, Hırvat ve Sloven Krallığı’nın parçası olarak); Voyvodina Avusturya-Macaristan’ın parçasıyken soldan trafik kullanıyordu."
+    },
+    "SG": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "1963’e kadar Britanya sömürgesiydi; 1965’e kadar Malezya’nın parçasıydı."
+    },
+    "SK": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "1939–41’de, Alman işgali sırasında sağa geçti."
+    },
+    "SI": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "1926’da sağa geçti (Sırp, Hırvat ve Sloven Krallığı’nın parçası olarak); Avusturya-Macaristan’ın parçasıyken 1915’ten itibaren resmen soldan trafik kullanıyordu."
+    },
+    "TZ": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "1961’e kadar Britanya sömürgesiydi."
+    },
+    "UG": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "1894–1962 arasında Britanya himayesindeydi."
+    },
+    "VE": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "VN": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "Long Bien Köprüsü soldan trafik kullanır."
+    },
+    "ZW": {
+      "side": "sol",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ],
+      "note_tr": "1965’e (fiilen) ya da 1980’e (hukuken) kadar Britanya sömürgesiydi."
+    },
+    "EE": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "ME": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
+      ]
+    },
+    "MK": {
+      "side": "sag",
+      "source_ids": [
+        "wp-lht-1386816282"
       ]
     }
   }

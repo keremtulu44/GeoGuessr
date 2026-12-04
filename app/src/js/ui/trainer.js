@@ -17,6 +17,7 @@ import {
 } from '../trainer/progress.js';
 import { createPlacement, PLACEMENT_TOTAL } from '../trainer/placement.js';
 import { renderPlate } from '../plate-svg.js';
+import { VARIANT_STATUS_TR } from '../plate-model.js';
 import { OUTCOME_CLASS, OUTCOME_MARK, OUTCOME_LABEL, SOURCE_TYPE_LABEL } from './common.js';
 
 const pct = (x) => `${Math.max(0, Math.min(100, Math.round(x * 100)))}%`;
@@ -62,8 +63,8 @@ export function mountTrainer(ctx) {
 
   // ---------- küçük parçalar ----------
 
-  function plateFigure(cc, side, blur, mask, caption) {
-    const model = env.plateModel(cc, side);
+  function plateFigure(cc, side, blur, mask, caption, variant = null) {
+    const model = env.plateModel(cc, side, variant);
     return h('figure', { class: 'plate-figure' },
       renderPlate(model, colours, { blur, mask }),
       caption ? h('figcaption', null, caption) : null,
@@ -108,9 +109,9 @@ export function mountTrainer(ctx) {
     const boxes = [];
     const plateBody = hasPlate
       ? h('div', { class: 'scene-plates' }, card.sides.map((side) => {
-        const model = env.plateModel(card.cc, side);
+        const model = env.plateModel(card.cc, side, card.plateVariant || null);
         const caption = revealed ? `${sideLabel(side)} · ${model.sizeLabel} · ${model.bg} zemin, ${model.fg} yazı` : null;
-        return plateFigure(card.cc, side, card.blur, card.mask, caption);
+        return plateFigure(card.cc, side, card.blur, card.mask, caption, card.plateVariant || null);
       }))
       : dimBody('bu soruda yok');
     boxes.push(sceneBox('plaka', `Plaka · ${BLUR_LABEL[card.blur] || card.blur}`, plateBody, { wide: true, dim: !hasPlate, revealed }));
@@ -532,6 +533,10 @@ export function mountTrainer(ctx) {
   }
 
   function typeLabel(card) {
+    if (card.plateVariant) {
+      const k = kindOf(card);
+      return `Varyant · ${TYPE_LABEL[k] || k}${card.blur !== 'net' ? ` · ${BLUR_LABEL[card.blur] || card.blur}` : ''}`;
+    }
     if (card.variant === 'sahne') return 'Sahne · Destek';
     if (card.variant === 'sahne-bolge') return 'Sahne · Bölge';
     const kind = kindOf(card);
@@ -620,7 +625,7 @@ export function mountTrainer(ctx) {
       h('h2', { class: 'panel-title' }, 'Seviye belirleme tamamlandı'),
       h('p', null, r.placedTitle_tr
         ? `Yerleştirildiğin birim: ${r.placedTitle_tr}. Bu birimden önceki bütün dersler açıldı; taç verilmedi.`
-        : 'Bütün birimler açıldı; yolun sonundan başlayabilirsin. Taç verilmedi.'),
+        : 'Çekirdek yoldaki bütün birimler açıldı; yolun sonundan başlayabilirsin. Genişletme kümesi, çekirdek yolun son birimi geçilince açılır. Taç verilmedi.'),
       h('p', { class: 'muted' }, `${r.asked} soruda ${r.correct} doğru.`),
       h('div', { class: 'table-wrap' },
         h('table', { class: 'mini-table' },
@@ -660,7 +665,7 @@ export function mountTrainer(ctx) {
     clear(searchResults);
     const q = trLower(searchInput.value.trim());
     if (!q) return;
-    const hits = env.core.filter((cc) => trLower(env.nameOf(cc)).includes(q)
+    const hits = env.active.filter((cc) => trLower(env.nameOf(cc)).includes(q)
       || cc.toLowerCase() === q
       || trLower(env.dataset.profiles[cc].name_en).includes(q)).slice(0, 8);
     if (!hits.length) {
@@ -668,7 +673,7 @@ export function mountTrainer(ctx) {
       return;
     }
     searchResults.append(...hits.map((cc) => h('button', { class: 'country-pill', dataset: { cc }, onclick: () => openCountry(cc) },
-      env.nameOf(cc), h('span', { class: 'pill-meta' }, cc))));
+      env.nameOf(cc), h('span', { class: 'pill-meta' }, env.expansionSet.has(cc) ? `${cc} · genişletme` : cc))));
   }
 
   function openCountry(cc) {
@@ -773,10 +778,15 @@ export function mountTrainer(ctx) {
       ),
       h('section', { class: 'panel tr-path' },
         h('h2', { class: 'panel-title' }, 'Öğrenme yolu'),
-        h('p', { class: 'hint' }, 'Temeller her zaman açıktır. Bir birim, bir önceki birimin 1. seviyesi geçilince açılır. Geçme ölçütü: ilk denemede doğru sayısı soru sayısının %70’i (yuvarlanır).'),
-        env.units.map((unit) => {
+        h('p', { class: 'hint' }, 'Temeller, sahne ve varyant birimleri açıktır; sahne ve varyant kapı değildir. Çekirdek birimler sırayla, genişletme kümeleri çekirdek yolun son kümesi geçilince açılır. Geçme ölçütü: ilk denemede doğru sayısı soru sayısının %70’i (yuvarlanır).'),
+        env.units.map((unit, i) => {
           const open = lessonStatus(progress, env, unit.lessons[0]) !== 'locked';
-          return h('article', { class: `tr-unit${open ? '' : ' locked'}`, dataset: { unit: unit.id } },
+          const groupHead = unit.set === 'expansion' && (!env.units[i - 1] || env.units[i - 1].set !== 'expansion')
+            ? h('div', { class: 'tr-path-group' },
+              h('h3', null, 'Genişletme kümesi · 36 ülke'),
+              h('p', { class: 'hint' }, 'Çekirdek 50 ülkenin dışındaki karıştırılabilir ülkeler. Çekirdek yolun son kümesi geçilince açılır; aday havuzuna çekirdek ülkeler de girer.'))
+            : null;
+          return h('div', { class: 'tr-unit-wrap' }, groupHead, h('article', { class: `tr-unit${open ? '' : ' locked'}`, dataset: { unit: unit.id } },
             h('header', null,
               h('span', { class: 'tr-unit-no' }, String(unit.index)),
               h('div', { class: 'tr-unit-head' },
@@ -790,8 +800,10 @@ export function mountTrainer(ctx) {
               ? h('p', { class: 'muted small tr-unit-countries' }, `Ülkeler: ${unit.countries.map((cc) => env.nameOf(cc)).join(', ')}`)
               : unit.kind === 'sahne'
                 ? h('p', { class: 'muted small tr-unit-countries' }, 'Her zaman açık; ülke tacı vermez ve küme birimlerinin açılmasını geciktirmez. Sahne ipuçları ülkeyi destekler, elemez.')
-                : null,
-          );
+                : unit.kind === 'varyant'
+                  ? h('p', { class: 'muted small tr-unit-countries' }, 'Her zaman açık; ülke tacı vermez ve kapı değildir. Ticari, taksi, eski ve özel plakalarda renk ülkeyi elemez: doğru yanıtı şerit, biçim, arma, etiket ve trafik yönü belirler.')
+                  : null,
+          ));
         }),
       ),
     );
@@ -819,12 +831,15 @@ export function mountTrainer(ctx) {
     const cc = state.country;
     const now = Date.now();
     const info = countryInfo(progress, env, cc, now);
-    const others = env.compareSet(cc).filter((x) => x !== cc);
+    const isExpansion = env.expansionSet.has(cc);
+    const others = env.compareSet(cc, isExpansion ? 'active' : 'core').filter((x) => x !== cc);
+    const variants = env.variantsFor(cc);
     root.append(h('section', { class: 'panel tr-country' },
       h('div', { class: 'detail-head' },
         h('h2', { class: 'panel-title' }, env.nameOf(cc), h('span', { class: 'pill-meta' }, ` ${cc}`)),
         h('div', { class: 'badges' },
           h('span', { class: 'tr-crowns' }, `★ ${info.crowns.length} / 5`),
+          isExpansion ? h('span', { class: 'badge' }, 'genişletme kümesi') : null,
           info.cracked ? h('span', { class: 'badge o-celiski' }, 'çatlak') : null,
           info.overdue ? h('span', { class: 'badge o-supheli' }, 'tekrarı gecikti') : null,
         ),
@@ -836,6 +851,18 @@ export function mountTrainer(ctx) {
         stat('Güç', info.seen ? pct(info.strength) : '—', info.seen ? `tekrar: ${relativeTime(info.dueAt, now)}` : ''),
         stat('Son çalışma', info.seen ? relativeTime(info.lastAt, now) : 'hiç'),
       ),
+      variants.length
+        ? h('div', { class: 'tr-variants' },
+          h('h3', null, 'Plaka varyantları'),
+          h('p', { class: 'muted small' }, 'Ticari, taksi, eski ve özel sınıf plakaları. Renk ülkeyi elemez; nadir olanlar yalnızca burada gösterilir, puanlanan kartta kullanılmaz.'),
+          h('div', { class: 'tr-variant-grid' }, variants.map((v) => h('figure', { class: 'plate-figure tr-variant' },
+            h('div', { class: 'plates-row' }, env.sidesFor(cc, v).map((side) => plateFigure(cc, side, 'net', [], `${sideLabel(side)} · ${v.kind === 'legacy' ? 'eski plaka' : v.label_tr}`, v))),
+            h('figcaption', null,
+              h('strong', null, v.label_tr),
+              h('span', { class: 'pill-meta' }, ` ${VARIANT_STATUS_TR[v.status] || v.status}${v.scored ? '' : ' · puanlanmaz'}`),
+              v.kind === 'legacy' || !v.note_tr ? null : h('span', { class: 'muted small' }, ` ${v.note_tr}`)),
+          ))))
+        : null,
       h('h3', null, 'Karıştırılan komşular'),
       h('div', { class: 'country-pills' }, others.map((x) => h('button', { class: 'country-pill', dataset: { cc: x }, onclick: () => openCountry(x) },
         env.nameOf(x), h('span', { class: 'pill-meta' }, x)))),

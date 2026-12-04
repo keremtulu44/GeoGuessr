@@ -1,0 +1,149 @@
+[
+  {
+    "id": "gen-dogu-asya",
+    "title_tr": "Doğu Asya: Hanzi plaka ve sarı arka plaka",
+    "country_codes": [
+      "CN",
+      "HK"
+    ],
+    "priority_categories": [
+      "plaka",
+      "dil",
+      "trafik_yonu"
+    ],
+    "role": "learning_cluster_not_exclusive_filter",
+    "set": "expansion"
+  },
+  {
+    "id": "gen-guneydogu-asya",
+    "title_tr": "Güneydoğu Asya: plaka rengi + trafik yönü",
+    "country_codes": [
+      "VN",
+      "LA",
+      "MM",
+      "BN",
+      "SG",
+      "TL"
+    ],
+    "priority_categories": [
+      "plaka",
+      "trafik_yonu",
+      "dil"
+    ],
+    "role": "learning_cluster_not_exclusive_filter",
+    "set": "expansion"
+  },
+  {
+    "id": "gen-afrika",
+    "title_tr": "Afrika genişletme: sarı-beyaz plakalar",
+    "country_codes": [
+      "DZ",
+      "NG",
+      "GH",
+      "TZ",
+      "UG",
+      "BW",
+      "ZW"
+    ],
+    "priority_categories": [
+      "plaka",
+      "trafik_yonu"
+    ],
+    "role": "learning_cluster_not_exclusive_filter",
+    "set": "expansion"
+  },
+  {
+    "id": "gen-latam",
+    "title_tr": "Latin Amerika genişletme: kısa boy plakalar",
+    "country_codes": [
+      "CR",
+      "VE"
+    ],
+    "priority_categories": [
+      "plaka",
+      "levha"
+    ],
+    "role": "learning_cluster_not_exclusive_filter",
+    "set": "expansion"
+  },
+  {
+    "id": "gen-akdeniz",
+    "title_tr": "Doğu Akdeniz: Kıbrıs, Malta, İsrail",
+    "country_codes": [
+      "CY",
+      "MT",
+      "IL"
+    ],
+    "priority_categories": [
+      "plaka",
+      "trafik_yonu",
+      "dil"
+    ],
+    "role": "learning_cluster_not_exclusive_filter",
+    "set": "expansion"
+  },
+  {
+    "id": "gen-kuzey",
+    "title_tr": "Kuzey: İzlanda ve Baltık ülkeleri",
+    "country_codes": [
+      "IS",
+      "EE",
+      "LV",
+      "LT"
+    ],
+    "priority_categories": [
+      "plaka",
+      "dil"
+    ],
+    "role": "learning_cluster_not_exclusive_filter",
+    "set": "expansion"
+  },
+  {
+    "id": "gen-orta-avrupa",
+    "title_tr": "Orta Avrupa genişletme: AB şeridi ve sarı Lüksemburg",
+    "country_codes": [
+      "SK",
+      "SI",
+      "LU"
+    ],
+    "priority_categories": [
+      "plaka",
+      "dil"
+    ],
+    "role": "learning_cluster_not_exclusive_filter",
+    "set": "expansion"
+  },
+  {
+    "id": "gen-dogu-avrupa",
+    "title_tr": "Doğu Avrupa: mavi şerit + bayrak",
+    "country_codes": [
+      "BY",
+      "MD"
+    ],
+    "priority_categories": [
+      "plaka",
+      "dil"
+    ],
+    "role": "learning_cluster_not_exclusive_filter",
+    "set": "expansion"
+  },
+  {
+    "id": "gen-balkanlar",
+    "title_tr": "Balkanlar: mavi şerit, arma ve seri",
+    "country_codes": [
+      "AL",
+      "BA",
+      "BG",
+      "HR",
+      "ME",
+      "MK",
+      "RS"
+    ],
+    "priority_categories": [
+      "plaka",
+      "dil"
+    ],
+    "role": "learning_cluster_not_exclusive_filter",
+    "set": "expansion"
+  }
+]

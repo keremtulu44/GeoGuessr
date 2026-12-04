@@ -56,3 +56,28 @@ Sıradaki: Faz 4 (plaka varyantları, 90 ülke) — kullanıcı onayı bekliyor.
 Faz 4'te 36 genişletme ülkesinin yolu, kaynak bekleyen plaka ayrıntıları (URUN-TASARIMI §13).
 Gerçek tarayıcıda görsel denetim yapılmadı (ortamda chromium yok); arayüz jsdom testleriyle doğrulandı,
 117 yeni sahne şeması resvg ile resme çevrilip gözle denetlendi.
+
+### Eğitim (Faz 4: varyantlar ve genişletme yolu) — uygulandı / doğrulandı
+
+Faz 4 uygulaması mevcut çalışma dalındadır; Faz 1–3 commit'leri de aynı dalda duruyor.
+Bu çalışmada push/yayımlama yapılmadı. `data/learning/trafik-yonu.json` 86 etkin ülkeyi (22 LHT / 64 RHT)
+kapsar; `expansion-clusters.json` dokuz kümeyi ve 36 genişletme ülkesini taşır. `path.json`
+29 birim / 174 ders içerir: 17 çekirdek küme, daima açık varyant birimi ve son çekirdek
+kapısına bağlı dokuz genişletme kümesi. Seviye belirleme çekirdek kümelerde kalır.
+
+`plate-model.js` varyantları ticari, eski ve özel gruplara ayırır, bağlam renklerini çizer ve
+"bantsız" varyantlarda bandı gizler. 42 görünür varyant puanlanabilir; nadir varyantlar yalnızca
+ülke kartında gösterilir. Varyant kartında ülke kodu/adı maskeli, renk ipuçları yumuşak ve
+eleme yapmaz. `progress.js` açılma/tekrar/zayıf ülke yollarını 86 etkin ülkeye uyarladı;
+ülke araması ve ülke kartı varyantları arayüzde vardır.
+
+Son doğrulama: `npm test` 32 mantık + 22 arayüz testi; `npm run build` başarılı (1,42 MB).
+Üç tohumla tüm ders kartları testten geçer; altı tohumda 36 genişletme ülkesinin tamamı hedef olur (en az 11 kez), 0 üretim sorunu;
+40 tohum × 174 ders = 50.040 kartlık tam taramada da 0 sorun. Gerçek tarayıcı/Chromium
+kontrolü mevcut değil. Kaynak bekleyen plaka ayrıntıları `URUN-TASARIMI.md`
+§13/§17'de listelidir ve resmi kaynak gelmeden değiştirilmemelidir. Supabase bağlı olsa da
+kullanılmayacak; vercel, google_docs, google_drive ve notion kapalı.
+
+Bu oturumda `npm test` ve `npm run build` son kez çalıştırıldı. Kullanıcı istemedikçe bu
+çalışma dalına push veya yayımlama yapma; kaynak bekleyen plaka ayrıntılarını resmî metin
+gelmeden değiştirme.

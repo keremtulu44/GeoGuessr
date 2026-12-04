@@ -86,6 +86,8 @@ export function loadRaw() {
   const path = readJson('data/learning/path.json');
   const traffic = readJson('data/learning/trafik-yonu.json');
   const clusters = readJson('data/learning/clusters.json');
+  // Genişletme kümesi (36 ülke) çekirdek kümelerden ayrı tutulur; sırası path.json içindedir.
+  const expansionClusters = readJson('data/learning/expansion-clusters.json');
   // Trafik yönü gözlemleri ders metinleri için ayrı tutulur; plaka gözlemleriyle karışmaz.
   const trafficObservations = readJson('data/observations.json')
     .filter((o) => o.category === 'trafik_yonu')
@@ -112,6 +114,7 @@ export function loadRaw() {
     path,
     traffic,
     clusters,
+    expansionClusters,
     trafficObservations,
     scene,
     sceneObservations,

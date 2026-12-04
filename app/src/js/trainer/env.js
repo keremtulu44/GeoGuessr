@@ -1,22 +1,27 @@
 // Eğitim ortamı: yol, birimler, dersler ve veri erişimi (DOM'dan bağımsız).
 
 import { hardValue } from '../drill-core.js';
-import { describePlate } from '../plate-model.js';
+import { describePlate, plateVariants, profileHasColours } from '../plate-model.js';
 import { uniq } from './core.js';
 import { createScene } from './scene.js';
 
 const TRAFFIC_VALUE = { sol: 'soldan akar', sag: 'sağdan akar' };
 
-function buildUnits(raw, core) {
+// Küme birimleri birbirinin kapısıdır; sahne ve varyant birimleri her zaman açıktır ve kapı değildir.
+export const OPEN_UNIT_KINDS = new Set(['sahne', 'varyant']);
+
+function buildUnits(raw, core, active) {
   const path = raw.path;
   const clusterById = new Map((raw.clusters || []).map((c) => [c.id, c]));
   const coreSet = new Set(core);
+  const activeSet = new Set(active);
   const units = [];
   const t = path.temeller;
   units.push({
     id: t.id,
     index: 0,
     kind: 'temeller',
+    set: 'core',
     title_tr: t.title_tr,
     subtitle_tr: t.subtitle_tr,
     clusterTitle_tr: t.title_tr,
@@ -44,6 +49,7 @@ function buildUnits(raw, core) {
       id: sc.id,
       index: 1,
       kind: 'sahne',
+      set: 'core',
       title_tr: sc.title_tr,
       subtitle_tr: sc.subtitle_tr,
       clusterTitle_tr: sc.title_tr,
@@ -63,6 +69,21 @@ function buildUnits(raw, core) {
       })),
     });
   }
+  const ladder = (id, set) => path.ladder.map((l) => ({
+    id: `${id}:${l.key}`,
+    unitId: id,
+    key: l.key,
+    kind: l.key,
+    title_tr: l.title_tr,
+    level: l.level,
+    crownLevel: l.level,
+    blur: l.blur,
+    focus: null,
+    count: l.count,
+    timeLimitSec: l.time_limit_sec || null,
+    set,
+  }));
+  // Çekirdek 17 küme: sıra plaka benzerliği en düşükten en yükseğe.
   path.order.forEach((id, i) => {
     const c = clusterById.get(id);
     if (!c) throw new Error(`Yol sırasındaki küme bulunamadı: ${id}`);
@@ -71,43 +92,87 @@ function buildUnits(raw, core) {
       id,
       index: i + 2,
       kind: 'cluster',
+      set: 'core',
       title_tr: c.title_tr.split(':')[0].trim(),
       subtitle_tr: `${countries.length} ülke · plaka ve trafik yönü`,
       clusterTitle_tr: c.title_tr,
       countries,
-      lessons: path.ladder.map((l) => ({
-        id: `${id}:${l.key}`,
-        unitId: id,
+      lessons: ladder(id, 'core'),
+    });
+  });
+  // Varyant birimi (ticari, taksi, eski ve özel plakalar) çekirdek yoldan sonra gelir; her zaman açıktır,
+  // ülke tacı vermez ve kapı değildir. Aday havuzu bütün etkin ülkelerdir (86).
+  const v = path.varyant;
+  if (v) {
+    units.push({
+      id: v.id,
+      index: units.length,
+      kind: 'varyant',
+      set: 'active',
+      title_tr: v.title_tr,
+      subtitle_tr: v.subtitle_tr,
+      clusterTitle_tr: v.title_tr,
+      countries: [],
+      lessons: v.lessons.map((l) => ({
+        id: `${v.id}:${l.key}`,
+        unitId: v.id,
         key: l.key,
         kind: l.key,
         title_tr: l.title_tr,
         level: l.level,
-        crownLevel: l.level,
-        blur: l.blur,
-        focus: null,
-        count: l.count,
-        timeLimitSec: l.time_limit_sec || null,
+        crownLevel: null,
+        blur: 'yari',
+        focus: 'varyant',
+        count: 6,
+        timeLimitSec: null,
+        set: 'active',
       })),
     });
-  });
+  }
+  // Genişletme kümeleri: çekirdek yolun sonrasında, 36 genişletme ülkesi.
+  const ex = path.expansion;
+  if (ex) {
+    const exById = new Map((raw.expansionClusters || []).map((c) => [c.id, c]));
+    for (const id of ex.order) {
+      const c = exById.get(id);
+      if (!c) throw new Error(`Genişletme sırasındaki küme bulunamadı: ${id}`);
+      const countries = c.country_codes.filter((cc) => activeSet.has(cc));
+      units.push({
+        id,
+        index: units.length,
+        kind: 'cluster',
+        set: 'expansion',
+        title_tr: c.title_tr.split(':')[0].trim(),
+        subtitle_tr: `${countries.length} ülke · plaka ve trafik yönü`,
+        clusterTitle_tr: c.title_tr,
+        countries,
+        lessons: ladder(id, 'expansion'),
+      });
+    }
+  }
   return units;
 }
 
 export function createTrainerEnv(raw, dataset, matrix, lookalikes = []) {
   const profiles = matrix.profiles;
   const core = dataset.countries.filter((cc) => profiles[cc].set === 'core');
+  const expansion = dataset.countries.filter((cc) => profiles[cc].set === 'expansion');
+  // Etkin ülkeler: çekirdek + genişletme. Verisi eksik olan ülkeler aday listesine katılmaz.
+  const active = matrix.active;
   const coreSet = new Set(core);
+  const expansionSet = new Set(expansion);
+  const activeSet = new Set(active);
   const trafficDoc = raw.traffic || { countries: {}, sources: [] };
   const traffic = new Map(Object.entries(trafficDoc.countries));
   const trafficSources = new Map((trafficDoc.sources || []).map((s) => [s.id, s]));
   const trafficObs = new Map((raw.trafficObservations || []).map((o) => [o.country_code, o]));
   const traitById = dataset.traitById;
 
-  // Yalnızca iki çekirdek ülke arasındaki karıştırılabilir çiftler eğitimde kullanılır.
+  // Karıştırılabilir çiftler: çekirdek yolda yalnızca iki çekirdek ülke arasındakiler (relevance 2),
+  // genişletme yolunda ve etkin kümede çekirdek–genişletme ve genişletme–genişletme çiftleri de kullanılır.
   const pairByKey = new Map();
   const pairsByCc = new Map();
   for (const p of lookalikes) {
-    if (p.relevance !== 2 || !coreSet.has(p.a.cc) || !coreSet.has(p.b.cc)) continue;
     pairByKey.set(p.key, p);
     for (const cc of [p.a.cc, p.b.cc]) {
       if (!pairsByCc.has(cc)) pairsByCc.set(cc, []);
@@ -117,9 +182,13 @@ export function createTrainerEnv(raw, dataset, matrix, lookalikes = []) {
   for (const list of pairsByCc.values()) {
     list.sort((a, b) => b.similarity - a.similarity || a.key.localeCompare(b.key));
   }
+  const inSet = (p, set) => (set === 'core'
+    ? p.relevance === 2 && coreSet.has(p.a.cc) && coreSet.has(p.b.cc)
+    : activeSet.has(p.a.cc) && activeSet.has(p.b.cc));
 
+  // Sahne ipuçları yalnızca çekirdek 50 ülke için kayıtlıdır; genişletme ülkelerinin sahne kaydı yoktur.
   const scene = createScene(raw, coreSet);
-  const units = buildUnits(raw, core);
+  const units = buildUnits(raw, core, active);
   const unitById = new Map(units.map((u) => [u.id, u]));
   const lessonById = new Map();
   for (const u of units) for (const l of u.lessons) lessonById.set(l.id, l);
@@ -132,23 +201,24 @@ export function createTrainerEnv(raw, dataset, matrix, lookalikes = []) {
   const nameOf = (cc) => (profiles[cc] ? profiles[cc].name_tr : cc);
   const pairKey = (a, b) => [a, b].sort().join('-');
 
-  function neighboursOf(cc) {
-    return (dataset.neighbours.get(cc) || []).filter((n) => coreSet.has(n));
+  function neighboursOf(cc, set = 'core') {
+    const allowed = set === 'core' ? coreSet : activeSet;
+    return (dataset.neighbours.get(cc) || []).filter((n) => allowed.has(n));
   }
 
-  function pairsFor(cc) {
-    return pairsByCc.get(cc) || [];
+  function pairsFor(cc, set = 'core') {
+    return (pairsByCc.get(cc) || []).filter((p) => inSet(p, set));
   }
 
   function otherOf(pair, cc) {
     return pair.a.cc === cc ? pair.b.cc : pair.a.cc;
   }
 
-  // Ülke + öğrenme komşuları + en benzer çekirdek çiftler.
-  function compareSet(cc) {
+  // Ülke + öğrenme komşuları + en benzer çiftler.
+  function compareSet(cc, set = 'core') {
     const out = [cc];
-    for (const n of neighboursOf(cc)) if (!out.includes(n)) out.push(n);
-    for (const p of pairsFor(cc)) {
+    for (const n of neighboursOf(cc, set)) if (!out.includes(n)) out.push(n);
+    for (const p of pairsFor(cc, set)) {
       const o = otherOf(p, cc);
       if (!out.includes(o)) out.push(o);
     }
@@ -156,7 +226,8 @@ export function createTrainerEnv(raw, dataset, matrix, lookalikes = []) {
   }
 
   function unitPool(unit) {
-    return uniq(unit.countries.flatMap((cc) => compareSet(cc)));
+    const set = unit.set === 'expansion' ? 'active' : 'core';
+    return uniq(unit.countries.flatMap((cc) => compareSet(cc, set)));
   }
 
   function traitLabel(id) {
@@ -186,9 +257,9 @@ export function createTrainerEnv(raw, dataset, matrix, lookalikes = []) {
   }
 
   const modelCache = new Map();
-  function plateModel(cc, side = 'arka') {
-    const key = `${cc}:${side}`;
-    if (!modelCache.has(key)) modelCache.set(key, describePlate(profiles[cc], side));
+  function plateModel(cc, side = 'arka', variant = null) {
+    const key = `${cc}:${side}:${variant ? variant.id : ''}`;
+    if (!modelCache.has(key)) modelCache.set(key, describePlate(profiles[cc], side, variant));
     return modelCache.get(key);
   }
 
@@ -197,12 +268,39 @@ export function createTrainerEnv(raw, dataset, matrix, lookalikes = []) {
   }
 
   // Ön plaka yalnızca arkadan farklıysa çizilir (ör. Birleşik Krallık: ön beyaz, arka sarı).
-  function sidesFor(cc) {
-    const rear = plateModel(cc, 'arka');
-    const front = plateModel(cc, 'on');
+  // Varyant verildiğinde fark, o varyantın renklerine göre hesaplanır.
+  function sidesFor(cc, variant = null) {
+    const rear = plateModel(cc, 'arka', variant);
+    const front = plateModel(cc, 'on', variant);
     const differs = rear.bg !== front.bg || rear.fg !== front.fg;
     const hard = hardValue(matrix, cc, 'on_arka_farkli');
     return differs || (hard && hard.value === 'evet') ? ['arka', 'on'] : ['arka'];
+  }
+
+  // ---------- plaka varyantları ----------
+  const variantCache = new Map();
+  function variantsFor(cc) {
+    if (!variantCache.has(cc)) variantCache.set(cc, plateVariants(profiles[cc], dataset.classLabel));
+    return variantCache.get(cc);
+  }
+
+  function allVariants() {
+    return active.flatMap((cc) => variantsFor(cc));
+  }
+
+  // Varyant, çizilen plakada gerçekten bir fark yaratıyor mu? (En az bir çizilen tarafta renk ya da şerit değişmeli.)
+  function variantVisible(variant) {
+    return sidesFor(variant.cc, variant).some((side) => {
+      const a = plateModel(variant.cc, side, variant);
+      const b = plateModel(variant.cc, side);
+      return a.bg !== b.bg || a.fg !== b.fg || a.band.kind !== b.band.kind;
+    });
+  }
+
+  // Başka bir ülke, aynı zemin/yazı rengini özel araçta ya da bir varyant bağlamında taşıyor mu? (Tuzak seçenek.)
+  function sharesColour(other, variant) {
+    const sides = variant.side === 'on' ? ['on'] : variant.side === 'arka' ? ['arka'] : ['arka', 'on'];
+    return sides.some((side) => profileHasColours(profiles[other], side, variant.bg, variant.fg));
   }
 
   function hasRegionCue(cc) {
@@ -238,6 +336,10 @@ export function createTrainerEnv(raw, dataset, matrix, lookalikes = []) {
     matrix,
     core,
     coreSet,
+    expansion,
+    expansionSet,
+    active,
+    activeSet,
     traffic,
     trafficObs,
     scene,
@@ -263,6 +365,10 @@ export function createTrainerEnv(raw, dataset, matrix, lookalikes = []) {
     plateModel,
     plateLabels,
     sidesFor,
+    variantsFor,
+    allVariants,
+    variantVisible,
+    sharesColour,
     hasRegionCue,
     labelAnswer,
     labelNote,

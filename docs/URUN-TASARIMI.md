@@ -1,8 +1,8 @@
 # Atlas — Ürün Tasarımı
 
 GeoGuessr'da ülke tahminini sıfırdan öğreten, Duolingo benzeri bir eğitim ürünü.
-Bu belge 4 Aralık 2026'da yapılan dört tasarım turunda verilen kararları ve Faz 1'in
-nasıl kurulduğunu kaydeder. Uygulama `app/` altındadır; veri `data/` altında kalır.
+Bu belge 4 Aralık 2026'da yapılan dört tasarım turunda verilen kararları ve eğitim
+fazlarının uygulama notlarını kaydeder. Uygulama `app/` altındadır; veri `data/` altında kalır.
 
 ## 1. Amaç
 
@@ -18,7 +18,7 @@ nasıl kurulduğunu kaydeder. Uygulama `app/` altındadır; veri `data/` altınd
 
 | Konu | Karar |
 |---|---|
-| Yol | Bölüm 0 "Temeller" + 17 bölge kümesi birimi; ileri seviye sonraya |
+| Yol | Temeller + sahne ipuçları + 17 çekirdek küme + plaka varyantları + 9 genişletme kümesi |
 | Ders | 6–8 kart, 3–5 dakika; birim içi merdiven: tanı → ayırt et → ele → bölgesel ipucu → hız ve karma |
 | Ustalık | Birim ve ülke başına 0–5 taç; çatlak; ülke, çift ve ipucu için güç + sonraki tekrar zamanı |
 | Veri sırası | Önce tipik olan; nadir, eski ve özel plakalar ileri seviyeye ve tuzak seçeneklere |
@@ -30,7 +30,7 @@ nasıl kurulduğunu kaydeder. Uygulama `app/` altındadır; veri `data/` altınd
 | Geri bildirim | Gerekçe izi + "nereye bak" notu + kaynak bağlantısı; yanlış soru ders sonunda tekrarlanır |
 | Oyunlaştırma | XP, günlük seri, haftalık hedef, birim taçları; can ve lig yok |
 | Süreç | Faz kapılı; her faz yayımlanabilir bir bütün; sonunda kısa inceleme ve onay |
-| Veri fazları | Faz 1: 50 ülkenin plakaları + Temeller · Faz 2: yazı ve levhalar · Faz 3: direk, yol çizgisi, levha biçimi · Faz 4: plaka varyantları ve 90 ülke |
+| Veri fazları | Faz 1: çekirdek plakalar · Faz 2: yazı ve levhalar · Faz 3: direk ve yol çizgileri · Faz 4: varyantlar ve genişletme kümeleri |
 | Yayımlama | Henüz seçilmedi (GitHub Pages, Vercel, dosya açık) |
 | Supabase | Şimdilik gerekli değil; hesap ve eşitleme sonraya |
 
@@ -69,7 +69,7 @@ ya "Bu levha/yazı/direk/yol çizgisi hangi ülkeyi destekler?" (ülke kartı) y
 içinde hangi bölgeyi destekler?" (bölge kartı) sorar. Doğru yanıt, değerin kayıtlı olduğu ülkedir
 (ya da bölge kümesidir); yanlış seçeneklerin aynı ailede kayıtlı başka bir değeri vardır.
 
-### Bölge kümeleri (17 birim)
+### Bölge kümeleri (17 çekirdek + 9 genişletme birimi)
 
 Sıra, plaka karışabilirliğine göre kolaydan zora dizildi: önce dışarıdan en az
 benzeyen kümeler, sonra Avrupa'nın birbirine benzeyen plakaları. Her küme 6 derslik
@@ -98,13 +98,24 @@ bir merdiven izler:
 Kümeler öğrenme birimidir, coğrafi sınır değildir; bir ülke birden çok kümede
 bulunabilir (ör. Şili). `role: learning_cluster_not_exclusive_filter`.
 
+### Varyantlar ve genişletme yolu
+
+Varyant birimi üç dersle (ticari/taksi, eski, elektrikli ve özel sınıflar) daima açıktır;
+ülke tacı vermez, çekirdek kümeleri kapılamaz. 36 genişletme ülkesi 9 öğrenme kümesine
+ayrılmıştır: Doğu Asya, Güneydoğu Asya, Afrika, Latin Amerika, Akdeniz, Kuzey Avrupa,
+Orta Avrupa, Doğu Avrupa ve Balkanlar. Genişletme birimleri çekirdek yolun sonuna eklenir;
+ilk genişletme kümesi son çekirdek kümenin 1. seviyesi geçilince açılır. Bu kümelerdeki
+kart havuzları çekirdek ve genişletme ülkelerini birlikte kullanır. Seviye belirleme testi
+çekirdek kümelerde kalır; genişletme birimlerine yerleştirmez.
+
 ### Açılma kuralı
 
-- Temeller her zaman açıktır.
-- Sahne birimi her zaman açıktır; ilk dersi açık, kalanları sırayla açılır. Kapı değildir.
-- Bir küme birimi, bir önceki küme biriminin (ya da Temeller'in) 1. seviyesi geçilince açılır.
-- Birim içinde bir ders, bir önceki ders geçilince açılır.
-- Seviye belirleme testi, yerleştirilen birime kadar olan birimlerin tüm derslerini açar.
+- Temeller, sahne ve varyant birimlerinin ilk dersi açıktır; sahne ve varyant kapı değildir.
+- Birim içinde sonraki ders, bir önceki ders geçilince açılır.
+- Çekirdek kümeler, bir önceki çekirdek kümenin (ya da Temeller'in) 1. seviyesi geçilince açılır.
+- Genişletme kümeleri, son çekirdek kümeden başlayarak aynı kapı kuralıyla açılır.
+- Seviye belirleme testi yalnızca 17 çekirdek kümeyi ölçer ve yerleştirilen birime kadar olan
+  çekirdek dersleri açar; test taç vermez.
 - Geçme ölçütü: ilk denemede doğru sayısı `round(0,7 × soru sayısı)`.
 
 ## 4. Egzersiz türleri
@@ -210,7 +221,7 @@ Her cevaptan sonra:
 | 1 | 50 ülkenin plakaları + Temeller (trafik yönü dahil) | tamam |
 | 2 | Yazı ve levhalar (yer adı örnekleri) | tamam |
 | 3 | Direkler ve yol çizgileri | tamam |
-| 4 | Plaka varyantları ve 90 ülke | sırada |
+| 4 | Plaka varyantları, 86 etkin ülke ve genişletme yolu | uygulanıp test edildi |
 
 Faz 1'de üretilen içerik tamamen mevcut veriden türetilir:
 `data/plates/profiles.json`, `data/traits/plaka.json`, `data/plates/lookalikes.json`,
@@ -237,7 +248,6 @@ mantık testi denetler (kayıt bağlantıları, kapsam, çizim tarifleri, bölge
 ## 13. Açık sorular
 
 - Yayımlama hedefi seçilmedi.
-- Faz 4'te 90 ülkeye çıkarken genişletme kümesindeki 36 ülkenin yolu henüz planlanmadı.
 - Kaynak bekleyen plaka ayrıntıları: Endonezya ölçüleri, Kolombiya renkleri, FR ve JP resmî
   ölçüleri, TR 2025 sonrası yeni yönetmelik, KR ticari renk, MY diplomatik renkler, NG yazı rengi,
   GT tonu, UY 2016 öncesi zemin, ZW renkleri, UG seri biçimi.
@@ -330,3 +340,27 @@ Tasarım kararlarının uygulanırken netleşen ya da daraltılan noktaları:
   (9 Kuzey Amerika, 1 Temeller renk dersi). `npm run build`: `app/dist/index.html`
   1,41 MB. 117 yeni şema resvg ile resme çevrilip gözle denetlendi; gerçek tarayıcı
   denetimi yapılmadı (ortamda chromium yok).
+
+
+## 17. Faz 4 uygulama notları
+
+- **Kapsam.** 90 profilin 86'sı etkin ülkedir (50 çekirdek + 36 genişletme); KP, JM, BB ve MU
+  eksik profil olarak aday havuzunun dışında kalır. Genişletme ülkeleri 9 ayrı kümede ve
+  `data/learning/expansion-clusters.json` içinde tutulur.
+- **Trafik yönü.** `trafik-yonu.json` 86 etkin ülkeyi kapsar: 22 soldan, 64 sağdan.
+  Trafik gözlemleri, geçiş tarihleri ve kaynak başvuruları plaka gözlemlerinden ayrı kalır.
+- **Varyant dersi.** `plateVariants` ticari/taksi, eski ve diğer özel sınıfları ayırır.
+  Nadir varyantlar ülke kartında görülebilir ama puanlanan kartta kullanılmaz. Varyant
+  kartlarında ülke kodu ve adı maskelenir; renk ipuçları `olası`/`bilinmiyor` düzeyindedir,
+  hiçbir adayı elemez. Bantı olmayan varyantlar çizimde bandı gizler.
+- **Açılma ve arama.** Varyant biriminin ilk dersi daima açıktır ve küme kapısı değildir.
+  Seviye belirleme yalnızca çekirdek 17 kümeyi ölçer. Ülke araması 86 etkin ülkeyi bulur;
+  genişletme ülkelerinin profili etkin ülke kartlarında varyantlarıyla görünür.
+- **Doğrulama.** `npm test`: 32 mantık + 23 jsdom arayüz testi. 29 birim / 174 ders;
+  üç tohumda bütün dersler tek doğru yanıt ve kaynakla üretilir. Ayrı altı tohumlu denetimde
+  36 genişletme ülkesinin tamamı hedef olarak en az 11 kez üretilmiş, hedefi olmayan ülke
+  ve kart sorunu görülmemiştir. Görünür, puanlanabilir varyant sayısı 42. Derleme tek HTML'dir;
+  gerçek tarayıcı denetimi yapılamadı (ortamda Chromium yok).
+- **Açık kaynak alanları.** Endonezya ölçüleri, Kolombiya renkleri, FR/JP resmî ölçüleri,
+  TR 2025 sonrası düzenleme, KR ticari rengi, MY diplomatik renkleri, NG yazı rengi, GT tonu,
+  UY eski zemin, ZW renkleri ve UG seri biçimi yeni resmî metin bulunmadan değiştirilmedi.
