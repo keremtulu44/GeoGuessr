@@ -330,6 +330,104 @@ export function createTrainerEnv(raw, dataset, matrix, lookalikes = []) {
       : 'Güncel plakalarda bölge kodu yoktur.';
   }
 
+  const photosByCc = new Map();
+  for (const p of raw.photos || []) {
+    if (!photosByCc.has(p.cc)) photosByCc.set(p.cc, []);
+    photosByCc.get(p.cc).push(p);
+  }
+  const photosFor = (cc) => photosByCc.get(cc) || [];
+
+  const REGION_BUCKET = {
+    'east-asia': 'asya', 'se-asia': 'asya', 'south-asia': 'asya',
+    'gen-dogu-asya': 'asya', 'gen-guneydogu-asya': 'asya',
+    'islands-english': 'avrupa', 'western-europe': 'avrupa', mediterranean: 'avrupa',
+    'german-alpine': 'avrupa', nordics: 'avrupa', 'central-east': 'avrupa', cyrillic: 'avrupa',
+    'gen-akdeniz': 'avrupa', 'gen-kuzey': 'avrupa', 'gen-orta-avrupa': 'avrupa',
+    'gen-dogu-avrupa': 'avrupa', 'gen-balkanlar': 'avrupa',
+    andean: 'amerika', 'southern-cone': 'amerika', brazil: 'amerika',
+    'central-america': 'amerika', 'north-america': 'amerika', 'gen-latam': 'amerika',
+    africa: 'diger', oceania: 'diger', 'gen-afrika': 'diger',
+  };
+  const regionBucketOf = (cc) => {
+    const u = unitOfCc.get(cc);
+    if (cc === 'MN') return 'asya';
+    if (cc === 'IL' || cc === 'CY') return 'avrupa';
+    return (u && REGION_BUCKET[u.id]) || 'diger';
+  };
+
+  const scriptGuide = raw.scriptGuide || [];
+  const scriptById = new Map(scriptGuide.map((x) => [x.id, x]));
+  const solarRules = raw.solarRules || [];
+  const latitudes = raw.latitudes || {};
+  const countryObs = raw.countryObs || {};
+  const comparisons = raw.comparisons || [];
+  const rawFingerprints = raw.fingerprints || {};
+
+  function latitudeOf(cc) {
+    if (latitudes[cc]) return latitudes[cc];
+    const b = regionBucketOf(cc);
+    if (b === 'avrupa' || b === 'asya') return { eq: 'north', trop: 'outside', min: null, max: null };
+    return { eq: 'unknown', trop: 'unknown', min: null, max: null };
+  }
+
+  function solarLabelOf(cc) {
+    const lat = latitudeOf(cc);
+    if (lat.eq === 'north') return 'Kuzey Yarımküre · Güneş güneyde';
+    if (lat.eq === 'south') return 'Güney Yarımküre · Güneş kuzeyde';
+    if (lat.eq === 'crosses') return 'Ekvator kuşağı · Güneş tepeye yakın';
+    return 'Konum / yarımküre bağlama göre değişir';
+  }
+
+  function fingerprintOf(cc) {
+    const curated = rawFingerprints[cc];
+    const side = traffic.get(cc)?.side || 'sag';
+    const sideText = side === 'sol' ? 'Soldan trafik' : 'Sağdan trafik';
+    if (curated) {
+      return {
+        cc,
+        curated: true,
+        side,
+        sideText,
+        solar_tr: solarLabelOf(cc),
+        eq: latitudeOf(cc).eq,
+        ...curated,
+      };
+    }
+    const p = profiles[cc];
+    const front = p && p.front ? valueLabel('on_zemin', p.front.bg) : '—';
+    const rear = p && p.rear ? valueLabel('arka_zemin', p.rear.bg) : '—';
+    const band = p && p.band_left && p.band_left.present === 'evet'
+      ? `solda ${valueLabel('sol_serit_renk', p.band_left.color)} şerit`
+      : 'sol şerit yok';
+    const plakaText = front === rear
+      ? `Ön/arka ${front.toLocaleLowerCase('tr')} zemin, ${band}.`
+      : `Ön ${front.toLocaleLowerCase('tr')}, arka ${rear.toLocaleLowerCase('tr')} zemin, ${band}.`;
+    const feats = scene.featuresOf(cc);
+    const dilFeat = feats.find((f) => f.box === 'yazi');
+    const envFeat = feats.find((f) => f.box !== 'yazi');
+    const bucket = regionBucketOf(cc);
+    const themeMap = { avrupa: 'panel_east_eu', asya: 'se_asia_tropical', amerika: 'latam_brick', diger: 'outback_aus' };
+    return {
+      cc,
+      curated: false,
+      side,
+      sideText,
+      solar_tr: solarLabelOf(cc),
+      eq: latitudeOf(cc).eq,
+      plaka_ozet_tr: plakaText,
+      dil_sekil_tr: dilFeat ? dilFeat.value_tr : 'Yerel tabela ve sokak yazılarıyla destekle.',
+      mimari_tr: envFeat ? envFeat.clues[0].observation_tr : 'Yerel sokak dokusu, tabela rengi ve plaka oranı ile doğrula.',
+      cevre_tr: `${sideText}; plaka rengi, şerit yerleşimi ve yerel yol işaretlerini birlikte oku.`,
+      yapistir_tr: `${sideText} + ${plakaText.replace(/\.$/, '')} → ${nameOf(cc)}!`,
+      house_theme: themeMap[bucket] || 'panel_east_eu',
+      script_id: null,
+    };
+  }
+
+  function comparisonsFor(cc) {
+    return comparisons.filter((c) => c.countries.includes(cc));
+  }
+
   return {
     raw,
     dataset,
@@ -343,6 +441,16 @@ export function createTrainerEnv(raw, dataset, matrix, lookalikes = []) {
     traffic,
     trafficObs,
     scene,
+    photosFor,
+    regionBucketOf,
+    scriptGuide,
+    scriptById: (id) => scriptById.get(id) || null,
+    solarRules,
+    latitudeOf,
+    solarLabelOf,
+    countryObsOf: (cc) => countryObs[cc] || [],
+    comparisonsFor,
+    fingerprintOf,
     trafficSource: (id) => trafficSources.get(id) || null,
     units,
     unitById,

@@ -182,7 +182,13 @@ export function answerTargets(env, card, chosen = null) {
     }
   }
   if (!ids.size) for (const t of card.traits || []) ids.add(t);
-  const showsCountry = Boolean(card.plate) || card.variant === 'trafik-ulke' || card.variant === 'sahne';
+  const showsCountry = Boolean(card.plate)
+    || card.variant === 'trafik-ulke'
+    || card.variant === 'sahne'
+    || kind === 'gorsel-plaka'
+    || kind === 'gorsel-sahne'
+    || kind === 'ulke-trafik'
+    || kind === 'tuzak';
   return {
     cc: card.scored && card.cc && showsCountry ? card.cc : null,
     traits: [...ids],

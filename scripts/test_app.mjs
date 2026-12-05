@@ -16,6 +16,9 @@ import { createTrainerEnv } from '../app/src/js/trainer/env.js';
 import {
   generateLesson, generateWeakLesson, generateReviewLesson, checkCard, solveCard,
 } from '../app/src/js/trainer/generate.js';
+import {
+  DUO_CHAPTERS, generateDuoLesson, generateCountryDuoLesson,
+} from '../app/src/js/trainer/duo-path.js';
 import { cueOutcome, targetCues, visualScript } from '../app/src/js/trainer/cues.js';
 import { sceneCue, sceneOutcome } from '../app/src/js/trainer/scene.js';
 import { SCENE_DRAW_KINDS, SCENE_COLOURS } from '../app/src/js/trainer/scene-draw.js';
@@ -647,6 +650,52 @@ test('eğitim: seviye belirleme testi 24 soru, uyarlamalı ve taçsız', () => {
   trainer.recordLesson(s, { lessonId: finalCore.lessons[1].id, kind: 'unit', scored: 8, firstTryCorrect: 8 }, T0);
   assert.equal(trainer.lessonStatus(s, env, expansion.lessons[0]), 'open', 'son çekirdek birimin 1. seviyesi genişletmeyi açar');
   assert.equal(trainer.lessonStatus(s, env, expansion.lessons[1]), 'locked');
+});
+
+test('eğitim: tek ülke çalışması — tuzaklı, görsel ve Street View bulanık kartlar, 86 ülkede sorunsuz', () => {
+  const problems = [];
+  for (const cc of env.active) {
+    const gen = generateWeakLesson(env, cc, 1);
+    if (gen.cards.length !== 8) problems.push(`${cc}: ${gen.cards.length} kart`);
+    const hasNonTargetTrap = gen.cards.some((c) => c.type === 'tuzak' && c.answer !== cc);
+    if (!hasNonTargetTrap) problems.push(`${cc}: komşu tuzağı yok`);
+    const hasVisualPlate = gen.cards.some((c) => c.type === 'gorsel-plaka');
+    if (!hasVisualPlate) problems.push(`${cc}: görsel plaka kartı yok`);
+    const hasTraffic = gen.cards.some((c) => c.type === 'ulke-trafik');
+    if (!hasTraffic) problems.push(`${cc}: trafik yönü kartı yok`);
+    for (const card of gen.cards) {
+      for (const p of checkCard(env, card)) problems.push(`${cc} ${card.type}: ${p}`);
+      if (!card.explain || !card.explain.summary_tr) problems.push(`${cc} ${card.type}: kısa özet yok`);
+    }
+  }
+  assert.deepEqual(problems, []);
+});
+
+test('eğitim: Duolingo 4 bölüm / 16 ders ve 86 ülke 4 adımlı çalışma üretimi sorunsuz', () => {
+  assert.equal(DUO_CHAPTERS.length, 4);
+  const allLessons = DUO_CHAPTERS.flatMap((ch) => ch.lessons);
+  assert.equal(allLessons.length, 16);
+  const issues = [];
+  for (const l of allLessons) {
+    const gen = generateDuoLesson(env, l.id, 1);
+    if (gen.cards.length < 4) issues.push(`${l.id}: ${gen.cards.length} kart`);
+    for (const c of gen.cards) {
+      if (c.scored && c.type !== 'eslestir' && !c.options.some((o) => (o.id ?? o.key) === c.answer)) {
+        issues.push(`${l.id} ${c.type}: cevap seçeneklerde yok`);
+      }
+      if (c.type === 'eslestir' && (!c.pairs || c.pairs.length !== 4)) issues.push(`${l.id}: 4 çift yok`);
+    }
+  }
+  for (const cc of env.active) {
+    const fp = env.fingerprintOf(cc);
+    if (!fp.yapistir_tr || !fp.plaka_ozet_tr || !fp.mimari_tr) issues.push(`fp:${cc} eksik`);
+    const gen = generateCountryDuoLesson(env, cc, 1);
+    const types = new Set(gen.cards.map((c) => c.type));
+    for (const req of ['duo-teach-country', 'gorsel-plaka', 'eslestir', 'kombo', 'tuzak']) {
+      if (!types.has(req)) issues.push(`country:${cc} eksik ${req}`);
+    }
+  }
+  assert.deepEqual(issues, []);
 });
 
 test('eğitim: zayıf ülke listesi ve tekrar kuyruğu', () => {

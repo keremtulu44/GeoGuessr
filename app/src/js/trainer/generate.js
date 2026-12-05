@@ -25,6 +25,10 @@ export const TYPE_LABEL = {
   nereye: 'Nereye bakmalı?',
   yeterli: 'Yeterli mi?',
   hiz: 'Hız ve karma',
+  'gorsel-plaka': 'Plakayı bul',
+  'gorsel-sahne': 'Görsel ipucu',
+  tuzak: 'Tuzak karşılaştırma',
+  'ulke-trafik': 'Trafik yönü',
 };
 
 const REGIONAL = new Set(['serit', 'ust_bant']);
@@ -167,9 +171,54 @@ function sceneExplain(env, cue) {
   };
 }
 
+function shortSummary(env, c, ex) {
+  const kind = kindOf(c);
+  if (kind === 'ulke-trafik') {
+    return `${env.nameOf(c.cc)} içinde trafik ${c.answer === 'sol' ? 'soldan' : 'sağdan'} akar (direksiyon ${c.answer === 'sol' ? 'sağda' : 'solda'}).`;
+  }
+  if (c.variant === 'trafik-yon') {
+    return `Bu yolda trafik ${c.answer === 'sol' ? 'soldan' : 'sağdan'} akar.`;
+  }
+  if (kind === 'gorsel-sahne') {
+    const sc = c.scenes && c.scenes[0];
+    return sc ? `${sc.value_tr} → ${env.nameOf(c.cc)}.` : `${env.nameOf(c.cc)} için tipik ipucu.`;
+  }
+  if (c.variant === 'sahne') {
+    const sc = c.scenes && c.scenes[0];
+    return sc ? `${sc.value_tr} → ${env.nameOf(c.answer)}.` : ex.look;
+  }
+  if (c.variant === 'sahne-bolge') {
+    const sc = c.scenes && c.scenes[0];
+    const opt = c.options.find((o) => o.id === c.answer);
+    return sc && opt ? `${sc.value_tr} → ${opt.label_tr}.` : ex.look;
+  }
+  if (kind === 'ayirt-test') {
+    const opt = c.options.find((o) => o.id === c.answer);
+    return opt ? `En net fark: ${opt.label_tr}${opt.value_tr ? ` (${opt.value_tr})` : ''}.` : ex.look;
+  }
+  if (kind === 'nereye') {
+    const top = ex.ranking && ex.ranking[0];
+    return top ? `İlk bakılacak yer: ${top.label_tr} (${top.value_tr}).` : ex.look;
+  }
+  if (kind === 'yeterli') {
+    return ex.note || ex.look;
+  }
+  const hard = (c.cues || []).filter((x) => !x.soft);
+  const ccs = (c.options || []).map((o) => o.cc).filter(Boolean);
+  if (hard.length && ccs.length) {
+    const top = rankCues(env, hard, ccs).filter((r) => r.power > 0).slice(0, 2);
+    if (top.length) {
+      const parts = top.map((r) => `${r.cue.label_tr}: ${r.cue.value_tr}`).join(' · ');
+      return `${parts} → ${env.nameOf(c.cc)}.`;
+    }
+  }
+  return ex.look || ex.note || '';
+}
+
 function buildExplain(env, c) {
   const ex = buildExplainBase(env, c);
   if (c.scenes && c.scenes.length) ex.scenes = c.scenes.map((cue) => sceneExplain(env, cue));
+  ex.summary_tr = shortSummary(env, c, ex);
   return ex;
 }
 
@@ -197,6 +246,26 @@ function buildExplainBase(env, c) {
       lines: cueLines(env, cols, options),
       look: lookText(env, hard, options),
       note: variantNote(c.plateVariant),
+    };
+  }
+  if (kind === 'ulke-trafik') {
+    const side = env.traffic.get(c.cc).side;
+    return {
+      kind: 'trafik',
+      lines: [`${env.nameOf(c.cc)} trafik yönü: ${side === 'sol' ? 'soldan akar' : 'sağdan akar'}`],
+      look: `${env.nameOf(c.cc)} yollarında araçlar ${side === 'sol' ? 'sol şeritten' : 'sağ şeritten'} ilerler.`,
+      note: null,
+    };
+  }
+  if (kind === 'gorsel-sahne') {
+    const cue = c.scenes[0];
+    const feature = env.scene.featureById.get(cue.featureId);
+    const lines = feature.clues.map((x) => (x.region_tr ? `${x.observation_tr} (${x.region_tr})` : x.observation_tr));
+    return {
+      kind: 'sahne',
+      lines,
+      look: `${env.nameOf(c.cc)} için tipik özellik: ${cue.value_tr}.`,
+      note: 'Diğer şıklar farklı ülkelerin bu ailedeki kayıtlı görünümleridir.',
     };
   }
   if (c.variant === 'sahne' || c.variant === 'sahne-bolge') {
@@ -1427,40 +1496,359 @@ export function generateLesson(env, lessonId, seed = 1) {
   };
 }
 
-// Zayıf ülke dersi: hedef ülke ve öğrenme komşuları; 8 kart, net → yarı → tam.
+// ---------- tek ülke çalışma kartları (Street View odaklı, tuzaklı ve görsel) ----------
+
+// 4 Street View bulanık plaka arasından hedef ülkenin plakasını bulma.
+// Ülke kodu ve ülke adı gizlenir; yalnızca renk, şerit, bant, biçim ve ön-arka farkı belirleyicidir.
+export function makeVisualPickPlate(env, cc, pool, rng, o = {}) {
+  const attempts = [
+    { blur: 'tam', mask: ['kod', 'ulke_adi'] },
+    { blur: 'yari', mask: ['kod', 'ulke_adi'] },
+  ];
+  for (const { blur, mask } of attempts) {
+    const ctx = makeContext(env, cc, { blur, mask, vehicle: false, set: 'active' });
+    let ds = rankedDistractors(env, ctx, pool, rng);
+    if (ds.length < 3) {
+      const extra = rankedDistractors(env, ctx, env.active, rng, (x) => x !== cc && !ds.includes(x));
+      ds = [...ds, ...extra];
+    }
+    if (ds.length < 3) continue;
+    const picked = ds.slice(0, 3);
+    const options = shuffle([cc, ...picked], rng).map((x) => ({
+      id: x,
+      cc: x,
+      label_tr: env.nameOf(x),
+      visual: 'plate',
+      sides: env.sidesFor(x),
+      blur,
+      mask,
+    }));
+    return finalize(env, baseCard('gorsel-plaka', ctx, {
+      plate: false,
+      vehicle: false,
+      question_tr: `Street View'da hangisi ${env.nameOf(cc)} plakasıdır?`,
+      options,
+      answer: cc,
+      level: o.level ?? null,
+      grid: 'faz1',
+    }));
+  }
+  return null;
+}
+
+// Türkçe soru eki uyumu (mı / mi / mu / mü).
+function miParticle(word) {
+  const s = String(word || '').toLocaleLowerCase('tr');
+  // Kısa kısaltmalar (ABD -> a-be-de -> mi, AB -> mi)
+  if (/^[a-zçğıöşü]{2,3}$/i.test(word) && word === word.toUpperCase()) return 'mi';
+  const matches = s.match(/[aeıioöuü]/g);
+  const last = matches ? matches[matches.length - 1] : 'e';
+  if (last === 'a' || last === 'ı') return 'mı';
+  if (last === 'o' || last === 'u') return 'mu';
+  if (last === 'ö' || last === 'ü') return 'mü';
+  return 'mi';
+}
+
+// 4 sahne görseli (levha, direk, yol çizgisi ya da yazı) arasından hedef ülkeye ait olanı seçme.
+export function makeVisualPickScene(env, cc, rng, usedFeatureIds = new Set(), usedBoxes = new Set()) {
+  const ownAll = shuffle(
+    env.scene.featuresOf(cc).filter((f) => f.kind === 'ulke' && f.usable && !usedFeatureIds.has(f.id)),
+    rng,
+  );
+  // Farklı kutulardan (ör. önce direk, sonra levha) çeşitlilik sağlamak için kullanılmamış kutular öncelikli.
+  const own = [...ownAll.filter((f) => !usedBoxes.has(f.box)), ...ownAll.filter((f) => usedBoxes.has(f.box))];
+  for (const feature of own) {
+    const blocked = new Set(env.scene.related(feature));
+    const sameFamily = shuffle(
+      (env.scene.byFamily.get(feature.familyId) || []).filter((f) => f.kind === 'ulke'
+        && f.usable
+        && f.id !== feature.id
+        && !f.supports.includes(cc)
+        && f.supports.every((x) => !blocked.has(x))),
+      rng,
+    );
+    const sameBox = shuffle(
+      env.scene.features.filter((f) => f.kind === 'ulke'
+        && f.usable
+        && f.box === feature.box
+        && f.familyId !== feature.familyId
+        && f.id !== feature.id
+        && !f.supports.includes(cc)
+        && f.supports.every((x) => !blocked.has(x))
+        && !env.scene.related(f).includes(cc)),
+      rng,
+    );
+    const distractors = [];
+    const seenCc = new Set([cc]);
+    const seenVal = new Set([feature.value_tr]);
+    for (const s of [...sameFamily, ...sameBox]) {
+      const sCc = s.supports[0];
+      if (!sCc || seenCc.has(sCc) || seenVal.has(s.value_tr)) continue;
+      seenCc.add(sCc);
+      seenVal.add(s.value_tr);
+      distractors.push(s);
+      if (distractors.length >= 3) break;
+    }
+    if (distractors.length < 3) continue;
+    const cue = sceneCue(feature);
+    const options = shuffle([feature, ...distractors], rng).map((f) => {
+      const fCc = f.supports.includes(cc) ? cc : f.supports[0];
+      return {
+        id: f.id,
+        cc: fCc,
+        label_tr: `${env.nameOf(fCc)} · ${f.value_tr}`,
+        short_label_tr: env.nameOf(fCc),
+        value_tr: f.value_tr,
+        visual: 'scene',
+        cue: sceneCue(f),
+      };
+    });
+    const noun = BOX_NOUN[feature.box] || 'ipucu';
+    return finalize(env, {
+      type: 'gorsel-sahne',
+      variant: 'gorsel-sahne',
+      scored: true,
+      cc,
+      sides: [],
+      blur: 'net',
+      mask: [],
+      plate: false,
+      vehicle: false,
+      cues: [],
+      scenes: [cue],
+      traits: [`${SCENE_TRAIT_PREFIX}${feature.familyId}`],
+      question_tr: `Hangisi ${env.nameOf(cc)} için tipik ${noun} görünümüdür?`,
+      options,
+      answer: feature.id,
+      sources: feature.sources,
+      level: null,
+      grid: 'faz2',
+    });
+  }
+  return null;
+}
+
+// Tuzak karşılaştırma: "Bu görünüm [focusCc] mı, yoksa [otherCc] mi?"
+// isTarget === true ise gösterilen focusCc, false ise gösterilen tuzak komşu otherCc'dir.
+// Önce Street View tam bulanık plaka (+ trafik), ayrılmazsa sahne ipucu (levha/direk/yazı/yol),
+// son çare yarı bulanık (kod maskeli) denenir.
+export function makeTrapCompare(env, focusCc, otherCc, rng, { isTarget = true, usedScenes = new Set() } = {}) {
+  const shownCc = isTarget ? focusCc : otherCc;
+  const partnerCc = isTarget ? otherCc : focusCc;
+  const pairKey = env.pairKey(focusCc, otherCc);
+  const fName = env.nameOf(focusCc);
+  const oName = env.nameOf(otherCc);
+  const question = `Bu görünüm ${fName} ${miParticle(fName)}, yoksa ${oName} ${miParticle(oName)}?`;
+
+  // 1) Street View tam bulanık plaka (+ trafik yönü) ile ayrılıyorsa:
+  {
+    const ctx = makeContext(env, shownCc, { blur: 'tam', mask: ['kod', 'ulke_adi'], vehicle: true, set: 'active' });
+    if (eliminatedBy(env, partnerCc, ctx.cues)) {
+      const options = shuffle([focusCc, otherCc], rng).map((x) => countryOption(env, x));
+      return finalize(env, attachScene(env, baseCard('tuzak', ctx, {
+        variant: 'tuzak-plaka',
+        focusCc,
+        other: partnerCc,
+        pairKey,
+        question_tr: question,
+        options,
+        answer: shownCc,
+        level: null,
+        grid: 'faz1',
+      }), [partnerCc], rng));
+    }
+  }
+
+  // 2) Bulanık plakalar aynıysa (ör. iki AB ülkesi): aynı ailedeki farklı sahne ipucuyla ayır!
+  const feats = shuffle(
+    env.scene.featuresOf(shownCc).filter((f) => f.kind === 'ulke' && f.usable && !usedScenes.has(f.id)),
+    rng,
+  );
+  for (const feature of feats) {
+    const wrongCands = env.scene.wrongCandidates(feature);
+    if (!wrongCands.includes(partnerCc)) continue;
+    const cue = sceneCue(feature);
+    const options = shuffle([focusCc, otherCc], rng).map((x) => countryOption(env, x));
+    return finalize(env, {
+      type: 'tuzak',
+      variant: 'sahne',
+      scored: true,
+      cc: shownCc,
+      focusCc,
+      other: partnerCc,
+      pairKey,
+      sides: [],
+      blur: 'net',
+      mask: [],
+      plate: false,
+      vehicle: false,
+      cues: [],
+      scenes: [cue],
+      traits: [`${SCENE_TRAIT_PREFIX}${feature.familyId}`],
+      question_tr: question,
+      options,
+      answer: shownCc,
+      sources: feature.sources,
+      level: null,
+      grid: 'faz2',
+    });
+  }
+
+  // 3) Son çare: yarı bulanık (kod ve ülke adı maskeli)
+  {
+    const ctx = makeContext(env, shownCc, { blur: 'yari', mask: ['kod', 'ulke_adi'], vehicle: true, set: 'active' });
+    if (eliminatedBy(env, partnerCc, ctx.cues)) {
+      const options = shuffle([focusCc, otherCc], rng).map((x) => countryOption(env, x));
+      return finalize(env, attachScene(env, baseCard('tuzak', ctx, {
+        variant: 'tuzak-plaka',
+        focusCc,
+        other: partnerCc,
+        pairKey,
+        question_tr: question,
+        options,
+        answer: shownCc,
+        level: null,
+        grid: 'faz1',
+      }), [partnerCc], rng));
+    }
+  }
+  return null;
+}
+
+// Hedef ülkenin trafik yönü sorusu (2 görsel yol şeması seçeneği).
+export function makeCountryTraffic(env, cc, rng) {
+  const t = env.traffic.get(cc);
+  if (!t) return null;
+  const options = shuffle(['sol', 'sag'], rng).map((side) => ({
+    id: side,
+    label_tr: SIDE_OPTION[side],
+    visual: 'vehicle',
+    side,
+  }));
+  return finalize(env, {
+    type: 'ulke-trafik',
+    variant: 'ulke-trafik',
+    scored: true,
+    cc,
+    sides: [],
+    blur: 'net',
+    mask: [],
+    plate: false,
+    vehicle: false,
+    cues: [trafficCue(env, cc)],
+    scenes: [],
+    traits: ['trafik_yonu'],
+    question_tr: `${env.nameOf(cc)} içinde trafik hangi yönden akar?`,
+    options,
+    answer: t.side,
+    sources: env.trafficSourcesFor(cc),
+    level: null,
+    grid: 'faz1',
+  });
+}
+
+// Zayıf / Tek ülke çalışma dersi:
+// Seçilen ülkeyi gerçekten öğretir ve sınar; "hangi ülke?" diye sorup hep aynı ülkeyi cevap yapmaz!
+// 8 kart: görsel plaka seçimi (Street View bulanık), görsel sahne ipuçları, %50 tuzaklı komşu
+// karşılaştırmaları (yarısı hedef, yarısı komşu!), trafik yönü, fark testi ve varsa ülke içi bölge tahmini.
 export function generateWeakLesson(env, cc, seed = 1) {
   const rng = mulberry32(hashString(`zayif:${cc}`) ^ (seed >>> 0));
   const ring = env.compareSet(cc, 'active');
   const neighbours = ring.filter((x) => x !== cc);
+  const allOthers = uniq([...neighbours, ...shuffle(env.active.filter((x) => x !== cc && !neighbours.includes(x)), rng)]);
   const pool = ring.length >= 4 ? ring : env.active;
-  const slots = [
-    ['tani', 'net', cc], ['ayirt', 'net', cc], ['nereye', 'net', cc], ['tani', 'yari', neighbours[0] || cc],
-    ['ayirt-test', 'yari', cc], ['ele', 'tam', cc], ['bolgesel', 'tam', neighbours[1] || cc], ['tani', 'tam', cc],
-  ];
-  const lesson = { id: `zayif:${cc}`, blur: 'net', crownLevel: null, timeLimitSec: null, key: 'zayif', set: 'active' };
-  const used = new Set();
+  const usedKeys = new Set();
+  const usedScenes = new Set();
+  const usedBoxes = new Set();
+  const usedPartners = new Set();
   const cards = [];
-  for (const [type, blur, target] of slots) {
-    let made = null;
-    for (const t of [type, ...FALLBACK_TYPES.filter((x) => x !== type)]) {
-      for (const who of uniq([target, cc, ...shuffle(neighbours, rng)])) {
-        made = makeUnitCard(env, t, who, pool, { ...lesson, blur }, rng);
-        if (made && !used.has(made.key)) break;
-        made = null;
-      }
-      if (made) break;
+
+  const pushCard = (card) => {
+    if (!card || usedKeys.has(card.key)) return false;
+    usedKeys.add(card.key);
+    for (const sc of card.scenes || []) {
+      usedScenes.add(sc.featureId);
+      usedBoxes.add(sc.box);
     }
-    if (!made) throw new Error(`${cc} için zayıf ülke kartı üretilemedi`);
-    used.add(made.key);
-    cards.push(made);
+    cards.push(card);
+    return true;
+  };
+
+  // 1) Street View bulanık 4 plaka arasından hedef ülkeyi bul
+  pushCard(makeVisualPickPlate(env, cc, pool, rng));
+
+  // 2) Trafik yönü sorusu (2 görsel yol şeması)
+  pushCard(makeCountryTraffic(env, cc, rng));
+
+  // 3) Görsel sahne ipuçları (levha, direk, yol çizgisi, yazı — farklı kutulardan en çok 2 kart)
+  pushCard(makeVisualPickScene(env, cc, rng, usedScenes, usedBoxes));
+  pushCard(makeVisualPickScene(env, cc, rng, usedScenes, usedBoxes));
+
+  // 4) Ülke içi bölge tahmini (eğer bu ülkenin bölgesel sahne kayıtları varsa)
+  const regFeats = shuffle(
+    env.scene.featuresOf(cc).filter((f) => f.kind === 'bolge' && f.usable && env.scene.regionCandidates(f).length >= 2),
+    rng,
+  );
+  if (regFeats.length) {
+    pushCard(makeSahne(env, regFeats[0], rng));
   }
+
+  // 5) Tuzak karşılaştırmalar: en az 2 tanesi komşu (answer !== cc), en az 1 tanesi hedef (answer === cc)!
+  const trapPlan = [false, true, false];
+  for (const isTarget of trapPlan) {
+    if (cards.length >= 8) break;
+    for (const other of allOthers) {
+      if (usedPartners.has(other)) continue;
+      const made = makeTrapCompare(env, cc, other, rng, { isTarget, usedScenes });
+      if (made && pushCard(made)) {
+        usedPartners.add(other);
+        break;
+      }
+    }
+  }
+
+  // 6) Farkı bul (ayirt-test, Street View bulanık öncelikli, kod maskeli)
+  if (cards.length < 8) {
+    pushCard(makeAyirtTest(env, cc, pool, 'tam', rng, { mask: ['kod', 'ulke_adi'], set: 'active', wide: env.active }));
+  }
+
+  // 7) İlk nereye bakarsın (Street View bulanık)
+  if (cards.length < 8) {
+    pushCard(makeNereye(env, cc, pool, 'tam', rng, { mask: ['kod', 'ulke_adi'], set: 'active' }));
+  }
+
+  // 8) Kalan boşlukları ek tuzak (tekrarsız komşu, hedef/komşu dönüşümlü) veya ek görsel sahne ile 8'e tamamla
+  let flip = false;
+  for (const other of allOthers) {
+    if (cards.length >= 8) break;
+    if (usedPartners.has(other)) continue;
+    const made = makeTrapCompare(env, cc, other, rng, { isTarget: flip, usedScenes });
+    if (made && pushCard(made)) {
+      usedPartners.add(other);
+      flip = !flip;
+    }
+  }
+  const lesson = { id: `zayif:${cc}`, blur: 'tam', crownLevel: null, timeLimitSec: null, key: 'zayif', set: 'active' };
+  const extras = ['ayirt-test', 'nereye', 'yeterli', 'bolgesel'];
+  for (const t of extras) {
+    if (cards.length >= 8) break;
+    for (const who of uniq([cc, ...neighbours.slice(0, 4)])) {
+      if (cards.length >= 8) break;
+      const made = makeUnitCard(env, t, who, pool, lesson, rng);
+      if (made) pushCard(made);
+    }
+  }
+  if (cards.length < 8) throw new Error(`${cc} için çalışma kartları tamamlanamadı (${cards.length}/8)`);
+
+  // Kart sırasını karıştır: tuzaklarda hangisinin hedef hangisinin komşu olduğu tahmin edilemesin.
+  const ordered = shuffle(cards.slice(0, 8), rng);
   return {
     lessonId: `zayif:${cc}`,
     unitId: null,
     title_tr: `${env.nameOf(cc)} çalışması`,
-    cards,
-    scored: cards.length,
-    passNeed: Math.round(0.7 * cards.length),
+    cards: ordered,
+    scored: ordered.length,
+    passNeed: Math.round(0.7 * ordered.length),
   };
 }
 
@@ -1545,6 +1933,14 @@ export function solveCard(env, card) {
     });
     const left = card.options.filter((o) => !eliminatedBy(env, o.cc, card.cues)).map((o) => o.cc);
     return { ok: wrong.length === 0 && left.length === 1 && left[0] === card.answer, correct: left };
+  }
+  if (kind === 'ulke-trafik') {
+    const correct = [env.traffic.get(card.cc).side];
+    return { ok: correct[0] === card.answer, correct };
+  }
+  if (kind === 'gorsel-sahne') {
+    const correct = card.options.filter((o) => o.cue && o.cue.supports.includes(card.cc)).map((o) => o.id);
+    return { ok: correct.length === 1 && correct[0] === card.answer, correct };
   }
   if (card.variant === 'trafik-yon') {
     const correct = [env.traffic.get(card.cc).side];

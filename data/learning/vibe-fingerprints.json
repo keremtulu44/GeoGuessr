@@ -1,0 +1,452 @@
+{
+  "GB": {
+    "plaka_ozet_tr": "Ön plaka beyaz, arka plaka sarı (uzun dikdörtgen).",
+    "dil_sekil_tr": "İngilizce; mil (mph), alçak iki ayaklı beyaz sokak levhaları.",
+    "mimari_tr": "Koyu tuğla/kiremit bitişik sıra evler, bir bacada çoklu yuvarlak kiremit baca başlığı.",
+    "cevre_tr": "Düzenli asfalt, yeşil çitli kır yolları, siyah zeminli beyaz viraj okları.",
+    "yapistir_tr": "Ön beyaz / arka sarı plaka + sol trafik + koyu tuğla sıra evler + İngilizce → Birleşik Krallık'ı yapıştır!",
+    "house_theme": "uk_brick",
+    "script_id": null
+  },
+  "IE": {
+    "plaka_ozet_tr": "Ön ve arka beyaz, solda mavi AB şeridi (sarı arka plaka YOK).",
+    "dil_sekil_tr": "İngilizce + üstte eğik/italik İrlandaca (Gaelic) çift dilli tabelalar.",
+    "mimari_tr": "Açık/krem sıvalı taş ve müstakil kır evleri, alçak taş bahçe duvarları.",
+    "cevre_tr": "Yemyeşil otlaklar, sarı baklava uyarı levhaları ve sarı kenar çizgileri.",
+    "yapistir_tr": "Sol trafik + ön/arka beyaz AB plakası + sarı baklava uyarı levhası + çift dilli tabela → İrlanda!",
+    "house_theme": "ie_stone",
+    "script_id": null
+  },
+  "NL": {
+    "plaka_ozet_tr": "Hem ön hem arka tamamen sarı, solda mavi AB şeridi.",
+    "dil_sekil_tr": "Hollandaca: sık 'ij', 'aa', 'oo', 'straat' ve mavi yön tabelaları.",
+    "mimari_tr": "Dar, yüksek, kırmızı-kahverengi tuğla sıra evler ve büyük pencereler.",
+    "cevre_tr": "Dümdüz arazi, kırmızı asfalt bisiklet yolları, su kanalları ve düzenli yollar.",
+    "yapistir_tr": "Ön ve arka sarı plaka + kırmızı bisiklet yolu + dümdüz arazi + tuğla evler → Hollanda'yı yapıştır!",
+    "house_theme": "nl_canal",
+    "script_id": null
+  },
+  "BE": {
+    "plaka_ozet_tr": "Beyaz zemin üzerinde kırmızımsı yazı + sol mavi AB şeridi (bulanıkken pembe/kırmızı tonlu).",
+    "dil_sekil_tr": "Kuzeyde Hollandaca (straat), güneyde Fransızca (rue) — çift dilli tabelalar.",
+    "mimari_tr": "Çeşitli tuğla evler, koyu dik çatılar ve sık sıralı kasaba binaları.",
+    "cevre_tr": "Düz/hafif dalgalı yollar, yoğun yol aydınlatma direkleri, mavi-beyaz yön levhaları.",
+    "yapistir_tr": "Kırmızımsı/pembe bulanık AB plakası + Hollandaca/Fransızca karışımı → Belçika!",
+    "house_theme": "uk_brick",
+    "script_id": null
+  },
+  "FR": {
+    "plaka_ozet_tr": "Beyaz zemin, hem solda hem sağda mavi şerit (çift mavi bant!).",
+    "dil_sekil_tr": "Fransızca: 'Rue', 'Avenue', 'Sortie', aksanlı é/è/ç/à harfleri.",
+    "mimari_tr": "Açık taş veya krem sıvalı evler, ahşap panjurlu pencereler, kiremit/arduvaz çatılar.",
+    "cevre_tr": "Geniş tarım ovaları, beyaz üstünde kırmızı şapkalı yol babaları ve düzenli kavşaklar.",
+    "yapistir_tr": "Çift mavi şeritli beyaz plaka + Fransızca 'Rue/Sortie' + panjurlu taş evler → Fransa!",
+    "house_theme": "fr_stone",
+    "script_id": null
+  },
+  "DE": {
+    "plaka_ozet_tr": "Beyaz zemin, solda tek mavi AB şeridi (sağda şerit yok).",
+    "dil_sekil_tr": "Almanca: 'Straße', 'Ausfahrt', 'ß', ä/ö/ü ve sarı zeminli yön tabelaları.",
+    "mimari_tr": "Temiz sıvalı dik çatılı evler, kiremit çatılar, yarı ahşap (Fachwerk) detaylar.",
+    "cevre_tr": "Sarı yön levhaları, beyaz-siyah eğik çizgili yol babaları, düzenli geniş yollar.",
+    "yapistir_tr": "Tek sol mavi AB plakası + sarı Almanca yön levhası ('Straße/ß') + dik çatılı evler → Almanya!",
+    "house_theme": "de_roof",
+    "script_id": null
+  },
+  "CH": {
+    "plaka_ozet_tr": "Kısa beyaz ön plaka, mavi AB şeridi YOK (bembeyaz + minik kırmızı arma).",
+    "dil_sekil_tr": "Almanca/Fransızca/İtalyanca; küçük mavi ve beyaz yön levhaları.",
+    "mimari_tr": "Geniş saçaklı ahşap dağ evleri (şale), tertemiz sıvalı cepheler ve çiçekli balkonlar.",
+    "cevre_tr": "Alpler, yüksek dağ yamaçları, alçak Street View kamera hissi, tertemiz asfalt.",
+    "yapistir_tr": "Mavi şeritsiz kısa bembeyaz plaka + Alp dağları + ahşap şale evler → İsviçre!",
+    "house_theme": "alpine_chalet",
+    "script_id": null
+  },
+  "AT": {
+    "plaka_ozet_tr": "Beyaz zemin, sol mavi AB şeridi, üst/alt ince kırmızı kenar çizgisi.",
+    "dil_sekil_tr": "Almanca ('Straße', 'Gasse'), beyaz/mavi yön tabelaları (Almanya gibi sarı değil).",
+    "mimari_tr": "Pastel/krem sıvalı Alp tarzı binalar, geniş kiremit çatılar ve ahşap balkonlar.",
+    "cevre_tr": "Dağlık/yeşil vadiler, üstü siyah-beyaz/kırmızı reflektörlü yol babaları.",
+    "yapistir_tr": "Almanca + beyaz/mavi yön levhası + Alp vadileri (AB şeritli plaka) → Avusturya!",
+    "house_theme": "alpine_chalet",
+    "script_id": null
+  },
+  "IT": {
+    "plaka_ozet_tr": "Kısa ön plaka + hem solda hem sağda mavi şerit (çift mavi bant).",
+    "dil_sekil_tr": "İtalyanca: 'Via', 'Piazza', 'Uscita', çift ünsüzler (tt, zz, ss).",
+    "mimari_tr": "Sıcak sarı/terakota/okre sıvalı binalar, yeşil/kahverengi panjurlar, alçak kiremit çatılar.",
+    "cevre_tr": "Selvi ve zeytin ağaçları, mavi şehirlerarası yön tabelaları, tepelik Akdeniz dokusu.",
+    "yapistir_tr": "Çift mavi şeritli kısa ön plaka + sıcak sıvalı panjurlu evler + 'Via' tabelaları → İtalya!",
+    "house_theme": "med_terracotta",
+    "script_id": null
+  },
+  "ES": {
+    "plaka_ozet_tr": "Beyaz zemin, solda tek mavi AB şeridi.",
+    "dil_sekil_tr": "İspanyolca: 'Calle', 'Salida', 'ñ' harfi; bazen Katalanca/Baskça/Galiçyaca.",
+    "mimari_tr": "Açık krem/beyaz/toprak tonlu apartmanlar ve taş köy evleri, kızıl kiremit çatılar.",
+    "cevre_tr": "Kuru sarımsı Akdeniz tepeleri, zeytinlikler, mavi-beyaz şeritli yaya geçidi levhası (8 çizgili).",
+    "yapistir_tr": "Sol mavi AB plakası + İspanyolca ('Calle/Salida') + sıcak kurak Akdeniz tepeleri → İspanya!",
+    "house_theme": "med_terracotta",
+    "script_id": null
+  },
+  "PT": {
+    "plaka_ozet_tr": "Beyaz zemin, sol mavi AB şeridi + sağda sarı şerit (birçok araçta belirgin sarı uç!).",
+    "dil_sekil_tr": "Portekizce: 'Rua', 'Saída', 'ã / õ / ç' dalgalı harfleri.",
+    "mimari_tr": "Beyaz duvarlarda mavi/sarı pencere çerçeveleri ve dekoratif seramik çini (azulejo) cepheler.",
+    "cevre_tr": "Arnavut kaldırımlı sokaklar, okaliptüs/zeytin ağaçları, kırmızı kiremit çatılar.",
+    "yapistir_tr": "Sol mavi + sağ sarı şeritli plaka + Portekizce ('Rua/ã/õ') + çinili/beyaz evler → Portekiz!",
+    "house_theme": "med_white",
+    "script_id": null
+  },
+  "DK": {
+    "plaka_ozet_tr": "Beyaz (ticari araçlarda sarı/çift renk) plaka, sol mavi AB şeridi.",
+    "dil_sekil_tr": "Danca: 'Ø, Æ, Å' harfleri ve '-vej' (yol) son eki.",
+    "mimari_tr": "Kırmızı veya sarı tuğlalı sade evler, turuncu ya da koyu kiremit çatılar.",
+    "cevre_tr": "Dümdüz yeşil tarlalar, beyaz kesikli kenar çizgileri, düzenli bisiklet yolları.",
+    "yapistir_tr": "Ø/Æ + '-vej' tabelası + dümdüz arazi + kırmızı tuğla evler → Danimarka!",
+    "house_theme": "uk_brick",
+    "script_id": "script-nordic"
+  },
+  "NO": {
+    "plaka_ozet_tr": "Beyaz zemin, solda mavi şerit (ticari araçlarda yeşil zeminli plaka çok sık!).",
+    "dil_sekil_tr": "Norveççe: 'Ø, Æ, Å' ve sokaklarda '-vei / -veien / -gate'.",
+    "mimari_tr": "Kırmızı, beyaz veya siyah dikey kaplamalı ahşap evler ve koyu çatılar.",
+    "cevre_tr": "Sarp dağlar, fiyortlar, çam ormanları ve uzun kesikli SARI orta çizgi.",
+    "yapistir_tr": "Sarı orta çizgi + Ø/Æ harfleri + yeşil ticari plaka + ahşap ev & dağlar → Norveç!",
+    "house_theme": "nordic_red",
+    "script_id": "script-nordic"
+  },
+  "SE": {
+    "plaka_ozet_tr": "Beyaz zemin, solda mavi AB şeridi.",
+    "dil_sekil_tr": "İsveççe: 'Å, Ä, Ö' (Ø/Æ YOK!) ve sokaklarda '-gatan / -vägen'.",
+    "mimari_tr": "Kırsalda koyu kırmızı (Falu) boyalı beyaz pencereli ahşap evler çok karakteristik.",
+    "cevre_tr": "Çam/huş ormanları, kısa beyaz kesikli kenar çizgisi, sarı zeminli kırmızı kenarlı uyarı levhaları.",
+    "yapistir_tr": "Koyu kırmızı ahşap evler + sarı/kırmızı uyarı levhası + Ä/Ö/Å + '-gatan' → İsveç!",
+    "house_theme": "nordic_red",
+    "script_id": "script-nordic"
+  },
+  "FI": {
+    "plaka_ozet_tr": "Beyaz zemin, solda mavi AB şeridi.",
+    "dil_sekil_tr": "Fince: bol çift ünlü (aa, ee, ii, oo, uu), 'Ä/Ö' ve sokaklarda '-tie / -katu'.",
+    "mimari_tr": "Sade ahşap veya tuğla müstakil evler, düz çatılı modern İskandinav kasabaları.",
+    "cevre_tr": "Sonsuz düz çam ve beyaz gövdeli huş ormanları, düz sürekli beyaz yol kenar çizgisi, sarı/kırmızı levhalar.",
+    "yapistir_tr": "Çift ünlülü Fince ('-tie/-katu') + düz çam/huş ormanı + sürekli beyaz kenar çizgisi → Finlandiya!",
+    "house_theme": "nordic_red",
+    "script_id": "script-nordic"
+  },
+  "PL": {
+    "plaka_ozet_tr": "Beyaz zemin, sol mavi AB şeridi.",
+    "dil_sekil_tr": "Lehçe: çizgili 'Ł', sık 'W', 'sz / cz / rz' kümeleri ve 'ul.' sokak ön eki.",
+    "mimari_tr": "Krem/sarı sıvalı iki katlı müstakil evler, dik çatılar, kentte renkli apartmanlar.",
+    "cevre_tr": "Düz tarım ovaları, delikli beton direkler, beyaz-kırmızı reflektörlü yol babaları, sarı uyarı levhaları.",
+    "yapistir_tr": "Çizgili 'Ł' ve 'sz/cz/w' + sarı uyarı levhası + düz ovalar → Polonya!",
+    "house_theme": "panel_east_eu",
+    "script_id": "script-ce"
+  },
+  "CZ": {
+    "plaka_ozet_tr": "Beyaz zemin, sol mavi AB şeridi.",
+    "dil_sekil_tr": "Çekçe: ters şapkalı 'Ř, Ě' ve üstü yuvarlaklı 'Ů' harfleri.",
+    "mimari_tr": "Canlı pastel boyalı bakımlı apartmanlar, kırmızı kiremit çatılı düzenli Orta Avrupa köyleri.",
+    "cevre_tr": "Yumuşak tepeler, turuncu/sarı reflektörlü yol babaları, kırmızı çerçeveli beyaz sokak levhaları.",
+    "yapistir_tr": "Ř/Ě/Ů harfleri + bakımlı kırmızı kiremitli köyler + kırmızı çerçeveli sokak levhası → Çekya!",
+    "house_theme": "panel_east_eu",
+    "script_id": "script-ce"
+  },
+  "HU": {
+    "plaka_ozet_tr": "Beyaz zemin, sol mavi AB şeridi.",
+    "dil_sekil_tr": "Macarca: çift çizgili 'Ő / Ű', bol 'sz / zs / gy / ny' ve 'utca / út'.",
+    "mimari_tr": "Alçak tek katlı sarı/krem sıvalı uzun köy evleri, koyu kiremit çatılar.",
+    "cevre_tr": "Geniş dümdüz ovalar, delikli beton direkler ve siyah-beyaz yol babaları.",
+    "yapistir_tr": "Çift çizgili Ő/Ű + 'utca' + dümdüz ova ve tek katlı köy evleri → Macaristan!",
+    "house_theme": "panel_east_eu",
+    "script_id": "script-ce"
+  },
+  "RO": {
+    "plaka_ozet_tr": "Beyaz zemin, sol mavi AB şeridi.",
+    "dil_sekil_tr": "Rumence: yaylı 'Ă', altı virgüllü 'Ș / Ț', 'Strada' ve 'Județul'.",
+    "mimari_tr": "Süslü parlak metal/teneke çatılı köy evleri, renkli boyalı cepheler ve bahçe çitleri.",
+    "cevre_tr": "Tepelik kırsal, tabanı beyaz boyalı ağaç gövdeleri, delikli beton direkler.",
+    "yapistir_tr": "Ă/Ș/Ț harfleri + 'Strada' + parlak metal çatılı evler & delikli beton direk → Romanya!",
+    "house_theme": "panel_east_eu",
+    "script_id": "script-ce"
+  },
+  "GR": {
+    "plaka_ozet_tr": "Beyaz zemin, sol mavi AB şeridi (eski araçlarda şeritsiz beyaz).",
+    "dil_sekil_tr": "Yunan alfabesi: Δ, Σ, Θ, Λ, Π, Ω — tabelalarda genelde altta İngilizce karşılık da olur.",
+    "mimari_tr": "Açık renk/beyaz çok katlı binalarda cephe boyu birleşik balkonlar ve güneş tenteleri.",
+    "cevre_tr": "Kayalık kurak Akdeniz tepeleri, zeytinlikler, mavi yön tabelaları.",
+    "yapistir_tr": "Yunan alfabesi (Δ/Σ/Ω) + cephe boyu balkonlu beyaz binalar + Akdeniz tepeleri → Yunanistan!",
+    "house_theme": "med_white",
+    "script_id": "script-gr"
+  },
+  "TR": {
+    "plaka_ozet_tr": "Beyaz zemin, solda mavi dikey şerit (AB yıldızı yok, düz mavi şerit).",
+    "dil_sekil_tr": "Türkçe: 'Ğ, Ş, İ, ı, Ç, Ö, Ü', 'DUR' levhası, 'Cadde / Sokak / Mahalle'.",
+    "mimari_tr": "Kırmızı kiremit çatılı sıvalı apartmanlar, güneş enerjisi su depoları, balkonlu yapılar.",
+    "cevre_tr": "Açık kahverengi-sarı bozkır tepeleri veya yeşil Karadeniz/Akdeniz dağları, gri beton bordürler.",
+    "yapistir_tr": "Mavi şeritli beyaz plaka + Türkçe ('Ğ/Ş/İ/DUR') + kiremit çatılı apartmanlar & bozkır/dağ → Türkiye!",
+    "house_theme": "med_terracotta",
+    "script_id": "script-tr"
+  },
+  "RU": {
+    "plaka_ozet_tr": "Uzun bembeyaz plaka, mavi sol şerit YOK (sağ uçta ince bölge kutusu).",
+    "dil_sekil_tr": "Kiril alfabesi (Д, Ж, И, П, Ф, Я — Ukrayna'daki 'І/Ї' harfi yok!).",
+    "mimari_tr": "Kırsalda oymalı pencereli ahşap evler, kentte gri-bej geniş Sovyet panel apartmanlar.",
+    "cevre_tr": "Çok geniş düz yollar, beyaz gövdeli huş ağaçları, siyah antenli Street View aracı.",
+    "yapistir_tr": "Şeritsiz uzun beyaz plaka + Kiril (І/Ї yok) + huş ormanları / ahşap köy evleri → Rusya!",
+    "house_theme": "panel_east_eu",
+    "script_id": "script-cyrl"
+  },
+  "UA": {
+    "plaka_ozet_tr": "Beyaz zemin, solda mavi-sarı (üst mavi, alt sarı) şerit.",
+    "dil_sekil_tr": "Ukrayna Kirili: noktalı 'І' ve çift noktalı 'Ї' harfleri Rusya'dan hemen ayırır!",
+    "mimari_tr": "Sıvalı tek katlı köy evleri, mavi/yeşil bahçe çitleri ve kentsel panel bloklar.",
+    "cevre_tr": "Geniş ayçiçeği/buğday ovaları, kırmızı Street View aracı (çoğu bölgede).",
+    "yapistir_tr": "Kiril içinde 'І / Ї' + solda mavi-sarı plaka şeridi + geniş ovalar → Ukrayna!",
+    "house_theme": "panel_east_eu",
+    "script_id": "script-cyrl"
+  },
+  "JP": {
+    "plaka_ozet_tr": "Kısa karemsi beyaz plakalar ve kısa SARI (Kei) araç plakaları (sol şerit yok).",
+    "dil_sekil_tr": "Japonca: yoğun Kanji yanında yumuşak eğimli/kıvrımlı Hiragana (の, あ, め, す).",
+    "mimari_tr": "Dar sokaklar, kutu biçimli tertemiz gri/bej evler, koyu kiremit çatılar ve düzenli otomatlar.",
+    "cevre_tr": "Sol trafik, alçak kamera açısı, sarı-siyah çizgili direk plakaları, dar ama tertemiz asfalt.",
+    "yapistir_tr": "Sol trafik + kısa beyaz/sarı plaka + kıvrımlı Japonca (の/あ) + dar tertemiz sokak → Japonya'yı yapıştır!",
+    "house_theme": "east_asia_compact",
+    "script_id": "script-jp"
+  },
+  "KR": {
+    "plaka_ozet_tr": "Uzun beyaz plaka (yeni araçlarda solda mavi şerit; eski araçlarda yeşil plaka).",
+    "dil_sekil_tr": "Korece (Hangul): küçük yuvarlak halkalar (ㅇ) ve ayrı geometrik hece blokları.",
+    "mimari_tr": "Çok yüksek tek tip site apartmanları, kırmızı tuğlalı villalar, bol neon dikey tabelalar.",
+    "cevre_tr": "Sağdan trafik! Sarı-siyah şeritli direk tabanları, yeşil dağlık fon, çift sarı orta çizgi.",
+    "yapistir_tr": "Sağ trafik + yuvarlak halkalı Korece (한글) + yüksek site blokları → Güney Kore'yi yapıştır!",
+    "house_theme": "east_asia_compact",
+    "script_id": "script-kr"
+  },
+  "TW": {
+    "plaka_ozet_tr": "Kısa bembeyaz plaka (siyah yazı, şerit yok).",
+    "dil_sekil_tr": "Geleneksel Çince: yoğun, köşeli, düz çizgili harfler — hiç yuvarlak veya kıvrımlı kana yok.",
+    "mimari_tr": "Kutu biçimli açık renk fayans kaplı binalar, sac çatı eklentileri ve bol motosiklet.",
+    "cevre_tr": "Sağdan trafik, sarı-siyah çapraz çizgili direk tabanları, yeşil tropik dağlar.",
+    "yapistir_tr": "Sağ trafik + köşeli saf Çince + fayans kaplı binalar + sarı-siyah direk → Tayvan!",
+    "house_theme": "east_asia_compact",
+    "script_id": "script-zh"
+  },
+  "TH": {
+    "plaka_ozet_tr": "Kısa beyaz plaka (bazen koyu/yeşil ticari), şerit yok.",
+    "dil_sekil_tr": "Tayca: küçük yuvarlak başlıklı ince dikey harfler, boşluksuz akar, üst çizgi yok.",
+    "mimari_tr": "Açık beton dükkân evleri (shophouse), renkli kiremit/sac çatılar, tapınak detayları.",
+    "cevre_tr": "Sol trafik, kare kesitli delikli beton direkler, palmiyeler ve kırmızı-beyaz kaldırımlar.",
+    "yapistir_tr": "Sol trafik + ince halkalı Tayca yazı + kare delikli direk + tropik palmiyeler → Tayland!",
+    "house_theme": "se_asia_tropical",
+    "script_id": "script-th"
+  },
+  "KH": {
+    "plaka_ozet_tr": "Kısa beyaz plaka, üstte ince mavi/kırmızı çizgi detayı.",
+    "dil_sekil_tr": "Kmerce: Taycadan daha süslü, kalın kıvrımlı ve şapkalı/alt uzantılı harfler.",
+    "mimari_tr": "Ayaklar üzerine yükseltilmiş ahşap köy evleri, kızıl toprak kenarında teneke çatılı yapılar.",
+    "cevre_tr": "Sağdan trafik! (Tayland'dan en net fark!), kızıl-turuncu toprak, palmiyeler ve 'Angkor/Cambodia' bira tabelaları.",
+    "yapistir_tr": "Sağ trafik + süslü kıvrımlı Kmerce + ayak üstü ahşap evler & kızıl toprak → Kamboçya!",
+    "house_theme": "se_asia_tropical",
+    "script_id": "script-kh"
+  },
+  "MY": {
+    "plaka_ozet_tr": "SİYAH zemin üzerinde beyaz yazı! (Güneydoğu Asya'da hemen parlar).",
+    "dil_sekil_tr": "Malayca (Latin alfabesi): 'BERHENTI' (Dur), 'Jalan', 'Lebuhraya'; yanında sıkça Çince.",
+    "mimari_tr": "Düzenli modern sıra evler, pastel sıvalı dükkânlar ve bakımlı otoyol yapıları.",
+    "cevre_tr": "Sol trafik, palmiye yağı plantasyonları, direklerde siyah etiket bandı, çift beyaz orta çizgi.",
+    "yapistir_tr": "Sol trafik + siyah plaka + Latin alfabesi ('Jalan/BERHENTI') + palmiye → Malezya!",
+    "house_theme": "se_asia_tropical",
+    "script_id": null
+  },
+  "ID": {
+    "plaka_ozet_tr": "Siyah zemin (beyaz yazı) veya yeni beyaz zemin; plaka ortasında 3 bölmeli beyaz leke hissi.",
+    "dil_sekil_tr": "Endonezce (Latin): 'Jl. / Jalan', 'Rp' para birimi, 'Warung', 'Kabupaten'.",
+    "mimari_tr": "Kiremit çatılı sıkışık tek/iki katlı evler (özellikle Java'da), rengârenk küçük dükkânlar.",
+    "cevre_tr": "Sol trafik, yoğun motosiklet, dar tropik sokaklar, bol sigara/bayrak reklam panoları.",
+    "yapistir_tr": "Sol trafik + siyah/3-parça plaka + 'Rp / Warung / Jl.' + kiremitli tropik sokaklar → Endonezya!",
+    "house_theme": "se_asia_tropical",
+    "script_id": null
+  },
+  "PH": {
+    "plaka_ozet_tr": "Kısa beyaz (veya eski yeşilimsi) plaka.",
+    "dil_sekil_tr": "İngilizce tabelalar çok yaygın + Tagalogca ('Barangay', 'Bawal').",
+    "mimari_tr": "Beton blok evler, oluklu sac çatılar, renkli Jeepney ve üç tekerlekli motosikletler.",
+    "cevre_tr": "Sağdan trafik! (Güneydoğu Asya'da sol yerine sağ!), açık renk beton yollar, tropik yeşillik.",
+    "yapistir_tr": "Sağ trafik + İngilizce tabelalar + beton yollar + tropik palmiyeler → Filipinler!",
+    "house_theme": "se_asia_tropical",
+    "script_id": null
+  },
+  "IN": {
+    "plaka_ozet_tr": "Beyaz (özel) veya sarı (ticari) kısa plaka.",
+    "dil_sekil_tr": "Devanagari (üstten tek yatay 'çamaşır ipi' çizgisi!) + İngilizce + güneyde yuvarlak Dravid yazıları.",
+    "mimari_tr": "Düz çatılı renkli sıvalı beton binalar, yoğun canlı dükkân cepheleri.",
+    "cevre_tr": "Sol trafik, üç tekerlekli tuk-tuk/auto-rickshaw, yoğun trafik, sıcak tozlu yol kenarları.",
+    "yapistir_tr": "Sol trafik + üst çizgili Devanagari/Hint yazısı + İngilizce + düz çatılı yoğun sokak → Hindistan!",
+    "house_theme": "se_asia_tropical",
+    "script_id": "script-hi"
+  },
+  "LK": {
+    "plaka_ozet_tr": "Ön beyaz, arka SARI kısa plaka (bazen ikisi de sarı/beyaz).",
+    "dil_sekil_tr": "Sinhala: tamamen yuvarlak, balonumsu ve kıvrımlı harfler + Tamilce + İngilizce.",
+    "mimari_tr": "Kiremit çatılı renkli alçak binalar, tropik bahçeli duvarlı evler.",
+    "cevre_tr": "Sol trafik, yoğun yemyeşil tropik ağaçlar, mavi-beyaz/kırmızı tuk-tuklar, dar asfalt yollar.",
+    "yapistir_tr": "Sol trafik + balon gibi yuvarlak Sinhala yazısı + yemyeşil tropik ada → Sri Lanka!",
+    "house_theme": "se_asia_tropical",
+    "script_id": "script-si"
+  },
+  "MN": {
+    "plaka_ozet_tr": "Uzun beyaz plaka, solda kırmızı/mavi simge bandı.",
+    "dil_sekil_tr": "Moğol Kirili: 'Ө, Ү' harfleri ve bol çift ünlü (АА, ОО, УУ).",
+    "mimari_tr": "Beyaz yuvarlak geleneksel yurt (ger) çadırları, kırsalda ahşap çitli sade evler.",
+    "cevre_tr": "Sonsuz ağaçsız sarı-yeşil bozkırlar, toprak iz yolları, bagajlı/çadırlı Street View aracı.",
+    "yapistir_tr": "Sonsuz açık bozkır + beyaz yuvarlak yurt çadırları + Kiril (Ө/Ү) → Moğolistan'ı yapıştır!",
+    "house_theme": "steppe_yurt",
+    "script_id": "script-cyrl"
+  },
+  "US": {
+    "plaka_ozet_tr": "Kısa karemsi plaka; birçok eyalette ÖN PLAKA YOKTUR (renkli eyalet tasarımları).",
+    "dil_sekil_tr": "İngilizce; 'SPEED LIMIT' (mph), mesafe mil, yükseklik feet/inch.",
+    "mimari_tr": "Geniş bahçeli yatay ahşap/vinil kaplamalı banliyö evleri, garaj kapıları ve posta kutuları.",
+    "cevre_tr": "Geniş asfalt, çift SARI orta çizgi, sarı baklava uyarı levhaları, dev reklam panoları.",
+    "yapistir_tr": "Ön plakasız araçlar + 'SPEED LIMIT' (mph) + çift sarı orta çizgi + geniş banliyö evleri → ABD!",
+    "house_theme": "na_suburb",
+    "script_id": null
+  },
+  "CA": {
+    "plaka_ozet_tr": "Kısa karemsi beyaz/renkli eyalet plakası (Quebec/Alberta gibi yerlerde ön plaka yok).",
+    "dil_sekil_tr": "İngilizce (Quebec'te Fransızca); 'MAXIMUM' (km/h — ABD'deki 'SPEED LIMIT' yerine!).",
+    "mimari_tr": "ABD'ye benzer ahşap/tuğla banliyö evleri, dik çatılar ve geniş garajlar.",
+    "cevre_tr": "Sık çam/köknar kuzey ormanları, sarı orta çizgi, siyah-beyaz kare 'MAXIMUM' hız levhası.",
+    "yapistir_tr": "Kuzey Amerika yol & evleri + 'MAXIMUM' (km/h) hız levhası + kuzey çam ormanları → Kanada!",
+    "house_theme": "na_suburb",
+    "script_id": null
+  },
+  "MX": {
+    "plaka_ozet_tr": "Kısa karemsi renkli/beyaz eyalet plakası.",
+    "dil_sekil_tr": "İspanyolca: 'ALTO' (Dur! Güney Amerika'daki 'PARE' değil), 'Calle / Av.'.",
+    "mimari_tr": "Düz çatılı, canlı sarı/turuncu/pembe boyalı beton binalar, çatı su depoları.",
+    "cevre_tr": "Kaktüs/kurak dağlık alanlar veya tropik kıyılar, sekizgen beton elektrik direkleri.",
+    "yapistir_tr": "'ALTO' dur levhası + sekizgen beton direk + renkli düz çatılı evler → Meksika!",
+    "house_theme": "latam_brick",
+    "script_id": null
+  },
+  "GT": {
+    "plaka_ozet_tr": "Kısa beyaz plaka (genelde üst/alt mavi çizgili).",
+    "dil_sekil_tr": "İspanyolca ('ALTO'), bol ticari duvar reklamları.",
+    "mimari_tr": "Pastel boyalı evler, paslı oluklu sac çatılar ve sıvasız gri blok duvarlar.",
+    "cevre_tr": "Volkanik yeşil dağlar, tavan bagajlı ve aynalı Street View aracı!",
+    "yapistir_tr": "Tavan bagajlı araç + İspanyolca + volkanik yeşil dağlar & pastel/sac çatılı evler → Guatemala!",
+    "house_theme": "latam_brick",
+    "script_id": null
+  },
+  "BR": {
+    "plaka_ozet_tr": "Uzunca beyaz Mercosur plakası (üstte mavi şerit) veya eski gri plaka.",
+    "dil_sekil_tr": "Portekizce! ('Rua', 'Avenida', 'PARE', 'ã/õ/ç' — Latin Amerika'da tek Portekizce ülke!).",
+    "mimari_tr": "Kırmızı/turuncu kiremitli, sıvasız tuğla duvarlı veya yüksek bahçe duvarlı sıcak evler.",
+    "cevre_tr": "Güneş KUZEYDE! Koyu kırmızı toprak (özellikle iç kesimler), palmiyeler, tabelaların arkası SİYAH!",
+    "yapistir_tr": "Güneş kuzeyde + Portekizce ('Rua/ã') + siyah arka yüzlü tabelalar + kızıl toprak → Brezilya'yı yapıştır!",
+    "house_theme": "latam_brick",
+    "script_id": null
+  },
+  "AR": {
+    "plaka_ozet_tr": "Beyaz Mercosur plakası (üstte mavi şerit) veya ortasında SİYAH nokta hissi veren eski siyah plaka!",
+    "dil_sekil_tr": "İspanyolca ('Av.', 'Ruta', 'PARE').",
+    "mimari_tr": "Düz çatılı tuğla/sıvalı kutu evler, geniş bulvarlar ve Avrupa esintili şehir merkezleri.",
+    "cevre_tr": "Güneş KUZEYDE! Uçsuz bucaksız düz Pampa ovaları veya kurak Patagonya, siyah Street View aracı.",
+    "yapistir_tr": "Güneş kuzeyde + ortası siyah noktalı plaka + İspanyolca + sonsuz düz ovalar → Arjantin!",
+    "house_theme": "latam_brick",
+    "script_id": null
+  },
+  "CL": {
+    "plaka_ozet_tr": "Uzunca bembeyaz plaka (üstte mavi Mercosur bandı yok — düz beyaz!).",
+    "dil_sekil_tr": "İspanyolca ('PARE', 'Ruta').",
+    "mimari_tr": "Sade ahşap veya renkli sıvalı tek/iki katlı evler, oluklu sac çatılar.",
+    "cevre_tr": "Güneş KUZEYDE! Doğuda yüksek And Dağları, beyaz yol çizgileri, çok kuru kuzey çölü / yeşil güney.",
+    "yapistir_tr": "Güneş kuzeyde + düz beyaz plaka + dev And Dağları + beyaz yol çizgisi → Şili!",
+    "house_theme": "latam_brick",
+    "script_id": null
+  },
+  "CO": {
+    "plaka_ozet_tr": "SARI kısa plaka! (Kolombiya'da neredeyse tüm özel araçlar parlak SARI plaka taşır).",
+    "dil_sekil_tr": "İspanyolca ('PARE', 'Calle / Carrera').",
+    "mimari_tr": "Kırmızı tuğla binalar, kiremit çatılar ve canlı boyalı dağ kasabası cepheleri.",
+    "cevre_tr": "Yeşil And dağları, tabelaların arkasında çapraz artı (+) demir destek, sarı taksi bolluğu.",
+    "yapistir_tr": "Parlak SARI kısa plaka + İspanyolca + yeşil dağlar + artı (+) tabela arkası → Kolombiya'yı yapıştır!",
+    "house_theme": "latam_brick",
+    "script_id": null
+  },
+  "PE": {
+    "plaka_ozet_tr": "Kısa beyaz plaka (sarı ticari/taksiler çok sık).",
+    "dil_sekil_tr": "İspanyolca ('PARE', 'Jr. / Av.').",
+    "mimari_tr": "Sıvasız kırmızı tuğla/kerpiç, üst katı yarım bırakılmış demirli beton evler.",
+    "cevre_tr": "Güneş kuzeyde, çok kurak kumlu-kayalık And dağları, siyah-beyaz çizgili tabela direkleri!",
+    "yapistir_tr": "Siyah-beyaz şeritli tabela direği + sıvasız yarım tuğla evler + kurak And dağları → Peru!",
+    "house_theme": "latam_brick",
+    "script_id": null
+  },
+  "BO": {
+    "plaka_ozet_tr": "Kısa beyaz plaka, üstte mavi çizgi.",
+    "dil_sekil_tr": "İspanyolca ('PARE').",
+    "mimari_tr": "İri kırmızı tuğlalı, sıvasız ve tamamlanmamış görünümlü evler neredeyse her sokakta.",
+    "cevre_tr": "Güneş kuzeyde, çok yüksek Altiplano dağ platosu, beyaz Street View aracı.",
+    "yapistir_tr": "Her yerde iri kırmızı sıvasız tuğla evler + yüksek And platosu + İspanyolca → Bolivya!",
+    "house_theme": "latam_brick",
+    "script_id": null
+  },
+  "EC": {
+    "plaka_ozet_tr": "Kısa beyaz plaka (ticari araçların üst şeridi turuncu/kırmızı).",
+    "dil_sekil_tr": "İspanyolca ('PARE').",
+    "mimari_tr": "Boyalı beton ve tuğla binalar, metal çatılar ve dağ yamacı kasabaları.",
+    "cevre_tr": "Ekvator kuşağı (güneş tepeye yakın!), yemyeşil And vadileri veya tropik kıyı, beyaz/gri araç.",
+    "yapistir_tr": "İspanyolca + üstü renkli ticari plakalar + yemyeşil Ekvator And vadileri → Ekvador!",
+    "house_theme": "latam_brick",
+    "script_id": null
+  },
+  "UY": {
+    "plaka_ozet_tr": "Beyaz Mercosur plakası (üstte mavi şerit) veya eski gri/beyaz plaka.",
+    "dil_sekil_tr": "İspanyolca ('PARE', 'Ruta').",
+    "mimari_tr": "Düz çatılı, kutu biçimli, zamanla solmuş pastel/gri beton evler.",
+    "cevre_tr": "Güneş kuzeyde, hafif dalgalı yeşil otlaklar, kalın üçlü sarı-beyaz-sarı orta yol çizgisi!",
+    "yapistir_tr": "Güneş kuzeyde + solmuş kutu beton evler + yeşil otlak & üçlü orta çizgi → Uruguay!",
+    "house_theme": "latam_brick",
+    "script_id": null
+  },
+  "AU": {
+    "plaka_ozet_tr": "Kısa beyaz/renkli eyalet plakası (sarı plaka da NSW'de sık).",
+    "dil_sekil_tr": "İngilizce ('GIVE WAY', km/h); sokak adları beyaz-siyah veya yeşil.",
+    "mimari_tr": "Geniş tek katlı verandalı tuğla/ahşap evler, oluklu metal çatılar.",
+    "cevre_tr": "Güneş KUZEYDE + SOL TRAFİK! Okaliptüs ağaçları, kızıl-turuncu kuru toprak, kırmızı-beyaz şeritli beyaz yol babaları.",
+    "yapistir_tr": "Güneş kuzeyde + sol trafik + okaliptüs & kızıl toprak + kırmızı bantlı beyaz baba → Avustralya!",
+    "house_theme": "outback_aus",
+    "script_id": null
+  },
+  "NZ": {
+    "plaka_ozet_tr": "Kısa bembeyaz plaka (siyah yazı — neredeyse tüm araçlar aynı sade beyaz).",
+    "dil_sekil_tr": "İngilizce + Maori yer adları (Wh-, Te, -roa, -nui).",
+    "mimari_tr": "Tek katlı ahşap veya tuğla bahçeli evler, renkli oluklu demir çatılar.",
+    "cevre_tr": "Güneş KUZEYDE + SOL TRAFİK! Yemyeşil tepeler, eğreltiotları, kırmızı kenarlı 'GIVE WAY' ve kırmızı halkalı beyaz yol babası.",
+    "yapistir_tr": "Güneş kuzeyde + sol trafik + sade beyaz plaka + yemyeşil tepeler & Maori adları → Yeni Zelanda!",
+    "house_theme": "outback_aus",
+    "script_id": null
+  },
+  "ZA": {
+    "plaka_ozet_tr": "Uzun beyaz (bazen sarı/renkli eyalet) plaka.",
+    "dil_sekil_tr": "İngilizce + Afrikaans ('Straat', 'Weg', 'Laan', 'Ryd').",
+    "mimari_tr": "Kentte yüksek güvenlik duvarları, elektrikli çitli geniş bahçeli evler; kırsalda metal çatılı yapılar.",
+    "cevre_tr": "Güneş KUZEYDE + SOL TRAFİK! Sarı dış kenar çizgileri, beyaz kesikli orta çizgi, sarımsı savan tepeleri.",
+    "yapistir_tr": "Güneş kuzeyde + sol trafik + sarı dış yol kenar çizgisi + yüksek bahçe duvarları / Afrikaans → Güney Afrika!",
+    "house_theme": "outback_aus",
+    "script_id": null
+  },
+  "KE": {
+    "plaka_ozet_tr": "Ön beyaz, arka SARI plaka (yeni serilerde beyaz).",
+    "dil_sekil_tr": "İngilizce + Svahili ('Barabara', 'Karibu', 'Mpesa' yeşil dükkanları!).",
+    "mimari_tr": "Kızıl toprak yanında teneke çatılı küçük dükkânlar, parlak yeşil M-Pesa ve Safaricom boyaları.",
+    "cevre_tr": "Ekvator + SOL TRAFİK! Kızıl toprak, akasya ağaçları, sağ ön çamurlukta siyah şnorkel bulunan Street View aracı!",
+    "yapistir_tr": "Sol trafik + siyah şnorkelli araç + kızıl toprak + yeşil M-Pesa/İngilizce → Kenya'yı yapıştır!",
+    "house_theme": "se_asia_tropical",
+    "script_id": null
+  }
+}

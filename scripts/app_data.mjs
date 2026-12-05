@@ -1,6 +1,7 @@
 // Uygulamanın veri yükü: profiller, kaynaklar, ipuçları, gözlemler, komşular,
 // karıştırılabilir çiftler ve plaka şemaları. Hem derleme hem testler kullanır.
 
+import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -8,6 +9,19 @@ import { fileURLToPath } from 'node:url';
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 const readJson = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
+
+function encodePhoto(relPath) {
+  const full = join(ROOT, relPath);
+  if (!existsSync(full)) return null;
+  try {
+    const buf = execFileSync('convert', [full, '-resize', '560x380>', '-strip', '-quality', '74', 'jpeg:-'], {
+      maxBuffer: 2 * 1024 * 1024,
+    });
+    return `data:image/jpeg;base64,${buf.toString('base64')}`;
+  } catch {
+    return `data:image/jpeg;base64,${readFileSync(full).toString('base64')}`;
+  }
+}
 
 // Türetilmiş çift dosyası tam sürümde saklanır; uygulamaya yalnızca gereken alanlar girer.
 function slimPair(p) {
@@ -103,6 +117,61 @@ export function loadRaw() {
   for (const o of observations) {
     if (o.image && existsSync(join(ROOT, o.image))) diagrams[o.id] = readFileSync(join(ROOT, o.image), 'utf8');
   }
+  const photoManifest = existsSync(join(ROOT, 'data/photo-manifest.json')) ? readJson('data/photo-manifest.json') : [];
+  const photos = photoManifest.map((p) => {
+    const obs = observationById.get(p.clue_id);
+    if (!obs) return null;
+    const dataUri = encodePhoto(p.local_file);
+    if (!dataUri) return null;
+    return {
+      id: p.id,
+      clue_id: p.clue_id,
+      cc: obs.country_code,
+      category: obs.category,
+      observation_tr: obs.observation_tr,
+      note_tr: p.review_note_tr || '',
+      author: p.author || '',
+      license: p.license || '',
+      source_page: p.source_page || '',
+      data_uri: dataUri,
+    };
+  }).filter(Boolean);
+  const scriptGuide = readJson('data/learning/script-guide.json');
+  const fingerprints = readJson('data/learning/vibe-fingerprints.json');
+  const solarRules = readJson('data/learning/solar-rules.json').map((r) => ({
+    id: r.id,
+    title_tr: r.title_tr,
+    explanation_tr: r.explanation_tr,
+    kind: r.kind,
+  }));
+  const latitudesRaw = readJson('data/geography/country-latitudes.json');
+  const latitudes = {};
+  for (const row of latitudesRaw) {
+    latitudes[row.country_code] = {
+      eq: row.equator_relation,
+      trop: row.tropical_relation,
+      min: Math.round(row.latitude_min * 10) / 10,
+      max: Math.round(row.latitude_max * 10) / 10,
+    };
+  }
+  const comparisons = readJson('data/relations/comparisons.json').map((c) => ({
+    id: c.id,
+    countries: c.countries,
+    category: c.category,
+    distinction_tr: c.distinction_tr,
+  }));
+  const KEEP_CATS = new Set(['mimari', 'peyzaj', 'dil', 'levha', 'direk', 'yol_cizgisi', 'sokak', 'altyapi']);
+  const countryObs = {};
+  for (const o of allObservations) {
+    if (!KEEP_CATS.has(o.category)) continue;
+    (countryObs[o.country_code] ||= []).push({
+      id: o.id,
+      cat: o.category,
+      text: o.observation_tr,
+      strength: o.strength,
+      region: o.region_tr || null,
+    });
+  }
   const accessed = sources.sources.map((s) => s.accessed_on).sort();
   return {
     profiles,
@@ -120,10 +189,19 @@ export function loadRaw() {
     sceneObservations,
     sceneSources,
     diagrams,
+    photos,
+    scriptGuide,
+    fingerprints,
+    solarRules,
+    latitudes,
+    comparisons,
+    countryObs,
     meta: {
       accessed_on: accessed[accessed.length - 1] || '',
       lookalike_count: lookalikes.length,
       observation_count: observations.length,
+      photo_count: photos.length,
+      total_country_obs: allObservations.length,
     },
   };
 }

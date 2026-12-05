@@ -102,26 +102,29 @@ export function renderPlate(model, palette, options = {}) {
     ));
   }
   // Bulanıklık metin rolüne göre uygulanır: 'serial' yarı bulanıkta, diğer yazılar tam bulanıkta.
+  // Tam bulanıkta (Street View görünümü) harf, rakam ve ülke kodu gerçekçi biçimde okunmaz olur;
+  // yalnızca zemin rengi, şerit/bant rengi, yazı tonu ve plaka oranı kalır.
   function blurWrap(node, role, size, place) {
     node.setAttribute('data-role', role);
     if (place) node.setAttribute('data-place', place);
     if (blur === 'net') return node;
     if (blur === 'yari' && role !== 'serial') return node;
-    const std = Math.max(1.5, size * (role === 'serial' ? 0.32 : 0.42));
+    const factor = blur === 'tam' ? (role === 'serial' ? 0.36 : 0.56) : 0.32;
+    const std = Math.max(blur === 'tam' ? 2.8 : 1.5, size * factor);
     const id = `plaka-bulanik-${(uid += 1)}`;
-    defs.append(s('filter', { id, x: -0.3, y: -0.6, width: 1.6, height: 2.2 },
+    defs.append(s('filter', { id, x: -0.4, y: -0.8, width: 1.8, height: 2.6 },
       s('feGaussianBlur', { stdDeviation: std.toFixed(2) })));
     const g = s('g', { filter: `url(#${id})`, 'data-blur': role });
     g.append(node);
     return g;
   }
 
-  // Arma ve bayraklar tam bulanıkta hafif yumuşatılır; siluet seçilir.
+  // Arma, bayrak ve AB yıldızları tam bulanıkta yumuşatılır; siluet/renk lekesi seçilir.
   function emblemWrap(node) {
     if (blur !== 'tam') return node;
     const id = `plaka-bulanik-${(uid += 1)}`;
-    defs.append(s('filter', { id, x: -0.3, y: -0.3, width: 1.6, height: 1.6 },
-      s('feGaussianBlur', { stdDeviation: Math.max(0.8, hgt * 0.022).toFixed(2) })));
+    defs.append(s('filter', { id, x: -0.35, y: -0.35, width: 1.7, height: 1.7 },
+      s('feGaussianBlur', { stdDeviation: Math.max(1.4, hgt * 0.032).toFixed(2) })));
     const g = s('g', { filter: `url(#${id})`, 'data-blur': 'arma' });
     g.append(node);
     return g;
@@ -142,7 +145,24 @@ export function renderPlate(model, palette, options = {}) {
     return emblemWrap(s('g', { opacity }, node));
   }
 
+  // Metalik plaka derinliği: hafif gölge + üst parlama eğimi.
+  const sheenId = `plaka-parlama-${(uid += 1)}`;
+  defs.append(s('linearGradient', { id: sheenId, x1: 0, x2: 0, y1: 0, y2: 1 },
+    s('stop', { offset: 0, 'stop-color': '#ffffff', 'stop-opacity': 0.26 }),
+    s('stop', { offset: 0.4, 'stop-color': '#ffffff', 'stop-opacity': 0.03 }),
+    s('stop', { offset: 1, 'stop-color': '#000000', 'stop-opacity': 0.09 }),
+  ));
+
   svg.append(defs);
+  // Tampon gölgesi + plaka çerçevesi
+  svg.append(s('rect', {
+    x: x0 + 2,
+    y: y0 + 4,
+    width: w,
+    height: hgt,
+    rx: 8,
+    fill: 'rgba(10, 15, 24, 0.28)',
+  }));
   svg.append(s('rect', {
     x: x0,
     y: y0,
@@ -152,6 +172,16 @@ export function renderPlate(model, palette, options = {}) {
     fill: model.bg === 'renkli' ? `url(#${gradId})` : bg,
     stroke: INK,
     'stroke-width': 3,
+  }));
+  svg.append(s('rect', {
+    x: x0 + 2.5,
+    y: y0 + 2.5,
+    width: w - 5,
+    height: hgt - 5,
+    rx: 5,
+    fill: `url(#${sheenId})`,
+    stroke: 'rgba(255,255,255,0.35)',
+    'stroke-width': 1,
   }));
 
   let left = x0 + 5;
@@ -180,10 +210,12 @@ export function renderPlate(model, palette, options = {}) {
     const cx = x0 + 1.5 + bandW / 2;
     if (model.band.kind === 'ab') {
       const ring = 0.13 * hgt;
+      const stars = s('g', { class: 'eu-stars' });
       for (let i = 0; i < 12; i += 1) {
         const a = (i / 12) * Math.PI * 2;
-        svg.append(s('circle', { cx: cx + Math.cos(a) * ring, cy: y0 + hgt * 0.27 + Math.sin(a) * ring, r: Math.max(1.1, hgt * 0.016), fill: '#f6d743' }));
+        stars.append(s('circle', { cx: cx + Math.cos(a) * ring, cy: y0 + hgt * 0.27 + Math.sin(a) * ring, r: Math.max(1.1, hgt * 0.016), fill: '#f6d743' }));
       }
+      svg.append(emblemWrap(stars));
     } else if (bandEmblem && bandEmblem.kind === 'bayrak') {
       svg.append(emblemGroup(strongOpacity(bandEmblem.status),
         flag(cx - hgt * 0.13, y0 + hgt * 0.12, hgt * 0.26, hgt * 0.3, '#ffffff', '#ffffff', BAND_BLUE)));
@@ -463,6 +495,17 @@ export function renderPlate(model, palette, options = {}) {
     add(text({ x: cx, y: yText, 'text-anchor': 'middle', 'font-size': fs, 'font-weight': 700, 'letter-spacing': fs * 0.04, fill: fg }, line, 'serial', 'serial'));
     if (tail) svg.append(tailNode(cx + (textEm(line) * fs * 1.04) / 2 + fs * 0.3));
   });
+
+  // İki küçük vida deliği: gerçek araç plakası hissi verir.
+  const boltY = y0 + Math.max(8, hgt * 0.13);
+  const boltR = Math.max(2.2, Math.min(3.5, hgt * 0.025));
+  const boltX1 = x0 + Math.max(w * 0.19, model.band.kind !== 'yok' ? bandW + 18 : 24);
+  const boltX2 = x0 + w - Math.max(w * 0.19, model.bandRight ? bandW + 18 : 24);
+  if (boltX2 - boltX1 > 30) {
+    for (const bx of [boltX1, boltX2]) {
+      svg.append(s('circle', { cx: bx, cy: boltY, r: boltR, fill: 'rgba(15, 23, 42, 0.2)', stroke: 'rgba(255,255,255,0.45)', 'stroke-width': 0.8 }));
+    }
+  }
 
   return svg;
 }
